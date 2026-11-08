@@ -663,6 +663,8 @@ word during 5-256
 
 #E
 midword ea 2
+# zea- is written out: 1356-2 starting a word is AS joined to AN
+begword zea 1356-15-1
 midword eand =
 word each 9-16-19
 endword eana =

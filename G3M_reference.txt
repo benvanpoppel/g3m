@@ -3384,6 +3384,9 @@ followed (AmEn. ⡁⡑⠝⡲); fixed.
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
 and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 
+Also v0.92: ZEA- starting a word is written out (zealot ⠵⠑⠁⠇⠕⠞, New
+Zealand ⡝⠺⠀⡵⠑⠁⠇⠯), since ⠵⠂ there is AS joined to AN (as an lot).
+
 Also v0.92: > takes the dot-6 escape wherever it doesn't follow a
 letter or digit (a spaced > was ⡢, also capital ENOUGH), and so do the
 arrows ending in it. VERIFY is ⠧⠋, built on VERY (§9).

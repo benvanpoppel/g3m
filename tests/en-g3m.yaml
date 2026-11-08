@@ -107,6 +107,11 @@ tests:
   - ['mightiest', '⠈⠜⠊⠑⠌']
   - ['almighty', '⠁⠇⠈⠜⠽']
 
+  # zea- written out: ⠵⠂ starting a word is AS AN
+  - ['zealot', '⠵⠑⠁⠇⠕⠞']
+  - ['New Zealand', '⡝⠺⠀⡵⠑⠁⠇⠯']
+  - ['as an apple', '⠵⠂⠁⠯⠇⠑']
+
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
   - ['x ;y', '⠰⠭⠀⠠⠆⠰⠽']
