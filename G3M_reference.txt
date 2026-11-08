@@ -1239,8 +1239,8 @@ THEM), bg ⠰⠃⠛ (not BEGIN), Mr. ⠰⡍⠗⠲, hmm ⠰⠓⠍⠍, nth ⠰⠝�
 Standing alone allows punctuation and 's: Mr's ⠰⡍⠗⠄⠎, bb's
 ⠰⠃⠃⠄⠎; but a cluster joined to a word by an apostrophe is part of
 it (they'll ⠈⠣⠄⠇⠇). A word in capitals is uncontracted anyway and
-takes none (TV ⡞⡧). (The liblouis table needs each cluster listed;
-it lists those found in its test word lists, about 1,300 strings.)
+takes none (TV ⡞⡧). (The liblouis table does this with six context
+rules on a class of consonants, so any cluster is covered.)
 
 6.1b SOME-/EVERY- + ONE/WHERE
 ------------------------------------
@@ -3395,7 +3395,8 @@ arrows ending in it. VERIFY is ⠧⠋, built on VERY (§9).
     janet-braille only, as the liblouis table has no phrases.
   - Clusters of consonants standing alone take the letter sign
     (§6.1e), which settles the collisions begin/bg, little/ll,
-    them/gh, sure/sr and Mr. In the liblouis table the strings that
+    them/gh, sure/sr and Mr. In the liblouis table this is six
+    context rules on a class of consonants; the other strings that
     take the letter sign are now `word` rules rather than
     `contraction` ones, which ignored `capsnocont` and wrote TV and
     AG as Tv and Ag with a letter sign.
