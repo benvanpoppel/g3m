@@ -1,0 +1,3631 @@
+From 5ce8660b21b2a7a1c07c383392004bbd1d23d791 Mon Sep 17 00:00:00 2001
+From: Ben van Poppel <benvanpoppel@gmail.com>
+Date: Sun, 8 Nov 2026 12:12:37 +1100
+Subject: [PATCH] Add English Grade 3 Modern (G3M), 8-dot table
+
+G3M is a modernised, 8-dot, highly contracted English braille code,
+drawing on traditional grade 3, BUOC, French and German contracted
+braille and Danish 8-dot braille. Forward translation only.
+
+- tables/en-g3m.ctb, with metadata (language en, grade 3, dots 8,
+  system g3m, direction forward)
+- tests/braille-specs/en-g3m.yaml: 569 tests (the reference's worked
+  examples, corrections, the letter sign, common words, prose)
+- display-names entry
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01XLLfZtTqTeLS1soVxWur3Q
+---
+ extra/generate-display-names/display-names |    1 +
+ tables/Makefile.am                         |    1 +
+ tables/en-g3m.ctb                          | 2951 ++++++++++++++++++++
+ tests/Makefile.am                          |    1 +
+ tests/braille-specs/Makefile.am            |    1 +
+ tests/braille-specs/en-g3m.yaml            |  589 ++++
+ 6 files changed, 3544 insertions(+)
+ create mode 100644 tables/en-g3m.ctb
+ create mode 100644 tests/braille-specs/en-g3m.yaml
+
+diff --git a/extra/generate-display-names/display-names b/extra/generate-display-names/display-names
+index 7c0dd53..8d1e57f 100644
+--- a/extra/generate-display-names/display-names
++++ b/extra/generate-display-names/display-names
+@@ -72,6 +72,7 @@
+ * ../../tables/en_US-comp8-ext.tbl                  English, U.S., computer, 8-dot                     English 8-dot computer braille as used in the U.S.
+ * ../../tables/en_US.tbl                            English, U.S., contracted                          English contracted braille as used in the U.S.
+   ../../tables/en-g3.ctb                            English, contracted, grade 3                       English grade 3 contracted braille
++  ../../tables/en-g3m.ctb                           English, contracted, Grade 3 Modern (G3M), 8-dot   English 8-dot Grade 3 Modern (G3M) braille
+   ../../tables/en-nz-g1.utb                         English, unified, New Zealand, uncontracted        Unified English uncontracted braille as used in New Zealand
+   ../../tables/en-nz-g2.ctb                         English, unified, New Zealand, contracted          Unified English contracted braille as used in New Zealand
+ * ../../tables/eo.tbl                               Esperanto                                          Esperanto braille
+diff --git a/tables/Makefile.am b/tables/Makefile.am
+index 071cde1..b829e1b 100644
+--- a/tables/Makefile.am
++++ b/tables/Makefile.am
+@@ -116,6 +116,7 @@ table_files = \
+ 	en-chardefs.cti \
+ 	en-chess.ctb \
+ 	en-g3.ctb \
++	en-g3m.ctb \
+ 	en-g3-patterns.dic \
+ 	en-gb-comp8.ctb \
+ 	en-gb-g1.utb \
+diff --git a/tables/en-g3m.ctb b/tables/en-g3m.ctb
+new file mode 100644
+index 0000000..b5ab279
+--- /dev/null
++++ b/tables/en-g3m.ctb
+@@ -0,0 +1,2951 @@
++# liblouis: English Grade 3 Modern (G3M), 8-dot, forward translation
++#
++# Copyright (c) 2026 by Ben van Poppel <benvanpoppel@gmail.com>
++# Copyright (C) 1995-2004 by The BRLTTY Team.
++# Copyright (C) 2004 ViewPlus Technologies, Inc., www.viewplustech.com
++# Copyright (C) 2004 Computers to Help People, Inc., www.chpi.org
++
++#  Corrections (November 2026, alongside the janet-braille G3M table):
++#  - match contexts take either case (they were case-sensitive, so
++#    [dlst] ure missed "Sure")
++#  - friend contracts except before ed or ing
++#  - cess after pro contracts ([PP]r[eo] was meant to be [Pp]r[eo])
++#  - ’ between letters is the apostrophe; elsewhere it is the closing
++#    single quote (correct used $a, any character, for $l, a letter)
++#  - no letter sign on a letter joined to a word by an apostrophe
++#  - "I am" alone is 24-2
++#  - -ural is -ure then -al, 1235-123 (§4.3, §4.5)
++#  - -ologies is 46-1245-234; groom, broom and pointe are written out;
++#    -ure after l only in failure; sgh alone takes the letter sign
++#  - consonant clusters standing alone take the letter sign (Mr, gh)
++#  - letter strings taking the letter sign are word rules, not
++#    contraction ones, so all-capital TV and AG stay as they are
++#  - 'll joined by an apostrophe takes no letter sign (they'll)
++#  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
++#    the sequencing rules (For became, the Are, and This)
++#  - not done here: the capital phrase indicator (§1.2), which liblouis
++#    can't combine with capsnocont and dot-7 capitals
++
++#  This file is part of liblouis.
++#
++#  liblouis is free software: you can redistribute it and/or modify it
++#  under the terms of the GNU Lesser General Public License as
++#  published by the Free Software Foundation, either version 2.1 of the
++#  License, or (at your option) any later version.
++#
++#  liblouis is distributed in the hope that it will be useful, but
++#  WITHOUT ANY WARRANTY; without even the implied warranty of
++#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
++#  Lesser General Public License for more details.
++#
++#  You should have received a copy of the GNU Lesser General Public
++#  License along with liblouis. If not, see
++#  <http://www.gnu.org/licenses/>.
++
++# This is G3M, a modernised, 8-dot re-imagining of highly contracted
++# English Braille. It owes a great deal to traditional grade 3, with
++# many concepts borrowed from the Braille User-Oriented Code (BUOC) by
++# Rebecca Maxwell. It also embodies contraction formation methods from
++# French Braille Abrége and German Kurzschrift. Many of the 8-dot
++# features have been borrowed, more or less modified, from Danish 8-dot
++# grade 2 Braille.
++
++# This table has been built from scratch, however I am indebted to the
++# existence of Bue Vester-Andersen's table from traditional grade 3,
++# which I used extensively as a model.
++
++# More information about G3M can be found at
++# https://github.com/benvanpoppel/g3m-project/.
++
++# Please note: the version of this table merged with Liblouis is the
++# one that strives to adhere to the G3M reference in the G3M repo. The
++# version of this table found at the G3M repo should be considered experimental.
++
++#-name: English Grade 3 Modern (G3M), 8-dot
++#-index-name: English, contracted, Grade 3 Modern (G3M), 8-dot
++#-display-name: English 8-dot Grade 3 Modern (G3M) braille
++#
++#+language: en
++#+type: literary
++#+contraction: full
++#+grade: 3
++#+dots: 8
++#+direction: forward
++#+system: g3m
++
++include spaces.uti
++
++noback correct $l["’"]$l "'"
++noback correct "ﬀ" "ff"
++noback correct "ﬃ" "ffi"
++noback correct "ﬄ" "ffl"
++noback correct "ﬁ" "fi"
++noback correct "ﬂ" "fl"
++noback correct "ĳ" "ij"
++
++
++# Virtual dots removed in higher passes:
++sign \xf001 6a caps
++sign \xf002 9 before single cell word
++sign \xf003 19 after singal cell word
++sign \xf006 39 before special single cell word
++sign \xf007 139 after special single cell word
++sign \xf008 49 before double joining word
++sign \xf009 149 after double joining word
++sign \xf00A 6b beg caps word
++
++sign \xF00B 6c end caps word
++sign \xF00C f Delete delete this sequence from output
++sign \xF00D e Removing following e from output
++sign \xF00E 369 Com prefix
++
++attribute marker \xf001\xf002\xf003\xf006\xf007\xf008\xf009\xf00A\xf00B\xF00c\xF00D
++
++# Capitals with dot 7:
++swapdd capsa 1,12,14,145,15,124,1245,125,24,245 17,127,147,1457,157,1247,12457,1257,247,2457
++swapdd capsb 13,123,134,1345,135,1234,12345,1235,234,2345 137,1237,1347,13457,1357,12347,123457,12357,2347,23457
++swapdd capsc 136,1236,1346,13456,1356,12346,123456,12356,2346,23456 1367,12367,13467,134567,13567,123467,1234567,123567,23467,234567
++swapdd capsd 16,126,146,1456,156,1246,12456,1256,246,2456 167,1267,1467,14567,1567,12467,124567,12567,2467,24567
++swapdd capse 2,23,25,256,26,235,2356,236,35,356 27,237,257,2567,267,2357,23567,2367,357,3567
++swapdd capsf 34,345,3456,346 347,3457,34567,3467
++swapdd capsg 3,4,45,456,5,46 37,47,457,4567,57,467
++
++capsnocont
++capsletter 6a
++
++# Letter sign
++letsign 56
++noletsign aA
++noletsign iI
++noletsignafter '’
++
++# Single printing characters:
++punctuation ! 235
++match - ! %a 2358
++match %_ ! %_ 2358
++punctuation " 2356
++sign # 345678
++sign $ 14578
++sign % 4678
++sign & 1234678
++punctuation ' 3
++endword 's 3-234
++# A single letter joined to a word by an apostrophe is part of that
++# word, so it takes no letter sign (noletsignafter has no effect):
++match %a 'b !%a|$ 3-12
++match %a 'c !%a|$ 3-14
++match %a 'd !%a|$ 3-145
++match %a 'e !%a|$ 3-15
++match %a 'f !%a|$ 3-124
++match %a 'g !%a|$ 3-1245
++match %a 'h !%a|$ 3-125
++match %a 'j !%a|$ 3-245
++match %a 'k !%a|$ 3-13
++match %a 'l !%a|$ 3-123
++match %a 'm !%a|$ 3-134
++match %a 'n !%a|$ 3-1345
++match %a 'p !%a|$ 3-1234
++match %a 'q !%a|$ 3-12345
++match %a 'r !%a|$ 3-1235
++match %a 't !%a|$ 3-2345
++match %a 'u !%a|$ 3-136
++match %a 'v !%a|$ 3-1236
++match %a 'w !%a|$ 3-2456
++match %a 'x !%a|$ 3-1346
++match %a 'y !%a|$ 3-13456
++match %a 'z !%a|$ 3-1356
++match %a 'll !%a|$ 3-123-123
++match ^|!%a b '%a 12
++match ^|!%a c '%a 14
++match ^|!%a d '%a 145
++match ^|!%a e '%a 15
++match ^|!%a f '%a 124
++match ^|!%a g '%a 1245
++match ^|!%a h '%a 125
++match ^|!%a j '%a 245
++match ^|!%a k '%a 13
++match ^|!%a l '%a 123
++match ^|!%a m '%a 134
++match ^|!%a n '%a 1345
++match ^|!%a p '%a 1234
++match ^|!%a q '%a 12345
++match ^|!%a r '%a 1235
++match ^|!%a s '%a 234
++match ^|!%a t '%a 2345
++match ^|!%a u '%a 136
++match ^|!%a v '%a 1236
++match ^|!%a w '%a 2456
++match ^|!%a x '%a 1346
++match ^|!%a y '%a 13456
++match ^|!%a z '%a 1356
++word i'm 24-3-134
++endword 're 3-1235
++endword 've 3-1236
++punctuation ( 238
++punctuation ) 567
++sign * 3578
++math + 23578
++punctuation , 2
++match - , %a 28
++punctuation - 36
++hyphen - 36
++punctuation . 256
++match - . %a 2568
++match %_ . %_ 2567
++punctuation / 3478
++match %a / %a 5-2
++
++include digits8Dots.uti
++
++punctuation : 25
++match - : %a 258
++punctuation ; 23
++match - ; %a 56-23
++match %_ ; - 56-23
++math < 358
++punctuation < 358
++punctuation > 267
++math = 235678
++math > 267
++punctuation ? 236
++match - ? %a 2368
++match %_ ? - 2368
++sign @ 178
++
++# Latin letters
++lowercase a 1 LATIN LETTER A
++lowercase b 12 LATIN LETTER B
++lowercase c 14 LATIN LETTER C
++lowercase d 145 LATIN LETTER D
++lowercase e 15 LATIN LETTER E
++lowercase f 124 LATIN LETTER F
++lowercase g 1245 LATIN LETTER G
++lowercase h 125 LATIN LETTER H
++lowercase i 24 LATIN LETTER I
++lowercase j 245 LATIN LETTER J
++lowercase k 13 LATIN LETTER K
++lowercase l 123 LATIN LETTER L
++lowercase m 134 LATIN LETTER M
++lowercase n 1345 LATIN LETTER N
++lowercase o 135 LATIN LETTER O
++lowercase p 1234 LATIN LETTER P
++lowercase q 12345
++lowercase r 1235 LATIN LETTER R
++lowercase s 234 LATIN LETTER S
++lowercase t 2345 LATIN LETTER T
++lowercase u 136 LATIN LETTER U
++lowercase v 1236 LATIN LETTER V
++lowercase w 2456
++lowercase x 1346
++lowercase y 13456 LATIN LETTER Y
++lowercase z 1356 LATIN LETTER Z
++
++# Uppercase letters
++
++base uppercase A a LATIN LETTER A
++base uppercase B b LATIN LETTER B
++base uppercase C c LATIN LETTER C
++base uppercase D d LATIN LETTER D
++base uppercase E e LATIN LETTER E
++base uppercase F f LATIN LETTER F
++base uppercase G g LATIN LETTER G
++base uppercase H h LATIN LETTER H
++base uppercase I i LATIN LETTER I
++base uppercase J j LATIN LETTER J
++base uppercase K k LATIN LETTER K
++base uppercase L l LATIN LETTER L
++base uppercase M m LATIN LETTER M
++base uppercase N n LATIN LETTER N
++base uppercase O o LATIN LETTER O
++base uppercase P p LATIN LETTER P
++base uppercase Q q LATIN LETTER Q
++base uppercase R r LATIN LETTER R
++base uppercase S s LATIN LETTER S
++base uppercase T t LATIN LETTER T
++base uppercase U u LATIN LETTER U
++base uppercase V v LATIN LETTER V
++base uppercase W w LATIN LETTER W
++base uppercase X x LATIN LETTER X
++base uppercase Y y LATIN LETTER Y
++base uppercase Z z LATIN LETTER Z
++
++punctuation [ 23678
++punctuation ] 35678
++punctuation { 123478
++punctuation } 145678
++sign \\ 1678
++sign | 4568
++punctuation _ 3678
++sign _ 3678
++sign ^ 38
++sign ` 4-8
++sign ~ 67
++sign ¢ 2578
++sign © 1478
++sign € 1578
++sign ® 123578
++sign ™ 234578
++sign ¥ 1345678
++
++punctuation “ 236
++punctuation ” 356
++punctuation ‘ 378
++punctuation ’ 678
++match %a ’s !%a|$ 3-234
++punctuation — 36-36
++match %_+ — %_+ 36-36
++punctuation – 6-36
++match %a \s–\s %a 6-36
++sign • 2348-1567
++sign \x25E6 2348-1567
++
++noback math ½ 18-348-128
++noback math ¼ 18-348-1458
++noback math ¾ 148-348-1458
++
++attribute vowel aeiouAEIOU
++attribute vowely aeiouyAEIOUY
++attribute consonant bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ
++attribute consonanty bcdfghjklmnpqrstvwxyzBCDFGHIJKLMNPQRSTVWXYZ
++swapdd lowprefix 239,259,2569,2379,2579,25679 23,25,256,237,257,2567
++swapdd lowprefixcaps 239,259,2569 2379,2579,25679
++swapdd nojoinbeforelowprefix 12346,123456,12356,23456,123467,1234567,123567,234567 12346,123456,12356,23456,123467,1234567,123567,234567
++swapdd arebeis 256,23,25,2567,237,257 345-15,12-15,24-234,3457-15,127-15,247-234
++
++# CONTRACTIVE RULES 
++
++#A
++word a 9-1-19
++always a 1
++always abilities 45-2345-234
++always ability 45-2345
++joinword about 45-1256-129
++word about 45-1256
++match [hH][eE][rR][eE]|[oO][uU][nN][dD]|[pP][lL][aA][yY] about - 45-1256
++prfword above 1-12-1236
++match - absolut [eEiI] 1-12-2345-e
++word abt 56-1-12-2345
++word abts 56-1-12-2345-234
++word abv 56-1-12-1236
++always accord 1-14-145
++word acd 56-1-14-145
++word acding 56-1-14-145-24-1345-1245
++word acds 56-1-14-145-234
++match - achiev [aAeEiI] 1-16-1236-e
++word achv 56-1-14-125-1236
++word achvs 56-1-14-125-1236-234
++match - acquir [aAeEiI] 1-12345-e
++word aq 56-1-12345
++word aqs 56-1-12345-234
++always acquisition 1-12345-3456
++word across 1-14-1235
++word acr 56-1-14-1235
++match (^|!%a)([eE][nN]|[iI][nN]([tT][eE][rR])?|([oO][vV]|[uU][nN][dD])[eE][rR]|[pP]?[rR][eE])? act - 4-1
++match - activ [aAeEiI] 4-1-1236-e
++match [dD][eE] act [iI][vV][aA][tT][aAeEiI] 4-1
++sufword after 1-124
++match [hH][eE][rR][eE] after - 1-124
++sufword afternoon 1-124-1345
++sufword afterward 1-124-2456
++word af 56-1-124
++word afn 56-1-124-1345
++word afns 56-1-124-1345-234
++word afw 56-1-124-2456
++word afws 56-1-124-2456-234
++after consonanty match %a ag (e([drs]?|ly|ments?)|ing)(!%a|$) 245-e
++word teenage 2345-15-26-1-1245-15
++word teenaged 2345-15-26-1245-1-1245-1246
++word again 1-1245
++word ag 56-1-1245
++word against 1-1245-34
++word agst 56-1-1245-234-2345
++always agree 4-2356
++always agreed 4-2356-1246
++match %a alit [yY]|[iI][eE][sS](!%a|$) 46
++match [bBcCdDgGmMnNpPtTvVxX] al ([iI][sSzZ][aAeEiI]|[iI][sS][mM]|[lL][yY]|[sS])?(!%a|$) 123
++joinword all 456-1-129
++word all 456-1
++sufword allow 456-346
++midword allow 456-346
++word almost 1-123-134
++word alm 56-1-123-134
++word alone 1-135
++always aloneness 1-135-56-234
++word ao 56-1-135
++joinword along 456-2-129
++word along 456-2
++word already 1-123-1235
++word alr 56-1-123-1235
++joinword also 456-3-129
++word also 456-3
++word although 1-123-1456
++word alth 56-1-123-2345-125
++word altogether 1-2345-1245
++word atg 56-1-2345-1245
++word always 1-123-2456
++word alw 56-1-123-2456
++joinword among 5-1-129
++word among 5-1
++match ^|!%a among\s [sS][tT][iI][lL][lL](!%a|$) 5-1-0
++word amongst 5-1-34
++joinword an 9-2
++joinword and 39-12346-139
++word and 39-12346
++after consonanty midendword and 12346
++after consonant match - anc i(al|es)|y 1345-14
++match %a anc [eE]|[iI][nN][gG] 46
++joinword another 45-2-129
++word another 45-2
++always answer 4-12456
++after consonant match - ant s?(!%a|$)|ial|ly 1345-2345
++joinword any 4-12346-129
++word any 4-12346
++joinword anybody 45-12346-129
++word anybody 45-12346
++word anyhow 4-12346-4-346
++word any\show 4-12346-0-4-346
++joinword anyone 5-12346-129
++word anyone 5-12346
++joinword anything 456-12346-129
++word anything 456-12346
++word anywhere 4-12346-5-156
++word any\swhere 4-12346-0-5-156
++always appear 45-1
++always approach 1-12346-16
++word appch 56-1-1234-1234-14-125
++match - approv [aAeEiI] 1-12346-1236-e
++word appv 56-1-1234-1234-1236
++word appvs 56-1-1234-1234-1236-234
++match - approximate [aAeEiI] 1-12346-1346
++word appx 56-1-1234-1234-1346
++partword ar 345
++match ^|%_ are %_|$ 9-256-19
++word aren't 2569-3
++always arise 345-24-1356
++always arising 345-24-234-346
++joinword around 4-2-129
++word around 4-2
++word as 39-1356-139
++contraction z
++match (^|!%a)([oO][vV][eE][rR]|[uU][nN]([dD][eE][rR])?)? ask - 5-1356
++match - assiz [eE] 1-2346-24-1356
++joinword at 3
++after consonant midendword ate 23456
++midendword ated 6-1246
++midendword ater 6-12456
++endword ates 6-156
++midendword ating 6-346
++midendword ation 6-3456
++midendword ational 6-3456-123
++match %a ationalit [iI][eE][sS](!%a|$)|[yY] 6-3456-46
++match %a ativ [eEiI] 6-1236-e
++midendword ator 6-246
++match - attribut [aAeEiIoO] 1-23456-1235-12-2345-e
++match %a atur [aA][lL]|[eE]|[iI][nN][gG] 6-1235-e
++match ^|!%a au [bBcCdDgGtT] 16
++word aug =
++after consonant midendword augh 16-126
++after consonant midword aund 16-1345-145
++match - availa [bB][iI]?[lL] 1-1236
++word avb 56-1-1236-12
++word avbt 56-1-1236-12-2345
++always away 456-12456
++
++#B
++always back 45-13
++match (^|!%a)([uU][nN])? be [cC]([aA][lL][mM]|[lL][oO][uU][dD])|[dD]([aA]([bB][bB][lL][eE]|[uU][bB]|[zZ][zZ][lL])|[eE]([cC][kK]|[vV][iI][lL]|[wW])|[iI][mM]|[iI][zZ][eE][nN])|[dD][rR][aA][gG][gG][lL]|[fF]([iI][tT]|[oO]([gG]|[oO][lL]|[uU][lL])|[aAeE][lL][lL]|[rR][iI][eE][nN][dD]|[uU][dD][dD][lL])|[gG]([eE][tT]|[iI][rR][dD]|[oO][nN][eE]|[oO][tT]([tT][eE][nN])?|[rR][iI][mM]|[rR][uU][dD][gG]|[uU][iI][lL]) 239
++match (^|!%a)([uU][nN])? be [hH]([aA]([lL][fF]|[lL][vV][eE][sS])|[eE]([aA][dD]|[lL][dD]|[mM][oO][tT][hH])|[eE][sS][tT]|[oO]([lL][dD]|[oO]?[vV][eE]))|[jJ][eE][wW][eE][lL]|[kK][nN]|[lL]([aA]([bB][oO][uU]?[rR]|[tT][eE]|[uU][dD]|[yY])|[eE][aA][gG][uU][eE][rR]|[iI][eE][dDsS]?(!%a|$)|[iI][tT][tT][lL]|[oO][vV]|[yY][iI][nN][gG])|[mM]([eE][aA][nN]|[iI][rR][eE]|[oO][cC][kK]|[oO][aA][nN]|[uU][sS][eE])|[nN]([iI][gG][hH][tT]|[uU][mM][bB])|[qQ]([uU][eE][aA][tT][hH]|[uU][eE][sS][tT])|[rR]([aA][tT]([eE]|[iI][nN][gG])|[eE][aA][vV]|[eE][fF][tT]) 239
++match (^|!%a)([uU][nN])? be [sS]([eE][eE][cC][hH]|[eE][eE][mM]|[eE][tT]|[hH][iI][tT]|[iI][eE][gG][eE]|[mM][eE][aA][rR]|[mM][iI][rR][cC][hH]|[oO][tT]|[oO][uU][gG][hH][tT]|[pP][aA][nN][gG][lL][eE]|[pP][aA][tT][tT][eE][rR]|[pP][eE][aA][kK]|[pP][eE][cC][tT][aA][cC][lL][eE][dD]|[pP][oO][kK][eE]|[pP][rR][eE][aA][dD]|[pP][rR][iI][nN][kK][lL][eE]|[tT][iI][rR]|[tT][oO][wW]|[tT][rR][eE][wW]|[tT][rR][iI][dD]|[tT][rR][oO][dD]) 239
++match (^|!%a)([uU][nN])? be [tT]([aA][kK][eE]|[hH][iI][nN][kK]|[hH][oO][uU][gG][hH][tT]|[iI][dDmM][eE]|[oO][kK][eE][nN]|[oO][oO][kK]|[rR][aA][yY]|[rR][eE][aA][dD]|[rR][oO][dD]|[rR][oO][tT][hH]|[wW][iI][xX][tT])|[wW]([aA][iI][lL]|[aA][rR][eE]|[hH][iI][sS][kK][eE][rR][eE][dD]|[iI][gG][gG][eE][dD]|[iI][lL][dD][eE][rR]|[iI][tT][cC][hH]) 239
++match ^|%_ be %_|$ 9-23-19
++always bear 45-12
++always beard 12-2-1235-145
++match - beat ([aA][eE]?|[iI]|[uU][sS])(!%a|$)|[iI][fFtT]|[rR][iI]([cC][eE]|[xX]) 23-1-2345
++word became 239-456-36
++word because 239-14
++match - becom [eEiI] 5-23-e
++joinword been 456-23-129
++word been 456-23
++sufword before 239-124
++joinword began 45-1245-129
++word began 45-1245
++always begin 12-1245
++begword beginn 12-1245
++joinword begun 45-2356-129
++word begun 45-2356
++match - behav [eEiI] 23-125-1236-e
++word behv 56-12-15-125-1236
++word behvs 56-12-15-125-1236-234
++always behavior 239-125-1236-1235
++word behvr 56-12-15-125-1236-1235
++always behavioral 239-125-1236-1235-123
++word behvrl 56-12-15-125-1236-1235-123
++always behaviour 239-125-1236-1235
++always behavioural 239-125-1236-1235-123
++word behind 239-125
++joinword being 4-23-129
++word being 4-23
++word being\sso 4-23-0-234-19
++word beings 4-23-234
++always belief 239-123-124
++match - believ [aAeEiI] 23-123-1236-e
++word below 239-123
++word beneath 239-1345
++sufword beside 239-234
++match (^|!%a)([uU][nN])? best ([eE]([dD]|[rR][sS]?)|[iI][nN][gG]|[iI][eE][sS]|[sSyY])?(!%a|$) 12-34
++word bst 56-12-234-2345
++word bsts 56-12-234-2345-234
++always better 4-12
++word between 239-2345
++word beyond 239-13456
++match %a bilit [aA][tT] 45-2345
++endword bilities 45-2345-234
++endword bility 45-2345
++match %a bl [eE]|[iI][nN][gG] 45-e
++prfword blind 12-123
++word blindfold 12-123-124-4-135
++prfword blindness 12-123-56-234
++prfword blinds 12-123-234
++word bl 56-12-123
++word bls 56-12-123-234
++midendword blish 12-123-146
++prfword bodies 12-145-234
++word bodily 12-145-456
++always bodiment 12-145-56-2345
++prfword body 12-145
++word bd 56-12-145
++word bds 56-12-145-234
++always book 12-13
++word bk 56-12-13
++word bks 56-12-13-234
++word both 12-1456
++word bth 56-12-2345-125
++match - braill [aAeEiI] 12-1235-123-e
++word brl 56-12-1235-123
++word brls 56-12-1235-123-234
++always break 12-1235-13
++word brk 56-12-1235-13
++word brks 56-12-1235-13-234
++always brief 12-124
++word bf 56-12-124
++word bfs 56-12-124-234
++sufword bring 5-12
++always broken 12-1235-13-26
++joinword brought 456-12-129
++word brought 456-12
++word but 9-12-19
++contraction b
++word by 9-3456-19
++
++#C
++joinword came 456-36-129
++word came 456-36
++word can 9-14-19
++word can't 14-3
++word cannot 14-1345
++word cn 56-14-1345
++word can\snot 9-14-0-1345-19
++match - caus [aAeEiI] 4-14-e
++match %a%a cept - 14-1234-2345
++match - certific [aA][tT][eEiI] 5-14-124-14
++match - cert [iI][fF][iIyY] 5-14
++always certain 5-14
++match [aA][cC]|[cC][oO][nN]|[iI][nN][tT][eE][rR]|[pP][rR][eEoO]|[rR][eE] cess - 14-2346
++
++partword ch 16
++match - chang [aA][bB]|[eE]|[iI][nN][gG] 4-16-e
++always character 5-16
++match - charg [aA][bB]|[eE]|[iI][nN][gG] 16-1245-e
++word chg 56-14-125-1245
++word chgs 56-14-125-1245-234
++match - chasti [sS][aAeEiI] 16-1-34-24
++always check 16-13
++word chk 56-14-125-13
++word chks 56-14-125-13-234
++match (^|!%a|%a) chi [sS][aAeEiI] 16-24
++always chief 16-124
++word chf 56-14-125-124
++word chfs 56-14-125-124-234
++always child 456-16
++always choice 16-14
++match - choos [aAeEiI] 16-234-e
++always chose 16-1356
++always chosen 16-234-26
++match - circumstanc [eEiI] 14-14-34-e
++match (^|!%a|%a) ci [sS][aAeEiI] 14-24
++match - clar [iI][fFtT][iIyY] 45-14
++always clear 45-14
++match [nN][uU] clear - 14-123-15-345
++match - clos [aA][bB]|[eE]|[iI][nN][gG]|[uU][rR] 456-146-e
++match %a%a clud [aAeEiI] 14-123-145-e
++match %a%a clus [iI] 14-123-234
++match (^|!%a)([dDmM][iI][sS]|[dDrR][eE]|([iIuU]|[nN][oO])[nN])? com [bBmMpP] 14-134
++joinword come 5-36-129
++word come 5-36
++endword come 14-134
++always newcomer 1345-2456-14-134-12456
++prfword comes 14-134-156
++prfword coming 14-134-346
++match (^|!%a)([dDrR][eE]|[dDmM][iI][sS]|[iIuU][nN])? con [cCdDfFgGjJnNrRsStTvV]%a%a 259
++match - conceiv [aAeEiI] 25-14-1236-e
++word concv 56-14-135-1345-14-1236
++word concvs 56-14-135-1345-14-1236-234
++always concern 4-25
++always consider 45-25
++match - continu [aAeEiI] 456-25-e
++always control 5-25
++match - controll [aAeEiI] 5-25-e
++match - copi [eE][dDrR] 14-1234
++always copies 14-1234-234
++always copy 14-1234
++word cp 56-14-1234
++word cps 56-14-1234-234
++word could 14-145
++word cd 56-14-145
++word couldn't 14-145-3
++match - coupl [eEiI] 14-1234-123-e
++word cpl 56-14-1234-123
++word cpls 56-14-1234-123-234
++match - cours [eEiI] 456-14-e
++endword cy 46
++
++#D
++always day 5-145
++match - decept [iI] 145-14-1234-2345
++always deceipt 145-14-1234-2345
++word dcpt 56-145-14-1234-2345
++word dcpts 56-145-14-1234-2345-234
++match - deceiv [aAeEiI] 145-14-1236-e
++word dcv 56-145-14-1236
++word dcvs 56-145-14-1236-234
++match - decid [aAeEiI] 145-14-145-e
++always decision 145-14-46-3456
++always decisive 145-14-46-1236
++match - defin [eEiI] 145-124-e
++always definite 145-124-2345
++word df 56-145-124
++word dfs 56-145-124-234
++word dft 56-145-124-2345
++always depend 145-1234
++always dependent 145-1234-2345
++word dp 56-145-1234
++word dpt 56-145-1234-2345
++always design 145-234-1245
++word dsg 56-145-234-1245
++word dsgs 56-145-234-1245-234
++joinword despite 5-245-129
++word despite 5-245
++always detail 145-2345-123
++word dtl 56-145-2345-123
++word dtls 56-145-2345-123-234
++match - determin [aAeEiI] 145-2345-134-e
++word dtm 56-145-2345-134
++word dtms 56-145-2345-134-234
++always develop 145-1236-1234
++word dvp 56-145-1236-1234
++word dvps 56-145-1236-1234-234
++word did 145-145
++word dd 56-145-145
++word didn't 145-145-3
++always different 4-256
++match - differenc [eE] 4-256-14-e
++always difficult 45-145
++always direct 45-256
++begword dis 2569
++match - dis [kK]|[cC][sS]?(!%a|$) =
++match (^|!%a|%a) di [sS][aAeEiI] 145-24
++match - dish [aA][rR][mM][oO][nN]|[oO][nN]([eE][sS][tT]|[oO][uU]?[rR]) 2569-125
++always dish 145-24-146
++always division 145-24-1236-46-3456
++always divisive 145-24-1236-46-1236
++word do 9-145-19
++contraction d
++word does 145-234
++word ds 56-145-234
++word doesn't 145-234-3
++joinword doing 4-145-129
++word doing 4-145
++word doing\sso 4-145-0-234-19
++word doings 4-145-234
++word don't 145-3
++joinword done 456-145-129
++prfword done 456-145
++sufword down 456-256
++match %a%a duc [eEiItT] 145-14-e
++joinword during 5-256-129
++word during 5-256
++
++#E
++midword ea 2
++midword eand =
++word each 9-16-19
++endword eana =
++match - eanc [eE][dDrRsS]|[iI][nN][gG] 15-45
++match (^|!%a)([uU][nN])? ear - 15-345
++match [lL][iI][nN] ear - 15-345
++match [fFjJlLrRtT] ect - 14-2345
++always ed 1246
++word ed =
++match (^|!%a)[nN]? either !%a|$ 15-24
++word ei 56-15-24
++word nei 56-1345-15-24
++word elise =
++joinword else 4-15-129
++word else 4-15
++word else\swhere 4-15-0-5-156
++word elsewhere 4-15-5-156
++noback context $l"En" @157-1345
++partword en 26
++match %a enc [eE]|[iI][nN][gG] 56
++word enough 9-26-19
++match - enquir [aAeEiI] 26-12345-e
++word enq 56-15-1345-12345
++word enqs 56-15-1345-12345-234
++word enqy 56-15-1345-12345-13456
++match (^|!%a)([rR][eE]|[uU][nN])? enter - 45-26
++joinword entire 5-26-129
++word entire 5-26
++match - entire [tT]([yY]|[iI][eE][sS])|[nN][eE][sS][sS] 5-26
++always environment 26-1236-2345
++word envt 56-15-1345-1236-2345
++always environmental 26-1236-2345-123
++word envtl 56-15-1345-1236-2345-123
++match - equal [iIsS]|[lL][yY]|!%a|$ 15-12345-123
++word eql 56-15-12345-123
++word eqls 56-15-12345-123-234
++match - equit [aA][bB][iI]?[lL] 15-12345-2345
++partword er 12456
++endword es 156
++always esh 15-146
++match [dDgGtT][rR] ess - 2346
++match %a es [bBdDfFgGjJmMnNpPrRvVwW] 156
++always ess 15-2346
++endword est 15-34
++joinword even 456-26-129
++word even 456-26
++midendword even 456-26
++always ever 5-15
++match ^|!%a sever ([eE]([lL][yY])?|[iI][tT]([iI][eE][sS]|[yY]))?(!%a|$) 234-15-1236-12456
++word every 15
++contraction e
++joinword everybody 45-15-129
++word everybody 45-15
++always everyone 15-5-135
++joinword everything 456-15-129
++word everything 456-15
++always everywhere 15-5-156
++match (^|!%a)([iIuU][nN]|[sS][uU][bB])? ex %a%a 1346
++begword x 6-1346
++begword X 6-1346
++always exact 4-1346
++sufword example 456-1346
++always except 45-1346
++always exist 5-1346
++always expect 1346-1234-14-2345
++contraction f
++match - fac [eE]|[iI]([aA][lL]|[nN][gG]) 4-124-e
++sufword fact 4-235
++midword fact 4-235
++always familiar 124-134-456-345
++word families 124-134-123-123456
++word fmlies 56-124-134-123-24-15-234
++word family 124-134-456
++word fmly 56-124-134-123-13456
++always father 5-124
++always favor 124-1236-1235-e
++word fvr 56-124-1236-1235
++word fvrs 56-124-1236-1235-234
++match - favorit [eEiI] 124-1236-1235-2345-e
++word fvrt 56-124-1236-1235-2345
++word fvrts 56-124-1236-1235-2345-234
++always favour 124-1236-1235-e
++match - favourit [eEiI] 124-1236-1235-2345-e
++sufword fear 45-235
++midword fear 45-235
++always feel 45-124
++always felt 45-124-2345
++match %a%a%a fess - 124-2346
++
++sufword few 124-2456
++word fw 56-124-2456
++word fwer 56-124-2456-15-1235
++match - figur [eEiI] 124-1245-1235-e
++word fg 56-124-1245
++word fgs 56-124-1245-234
++always find 5-235
++always firm 124-1235-134
++word frm 56-124-1235-134
++word frms 56-124-1235-134-234
++always first 124-34
++word fst 56-124-234-2345
++word fsts 56-124-234-2345-234
++always five 124-1236
++word fv 56-124-1236
++word fvs 56-124-1236-234
++always follow 456-124
++joinword for 39-123456-139
++word for 39-123456
++match - forc [eEiI] 4-123456-e
++match - fortun ([aA][tT])?[eE] 5-123456-e
++always forward 124-2456-145
++word fwd 56-124-2456-145
++word fwds 56-124-2456-145-234
++always found 456-235
++match - frequen [cC] 124-12345
++always frequent 124-12345
++word fq 56-124-12345
++word fqcy 56-124-12345-14-13456
++word fqs 56-124-12345-234
++# friend contracts except before ed or ing (liblouis reads !(ed|ing)
++# as two characters, not e then not d, so each case is listed):
++match - friend $ 124-1235
++match - friend !%a 124-1235
++match - friend [aAbBcCdDfFgGhHjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ] 124-1235
++match - friend [eE]![dD] 124-1235
++match - friend [eE]$ 124-1235
++match - friend [iI]![nN] 124-1235
++match - friend [iI]$ 124-1235
++match - friend [iI][nN]![gG] 124-1235
++match - friend [iI][nN]$ 124-1235
++word fr 56-124-1235
++word frly 56-124-1235-123-13456
++word frs 56-124-1235-234
++word from 9-124-19
++always fuck 124-13
++word fk 56-124-13
++word fks 56-124-13-234
++endword ful 124-123
++endword fully 124-123-456
++midendword fulness 124-123-56-234
++endword fuls 124-123-234
++always function 124-1345
++word fn 56-124-1345
++word fnl 56-124-1345-123
++word fns 56-124-1345-234
++always further 45-123456
++joinword furthest 456-123456-129
++word furthest 456-123456
++
++#G
++match - gam [aAeEiI] 1245-134-e
++word gm 56-1245-134
++word gms 56-1245-134-234
++joinword gave 456-2356-129
++prfword gave 456-2356
++always general 5-1245
++match [bB][eE]|[fF][oO][rR]|^|!%a gett [aAeEiI] 1245-2345
++match [bB][eE]|[fF][oO][rR]|^|!%a get - 1245-2345
++word gt 56-1245-2345
++word gts 56-1245-2345-234
++after consonant midword gh =
++always gh 126
++always gift 1245-124-2345
++word gft 56-1245-124-2345
++word gfts 56-1245-124-2345-234
++match - giv [aAeEiI] 1245-1236-e
++word gv 56-1245-1236
++word gvs 56-1245-1236-234
++always giveness 1245-1236-56-234
++word go 9-1245-19
++contraction g
++word goes 1245-234
++word gs 56-1245-234
++
++match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] goes !%a|$ 1245-234
++joinword going 4-1245-129
++word going 4-1245
++match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] going - 4-1245
++joinword gone 456-1245-129
++word gone 456-1245
++endword gone 456-1245
++always good 1245-145
++word gd 56-1245-145
++word gds 56-1245-145-234
++always gotten 1245-2345-26
++word gten 56-1245-2345-15-1345
++always govern 5-2356
++always gram 1245-1235-134
++word grm 56-1245-1235-134
++word grms 56-1245-1235-134-234
++word grmtc 56-1245-1235-134-2345-14
++word grmtcl 56-1245-1235-134-2345-14-123
++match - gramm [aAeEiI] 1245-1235-134
++always grammatic 1245-1235-134-2345-14
++midendword graph 46-125
++always great 1245-1235-2345
++word grt 56-1245-1235-2345
++word grts 56-1245-1235-2345-234
++always group 1245-1234
++word gp 56-1245-1234
++word gps 56-1245-1234-234
++
++#H
++joinword had 456-125-129
++word had 456-125
++always half 125-123-124
++word hlf 56-125-123-124
++word hlfs 56-125-123-124-234
++match - halv [aA][bB]|[eEiI] 125-123-1236-e
++always happen 4-26
++match ^|%_ has %_|$ 236
++word have 9-125-19
++contraction h
++joinword having 4-125-129
++word having 4-125
++joinword he 4-236-129
++word he 4-236
++always hear 45-125
++begword rehears 1235-125-2-1235-234
++always help 125-123-1234
++word hlp 56-125-123-1234
++word hlps 56-125-123-1234-234
++joinword her 456-236-129
++word her 456-236
++joinword here 5-125-129
++sufword here 5-125
++match (^|!%a) here\s ([aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR])(!%a|$) 5-125-0
++match - hered [iI][tT] 125-12456-1246
++match - here [tT][iI][cC]|[sS][iIyY] 125-12456-15
++word herself 125-12456-124
++word herf 56-125-15-1235-124
++word herselves 125-12456-1236-234
++word hervs 56-125-15-1235-1236-234
++joinword him 45-236-129
++word him 45-236
++word himself 125-134-124
++word hmf 56-125-134-124
++word himselves 125-134-1236-234
++word hmvs 56-125-134-1236-234
++joinword his 5-236-129
++word his 5-236
++always hold 125-123-145
++word hld 56-125-123-145
++word hlds 56-125-123-145-234
++match - hom [aAeEiI] 125-134-e
++word hm 56-125-134
++word hms 56-125-134-234
++midendword hood 125-145
++midendword thood 2345-125-145
++match - hop [eE]|[iI][nN][gG] 125-1234-e
++word hp 56-125-1234
++word hps 56-125-1234-234
++word hpfl 56-125-1234-124-123
++always hour 125-1235
++word hr 56-125-1235
++word hrs 56-125-1235-234
++joinword how 4-346-129
++word how 4-346
++word however 4-346-5-15
++match ^|!%a how\s [eE][vV][eE][rR] 4-346-0
++always human 125-134-1345
++word hmn 56-125-134-1345
++word hmns 56-125-134-1345-234
++
++#I
++word i 24
++endword ia 6
++after consonant match %a iag e[drs]|ing 6-1245
++after consonant midendword ial 6-123
++match %a ialit [yY]|[iI][eE][sS] 24-46
++after consonant midendword ian 6-1345
++endword iate 6-23456
++match %a%a[bBdDfFgGlLmMpPtTxX] ic [aA][lL]|[aA][tT][eEiI]|[iI][tT][iIyY]|[lL][yY]|[sS]|!%a|$ 14
++always idea 45-24
++word identical 24-145-2345-14-123
++word idtcl 56-24-145-2345-14-123
++match - ident [iI][fF][iIyY] 24-145
++word idf 56-24-145-124
++word idfs 56-24-145-124-234
++word identities 24-145-2345-234
++word idts 56-24-145-2345-234
++always identity 24-145-2345
++word idt 56-24-145-2345
++after consonant endword ies 123456
++joinword if 4-24-129
++word if 4-24
++match [bBcCdDgGlLmMpPsStTvVxX] ifi [aA][bB][iI]?[lL]|[cC][aA][tT][iI][oO][nN]|[eE][dDrRsS] 124-e
++match [bBcCdDgGlLmMpPsStTvVxX] ify - 124
++after consonant midendword igh 126
++match - importanc [eE] 5-24-46
++always important 5-24
++word in 39-35-139
++partword in 35
++word indeed 35-145
++always individual 35-145-1236
++word ind 56-24-1345-145
++match %a ing ([sS]|[lL][yY]|[nN][eE][sS][sS])?(!%a|$) 346
++nofor word now 346
++nofor context [@346]@456!$l "ing"
++nofor context [@346]!$l "ing"
++nofor context [@346] "un"
++match - inquir [aAeEiIyY] 35-12345-e
++word inq 56-24-1345-12345
++word inqs 56-24-1345-12345-234
++word inqy 56-24-1345-12345-13456
++always inquisition 35-12345-56-3456
++match - inquisitiv [eEiI] 35-12345-1236-e
++joinword inside 4-35-129
++sufword inside 4-35
++word inside\sso 4-35-0-234-19
++sufword insider 4-35-12456
++word inside\swe 4-35-0-12456-19
++joinword instead 45-35-129
++word instead 45-35
++match (^|!%a)([dDmM][iI][sS]|([nN][oO]|[uU])[nN])? inter %a%a%a 5-35
++word inter 5-35
++always interest 456-35
++joinword into 35-235
++match ^|!%a in\s [tT][oO](!%a|$) 35-0
++after consonant midendword ion 3456
++match %a ione [eE][rR]|[tT][tT][eE] =
++after consonant match %a ious (ly|ness)?(!%a|$) 24-1256
++after consonant endword iou =
++match - issu [aAeEiI] 456-24-e
++after consonant match %a is abi?l|ation|e|ing 1356-e
++midendword ision 46-3456
++midendword isive 46-1236
++midendword ism 46-134
++match %a%a%a[vV] ist - 34
++after consonant midendword istic 34-14
++word it 39-1346-139
++word its 39-1346-234
++word itself 39-1346-124
++contraction x
++word xs 56-1346-234
++word xf 56-1346-124
++match %a it [aA]([rR]|[tT][eEiI])|[iI]([eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
++always citizen 14-24-2345-24-1356-26
++midendword ium 6-134
++match [sStT] iv [eEiI] 1236-e
++after consonant match %a iz abi?l|ation|e|ing 1356-e
++
++#J
++always join 4-245
++match - judg [aAeEiImM] 245-1245-e
++word jg 56-245-1245
++word jgs 56-245-1245-234
++match (^|!%a)([iIuU][nN])? just - 9-245-19
++contraction j
++word inj 56-24-1345-245
++word unj 56-136-1345-245
++word jf 56-245-124
++word jfs 56-245-124-234
++word jly 56-245-123-13456
++match - justic [eEiI] 245-14-e
++word jc 56-245-14
++word jcs 56-245-14-234
++word injc 56-24-1345-245-14
++
++#K
++always keep 13-1234
++word kp 56-13-1234
++word kps 56-13-1234-234
++always kept 13-1234-2345
++word kpt 56-13-1234-2345
++always kind 13-145
++word kd 56-13-145
++word kds 56-13-145-234
++joinword knew 456-13-129
++word knew 456-13
++word know 9-13-19
++contraction k
++joinword knowing 4-13-129
++word knowing 4-13
++midendword knowing 4-13
++word knowingly 4-13-456
++match - knowledg [aAeEiI] 5-13-e
++prfword known 13-1345
++word kn 56-13-1345
++word knows 13-234
++word ks 56-13-234
++
++#L
++always language 123-1345-245
++word lgj 56-123-1245-245
++word lgjs 56-123-1245-245-234
++match - larg [eE]|[iI][nN][gG] 456-245-e
++sufword last 123-34
++word lst 56-123-234-2345
++prfword lasting 123-34-346
++always blasting 12-123-1-34-346
++always learn 123-1345
++word ln 56-123-1345
++word lns 56-123-1345-234
++joinword least 45-123-129
++word least 45-123
++match - leav [aAeEiI] 45-1236-e
++always left 456-1236
++word cleft =
++always less 5-123
++match (^|!%a)([rR][eE]|[iIuU][nN]|[oO][uU][tT])? let [sS]?(!%a|$) 123-2345
++word lt 56-123-2345
++word lts 56-123-2345-234
++prfword letting 123-2345-346
++always letter 123-1235
++word lr 56-123-1235
++word lrs 56-123-1235-234
++always level 123-1236-123
++word lvl 56-123-1236-123
++word lvls 56-123-1236-123-234
++always life 123-124
++word lf 56-123-124
++match (^|!%a)([dD][iI][sS]|[uU][nN])? like (!%a|$) 9-123-19
++contraction l
++match (^|!%a)([uU][nN])? like [lL]([iI]([hH][oO][oO][dD][sS]?|[nN][eE][sS][sS])|[yY]) 123
++word lly 56-123-123-13456
++word likewise 123-2456-1356
++word lwz 56-123-2456-1356
++match (^|!%a)([dD][iI][sS])? likes !%a|$ 123-234
++word ls 56-123-234
++joinword liking 4-123-129
++match (^|!%a)([dD][iI][sS])? liking !%a|$ 4-123
++match - littl [eE]|[iI][nN][gG] 123-123-e
++match - liv [aA][bB]|[eE]|[iI][nN][gG] 123-1236-e
++word lv 56-123-1236
++word lvs 56-123-1236-234
++always deliver 145-15-123-24-1236-12456
++after vowely midendword ll 123456
++sufword long 123-1245
++word lg 56-123-1245
++word lgs 56-123-1245-234
++sufword belong 239-123-1245
++word headlong 125-2-145-123-1245
++always length 123-1245-1456
++word lgth 56-123-1245-2345-125
++word longth 123-56-1245-1456 Thank you Spike Milligan!
++always look 123-13
++word lk 56-123-13
++word lks 56-123-13-234
++match - lov [aAeEiI] 456-123-e
++nofor always lov 456-123
++begword clov =
++begword glov =
++match - slov [eE][nN]|[aA][kK] =
++endword ly 456
++endword lied 456-1246
++midendword lihood 456-125-145
++midendword liness 456-56-234
++midendword lying 456-346
++
++#M
++prfword made 134-145
++word md 56-134-145
++match - mak [aA][bB]|[eE]|[iI][nN][gG] 134-13-e
++word mk 56-134-13
++word mks 56-134-13-234
++match - manag [aAeEiI] 134-1245-e
++word mg 56-134-1245
++word mgs 56-134-1245-234
++joinword many 456-134-129
++word many 456-134
++sufword material 134-123
++word ml 56-134-123
++word mls 56-134-123-234
++joinword may 4-134-129
++word may 4-134
++word maybe 134-12
++word mb 56-134-12
++word me 9-345-19
++always mean 45-345
++always meet 134-2345
++word mt 56-134-2345
++word mts 56-134-2345-234
++always member 134-134
++word mm 56-134-134
++word mms 56-134-134-234
++word memory 134-134-1235
++word mmr 56-134-134-1235
++word memories 134-134-1235-234
++word mmrs 56-134-134-1235-234
++match - memor [aA]([bB][iI]?[lL]|[nN][dD])|[iI][sSzZ][aAeEiI]|[iI][aA][lL] 134-134-1235
++word mmrz 56-134-134-1235-1356
++word mmrzs 56-134-134-1235-1356-234
++midendword ment 56-2345
++always mention 134-26-2345-3456
++always merchandise 134-12456-16-12346-24-1356
++match - messag [aAeEiI] 134-234-1245-e
++word msg 56-134-234-1245
++word msgs 56-134-234-1245-234
++always method 134-1456-145
++word mthd 56-134-2345-125-145
++word mthds 56-134-2345-125-145-234
++always micro 134-14-1235
++word mcr 56-134-14-1235
++word mcrs 56-134-14-1235-234
++match - middl [eEiI] 134-145-123-e
++word mdl 56-134-145-123
++word mdls 56-134-145-123-234
++joinword might 4-345-129
++word might 4-345
++word mightn't 4-345-3
++prfword mighty 4-345-1345
++word might\syou 4-345-0-13456-19
++always mind 5-345
++word mindy 134-35-145-13456
++begword mis 134-234
++begword ms 6-134-234
++begword mish 134-24-146
++begword mishandle 134-24-234-125-12346-123
++begword mishear 134-234-125-2-1235
++word miss 134-24-2346
++before vowely begword miss 134-24-2346
++match ^|!%a mist ([iI]([lL][yY]|[nN][eE][sS][sS])|[sSyY]|[rR][eE][sS][sS]|[eE][rR])?(!%a|$) 134-24-34
++match ^|!%a miser ([aA][bB][lL][eE]|[iI][eE][sS]|[sSyY])? 134-24-234-12456
++match ([cC][oO][mM])?[pP][rR][oO]|[dD][eE]|[sS][uU][rR] mi [sS][aAeEiI] =
++after vowel midendword mm 12356
++always monsoon =
++always month 134-1456
++word mth 56-134-2345-125
++word mths 56-134-2345-125-234
++word more 9-134-19
++contraction m
++word moreover 134-135
++word mo 56-134-135
++joinword most 45-134-129
++word most 45-134
++word mostly 45-134-456
++endword most 45-134
++always mother 5-134
++match - mov [aAeEiI] 134-1236-e
++word mv 56-134-1236
++word mvs 56-134-1236-234
++word much 134-16
++word muchly 134-16-456
++word mch 56-134-14-125
++always multi 134-123-2345
++word mlt 56-134-123-2345
++word must 134-34
++word mst 56-134-234-2345
++word mustn't 134-34-3
++joinword my 456-345-129
++word my 456-345
++word myself 134-13456-124
++word myf 56-134-13456-124
++word myselves 134-13456-1236-234
++word myvs 56-134-13456-1236-234
++
++#N
++match - nam [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-1345-e
++always vietnam = vietnamese
++match %a enam [eEiI] 15-5-1345-e
++endnum nd =
++sufword near 1345-1235
++word nr 56-1345-1235
++word nrs 56-1345-1235-234
++always necessaries 1345-15-14-2345
++word necs 56-1345-15-14-234
++always necessarily 1345-15-14-456
++word necly 56-1345-15-14-123-13456
++always necessary 1345-15-14
++word nec 56-1345-15-14
++match ^|!%a necessit [aA][tT]|[iI][eE][sS]|[yY] 1345-15-14-56
++always need 1345-145
++word nd 56-1345-145
++word nds 56-1345-145-234
++word needn't 1345-145-3
++midendword ness 56-234
++midendword iness 24-56-234
++always new 1345-2456
++word nw 56-1345-2456
++word nws 56-1345-2456-234
++sufword next 1345-1346
++word nx 56-1345-1346
++match ^|!%a nic [eE] 1345-14-e
++joinword no 4-1345-129
++word no 4-1345
++word nobody 1345-12-145
++word nbd 56-1345-12-145
++word non 1345-1345
++word nn 56-1345-1345
++joinword none 45-1345-129
++word none 45-1345
++match - norm [aA][lLtT]|[sS]|!%a|$ 1345-134
++word nm 56-1345-134
++word nml 56-1345-134-123
++word nms 56-1345-134-234
++word not 9-1345-19
++contraction n
++match - not [aA][bBtT]|[eE]|[iI][nN][gG] 1345-2345-e
++word nt 56-1345-2345
++word nts 56-1345-2345-234
++match - enot [eE]?[aA][bB]|[eE]|[iI][nN][gG] 15-1345-2345-e
++match - notic [eE]?[aA][bB]|[eE]|[iI][nN][gG] 1345-2345-14-e
++word ntc 56-1345-2345-14
++word ntcs 56-1345-2345-14-234
++match - not [iI][fF][iIyY] 1345-2345
++word ntf 56-1345-2345-124
++word ntfs 56-1345-2345-124-234
++joinword nothing 456-1345-129
++word nothing 456-1345
++sufword nothingness 456-1345-56-234
++word nothings 456-1345-234
++word nothing\sso 456-1345-0-234-19
++word now 9-346-19
++word nowhere 1345-5-156
++word no\swhere 9-1345-0-5-156
++
++#O
++word o 6-135
++word O 6-135
++noletsign oO
++begword o' 135-3
++begword o’ 135-3
++word o'clock 135-3-14
++always object 45-245
++always occur 456-12356
++begmidword occurr 456-12356
++joinword of 39-12356-139
++word of 39-12356
++after consonanty midendword of 12356
++sufword off 124-124
++always offer 4-12356
++match - offic [eEiI] 45-12356-e
++joinword often 5-12356-129
++word often 5-12356
++midendword ological 46-1245-123
++endword ologies 46-1245-234
++midendword ologism 46-1245-46-134
++midendword ologist 46-1245-34
++midendword ology 46-1245
++word on 9-135-19
++joinword once 4-135-129
++word once 4-135
++always one 5-135
++match [aA][nN][eE][mM][oO]|[hH][eE][rR][mM][iI][oO]|[lL][iI][rR][oO]|[pP][eE][rR][sS][eE][pP][hH][oO]|[vV][iI][oO][lL][oO] n [eE] =
++match [lL][iI]|[cC][oO][lL] onel - =
++match %a onen [cCtT] 135-1345-26
++midendword ong 56-1245
++midendword oong =
++joinword only 456-135-129
++word only 456-135
++word or 39-246-139
++midendword or 246
++always order 5-246
++match - ordinari [eE][sS]|[lL][yY]|[nN][eE][sS][sS] 45-246
++prfword ordinary 45-246
++match (^|!%a)([dD][iI][sS]|[uU][nN])? organ - 456-246
++always organic 456-246-14
++always origin 4-246
++joinword other 45-135-129
++word other 45-135
++word others 45-135-234
++word other\sso 45-135-0-234-19
++word otherwise 45-135-2456-1356
++partword ou 1256
++always ought 5-1256
++match %a ounc [eEiI] 46-14-e
++match %a oun [dDtT] 46
++joinword our 456-1256-129
++word ours 456-1256-234
++word our\sso 456-1256-0-234-19
++word ourself 1256-1235-124
++word ourf 56-135-136-1235-124
++word ourselves 1256-1235-1236-234
++word ourvs 56-135-136-1235-1236-234
++word out 9-1256-19
++begword out 1256
++joinword outside 4-1256-129
++sufword outside 4-1256
++word outside\sso 4-1256-0-234-19
++word outside\swe 4-1256-0-12456-19
++always outsider 4-1256-12456
++always over 5-1236
++
++#P
++match ([cC][oO]|[iI])[mM] pact - 1234-14-2345
++prfword paid 1234-145
++word pd 56-1234-145
++always part 5-1234
++always particular 456-3456
++always past 1234-34
++word pst 56-1234-234-2345
++word pstr 56-1234-234-2345-1235
++match ^|!%a past [eEiIyY] 1234-1-34
++match - peopl [eEiI] 1234-1234-123-e
++word ppl 56-1234-1234-123
++word ppls 56-1234-1234-123-234
++match - perceiv [aAeEiI] 1234-12456-14-1236-e
++word perhaps 1234-12456-125
++word perh 56-1234-15-1235-125
++always person 45-1234
++match ^|!%a piec [eEiI] 1234-14-e
++word pc 56-1234-14
++word pcs 56-1234-14-234
++match - plac [aAeEiI] 1234-123-14-e
++word plc 56-1234-123-14
++word plcs 56-1234-123-14-234
++always point 1234-2345
++# pointe (the shoe) is written out
++match - pointe s?(!%a|$) 1234-135-24-1345-2345-15
++word pt 56-1234-2345
++word pts 56-1234-2345-234
++always appoint 1-12346-2345
++word appt 56-1-1234-1234-2345
++word appts 56-1-1234-1234-2345-234
++match - possi [bB][iI]?[lL]%a 1234-234
++after vowel midword pp 12346
++match - practicalit [iI][eE][sS]|[yY] 4-3456-14-46
++match - practica [lL]|[bB][iI]?[lL]%a 4-3456-14
++always practice 4-3456-14
++match - practis [aAeEiI] 4-3456-e
++match - pren [dDgGnNtT] 1234-1235-26
++match (^|!%a)([cC][oO][mM]|[dDrR][eE]|[iI][mM]|[mM][iI][sS]|[uU][nN])? pre %a%a%a 3456
++always present 45-3456
++always press 1234-1235-2346
++begword presto 1234-1235-15-34-135
++always prett 1234-1235-15-23456
++always prevent 5-3456
++match ^|!%a priz [eEiI] =
++match (^|!%a|%a) pri [sS][aAeEiI] 1234-1235-24
++always prior 1234-1235-1235
++word prr 56-1234-1235-1235
++word prrs 56-1234-1235-1235-234
++match - proba [bB][iIlL]%a 12345
++sufword proceed 456-1246
++match - procedur [aA][lL]|[eE] 456-1246-1235-e
++match - procedural ([lL][yY]|[sS])?(!%a|$) 456-1246-1235-123
++match (^|!%a|%a) promi [sS][aAeEiI] 12345-134-24
++partword pront =
++always proof 1234-124
++word pf 56-1234-124
++word pfs 56-1234-124-234
++word prost 1234-1235-135-34
++match - provid [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-145-e
++word pvd 56-1234-1236-145
++word pvds 56-1234-1236-145-234
++match - prov [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-e
++word pv 56-1234-1236
++word pvs 56-1234-1236-234
++before consonant match (^|!%a)(([Cc]o|[Ii])m|[Dd]is|[Rr]e|[Uu]n)? pro %a%a 12345
++always provision 1234-1235-135-1236-46-3456
++match - purpos [eE]?[aA][bB]|[eEiI] 456-1234-e
++word put 9-1234-19
++endword put 1234
++prfword puts 1234-234
++word ps 56-1234-234
++joinword putting 4-1234-129
++prfword putting 4-1234
++
++#Q
++always q 6-12345
++always Q 6-12345
++before vowel always qu 12345
++always quality 456-12345
++always qualities 456-12345-234
++match (^|!%a)([dD][iI][sS])([uU][nN])? qual [iI][fF][iIyY] 456-12345
++always qualitative 456-12345-6-1236
++partword quant 12345-1345-2345
++joinword quantity 4-12345-129
++word quantity 4-12345
++word quantitative 4-12345-6-1236
++always query 45-12345
++always queries 45-12345-234
++always quest 12345-34
++always question 5-12345
++always quick 12345-13
++word qk 56-12345-13
++word qkly 56-12345-13-123-13456
++word qks 56-12345-13-234
++word quite 9-12345-19
++contraction q
++
++#R
++match - rang [aA][bB]|[eE]|[iI][nN][gG] 4-1235-e
++word rather 9-1235-19
++contraction r
++endnum rd =
++always reach 1235-16
++word rch 56-1235-14-125
++word rchs 56-1235-14-125-234
++begmidword treacher 2345-2-16-12456
++match - read [oO][pP][tT]|[dDjJmMvV] 1235-15-1-145
++always read 1235-145
++word rd 56-1235-145
++word rds 56-1235-145-234
++always readiness 1235-145-24-56-234
++always ready 1235-145-13456
++word rdy 56-1235-145-13456
++always real 1235-123
++always realign 246-1-123-24-1245-1345
++always realloc 246-1-123456-135-14
++match - ream [sS]?(!%a|$) 1235-2-134
++match - reap ([eE][dDrR]|[iI][nN][gG]|[sS])?(!%a|$) 1235-2-1234
++match - rear ([eE][dD]|[iI][nN][gG]|[wW][aA][rR][dD]|[mM][oO][sS][tT])?(!%a|$) 1235-2-1235
++always reason 1235-1345
++word rn 56-1235-1345
++word rns 56-1235-1345-234
++match - reasona [bB][iI]?[lL]%a 1235-1345
++always treason 2345-1235-2-16-135-1345
++match - receiv [aAeEiI] 1235-14-1236-e
++word rcv 56-1235-14-1236
++word rcvs 56-1235-14-1236-234
++match - recept [iI] 1235-14-1234-2345
++always receipt 1235-14-1234-2345
++word rcpt 56-1235-14-1234-2345
++word rcpts 56-1235-14-1234-2345-234
++match - reed ([iI][nN][eE][sS][sS]|[sSyY])?(!%a|$) 1235-15-1246
++always reef =
++always reek =
++always reel =
++match - reev [eE]?[sS]?(!%a|$) =
++word reuters 1235-15-136-2345-12456-234
++
++always recent 1235-14
++word rc 56-1235-14
++word rcs 56-1235-14-234
++word rcly 56-1235-14-123-13456
++always record 1235-14-145
++word rcd 56-1235-14-145
++word rcds 56-1235-14-145-234
++match - redey [eE] 1235-1246-15-13456
++match - red [rR]([aA]([wW]|[fF][tT])|[aAiIuU][nN][kK]) 246
++before consonanty begmidword red 1235-1246
++always refer 1235-124
++begmidword referr 1235-124
++word rf 56-1235-124
++word rfs 56-1235-124-234
++always referral 1235-124-123
++word rfl 56-1235-124-123
++word rfls 56-1235-124-123-234
++always regard 1235-1245
++word rg 56-1235-1245
++word rgs 56-1235-1245-234
++match ^|!%a rein [sS]?(!%a|$) 1235-15-35
++match - rein [bBfFhHkKlLmMpPrRwWzZ] 1235-15-35
++always remb =
++always remeny 1235-15-134-26-13456
++always remm =
++before consonant begmidword ren 1235-26
++match - ren [aA][tT][aA]|[aA][uU][lL][tT]|[eE][eE] 1235-26
++always report 1235-1234
++word rp 56-1235-1234
++word rps 56-1235-1234-234
++match - requir [aAeEiI] 1235-12345-e
++word rq 56-1235-12345
++word rqs 56-1235-12345-234
++always requisite 1235-12345-2345
++always requisition 1235-12345-56-3456
++always respond 45-1235
++always response 45-1235-1356
++match - responsiv [eEiI] 45-1235-234-1236-e
++match - responsi [bB][iI]?[lL] 45-1235-234
++match - rest [sS]|[iI]([nN][gG]|[vV]|[tT][uU][tT])|!%a|$ 1235-15-34
++match (^|!%a)([dDmM][iI][sS]|[iIuU][nN])? re %a%a%a 246
++begword rever 246-1236-12456
++always revision 246-1236-46-3456
++match (^|!%a|%a) ri [sS][aAeEiI] 1235-24
++always right 5-1235
++always room 1235-134
++# groom and broom are written out
++always groom 1245-1235-135-135-134
++always broom 12-1235-135-135-134
++word rm 56-1235-134
++word rms 56-1235-134-234
++match - rul [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 456-1235-e
++
++#S
++prfword said 234-145
++word sd 56-234-145
++word sgh 56-234-1245-125
++joinword same 4-234-129
++word same 4-234
++word sameness 4-234-56-234
++match - satis [fF][aA][cC][tT] 234-2345-234
++always satisfy 234-2345-234-124
++match - satisfi [aAeEiI] 234-2345-234-124-e
++word stsf 56-234-2345-234-124
++word stsfs 56-234-2345-234-124-234
++match %a%a scrib [aAeEiI] 234-14-1235-12-e
++always script 234-14-1235-1234-2345
++word scrpt 56-234-14-1235-1234-2345
++after vowel endword se 1356
++endword zz =
++endword z 6-1356
++always search 45-16
++always second 234-14-145
++word scd 56-234-14-145
++word scds 56-234-14-145-234
++always sect 234-14-2345
++word sct 56-234-14-2345
++word scts 56-234-14-2345-234
++always seem 234-134
++word sm 56-234-134
++word sms 56-234-134-234
++always sequel 234-12345-123
++word sql 56-234-12345-123
++word sqls 56-234-12345-123-234
++match - sequenc [aAeEiI] 234-12345-e
++word sq 56-234-12345
++word sqs 56-234-12345-234
++midendword sequent 234-12345-2345
++match - servic [aA][bB][iIlL]|[eE]|[iI][nN][gG] 234-1236-14-e
++word svc 56-234-1236-14
++word svcs 56-234-1236-14-234
++joinword several 456-1356-129
++word several 456-1356
++word severally 456-1356-456
++always sex 234-1346
++word sx 56-234-1346
++partword sh 146
++word shall 9-146-19
++word sh 56-234-125
++word shalt 146-2345
++word sht 56-234-125-2345
++match - shar [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 45-146-e
++joinword she 4-146-129
++word she 4-146
++match %a ship [sS]?(!%a|$) 146-1234
++always short 5-146
++word should 146-145
++word shd 56-234-125-145
++word shouldn't 146-145-3
++always sight 5-126
++always sign 234-1245
++word sg 56-234-1245
++word sgs 56-234-1245-234
++word sgf 56-234-1245-124
++word sgfs 56-234-1245-124-234
++word sgl 56-234-1245-123
++word sgls 56-234-1245-123-234
++match - signific [aA][nN]([tT]|[cC][eE]) 234-1245-124-14
++word sgfcnt 56-234-1245-124-14-1345-2345
++joinword similar 4-1356-129
++always similar 4-1356
++joinword since 45-234-129
++word since 45-234
++match - singl [aAeEiI] 45-1356-e
++match - singularit [yY]|[iI][eE][sS] 45-1356-345-56
++match (^|!%a)([cC][aA][pP]|[rR][eE]|[oO][vV][eE][rR]|[sS][uU][pP][eE][rR]|[uU][nN][dD][eE][rR])? siz [aAeEiI] 234-1356-e
++word sz 56-234-1356
++word szs 56-234-1356-234
++always sleep 234-123-1234
++word slp 56-234-123-1234
++word slps 56-234-123-1234-234
++always slept 234-123-1234-2345
++word slpt 56-234-123-1234-2345
++word so 9-234-19
++contraction s
++always social 234-14
++word sc 56-234-14
++word scs 56-234-14-234
++word scz 56-234-14-1356
++word sczs 56-234-14-1356-234
++joinword some 5-234-129
++word some 5-234
++word somebody 234-12-145
++word sbd 56-234-12-145
++word somehow 234-4-346
++always someone 234-5-135
++joinword something 456-234-129
++word something 456-234
++word sometimes 234-2345-234
++word sts 56-234-2345-234
++word somewhat 234-1246
++word sed 56-234-15-145
++always somewhere 234-5-156
++always soon 234-1345
++word sn 56-234-1345
++match - sourc [eEiI] 234-1235-14-e
++word src 56-234-1235-14
++word srcs 56-234-1235-14-234
++always speak 45-126
++match - spec [iI][fF][iIyY] 126-14
++word ghcf 56-1245-125-14-124
++word ghcfs 56-1245-125-14-124-234
++partword spect 126-14-2345
++always special 456-126
++always specialist 456-126-34
++prfword spoke 126-13
++always spoken 126-13-26
++after vowely midendword ss 2346
++partword st 34
++endnum st 34
++word still 9-34-19
++match %a%a stitut [aAeEiI] 34-2345-e
++always stood 34-145
++word std 56-234-2345-145
++always stop 34-1234
++match - stopp [aAeEiI] 34-1234
++word stp 56-234-2345-1234
++word stps 56-234-2345-1234-234
++always straight 5-34
++match - strang [eE]|[iI][nN][gG] 4-34-e
++word strct =
++always strength 45-34
++always strong 456-34
++always struct 34-1235-14-2345
++always stuff 34-124
++word stf 56-234-2345-124
++word stfs 56-234-2345-124-234
++begmidword sub 234-12
++always subject 126-245
++word ghj 56-1245-125-245
++word ghjs 56-1245-125-245-234
++word ghjv 56-1245-125-245-1236
++word such 234-16
++word sch 56-234-14-125
++always sudden 234-145-26
++word sden 56-234-145-15-1345
++always suggest 234-1245-34
++word sgst 56-234-1245-234-2345
++word sgsts 56-234-1245-234-2345-234
++always system 234-34-134
++word sstm 56-234-234-2345-134
++word sstms 56-234-234-2345-134-234
++match - systemat [iI]([sSzZ][aAeEiI]|[cC]) 234-34-134-2345
++word sstmtc 56-234-234-2345-134-2345-14
++word sstmtz 56-234-234-2345-134-2345-1356
++word sstmtzs 56-234-234-2345-134-2345-1356-234
++
++#T
++match - tak [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 4-2345-e
++always taken 2345-13-26
++word tken 56-2345-13-15-1345
++always talk 2345-123-13
++word tlk 56-2345-123-13
++word tlks 56-2345-123-13-234
++midendword tect 2345-14-2345
++always television 2345-15-123-15-1236-46-3456
++always tell 2345-123
++word tl 56-2345-123
++word tls 56-2345-123-234
++always text 2345-1346-2345
++word txt 56-2345-1346-2345
++word txts 56-2345-1346-2345-234
++partword th 1456
++endnum th 1456
++joinword than 4-1456-129
++word than 4-1456
++word that 9-2345-19
++contraction t
++joinword the 39-2346-139
++word the 39-2346
++joinword their 456-2346-129
++sufword their 456-2346
++word their\sso 456-2346-0-234-19
++word them 9-126-19
++word themself 126-124
++word ghf 56-1245-125-124
++word themselves 126-1236-234
++word ghvs 56-1245-125-1236-234
++joinword then 4-2346-129
++word then 4-2346
++joinword there 5-2346-129
++sufword there 5-2346
++word thereupon 5-2346-45-136
++match ^|!%a there\s ([aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR]|[uU][pP][oO][nN])(!%a|$) 5-2346-0
++word therefore 1456-124
++word thf 56-2345-125-124
++joinword these 45-2346-129
++word these 45-2346
++joinword they 4-126-129
++word they 4-126
++always think 1456-13
++word thk 56-2345-125-13
++word thks 56-2345-125-13-234
++always third 1456-145
++word thd 56-2345-125-145
++word thds 56-2345-125-145-234
++word thdly 56-2345-125-145-123-13456
++word this 9-1456-19
++joinword those 45-1456-129
++word those 45-1456
++joinword though 456-1456-129
++word though 456-1456-129
++joinword through 5-1456-129
++sufword through 5-1456
++word through\sout 5-1456-0-1256-19
++word thus 1456-234
++word ths 56-2345-125-234
++word thyself 1456-13456-124
++word thyf 56-2345-125-13456-124
++match - tim [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-2345-e
++always timeshare 5-2345-45-146
++match %a%a timet [rR][eE]|[eE][rR] =
++match (^|!%a|%a) ti [sS][aAeEiI] 2345-24
++joinword to 235
++word today 2345-145
++word td 56-2345-145
++word together 2345-1245
++word tg 56-2345-1245
++always told 2345-123-145
++word tld 56-2345-123-145
++sufword tomorrow 2345-134
++word tm 56-2345-134
++word tonight 2345-1345
++word tn 56-2345-1345
++joinword too 456-2345-129
++word too 456-2345
++prfword took 2345-13
++word tk 56-2345-13
++always toward 2345-2456
++word tw 56-2345-2456
++word tws 56-2345-2456-234
++always tract 2345-1235-14-2345
++word trct 56-2345-1235-14-2345
++begmidword trans 4-356
++match - tribut [aAeEiI] 2345-1235-12-2345-e
++word trbt 56-2345-1235-12-2345
++word trbts 56-2345-1235-12-2345-234
++prfword true 2345-1235
++word tr 56-2345-1235
++prfword truly 2345-1235-456
++always trust 2345-1235-34
++word trst 56-2345-1235-234-2345
++word trsts 56-2345-1235-234-2345-234
++always truth 2345-1235-1456
++word trth 56-2345-1235-2345-125
++word trths 56-2345-1235-2345-125-234
++after vowel midendword tt 23456
++endword ty 56
++match - typ [eE]?[aA][bB][iI]?[lL]|[eE]|[iI]([cC]|[nN][gG])|[oO] 2345-1234-e
++word tp 56-2345-1234
++word tps 56-2345-1234-234
++word tpcl 56-2345-1234-14-123
++
++#U
++midendword ual 56-123
++match %a ualit [yY]|[iI][eE][sS] 136-46
++endword uate 56-23456
++noback begmidword un 346
++endword unly 136-1345-456
++endword uns =
++always under 5-136
++joinword unless 45-346-129
++word unless 45-346
++joinword until 5-346-129
++word until 5-346
++joinword up 4-136-129
++word up 4-136
++joinword upon 45-136-129
++word upon 45-136
++after consonant midword ur 123456
++# -ure after l only in failure
++always failure 124-1-24-123-1235
++match [dDsStT] ure [sS]?(!%a|$) 1235
++match [dDsStT] ural [iI][sSzZ][aAeEiI]|[iI][sS][mMtT]|[lL][yY]|[sS]?(!%a|$) 1235-123
++match [dDsStT] ures !%a|$ 1235-234
++word us 9-136-19
++contraction u
++always usual 456-136
++
++#V
++match - valu [aAeEiI] 1236-123-e
++word vl 56-1236-123
++word vls 56-1236-123-234
++match - varia [bBdDnN] 4-1236
++match - varie [tT] 4-1236
++prfword varied 4-1236-1246
++word varies 4-1236-234
++sufword vary 4-1236
++word very 9-1236
++contraction v
++match - vi [sS]([aAeE]|[iI][nN][gG]) 1236-24
++always view 1236-2456
++word vw 56-1236-2456
++word vws 56-1236-2456-234
++match - voic [aAeEiI] 1236-14-e
++word vc 56-1236-14
++word vcs 56-1236-14-234
++always vocal 1236-14-123
++word vcl 56-1236-14-123
++word vcls 56-1236-14-123-234
++word vclz 56-1236-14-123-1356
++word vclzs 56-1236-14-123-1356-234
++match ([dDrR]?[eE]) volution - 1236-2345-3456
++match ([dDrR]?[eE]|[iI][nN]) volv [aAeEiI] 1236-1236-e
++
++#W
++always wait 2456-2345
++word wt 56-2456-2345
++word wts 56-2456-2345-234
++always walk 2456-123-13
++word wlk 56-2456-123-13
++word wlks 56-2456-123-13-234
++always want 4-2456
++after consonant match %a ward - 2456
++match ^|%_ was %_|$ 9-356-19
++word wasn't 356-3
++always watch 2456-16
++word wch 56-2456-14-125
++word we 9-12456-19
++always weak 45-12456
++always wear 45-356
++always swear 234-2456-2-1235
++always week 2456-13
++word wk 56-2456-13
++word wks 56-2456-13-234
++always well 2456-123
++word wl 56-2456-123
++sufword dwell 145-2456-15-123456
++match (^|!%a)([gG][rR][oO][uU][nN][dD]|[uU][pP])? swell - 234-2456-15-123456
++joinword went 5-12456-129
++word went 5-12456
++match ^|%_ were %_|$ 2356
++word weren't 2356-3
++before vowely begmidword wh 156
++word what 9-1246-19
++word whatever 1246-5-15
++word whatsoever 1246-234-5-15
++joinword when 4-1246-129
++word when 4-1246
++joinword where 5-156-129
++sufword where 5-156
++match ^|!%a where\s ([aA][bB][oO][uU][tT]|[aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR]|[uU][pP][oO][nN])(!%a|$) 5-156-0
++joinword whether 45-1246-129
++word whether 45-1246
++word which 9-156-19
++match - whil [eEiI] 156-123-e
++word whl 56-2456-125-123
++word whls 56-2456-125-123-234
++word whilst 156-123-34
++word whlst 56-2456-125-123-234-2345
++joinword who 4-156-129
++word who 4-156
++joinword whole 456-156-129
++word whole 456-156
++always wholly 456-156-456
++word whom 156-134
++word whm 56-2456-125-134
++word whomsoever 156-134-234-5-15
++joinword whose 45-156-129
++word whose 45-156
++joinword why 5-1246-129
++word why 5-1246
++match (^|!%a|%a) wi [sS][aAeEiI] 2456-24
++word will 9-2456-19
++contraction w
++word won't 2456-3
++endword wise 2456-1356
++joinword with 39-23456-139
++word with 39-23456
++joinword within 4-23456-129
++word within 4-23456
++joinword without 45-23456-129
++word without 45-23456
++always woman 2456-134-1345
++word wmn 56-2456-134-1345
++always women 2456-134-26
++word wmen 56-2456-134-15-1345
++always word 45-2456
++always work 5-2456
++always world 456-2456
++word worse 2456-234
++word ws 56-2456-234
++always worsen 2456-234-26
++word wsen 56-2456-234-15-1345
++sufword worst 2456-34
++word wst 56-2456-234-2345
++always worth 2456-1456
++word wth 56-2456-2345-125
++word would 2456-145
++word wd 56-2456-145
++word wouldn't 2456-145-3
++match - writ [eE]?[aA][bB]|[eE]|[iI][nN][gG] 5-356-e
++always written 456-356
++always wrong 5-23456
++joinword wrote 456-23456-129
++word wrote 456-23456
++
++#Y
++always year 45-13456
++sufword yesterday 13456-145
++word yd 56-13456-145
++joinword yet 4-13456-129
++word yet 4-13456
++word you 9-13456-19
++contraction y
++always young 5-13456
++joinword your 456-13456-129
++sufword your 456-13456
++word your\sso 456-13456-0-234-19
++word yourself 13456-1235-124
++word yrf 56-13456-1235-124
++word yourselves 13456-1235-1236-156
++word yrves 56-13456-1235-1236-15-234
++
++#Sequencing
++
++# 'Am' contracts and joins both sides, as long as one word is 'I':
++joinword i\sam 24-2
++word i\sam 24-2
++match %a \sam\si !%a|$ 2-24
++
++# Fixed sequenced expressions:
++word as\sfar\sas 39-1356-124-345-1356-139
++word zfarz 56-1356-124-1-1235-1356
++word as\slong\sas 39-1356-123-1245-1356-139
++word zlgz 56-1356-123-1245-1356
++match ^|!%a as| [mM][aA][nN][yY](!%a|$) 39-1356
++word as\smuch\sas 39-1356-134-16-1356-139
++word zmchz 56-1356-134-14-125-1356
++word as\ssuch 39-1356-234-16
++word zsch 56-1356-234-14-125
++word such\sas 234-16-1356-139
++word schz 56-234-14-125-1356
++word as\ssoon\sas 39-1356-234-1345-1356-139
++word zsnz 56-1356-234-1345-1356
++word as\swell 39-1356-2456-123
++word zwl 56-1356-2456-123
++word as\swell\sas 39-1356-2456-123-1356-139
++word zwlz 56-1356-2456-123-1356
++word so\slong\sas 234-123-1245-1356
++word slgz 56-234-123-1245-1356
++word that\sit 9-2345-1346-139
++word which\sit 9-156-1346-139
++match ^|!%a as\s [aA][nN]?(!%a|$) 39-1356
++match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
++
++# Quantity words and 'out' sequence with following 'of':
++match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
++
++# Sticky words before 'this' and 'which:
++noback pass4 [@139-0-9]@1456 ?
++noback pass4 [@139-0-9]@156 ?
++noback pass4 [@139-0-9]@14567 ?
++noback pass4 [@139-0-9]@1567 ?
++
++# Certain words after 'in':
++match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|[gG][eE][nN][eE][rR][aA][lL]|[hH][eE][rR][sS]?|[hH][eE][rR][eE]|[hH][iI][mMsS]|[mM][aA][nN][yY]|[mM][eE]|[mM][oO][rR][eE]|[mM][oO][sS][tT]|[mM][yY]|[oO][nN][eE]|[oO][rR][dD][eE][rR]|[yY]?[oO][uU][rR][sS]?|[pP][aA][rR][tT]|[sS][hH][oO][rR][tT]|[tT][iI][mM][eE]|[tT][hH][aA][tT]\s[tT][hH][eE]|[tT][hH][eE][iI][rR][sS]?|[tT][hH][eE][eEoO][sS][eE]|[tT][hH][eE][rR][eE]|[wW][hH][aA][tT]|[wW][hH][oO][mM]|[wW][hH][oO][sS][eE])(!%a|$) 35
++
++# Verbs before 'not':
++match (^|!%a)(([cCwW]|[sS][hH])[oO][uU][lL][dD]|[dD]([iI][dD]|[oO]([nN][eE]|[eE][sS])?)|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[sS][hH][aA][lL][lL]|[wW][iI][lL][lL]) \snot !%a|$ 1345-19
++word cdn 56-14-145-1345
++word ddn 56-145-145-1345
++word dn 56-145-1345
++word dsn 56-145-234-1345
++word hn 56-125-1345
++word mstn 56-134-234-2345-1345
++word ndn 56-1345-145-1345
++word shn 56-234-125-1345
++word shdn 56-234-125-145-1345
++word wn 56-2456-1345
++word wdn 56-2456-145-1345
++word are\snot 49-256-1345-19
++word is\snot 49-25-1345-19
++word was\snot 49-356-1345-19
++
++# Verbs after 'it':
++match ^|!%a it\s ([cC][aA][nN]([nN][oO][tT]|'[tT])?|([cCwW]|[sS][hH])[oO][uU][lL][dD]([nN]'[tT])?|([dD]([iI][dD]|[oO][eE][sS]))([nN]'[tT])?|[mM][aA][yY]|[mM]([iI][gG][hH][tT]|[uU][sS][tT])([nN]'[tT])?|[nN][eE][eE][dD][sS]?([nN]'[tT])?|[sS][hH]([aA][lL][lL]|[aA][nN]'[tT])|[wW]([iI][lL][lL]|[oO][nN]'[tT]))(!%a|$) 39-1346-139
++
++# Verbs before 'it':
++match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[dD][iI][dD]([nN]'[tT])?|[dD][oO]([nN][eE]|[eE][sS])?([nN]'[tT])?|[hH][aA][vV][eE]([nN]'[tT])?|[mM][uU][sS][tT]([nN]'[tT])?|[nN][eE][eE][dD][sS]?([nN]'[tT])?|[sS][hH]([aA][lL][lL]|[oO][uU][lL][dD]([nN]'[tT])?)|[wW]([iI][lL][lL]|[oO][nN]'[tT]|[oO][uU][lL][dD]([nN]'[tT])?)) \sit !%a|$ 1346-139
++word cx 56-14-1346
++word cdx 56-14-145-1346
++word dx 56-145-1346
++word ddx 56-145-145-1346
++word dnx 56-145-1345-1346
++word dsx 56-145-234-1346
++word hx 56-125-1346
++word mstx 56-134-234-2345-1346
++word ndx 56-1345-145-1346
++word shx 56-234-125-1346
++word shdx 56-234-125-145-1346
++word wx 56-2456-1346
++word wdx 56-2456-145-1346
++word xc 56-1346-14
++word xcd 56-1346-14-145
++word xd 56-1346-145
++word xdd 56-1346-145-145
++word xdn 56-1346-145-1345
++word xds 56-1346-145-234
++word xdsn 56-1346-145-234-1345
++word xmst 56-1346-134-234-2345
++word xmstn 56-1346-134-234-2345-1345
++word xnd 56-1346-1345-145
++word xndn 56-1346-1345-145-1345
++word xsh 56-1346-234-125
++word xshn 56-1346-234-125-1345
++word xshd 56-1346-234-125-145
++word xshdn 56-1346-234-125-145-1345
++word xw 56-1346-2456
++word xwn 56-1346-2456-1345
++word xwd 56-1346-2456-145
++word xwdn 56-1346-2456-145-1345
++
++# Clusters of consonants (no a e i o u y) take the letter sign standing
++# alone (§6.1e). The rule is general; liblouis needs each one listed,
++# so these are the clusters found in the word lists it was tested on.
++# These and the strings of letters that spell a contraction (ag, abt)
++# are word rules giving the letter sign, not contraction rules:
++# contraction ignores capsnocont, so TV and AG came out as Tv and Ag.
++# (A single letter stays a contraction: q keeps its escape, ⠰⠠⠟.)
++word bb 56-12-12
++word bbb 56-12-12-12
++word bbc 56-12-12-14
++word bbq 56-12-12-12345
++word bbs 56-12-12-234
++word bbw 56-12-12-2456
++word bc 56-12-14
++word bdd 56-12-145-145
++word bdsm 56-12-145-234-134
++word bff 56-12-124-124
++word bg 56-12-1245
++word bh 56-12-125
++word bhd 56-12-125-145
++word bht 56-12-125-2345
++word bj 56-12-245
++word bldg 56-12-123-145-1245
++word blk 56-12-123-13
++word blt 56-12-123-2345
++word blts 56-12-123-2345-234
++word blvd 56-12-123-1236-145
++word bm 56-12-134
++word bmc 56-12-134-14
++word bmg 56-12-134-1245
++word bmp 56-12-134-1234
++word bmw 56-12-134-2456
++word bmx 56-12-134-1346
++word bn 56-12-1345
++word bp 56-12-1234
++word bpm 56-12-1234-134
++word bq 56-12-12345
++word br 56-12-1235
++word brr 56-12-1235-1235
++word brrr 56-12-1235-1235-1235
++word bs 56-12-234
++word bsc 56-12-234-14
++word bscs 56-12-234-14-234
++word bsd 56-12-234-145
++word bss 56-12-234-234
++word bt 56-12-2345
++word btw 56-12-2345-2456
++word bv 56-12-1236
++word bw 56-12-2456
++word bx 56-12-1346
++word bz 56-12-1356
++word cb 56-14-12
++word cbc 56-14-12-14
++word cbd 56-14-12-145
++word cbs 56-14-12-234
++word cc 56-14-14
++word ccc 56-14-14-14
++word ccd 56-14-14-145
++word ccm 56-14-14-134
++word cctv 56-14-14-2345-1236
++word cdc 56-14-145-14
++word cdp 56-14-145-1234
++word cdr 56-14-145-1235
++word cdrw 56-14-145-1235-2456
++word cds 56-14-145-234
++word cdt 56-14-145-2345
++word cf 56-14-124
++word cfc 56-14-124-14
++word cfr 56-14-124-1235
++word cfs 56-14-124-234
++word cg 56-14-1245
++word ch 56-14-125
++word chr 56-14-125-1235
++word cj 56-14-245
++word cjd 56-14-245-145
++word ck 56-14-13
++word cl 56-14-123
++word cld 56-14-123-145
++word cllr 56-14-123-123-1235
++word clr 56-14-123-1235
++word cls 56-14-123-234
++word cm 56-14-134
++word cmd 56-14-134-145
++word cmp 56-14-134-1234
++word cms 56-14-134-234
++word cnc 56-14-1345-14
++word cnd 56-14-1345-145
++word cnn 56-14-1345-1345
++word cns 56-14-1345-234
++word cpc 56-14-1234-14
++word cpg 56-14-1234-1245
++word cpm 56-14-1234-134
++word cpp 56-14-1234-1234
++word cpr 56-14-1234-1235
++word cpt 56-14-1234-2345
++word cq 56-14-12345
++word cr 56-14-1235
++word crc 56-14-1235-14
++word crm 56-14-1235-134
++word crn 56-14-1235-1345
++word crs 56-14-1235-234
++word crt 56-14-1235-2345
++word crts 56-14-1235-2345-234
++word crwth 56-14-1235-2456-2345-125
++word crwths 56-14-1235-2456-2345-125-234
++word cs 56-14-234
++word csc 56-14-234-14
++word csr 56-14-234-1235
++word css 56-14-234-234
++word cst 56-14-234-2345
++word csv 56-14-234-1236
++word ct 56-14-2345
++word ctc 56-14-2345-14
++word ctr 56-14-2345-1235
++word ctrl 56-14-2345-1235-123
++word cts 56-14-2345-234
++word ctx 56-14-2345-1346
++word cv 56-14-1236
++word cvs 56-14-1236-234
++word cw 56-14-2456
++word cwm 56-14-2456-134
++word cwms 56-14-2456-134-234
++word cwtch 56-14-2456-2345-14-125
++word cz 56-14-1356
++word db 56-145-12
++word dblp 56-145-12-123-1234
++word dbms 56-145-12-134-234
++word dbz 56-145-12-1356
++word dc 56-145-14
++word dcd 56-145-14-145
++word dcp 56-145-14-1234
++word dcr 56-145-14-1235
++word dcs 56-145-14-234
++word ddr 56-145-145-1235
++word dds 56-145-145-234
++word ddt 56-145-145-2345
++word dg 56-145-1245
++word dh 56-145-125
++word dhcp 56-145-125-14-1234
++word dhs 56-145-125-234
++word dhtml 56-145-125-2345-134-123
++word dj 56-145-245
++word djs 56-145-245-234
++word dk 56-145-13
++word dkl 56-145-13-123
++word dl 56-145-123
++word dll 56-145-123-123
++word dlp 56-145-123-1234
++word dm 56-145-134
++word dmc 56-145-134-14
++word dmd 56-145-134-145
++word dmx 56-145-134-1346
++word dmz 56-145-134-1356
++word dns 56-145-1345-234
++word dps 56-145-1234-234
++word dq 56-145-12345
++word dr 56-145-1235
++word drm 56-145-1235-134
++word dsc 56-145-234-14
++word dsl 56-145-234-123
++word dsm 56-145-234-134
++word dsp 56-145-234-1234
++word dss 56-145-234-234
++word dst 56-145-234-2345
++word dt 56-145-2345
++word dtd 56-145-2345-145
++word dtp 56-145-2345-1234
++word dts 56-145-2345-234
++word dv 56-145-1236
++word dvb 56-145-1236-12
++word dvd 56-145-1236-145
++word dvds 56-145-1236-145-234
++word dvr 56-145-1236-1235
++word dvrs 56-145-1236-1235-234
++word dvt 56-145-1236-2345
++word dw 56-145-2456
++word dz 56-145-1356
++word fb 56-124-12
++word fc 56-124-14
++word fcc 56-124-14-14
++word fd 56-124-145
++word fdr 56-124-145-1235
++word ff 56-124-124
++word ffl 56-124-124-123
++word fgr 56-124-1245-1235
++word fh 56-124-125
++word fj 56-124-245
++word fl 56-124-123
++word fls 56-124-123-234
++word fm 56-124-134
++word fp 56-124-1234
++word fps 56-124-1234-234
++word fs 56-124-234
++word fsb 56-124-234-12
++word fsf 56-124-234-124
++word fsh 56-124-234-125
++word ft 56-124-2345
++word ftc 56-124-2345-14
++word ftd 56-124-2345-145
++word ftp 56-124-2345-1234
++word ftps 56-124-2345-1234-234
++word fx 56-124-1346
++word fz 56-124-1356
++word gb 56-1245-12
++word gbh 56-1245-12-125
++word gbp 56-1245-12-1234
++word gc 56-1245-14
++word gcc 56-1245-14-14
++word gdb 56-1245-145-12
++word gdp 56-1245-145-1234
++word gdps 56-1245-145-1234-234
++word gf 56-1245-124
++word gg 56-1245-1245
++word gh 56-1245-125
++word ghq 56-1245-125-12345
++word ghz 56-1245-125-1356
++word gj 56-1245-245
++word gk 56-1245-13
++word gl 56-1245-123
++word gln 56-1245-123-1345
++word gmbh 56-1245-134-12-125
++word gmc 56-1245-134-14
++word gmt 56-1245-134-2345
++word gn 56-1245-1345
++word gnd 56-1245-1345-145
++word gnp 56-1245-1345-1234
++word gnps 56-1245-1345-1234-234
++word gnvq 56-1245-1345-1236-12345
++word gpl 56-1245-1234-123
++word gprs 56-1245-1234-1235-234
++word gpt 56-1245-1234-2345
++word gpts 56-1245-1234-2345-234
++word gq 56-1245-12345
++word gr 56-1245-1235
++word gsm 56-1245-234-134
++word gst 56-1245-234-2345
++word gtk 56-1245-2345-13
++word gw 56-1245-2456
++word gx 56-1245-1346
++word gz 56-1245-1356
++word hb 56-125-12
++word hc 56-125-14
++word hcfc 56-125-14-124-14
++word hcl 56-125-14-123
++word hd 56-125-145
++word hdd 56-125-145-145
++word hdl 56-125-145-123
++word hdtv 56-125-145-2345-1236
++word hf 56-125-124
++word hfc 56-125-124-14
++word hg 56-125-1245
++word hgh 56-125-1245-125
++word hgv 56-125-1245-1236
++word hgvs 56-125-1245-1236-234
++word hh 56-125-125
++word hhs 56-125-125-234
++word hj 56-125-245
++word hk 56-125-13
++word hklm 56-125-13-123-134
++word hl 56-125-123
++word hlv 56-125-123-1236
++word hmm 56-125-134-134
++word hmmm 56-125-134-134-134
++word hnc 56-125-1345-14
++word hncs 56-125-1345-14-234
++word hnd 56-125-1345-145
++word hnds 56-125-1345-145-234
++word hpv 56-125-1234-1236
++word hq 56-125-12345
++word hrh 56-125-1235-125
++word hrt 56-125-1235-2345
++word hs 56-125-234
++word hsbc 56-125-234-12-14
++word hsn 56-125-234-1345
++word hst 56-125-234-2345
++word ht 56-125-2345
++word htm 56-125-2345-134
++word html 56-125-2345-134-123
++word http 56-125-2345-2345-1234
++word httpd 56-125-2345-2345-1234-145
++word https 56-125-2345-2345-1234-234
++word hv 56-125-1236
++word hw 56-125-2456
++word hz 56-125-1356
++word jb 56-245-12
++word jbl 56-245-12-123
++word jcb 56-245-14-12
++word jcbs 56-245-14-12-234
++word jd 56-245-145
++word jdbc 56-245-145-12-14
++word jfk 56-245-124-13
++word jh 56-245-125
++word jhvh 56-245-125-1236-125
++word jj 56-245-245
++word jk 56-245-13
++word jl 56-245-123
++word jm 56-245-134
++word jn 56-245-1345
++word jnr 56-245-1345-1235
++word jp 56-245-1234
++word jpg 56-245-1234-1245
++word jps 56-245-1234-234
++word jq 56-245-12345
++word jr 56-245-1235
++word js 56-245-234
++word jsp 56-245-234-1234
++word jt 56-245-2345
++word jv 56-245-1236
++word jvc 56-245-1236-14
++word jw 56-245-2456
++word jx 56-245-1346
++word jz 56-245-1356
++word kb 56-13-12
++word kbps 56-13-12-1234-234
++word kc 56-13-14
++word kf 56-13-124
++word kfc 56-13-124-14
++word kg 56-13-1245
++word kgb 56-13-1245-12
++word kh 56-13-125
++word khz 56-13-125-1356
++word kj 56-13-245
++word kk 56-13-13
++word kkk 56-13-13-13
++word kl 56-13-123
++word km 56-13-134
++word kms 56-13-134-234
++word kpx 56-13-1234-1346
++word kq 56-13-12345
++word kr 56-13-1235
++word kt 56-13-2345
++word kv 56-13-1236
++word kvm 56-13-1236-134
++word kw 56-13-2456
++word kwh 56-13-2456-125
++word kx 56-13-1346
++word kz 56-13-1356
++word lb 56-123-12
++word lbj 56-123-12-245
++word lbs 56-123-12-234
++word lbw 56-123-12-2456
++word lc 56-123-14
++word lcd 56-123-14-145
++word lcds 56-123-14-145-234
++word lcm 56-123-14-134
++word ld 56-123-145
++word ldc 56-123-145-14
++word ldl 56-123-145-123
++word lds 56-123-145-234
++word lgbt 56-123-1245-12-2345
++word lh 56-123-125
++word lj 56-123-245
++word ll 56-123-123
++word llb 56-123-123-12
++word llbs 56-123-123-12-234
++word llc 56-123-123-14
++word lld 56-123-123-145
++word llm 56-123-123-134
++word llms 56-123-123-134-234
++word llp 56-123-123-1234
++word lm 56-123-134
++word lms 56-123-134-234
++word lng 56-123-1345-1245
++word lnj 56-123-1345-245
++word lp 56-123-1234
++word lpg 56-123-1234-1245
++word lpn 56-123-1234-1345
++word lpns 56-123-1234-1345-234
++word lps 56-123-1234-234
++word lq 56-123-12345
++word lsd 56-123-234-145
++word ltd 56-123-2345-145
++word lvn 56-123-1236-1345
++word lw 56-123-2456
++word lx 56-123-1346
++word lxx 56-123-1346-1346
++word lz 56-123-1356
++word mbps 56-134-12-1234-234
++word mc 56-134-14
++word mcs 56-134-14-234
++word mcsg 56-134-14-234-1245
++word mdf 56-134-145-124
++word mds 56-134-145-234
++word mdt 56-134-145-2345
++word mf 56-134-124
++word mfc 56-134-124-14
++word mfg 56-134-124-1245
++word mfr 56-134-124-1235
++word mft 56-134-124-2345
++word mgm 56-134-1245-134
++word mgmt 56-134-1245-134-2345
++word mh 56-134-125
++word mhm 56-134-125-134
++word mhz 56-134-125-1356
++word mj 56-134-245
++word mlb 56-134-123-12
++word mlm 56-134-123-134
++word mmc 56-134-134-14
++word mmf 56-134-134-124
++word mmm 56-134-134-134
++word mn 56-134-1345
++word mnt 56-134-1345-2345
++word mp 56-134-1234
++word mpc 56-134-1234-14
++word mpg 56-134-1234-1245
++word mph 56-134-1234-125
++word mpls 56-134-1234-123-234
++word mps 56-134-1234-234
++word mpv 56-134-1234-1236
++word mpvs 56-134-1234-1236-234
++word mq 56-134-12345
++word mr 56-134-1235
++word mrs 56-134-1235-234
++word ms 56-134-234
++word msc 56-134-234-14
++word mscs 56-134-234-14-234
++word msdn 56-134-234-145-1345
++word msds 56-134-234-145-234
++word msgr 56-134-234-1245-1235
++word msgstr 56-134-234-1245-234-2345-1235
++word msm 56-134-234-134
++word msn 56-134-234-1345
++word msnbc 56-134-234-1345-12-14
++word msp 56-134-234-1234
++word msps 56-134-234-1234-234
++word msrp 56-134-234-1235-1234
++word mss 56-134-234-234
++word msw 56-134-234-2456
++word mtv 56-134-2345-1236
++word mvc 56-134-1236-14
++word mvp 56-134-1236-1234
++word mw 56-134-2456
++word mx 56-134-1346
++word mz 56-134-1356
++word nb 56-1345-12
++word nbc 56-1345-12-14
++word nbs 56-1345-12-234
++word nc 56-1345-14
++word ncr 56-1345-14-1235
++word nct 56-1345-14-2345
++word ndp 56-1345-145-1234
++word nf 56-1345-124
++word nfc 56-1345-124-14
++word nfl 56-1345-124-123
++word nfs 56-1345-124-234
++word nft 56-1345-124-2345
++word nfts 56-1345-124-2345-234
++word ng 56-1345-1245
++word ngc 56-1345-1245-14
++word nh 56-1345-125
++word nhl 56-1345-125-123
++word nhs 56-1345-125-234
++word nj 56-1345-245
++word nk 56-1345-13
++word nl 56-1345-123
++word nlp 56-1345-123-1234
++word nlrb 56-1345-123-1235-12
++word nmr 56-1345-134-1235
++word nnw 56-1345-1345-2456
++word np 56-1345-1234
++word npr 56-1345-1234-1235
++word nq 56-1345-12345
++word nrc 56-1345-1235-14
++word ns 56-1345-234
++word nsc 56-1345-234-14
++word nsf 56-1345-234-124
++word nsfw 56-1345-234-124-2456
++word nsw 56-1345-234-2456
++word nth 56-1345-2345-125
++word ntp 56-1345-2345-1234
++word ntsc 56-1345-2345-234-14
++word nv 56-1345-1236
++word nvq 56-1345-1236-12345
++word nvqs 56-1345-1236-12345-234
++word nwt 56-1345-2456-2345
++word nz 56-1345-1356
++word pb 56-1234-12
++word pbs 56-1234-12-234
++word pbx 56-1234-12-1346
++word pcb 56-1234-14-12
++word pcbs 56-1234-14-12-234
++word pcg 56-1234-14-1245
++word pcm 56-1234-14-134
++word pcp 56-1234-14-1234
++word pcr 56-1234-14-1235
++word pct 56-1234-14-2345
++word pdb 56-1234-145-12
++word pdf 56-1234-145-124
++word pdfs 56-1234-145-124-234
++word pdp 56-1234-145-1234
++word pdq 56-1234-145-12345
++word pdt 56-1234-145-2345
++word pfc 56-1234-124-14
++word pfd 56-1234-124-145
++word pg 56-1234-1245
++word pgp 56-1234-1245-1234
++word pgsql 56-1234-1245-234-12345-123
++word ph 56-1234-125
++word phd 56-1234-125-145
++word phds 56-1234-125-145-234
++word php 56-1234-125-1234
++word phpbb 56-1234-125-1234-12-12
++word phs 56-1234-125-234
++word pj 56-1234-245
++word pk 56-1234-13
++word pkg 56-1234-13-1245
++word pl 56-1234-123
++word pls 56-1234-123-234
++word plz 56-1234-123-1356
++word pm 56-1234-134
++word pmc 56-1234-134-14
++word pmp 56-1234-134-1234
++word pms 56-1234-134-234
++word pmt 56-1234-134-2345
++word pn 56-1234-1345
++word png 56-1234-1345-1245
++word pp 56-1234-1234
++word ppc 56-1234-1234-14
++word ppm 56-1234-1234-134
++word ppp 56-1234-1234-1234
++word pps 56-1234-1234-234
++word ppt 56-1234-1234-2345
++word ppv 56-1234-1234-1236
++word pq 56-1234-12345
++word pr 56-1234-1235
++word prc 56-1234-1235-14
++word psc 56-1234-234-14
++word psp 56-1234-234-1234
++word psst 56-1234-234-234-2345
++word ptr 56-1234-2345-1235
++word pvc 56-1234-1236-14
++word pvr 56-1234-1236-1235
++word pvt 56-1234-1236-2345
++word pw 56-1234-2456
++word pwn 56-1234-2456-1345
++word pwns 56-1234-2456-1345-234
++word px 56-1234-1346
++word pxs 56-1234-1346-234
++word pz 56-1234-1356
++word qb 56-12345-12
++word qc 56-12345-14
++word qcs 56-12345-14-234
++word qd 56-12345-145
++word qf 56-12345-124
++word qg 56-12345-1245
++word qh 56-12345-125
++word qj 56-12345-245
++word ql 56-12345-123
++word qld 56-12345-123-145
++word qm 56-12345-134
++word qn 56-12345-1345
++word qnt 56-12345-1345-2345
++word qp 56-12345-1234
++word qq 56-12345-12345
++word qr 56-12345-1235
++word qs 56-12345-234
++word qt 56-12345-2345
++word qtr 56-12345-2345-1235
++word qv 56-12345-1236
++word qw 56-12345-2456
++word qx 56-12345-1346
++word qz 56-12345-1356
++word rb 56-1235-12
++word rcmp 56-1235-14-134-1234
++word rcw 56-1235-14-2456
++word rdf 56-1235-145-124
++word rfc 56-1235-124-14
++word rfd 56-1235-124-145
++word rfp 56-1235-124-1234
++word rgb 56-1235-1245-12
++word rh 56-1235-125
++word rj 56-1235-245
++word rk 56-1235-13
++word rl 56-1235-123
++word rlhf 56-1235-123-125-124
++word rpc 56-1235-1234-14
++word rpg 56-1235-1234-1245
++word rpm 56-1235-1234-134
++word rqt 56-1235-12345-2345
++word rr 56-1235-1235
++word rrp 56-1235-1235-1234
++word rs 56-1235-234
++word rsfsr 56-1235-234-124-234-1235
++word rss 56-1235-234-234
++word rsv 56-1235-234-1236
++word rsvp 56-1235-234-1236-1234
++word rt 56-1235-2345
++word rtf 56-1235-2345-124
++word rts 56-1235-2345-234
++word rv 56-1235-1236
++word rvs 56-1235-1236-234
++word rw 56-1235-2456
++word rx 56-1235-1346
++word rz 56-1235-1356
++word sb 56-234-12
++word sbc 56-234-12-14
++word sbjct 56-234-12-245-14-2345
++word sbs 56-234-12-234
++word scm 56-234-14-134
++word scr 56-234-14-1235
++word scrb 56-234-14-1235-12
++word sdk 56-234-145-13
++word sdl 56-234-145-123
++word sdlp 56-234-145-123-1234
++word sdn 56-234-145-1345
++word sds 56-234-145-234
++word sf 56-234-124
++word sgd 56-234-1245-145
++word sgfc 56-234-1245-124-14
++word sgml 56-234-1245-134-123
++word sgt 56-234-1245-2345
++word shf 56-234-125-124
++word shh 56-234-125-125
++word shhh 56-234-125-125-125
++word sj 56-234-245
++word sjw 56-234-245-2456
++word sk 56-234-13
++word sl 56-234-123
++word slr 56-234-123-1235
++word smb 56-234-134-12
++word smc 56-234-134-14
++word smf 56-234-134-124
++word smp 56-234-134-1234
++word smtp 56-234-134-2345-1234
++word snmp 56-234-1345-134-1234
++word snp 56-234-1345-1234
++word snr 56-234-1345-1235
++word sp 56-234-1234
++word spc 56-234-1234-14
++word spd 56-234-1234-145
++word spf 56-234-1234-124
++word spp 56-234-1234-1234
++word sqrt 56-234-12345-1235-2345
++word sqt 56-234-12345-2345
++word sr 56-234-1235
++word srl 56-234-1235-123
++word srs 56-234-1235-234
++word ss 56-234-234
++word ssh 56-234-234-125
++word ssk 56-234-234-13
++word ssl 56-234-234-123
++word ssm 56-234-234-134
++word ssn 56-234-234-1345
++word ssr 56-234-234-1235
++word sss 56-234-234-234
++word sst 56-234-234-2345
++word ssw 56-234-234-2456
++word st 56-234-2345
++word stds 56-234-2345-145-234
++word stl 56-234-2345-123
++word str 56-234-2345-1235
++word sv 56-234-1236
++word svcd 56-234-1236-14-145
++word svg 56-234-1236-1245
++word svn 56-234-1236-1345
++word sw 56-234-2456
++word swf 56-234-2456-124
++word tb 56-2345-12
++word tbd 56-2345-12-145
++word tc 56-2345-14
++word tcl 56-2345-14-123
++word tcm 56-2345-14-134
++word tcp 56-2345-14-1234
++word tct 56-2345-14-2345
++word tdd 56-2345-145-145
++word tdk 56-2345-145-13
++word tds 56-2345-145-234
++word tf 56-2345-124
++word tft 56-2345-124-2345
++word tgp 56-2345-1245-1234
++word th 56-2345-125
++word thb 56-2345-125-12
++word thc 56-2345-125-14
++word thn 56-2345-125-1345
++word thr 56-2345-125-1235
++word thx 56-2345-125-1346
++word tj 56-2345-245
++word tlc 56-2345-123-14
++word tmp 56-2345-134-1234
++word tnt 56-2345-1345-2345
++word tq 56-2345-12345
++word tqm 56-2345-12345-134
++word ts 56-2345-234
++word tsn 56-2345-234-1345
++word tsp 56-2345-234-1234
++word tt 56-2345-2345
++word ttf 56-2345-2345-124
++word ttl 56-2345-2345-123
++word tv 56-2345-1236
++word tvs 56-2345-1236-234
++word twp 56-2345-2456-1234
++word twx 56-2345-2456-1346
++word tx 56-2345-1346
++word tz 56-2345-1356
++word vb 56-1236-12
++word vcd 56-1236-14-145
++word vcr 56-1236-14-1235
++word vcrs 56-1236-14-1235-234
++word vd 56-1236-145
++word vdt 56-1236-145-2345
++word vdts 56-1236-145-2345-234
++word vf 56-1236-124
++word vfw 56-1236-124-2456
++word vg 56-1236-1245
++word vh 56-1236-125
++word vhf 56-1236-125-124
++word vhs 56-1236-125-234
++word vj 56-1236-245
++word vjs 56-1236-245-234
++word vk 56-1236-13
++word vlf 56-1236-123-124
++word vm 56-1236-134
++word vn 56-1236-1345
++word vp 56-1236-1234
++word vpn 56-1236-1234-1345
++word vq 56-1236-12345
++word vr 56-1236-1235
++word vs 56-1236-234
++word vt 56-1236-2345
++word vv 56-1236-1236
++word vx 56-1236-1346
++word vz 56-1236-1356
++word wb 56-2456-12
++word wc 56-2456-14
++word wcs 56-2456-14-234
++word wf 56-2456-124
++word wg 56-2456-1245
++word wh 56-2456-125
++word wj 56-2456-245
++word wm 56-2456-134
++word wmd 56-2456-134-145
++word wmv 56-2456-134-1236
++word wnw 56-2456-1345-2456
++word wp 56-2456-1234
++word wpc 56-2456-1234-14
++word wpcs 56-2456-1234-14-234
++word wq 56-2456-12345
++word wr 56-2456-1235
++word wsw 56-2456-234-2456
++word wtf 56-2456-2345-124
++word wv 56-2456-1236
++word ww 56-2456-2456
++word wwf 56-2456-2456-124
++word www 56-2456-2456-2456
++word wz 56-2456-1356
++word xb 56-1346-12
++word xg 56-1346-1245
++word xh 56-1346-125
++word xhtml 56-1346-125-2345-134-123
++word xj 56-1346-245
++word xk 56-1346-13
++word xl 56-1346-123
++word xm 56-1346-134
++word xml 56-1346-134-123
++word xn 56-1346-1345
++word xnxx 56-1346-1345-1346-1346
++word xp 56-1346-1234
++word xpct 56-1346-1234-14-2345
++word xq 56-1346-12345
++word xr 56-1346-1235
++word xsl 56-1346-234-123
++word xslt 56-1346-234-123-2345
++word xt 56-1346-2345
++word xtc 56-1346-2345-14
++word xv 56-1346-1236
++word xx 56-1346-1346
++word xxl 56-1346-1346-123
++word xxx 56-1346-1346-1346
++word xxxx 56-1346-1346-1346-1346
++word xz 56-1346-1356
++word zb 56-1356-12
++word zc 56-1356-14
++word zd 56-1356-145
++word zf 56-1356-124
++word zg 56-1356-1245
++word zh 56-1356-125
++word zj 56-1356-245
++word zk 56-1356-13
++word zl 56-1356-123
++word zm 56-1356-134
++word zn 56-1356-1345
++word zp 56-1356-1234
++word zq 56-1356-12345
++word zr 56-1356-1235
++word zs 56-1356-234
++word zt 56-1356-2345
++word zv 56-1356-1236
++word zw 56-1356-2456
++word zx 56-1356-1346
++word zz 56-1356-1356
++word zzz 56-1356-1356-1356
++
++# Double-joining lower signs:
++
++#Are
++match %a%_ are\s %a 49-256-149
++# 'Are' unconditionally joins word in the list:
++match ^|!%a are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 256
++#Be
++match %a%_ be\s %a 49-23-149
++#Has
++match %a%_ has\s %a 49-236-149
++#Is
++match %a%_ is\s %a 49-25-149
++match ^|!%a is\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 25
++word isn't 25-3
++#To
++match %a%_ to\s %a 49-235-149
++#Was
++match %a%_ was\s %a 49-356-149
++match ^|!%a was\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 356
++#Were
++match %a%_ were\s %a 49-2356-149
++
++# Shuffle virtual dots around if necessary and make capitals:
++swapdd openvirtual 9,39,49 9,39,49
++swapdd the 2346,23467 2346,23467
++
++noback pass2 @6a-6%capsa @6%capsa
++noback pass2 @6a-6%capsb @6%capsb
++noback pass2 @6a-6%capsc @6%capsc
++noback pass2 @6a-6%capsd @6%capsd
++noback pass2 @6a-6%capse @6%capse
++noback pass2 @6a-6%capsf @6%capsf
++noback pass2 @6a-6%capsg @6%capsg
++noback pass2 @6a%lowprefixcaps %lowprefixcaps
++noback pass2 @6a%openvirtual%capsa %openvirtual%capsa
++noback pass2 @6a%capsa %capsa
++noback pass2 @6a%openvirtual%capsb %openvirtual%capsb
++noback pass2 @6a%capsb %capsb
++noback pass2 @6a%openvirtual%capsc %openvirtual%capsc
++noback pass2 @6a%capsc %capsc
++noback pass2 @6a%openvirtual%capsd %openvirtual%capsd
++noback pass2 @6a%capsd %capsd
++noback pass2 @6a%openvirtual%capse %openvirtual%capse
++noback pass2 @6a%capse %capse
++noback pass2 @6a%openvirtual%capsf %openvirtual%capsf
++noback pass2 @6a%capsf %capsf
++noback pass2 @6a%openvirtual%capsg %openvirtual%capsg
++noback pass2 @6a%capsg %capsg
++# a capital after the letter sign
++noback pass2 @6a-56%capsa @56%capsa
++noback pass2 @6a-56%capsb @56%capsb
++noback pass2 @6a-56%capsc @56%capsc
++noback pass2 @6a-56%capsd @56%capsd
++noback pass2 @6a-56%capse @56%capse
++noback pass2 @6a-56%capsf @56%capsf
++noback pass2 @6a-56%capsg @56%capsg
++
++# Unspace single-cell word and following 'the'
++noback pass3 [@19-0-39]%the ?
++
++# And, for, of and with should not sequence with following be-, con-, dis-:
++noback pass3 %nojoinbeforelowprefix[@139]%lowprefix @0
++# After 'the' and 'into', are/be/is stay apart as ordinary spelled words:
++noback pass3 %the@139[@49%arebeis@149] @0%arebeis@0
++noback pass3 @35-235[@49%arebeis@149] @0%arebeis@0
++noback pass3 @357-235[@49%arebeis@149] @0%arebeis@0
++
++# Two-cell sequencing words spaced from following low prefix:
++noback pass3 [@129]%lowprefix @0
++
++noback pass3 @139-0-39 ?
++noback pass3 [@139-9]@1 ?
++noback pass3 [@139-9]@2 ?
++
++noback pass3 @149-0-39 ?
++# Clean up spaces after double-sequencing:
++noback pass3 @0-49 ? 
++
++# A capital letter joined by an apostrophe takes no letter sign either
++swapdd capscell 17,127,147,1457,157,1247,12457,1257,247,2457,137,1237,1347,13457,1357,12347,123457,12357,2347,23457,1367,12367,13467,134567,13567,123467,1234567,123567,23467,234567,167,1267,1467,14567,1567,12467,124567,12567,2467,24567,27,237,257,2567,267,2357,23567,2367,357,3567,347,3457,34567,3467,37,47,457,4567,57,467 17,127,147,1457,157,1247,12457,1257,247,2457,137,1237,1347,13457,1357,12347,123457,12357,2347,23457,1367,12367,13467,134567,13567,123467,1234567,123567,23467,234567,167,1267,1467,14567,1567,12467,124567,12567,2467,24567,27,237,257,2567,267,2357,23567,2367,357,3567,347,3457,34567,3467,37,47,457,4567,57,467
++noback pass3 %capscell@3[@56] ?
++
++# Get rid of final e on end of marked abbreviations
++noback pass3 @e-15 ?
++noback pass3 @e-156 @234
++noback pass3 [@e-1]@45 ?
++noback pass3 [@e-2]@45 ?
++
++
++# Clean up virtual dots:
++noback pass4 %marker ?
++noback pass4 %lowprefix %lowprefix
++noback pass4 @129 ?
++
+diff --git a/tests/Makefile.am b/tests/Makefile.am
+index ac8e1a7..1f29e46 100644
+--- a/tests/Makefile.am
++++ b/tests/Makefile.am
+@@ -102,6 +102,7 @@ dist_braille_specs_TESTS =				  \
+ 	braille-specs/el-forward.yaml			  \
+ 	braille-specs/en-g3.yaml		  \
+ 	braille-specs/en-g3-dictionary.yaml		  \
++	braille-specs/en-g3m.yaml			  \
+ 	braille-specs/en-GB-g2.yaml			  \
+ 	braille-specs/en-gb-g1_harness.yaml		  \
+ 	braille-specs/en-gb-comp8.yaml			  \
+diff --git a/tests/braille-specs/Makefile.am b/tests/braille-specs/Makefile.am
+index d123027..f72d7bd 100644
+--- a/tests/braille-specs/Makefile.am
++++ b/tests/braille-specs/Makefile.am
+@@ -42,6 +42,7 @@ EXTRA_DIST =					\
+ 	el-forward.yaml				\
+ 	en-g3.yaml			\
+ 	en-g3-dictionary.yaml			\
++	en-g3m.yaml				\
+ 	en-GB-g2.yaml				\
+ 	en-gb-g1_harness.yaml			\
+ 	en-gb-comp8.yaml			\
+diff --git a/tests/braille-specs/en-g3m.yaml b/tests/braille-specs/en-g3m.yaml
+new file mode 100644
+index 0000000..2d80712
+--- /dev/null
++++ b/tests/braille-specs/en-g3m.yaml
+@@ -0,0 +1,589 @@
++# liblouis tests for en-g3m.ctb, English Grade 3 Modern (G3M), 8-dot.
++# Generated by make-liblouis-yaml.py in janet-braille from its G3M test
++# data; see G3M_reference.txt for the code itself.
++
++display: unicode.dis
++table: {language: en, grade: 3, dots: 8, system: g3m, __assert-match: en-g3m.ctb}
++flags: {testmode: forward}
++tests:
++
++  # Reference worked examples
++  - ['she is a dog', '⠈⠩⠒⠁⠀⠙⠕⠛']
++  - ['john is happy', '⠚⠕⠓⠝⠒⠓⠁⠯⠽']
++  - ['this is what', '⠹⠒⠫']
++  - ['he is to be disturbed', '⠈⠦⠒⠖⠆⠲⠞⠿⠃⠫']
++  - ['it has to be done', '⠭⠦⠖⠆⠸⠙']
++  - ['she was to be a judge', '⠈⠩⠴⠖⠆⠁⠀⠚⠛']
++  - ['it is tent', '⠭⠒⠞⠢⠞']
++  - ['it content', '⠭⠀⠒⠞⠢⠞']
++  - ['to be long', '⠖⠆⠇⠛']
++  - ['to belong', '⠖⠆⠇⠛']
++  - ['to be set', '⠖⠆⠎⠑⠞']
++  - ['to beset', '⠖⠆⠎⠑⠞']
++  - ['is happy', '⠊⠎⠀⠓⠁⠯⠽']
++  - ['is a dog', '⠒⠁⠀⠙⠕⠛']
++  - ['yes, is tent', '⠽⠱⠂⠀⠊⠎⠀⠞⠢⠞']
++  - ['are happy', '⠲⠀⠓⠁⠯⠽']
++  - ['be happy', '⠆⠀⠓⠁⠯⠽']
++  - ['was happy', '⠴⠀⠓⠁⠯⠽']
++  - ['that is', '⠞⠀⠊⠎']
++  - ['she is', '⠈⠩⠊⠎']
++  - ['she was', '⠈⠩⠴']
++  - ['I got the is ugly', '⡊⠀⠛⠕⠞⠀⠮⠀⠊⠎⠀⠥⠛⠸']
++  - ['I got into is ugly', '⡊⠀⠛⠕⠞⠀⠔⠖⠀⠊⠎⠀⠥⠛⠸']
++  - ['I got into disarray', '⡊⠀⠛⠕⠞⠀⠔⠖⠲⠜⠗⠁⠽']
++
++  # Corrections to v0.90
++  - ['friend', '⠋⠗']
++  - ['friends', '⠋⠗⠎']
++  - ['friending', '⠋⠗⠊⠢⠙⠬']
++  - ['befriended', '⠆⠋⠗⠊⠢⠙⠫']
++  - ['process', '⠟⠉⠮']
++  - ['Sure', '⡎⠗']
++  - ['‘yes’ then', '⣄⠽⠱⣠⠀⠈⠮']
++  - ['it’s', '⠭⠄⠎']
++  - ['dogs’ bones', '⠙⠕⠛⠎⣠⠀⠃⠐⠕⠎']
++  - ['you’d', '⠽⠄⠙']
++  - ['y''all', '⠽⠄⠸⠁']
++  - ['rock''n''roll', '⠗⠕⠉⠅⠄⠝⠄⠗⠕⠿']
++  - ['he said ''b'' then', '⠈⠦⠎⠙⠀⠄⠰⠃⠄⠀⠈⠮']
++  - ['THAT’S', '⡞⡓⡁⡞⠄⡎']
++  - ['B''s', '⡃⠄⠎']
++  - ['I am', '⡊⠂']
++  - ['so I am.', '⠎⠀⡊⠂⠲']
++  - ['O', '⠠⡕']
++  - ['Q', '⠰⠠⡟']
++  - ['Xylophone', '⠠⡭⠽⠇⠕⠏⠓⠐⠕']
++  - ['Became', '⡆⠸⠤']
++  - ['For became', '⡿⠀⠆⠸⠤']
++  - ['the Are good', '⠮⠀⡜⠑⠀⠛⠙']
++  - ['and This', '⠯⡹']
++  - ['WHAT', '⡺⡓⡁⡞']
++  - ['cultural', '⠉⠥⠇⠞⠗⠇']
++  - ['structurally', '⠌⠗⠉⠞⠗⠇⠸']
++  - ['methodologies', '⠍⠹⠙⠨⠛⠎']
++  - ['groom', '⠛⠗⠕⠕⠍']
++  - ['broom', '⠃⠗⠕⠕⠍']
++  - ['failure', '⠋⠁⠊⠇⠗']
++  - ['lure', '⠇⠿⠑']
++  - ['pointe', '⠏⠕⠊⠝⠞⠑']
++  - ['pointed', '⠏⠞⠫']
++  - ['sgh', '⠰⠎⠛⠓']
++
++  # Consonant clusters standing alone take the letter sign (§6.1e)
++  - ['gh', '⠰⠛⠓']
++  - ['Mr. Smith', '⠰⡍⠗⠲⠀⡎⠍⠊⠹']
++  - ['TV set', '⡞⡧⠀⠎⠑⠞']
++  - ['the bg is', '⠮⠰⠃⠛⠀⠊⠎']
++  - ['nth', '⠰⠝⠞⠓']
++  - ['Mr''s hat', '⠰⡍⠗⠄⠎⠀⠓⠁⠞']
++  - ['bb''s', '⠰⠃⠃⠄⠎']
++  - ['they''ll', '⠈⠣⠄⠇⠇']
++  - ['q', '⠰⠠⠟']
++  - ['AG', '⡁⡛']
++
++  # The 400 most common English words
++  - ['the', '⠮']
++  - ['of', '⠷']
++  - ['and', '⠯']
++  - ['to', '⠞⠕']
++  - ['a', '⠁']
++  - ['in', '⠔']
++  - ['for', '⠿']
++  - ['is', '⠊⠎']
++  - ['on', '⠕']
++  - ['that', '⠞']
++  - ['by', '⠼']
++  - ['this', '⠹']
++  - ['with', '⠾']
++  - ['i', '⠊']
++  - ['you', '⠽']
++  - ['it', '⠭']
++  - ['not', '⠝']
++  - ['or', '⠪']
++  - ['be', '⠆']
++  - ['are', '⠲']
++  - ['from', '⠋']
++  - ['at', '⠁⠞']
++  - ['as', '⠵']
++  - ['your', '⠸⠽']
++  - ['all', '⠸⠁']
++  - ['have', '⠓']
++  - ['new', '⠝⠺']
++  - ['more', '⠍']
++  - ['an', '⠁⠝']
++  - ['was', '⠴']
++  - ['we', '⠻']
++  - ['will', '⠺']
++  - ['home', '⠓⠍']
++  - ['can', '⠉']
++  - ['us', '⠥']
++  - ['about', '⠘⠳']
++  - ['if', '⠈⠊']
++  - ['page', '⠏⠚']
++  - ['my', '⠸⠜']
++  - ['has', '⠦']
++  - ['search', '⠘⠡']
++  - ['free', '⠋⠗⠑⠑']
++  - ['but', '⠃']
++  - ['our', '⠳⠗']
++  - ['one', '⠐⠕']
++  - ['other', '⠘⠕']
++  - ['do', '⠙']
++  - ['no', '⠈⠝']
++  - ['information', '⠔⠋⠪⠍⠠⠼']
++  - ['time', '⠐⠞']
++  - ['they', '⠈⠣']
++  - ['site', '⠎⠊⠞⠑']
++  - ['he', '⠈⠦']
++  - ['up', '⠈⠥']
++  - ['may', '⠈⠍']
++  - ['what', '⠫']
++  - ['which', '⠱']
++  - ['their', '⠸⠮']
++  - ['news', '⠝⠺⠎']
++  - ['out', '⠳']
++  - ['use', '⠥⠵']
++  - ['any', '⠈⠯']
++  - ['there', '⠐⠮']
++  - ['see', '⠎⠑⠑']
++  - ['only', '⠸⠕']
++  - ['so', '⠎']
++  - ['his', '⠐⠦']
++  - ['when', '⠈⠫']
++  - ['contact', '⠒⠞⠁⠉⠞']
++  - ['here', '⠐⠓']
++  - ['business', '⠃⠥⠎⠊⠰⠎']
++  - ['who', '⠈⠱']
++  - ['web', '⠺⠑⠃']
++  - ['also', '⠸⠄']
++  - ['now', '⠬']
++  - ['help', '⠓⠇⠏']
++  - ['get', '⠛⠞']
++  - ['pm', '⠰⠏⠍']
++  - ['view', '⠧⠺']
++  - ['online', '⠕⠝⠇⠔⠑']
++  - ['c', '⠰⠉']
++  - ['e', '⠰⠑']
++  - ['first', '⠋⠌']
++  - ['am', '⠁⠍']
++  - ['been', '⠸⠆']
++  - ['would', '⠺⠙']
++  - ['how', '⠈⠬']
++  - ['were', '⠶']
++  - ['me', '⠜']
++  - ['s', '⠰⠎']
++  - ['services', '⠎⠧⠉⠎']
++  - ['some', '⠐⠎']
++  - ['these', '⠘⠮']
++  - ['click', '⠉⠇⠊⠉⠅']
++  - ['its', '⠭⠎']
++  - ['like', '⠇']
++  - ['service', '⠎⠧⠉']
++  - ['x', '⠰⠭']
++  - ['than', '⠈⠹']
++  - ['find', '⠐⠖']
++  - ['price', '⠏⠗⠊⠉⠑']
++  - ['date', '⠙⠾']
++  - ['back', '⠘⠅']
++  - ['top', '⠞⠕⠏']
++  - ['people', '⠏⠏⠇']
++  - ['had', '⠸⠓']
++  - ['list', '⠇⠊⠌']
++  - ['name', '⠐⠝']
++  - ['just', '⠚']
++  - ['over', '⠐⠧']
++  - ['state', '⠌⠾']
++  - ['year', '⠘⠽']
++  - ['day', '⠐⠙']
++  - ['into', '⠔⠞⠕']
++  - ['email', '⠑⠍⠁⠊⠇']
++  - ['two', '⠞⠺⠕']
++  - ['health', '⠓⠂⠇⠹']
++  - ['n', '⠰⠝']
++  - ['world', '⠸⠺']
++  - ['re', '⠗⠑']
++  - ['next', '⠝⠭']
++  - ['used', '⠥⠎⠫']
++  - ['go', '⠛']
++  - ['b', '⠰⠃']
++  - ['work', '⠐⠺']
++  - ['last', '⠇⠌']
++  - ['most', '⠘⠍']
++  - ['products', '⠟⠙⠉⠞⠎']
++  - ['music', '⠍⠥⠎⠊⠉']
++  - ['buy', '⠃⠥⠽']
++  - ['data', '⠙⠁⠞⠁']
++  - ['make', '⠍⠅']
++  - ['them', '⠣']
++  - ['should', '⠩⠙']
++  - ['product', '⠟⠙⠉⠞']
++  - ['system', '⠎⠌⠍']
++  - ['post', '⠏⠕⠌']
++  - ['her', '⠸⠦']
++  - ['city', '⠉⠰⠽']
++  - ['t', '⠰⠞']
++  - ['add', '⠁⠙⠙']
++  - ['policy', '⠏⠕⠇⠊⠨']
++  - ['number', '⠝⠥⠍⠃⠻']
++  - ['such', '⠎⠡']
++  - ['please', '⠏⠇⠂⠵']
++  - ['available', '⠁⠧⠘']
++  - ['copyright', '⠉⠏⠐⠗']
++  - ['support', '⠎⠥⠯⠪⠞']
++  - ['message', '⠍⠎⠛']
++  - ['after', '⠁⠋']
++  - ['best', '⠃⠌']
++  - ['software', '⠎⠷⠞⠺⠜⠑']
++  - ['then', '⠈⠮']
++  - ['jan', '⠚⠁⠝']
++  - ['good', '⠛⠙']
++  - ['video', '⠧⠊⠙⠑⠕']
++  - ['well', '⠺⠇']
++  - ['d', '⠰⠙']
++  - ['where', '⠐⠱']
++  - ['info', '⠔⠋⠕']
++  - ['rights', '⠐⠗⠎']
++  - ['public', '⠏⠥⠃⠇⠉']
++  - ['books', '⠃⠅⠎']
++  - ['high', '⠓⠣']
++  - ['school', '⠎⠡⠕⠕⠇']
++  - ['through', '⠐⠹']
++  - ['m', '⠰⠍']
++  - ['each', '⠡']
++  - ['links', '⠇⠔⠅⠎']
++  - ['she', '⠈⠩']
++  - ['review', '⠪⠧⠺']
++  - ['years', '⠘⠽⠎']
++  - ['order', '⠐⠪']
++  - ['very', '⠧']
++  - ['privacy', '⠏⠗⠊⠧⠁⠨']
++  - ['book', '⠃⠅']
++  - ['items', '⠊⠞⠑⠍⠎']
++  - ['company', '⠉⠍⠏⠁⠝⠽']
++  - ['r', '⠰⠗']
++  - ['read', '⠗⠙']
++  - ['group', '⠛⠏']
++  - ['sex', '⠎⠭']
++  - ['need', '⠝⠙']
++  - ['many', '⠸⠍']
++  - ['user', '⠥⠎⠻']
++  - ['said', '⠎⠙']
++  - ['de', '⠙⠑']
++  - ['does', '⠙⠎']
++  - ['set', '⠎⠑⠞']
++  - ['under', '⠐⠥']
++  - ['general', '⠐⠛']
++  - ['research', '⠪⠘⠡']
++  - ['university', '⠬⠊⠧⠻⠎⠰⠽']
++  - ['january', '⠚⠁⠝⠥⠜⠽']
++  - ['mail', '⠍⠁⠊⠇']
++  - ['full', '⠋⠥⠿']
++  - ['map', '⠍⠁⠏']
++  - ['reviews', '⠪⠧⠺⠎']
++  - ['program', '⠟⠛⠗⠍']
++  - ['life', '⠇⠋']
++  - ['know', '⠅']
++  - ['games', '⠛⠍⠎']
++  - ['way', '⠺⠁⠽']
++  - ['days', '⠐⠙⠎']
++  - ['management', '⠍⠛⠰⠞']
++  - ['p', '⠰⠏']
++  - ['part', '⠐⠏']
++  - ['could', '⠉⠙']
++  - ['great', '⠛⠗⠞']
++  - ['united', '⠬⠊⠞⠫']
++  - ['hotel', '⠓⠕⠞⠑⠇']
++  - ['real', '⠗⠇']
++  - ['f', '⠰⠋']
++  - ['item', '⠊⠞⠑⠍']
++  - ['international', '⠐⠔⠝⠠⠼⠇']
++  - ['center', '⠉⠢⠞⠻']
++  - ['ebay', '⠑⠃⠁⠽']
++  - ['must', '⠍⠌']
++  - ['store', '⠌⠪⠑']
++  - ['travel', '⠞⠗⠁⠧⠑⠇']
++  - ['comments', '⠉⠍⠰⠞⠎']
++  - ['made', '⠍⠙']
++  - ['development', '⠙⠧⠏⠰⠞']
++  - ['report', '⠗⠏']
++  - ['off', '⠋⠋']
++  - ['member', '⠍⠍']
++  - ['details', '⠙⠞⠇⠎']
++  - ['line', '⠇⠔⠑']
++  - ['terms', '⠞⠻⠍⠎']
++  - ['before', '⠆⠋']
++  - ['hotels', '⠓⠕⠞⠑⠇⠎']
++  - ['did', '⠙⠙']
++  - ['send', '⠎⠢⠙']
++  - ['right', '⠐⠗']
++  - ['type', '⠞⠏']
++  - ['because', '⠆⠉']
++  - ['local', '⠇⠕⠉⠇']
++  - ['those', '⠘⠹']
++  - ['using', '⠥⠎⠬']
++  - ['results', '⠪⠎⠥⠇⠞⠎']
++  - ['office', '⠘⠷']
++  - ['education', '⠫⠥⠉⠠⠼']
++  - ['national', '⠝⠠⠼⠇']
++  - ['car', '⠉⠜']
++  - ['design', '⠙⠎⠛']
++  - ['take', '⠈⠞']
++  - ['posted', '⠏⠕⠌⠫']
++  - ['internet', '⠐⠔⠝⠑⠞']
++  - ['address', '⠁⠙⠙⠗⠮']
++  - ['community', '⠉⠍⠍⠬⠰⠽']
++  - ['within', '⠈⠾']
++  - ['states', '⠌⠠⠱']
++  - ['area', '⠜⠑⠁']
++  - ['want', '⠈⠺']
++  - ['phone', '⠏⠓⠐⠕']
++  - ['dvd', '⠰⠙⠧⠙']
++  - ['shipping', '⠩⠊⠯⠬']
++  - ['reserved', '⠪⠎⠻⠧⠫']
++  - ['subject', '⠣⠚']
++  - ['between', '⠆⠞']
++  - ['forum', '⠋⠪⠥⠍']
++  - ['family', '⠋⠍⠸']
++  - ['l', '⠰⠇']
++  - ['long', '⠇⠛']
++  - ['based', '⠃⠁⠎⠫']
++  - ['w', '⠰⠺']
++  - ['code', '⠉⠕⠙⠑']
++  - ['show', '⠩⠕⠺']
++  - ['o', '⠠⠕']
++  - ['even', '⠸⠢']
++  - ['black', '⠃⠇⠁⠉⠅']
++  - ['check', '⠡⠅']
++  - ['special', '⠸⠣']
++  - ['prices', '⠏⠗⠊⠉⠱']
++  - ['website', '⠺⠑⠃⠎⠊⠞⠑']
++  - ['index', '⠔⠙⠑⠭']
++  - ['being', '⠈⠆']
++  - ['women', '⠺⠍⠢']
++  - ['much', '⠍⠡']
++  - ['sign', '⠎⠛']
++  - ['file', '⠋⠊⠇⠑']
++  - ['link', '⠇⠔⠅']
++  - ['open', '⠕⠏⠢']
++  - ['today', '⠞⠙']
++  - ['technology', '⠞⠑⠡⠝⠨⠛']
++  - ['south', '⠎⠳⠹']
++  - ['case', '⠉⠁⠵']
++  - ['project', '⠟⠚⠉⠞']
++  - ['same', '⠈⠎']
++  - ['pages', '⠏⠚⠎']
++  - ['uk', '⠥⠅']
++  - ['version', '⠧⠻⠎⠼']
++  - ['section', '⠎⠉⠞⠼']
++  - ['own', '⠕⠺⠝']
++  - ['found', '⠸⠖']
++  - ['sports', '⠎⠏⠪⠞⠎']
++  - ['house', '⠓⠳⠵']
++  - ['related', '⠪⠇⠠⠫']
++  - ['security', '⠎⠑⠉⠿⠰⠽']
++  - ['both', '⠃⠹']
++  - ['g', '⠰⠛']
++  - ['county', '⠉⠨⠰']
++  - ['american', '⠁⠍⠻⠊⠉⠁⠝']
++  - ['photo', '⠏⠓⠕⠞⠕']
++  - ['game', '⠛⠍']
++  - ['members', '⠍⠍⠎']
++  - ['power', '⠏⠕⠺⠻']
++  - ['while', '⠱⠇']
++  - ['care', '⠉⠜⠑']
++  - ['network', '⠝⠑⠞⠐⠺']
++  - ['down', '⠸⠲']
++  - ['computer', '⠉⠍⠏⠥⠞⠻']
++  - ['systems', '⠎⠌⠍⠎']
++  - ['three', '⠹⠗⠑⠑']
++  - ['total', '⠞⠕⠞⠇']
++  - ['place', '⠏⠇⠉']
++  - ['end', '⠢⠙']
++  - ['following', '⠸⠋⠬']
++  - ['download', '⠸⠲⠇⠕⠁⠙']
++  - ['h', '⠰⠓']
++  - ['him', '⠘⠦']
++  - ['without', '⠘⠾']
++  - ['per', '⠏⠻']
++  - ['access', '⠁⠉⠉⠮']
++  - ['think', '⠹⠅']
++  - ['north', '⠝⠪⠹']
++  - ['resources', '⠪⠎⠗⠉⠎']
++  - ['current', '⠉⠿⠗⠢⠞']
++  - ['posts', '⠏⠕⠌⠎']
++  - ['big', '⠃⠊⠛']
++  - ['media', '⠍⠫⠠']
++  - ['law', '⠇⠁⠺']
++  - ['control', '⠐⠒']
++  - ['water', '⠺⠠⠻']
++  - ['history', '⠓⠊⠌⠪⠽']
++  - ['pictures', '⠏⠊⠉⠞⠗⠎']
++  - ['size', '⠎⠵']
++  - ['art', '⠜⠞']
++  - ['personal', '⠘⠏⠇']
++  - ['since', '⠘⠎']
++  - ['including', '⠔⠉⠇⠙⠬']
++  - ['guide', '⠛⠥⠊⠙⠑']
++  - ['shop', '⠩⠕⠏']
++  - ['directory', '⠘⠲⠪⠽']
++  - ['board', '⠃⠕⠜⠙']
++  - ['location', '⠇⠕⠉⠠⠼']
++  - ['change', '⠈⠡']
++  - ['white', '⠱⠊⠞⠑']
++  - ['text', '⠞⠭⠞']
++  - ['small', '⠎⠍⠁⠿']
++  - ['rating', '⠗⠠⠬']
++  - ['rate', '⠗⠾']
++  - ['government', '⠐⠶⠰⠞']
++  - ['children', '⠸⠡⠗⠢']
++  - ['during', '⠐⠲']
++  - ['usa', '⠥⠎⠁']
++  - ['return', '⠪⠞⠿⠝']
++  - ['students', '⠌⠥⠙⠢⠞⠎']
++  - ['v', '⠰⠧']
++  - ['shopping', '⠩⠕⠯⠬']
++  - ['account', '⠁⠉⠉⠨⠞']
++  - ['times', '⠐⠞⠎']
++  - ['sites', '⠎⠊⠞⠱']
++  - ['level', '⠇⠧⠇']
++  - ['digital', '⠙⠊⠛⠊⠞⠇']
++  - ['profile', '⠟⠋⠊⠇⠑']
++  - ['previous', '⠼⠧⠊⠳']
++  - ['form', '⠋⠪⠍']
++  - ['events', '⠑⠧⠢⠞⠎']
++  - ['love', '⠸⠇']
++  - ['old', '⠕⠇⠙']
++  - ['john', '⠚⠕⠓⠝']
++  - ['main', '⠍⠁⠔']
++  - ['call', '⠉⠁⠿']
++  - ['hours', '⠓⠗⠎']
++  - ['image', '⠊⠍⠚']
++  - ['department', '⠙⠑⠐⠏⠰⠞']
++  - ['title', '⠞⠊⠞⠇⠑']
++  - ['description', '⠙⠑⠎⠉⠗⠏⠞⠼']
++  - ['non', '⠝⠝']
++  - ['k', '⠰⠅']
++  - ['y', '⠰⠽']
++  - ['insurance', '⠔⠎⠿⠨⠑']
++  - ['another', '⠘⠂']
++  - ['why', '⠐⠫']
++  - ['shall', '⠩']
++  - ['property', '⠟⠏⠻⠰']
++  - ['class', '⠉⠇⠁⠮']
++  - ['cd', '⠰⠉⠙']
++  - ['still', '⠌']
++  - ['money', '⠍⠐⠕⠽']
++  - ['quality', '⠸⠟']
++  - ['every', '⠑']
++  - ['listing', '⠇⠊⠌⠬']
++  - ['content', '⠒⠞⠢⠞']
++  - ['country', '⠉⠨⠞⠗⠽']
++  - ['private', '⠏⠗⠊⠧⠾']
++  - ['little', '⠇⠇']
++  - ['visit', '⠧⠊⠎⠊⠞']
++  - ['save', '⠎⠁⠧⠑']
++
++  # Prose (Pride and Prejudice, Alice)
++  - ['It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.', '⡭⠒⠁⠀⠞⠗⠹⠀⠬⠊⠧⠻⠎⠁⠿⠽⠀⠁⠉⠐⠅⠫⠂⠀⠞⠀⠁⠀⠘⠵⠀⠍⠁⠝⠀⠔⠀⠏⠕⠮⠑⠮⠼⠀⠷⠁⠀⠛⠙⠀⠐⠿⠂⠀⠍⠌⠆⠔⠀⠈⠺⠀⠷⠁⠀⠺⠊⠋⠑⠲']
++  - ['Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”', '⡃⠢⠝⠑⠞⠂⠴⠀⠎⠙⠀⠐⠦⠇⠁⠙⠽⠖⠘⠦⠐⠕⠀⠐⠙⠂⠀⠦⠓⠀⠽⠀⠘⠓⠙⠀⠞⠀⡝⠑⠹⠻⠋⠊⠑⠇⠙⠀⡏⠜⠅⠒⠇⠞⠀⠄⠇⠌⠦⠴']
++  - ['Bennet replied that he had not.', '⡃⠢⠝⠑⠞⠀⠪⠏⠸⠫⠀⠞⠀⠈⠦⠸⠓⠝⠲']
++  - ['“But it is,” returned she; “for Mrs.', '⠦⡃⠀⠭⠀⠊⠎⠂⠴⠀⠪⠞⠿⠝⠫⠀⠈⠩⠆⠀⠦⠿⠰⡍⠗⠎⠲']
++  - ['Long has just been here, and she told me all about it.”', '⡇⠛⠦⠚⠀⠸⠆⠐⠓⠂⠀⠯⠈⠩⠞⠇⠙⠀⠜⠀⠸⠁⠘⠳⠭⠲⠴']
++  - ['“Do you not want to know who has taken it?” cried his wife impatiently.', '⠦⡙⠀⠽⠀⠝⠀⠈⠺⠖⠅⠀⠈⠱⠦⠞⠅⠢⠀⠭⠦⠴⠀⠉⠗⠊⠫⠀⠐⠦⠺⠊⠋⠑⠀⠊⠍⠏⠁⠞⠊⠢⠞⠸⠲']
++  - ['“_You_ want to tell me, and I have no objection to hearing it.”', '⠦⣤⡽⣤⠀⠈⠺⠖⠞⠇⠀⠜⠂⠀⠯⡊⠀⠓⠀⠈⠝⠘⠚⠼⠖⠘⠓⠬⠀⠭⠲⠴']
++  - ['“Why, my dear, you must know, Mrs.', '⠦⡐⠫⠂⠀⠸⠜⠙⠂⠗⠂⠀⠽⠀⠍⠌⠀⠅⠂⠀⠰⡍⠗⠎⠲']
++  - ['Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”', '⡍⠪⠗⠊⠎⠀⠊⠷⠫⠊⠁⠞⠑⠸⠆⠀⠞⠀⠈⠦⠒⠖⠈⠞⠀⠏⠕⠮⠑⠮⠼⠀⠆⠋⠀⡍⠊⠡⠁⠑⠇⠍⠁⠎⠂⠀⠯⠐⠎⠷⠐⠦⠎⠻⠧⠝⠞⠎⠲⠖⠆⠔⠮⠓⠳⠵⠀⠼⠮⠢⠙⠀⠷⠝⠭⠀⠺⠅⠲⠴']
++  - ['A single man of large fortune; four or five thousand a year.', '⡁⠀⠘⠵⠀⠍⠁⠝⠀⠷⠸⠚⠀⠐⠿⠆⠀⠋⠳⠗⠀⠪⠀⠋⠧⠀⠹⠳⠎⠯⠀⠁⠀⠘⠽⠲']
++  - ['What a fine thing for our girls!”', '⡫⠀⠁⠀⠋⠔⠑⠀⠹⠬⠀⠿⠸⠳⠛⠊⠗⠇⠎⠖⠴']
++  - ['Bennet,” replied his wife, “how can you be so tiresome!', '⡃⠢⠝⠑⠞⠂⠴⠀⠪⠏⠸⠫⠀⠐⠦⠺⠊⠋⠑⠂⠀⠦⠈⠬⠉⠀⠽⠆⠎⠀⠞⠊⠗⠑⠎⠕⠍⠑⠖']
++  - ['You must know that I am thinking of his marrying one of them.”', '⡽⠀⠍⠌⠀⠅⠀⠞⠀⡊⠂⠹⠅⠬⠀⠷⠐⠦⠍⠜⠗⠽⠬⠀⠐⠕⠷⠀⠣⠲⠴']
++  - ['“Is that his design in settling here?”', '⠦⡒⠞⠀⠐⠦⠙⠎⠛⠀⠔⠀⠎⠑⠾⠇⠬⠀⠐⠓⠦⠴']
++  - ['Nonsense, how can you talk so!', '⡝⠕⠝⠎⠢⠎⠑⠂⠀⠈⠬⠉⠀⠽⠀⠞⠇⠅⠀⠎⠖']
++  - ['But it is very likely that he _may_ fall in love with one of them, and therefore you must visit him as soon as he comes.”', '⡃⠀⠭⠒⠧⠀⠇⠸⠀⠞⠀⠈⠦⠀⣤⠈⠍⣤⠀⠋⠁⠿⠀⠔⠀⠸⠇⠀⠾⠐⠕⠷⠀⠣⠂⠀⠯⠹⠋⠀⠽⠀⠍⠌⠀⠧⠊⠎⠊⠞⠀⠘⠦⠵⠎⠝⠵⠀⠈⠦⠉⠍⠱⠲⠴']
++  - ['You and the girls may go, or you may send them by themselves, which perhaps will be still better, for as you are as handsome as any of them, Mr.', '⡽⠀⠯⠮⠛⠊⠗⠇⠎⠀⠈⠍⠛⠂⠀⠪⠀⠽⠀⠈⠍⠎⠢⠙⠀⠣⠀⠼⠀⠣⠧⠎⠂⠀⠱⠀⠏⠻⠓⠀⠺⠆⠌⠀⠈⠃⠂⠀⠿⠵⠀⠽⠲⠵⠀⠓⠯⠎⠕⠍⠑⠀⠵⠀⠈⠯⠷⠣⠂⠀⠰⡍⠗⠲']
++  - ['Bingley may like you the best of the party.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠍⠇⠀⠽⠮⠃⠌⠀⠷⠮⠐⠏⠽⠲⠴']
++  - ['I certainly _have_ had my share of beauty, but I do not pretend to be anything extraordinary now.', '⡊⠀⠐⠉⠸⠀⣤⠓⣤⠀⠸⠓⠸⠜⠘⠩⠀⠷⠃⠂⠥⠰⠂⠀⠃⠀⡊⠀⠙⠝⠀⠼⠞⠢⠙⠖⠆⠸⠯⠭⠞⠗⠁⠘⠪⠀⠬⠲']
++  - ['When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.”', '⡈⠫⠁⠀⠺⠍⠝⠦⠋⠧⠀⠛⠗⠕⠺⠝⠤⠈⠥⠙⠡⠣⠞⠻⠎⠂⠀⠈⠩⠐⠳⠖⠛⠧⠀⠐⠧⠀⠹⠅⠬⠀⠷⠸⠦⠕⠺⠝⠀⠃⠂⠥⠰⠲⠴']
++  - ['“In such cases, a woman has not often much beauty to think of.”', '⠦⡔⠀⠎⠡⠀⠉⠁⠎⠱⠂⠀⠁⠀⠺⠍⠝⠦⠝⠀⠐⠷⠍⠡⠀⠃⠂⠥⠰⠖⠹⠅⠀⠷⠲⠴']
++  - ['“But, my dear, you must indeed go and see Mr.', '⠦⡃⠂⠀⠸⠜⠙⠂⠗⠂⠀⠽⠀⠍⠌⠀⠔⠙⠀⠛⠀⠯⠎⠑⠑⠀⠰⡍⠗⠲']
++  - ['Bingley when he comes into the neighbourhood.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠫⠈⠦⠉⠍⠱⠀⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠙⠲⠴']
++  - ['“It is more than I engage for, I assure you.”', '⠦⡭⠒⠍⠀⠈⠹⡊⠀⠢⠛⠚⠀⠿⠂⠀⡊⠀⠁⠮⠗⠀⠽⠲⠴']
++  - ['Only think what an establishment it would be for one of them.', '⡸⠕⠹⠅⠀⠫⠀⠂⠑⠌⠁⠃⠇⠩⠰⠞⠀⠭⠺⠙⠆⠿⠐⠕⠷⠀⠣⠲']
++  - ['Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know, they visit no newcomers.', '⡎⠊⠗⠀⡺⠊⠿⠊⠁⠍⠀⠯⡇⠁⠙⠽⠀⡇⠥⠉⠁⠎⠲⠙⠞⠍⠫⠖⠛⠂⠀⠍⠻⠑⠸⠀⠕⠀⠞⠀⠁⠉⠉⠨⠞⠂⠀⠿⠔⠐⠛⠂⠀⠽⠀⠅⠂⠀⠈⠣⠧⠊⠎⠊⠞⠀⠈⠝⠝⠺⠉⠍⠻⠎⠲']
++  - ['Indeed you must go, for it will be impossible for _us_ to visit him if you do not.”', '⡔⠙⠀⠽⠀⠍⠌⠀⠛⠂⠀⠿⠭⠺⠆⠊⠍⠏⠎⠘⠀⠿⠀⣤⠥⣤⠀⠖⠧⠊⠎⠊⠞⠀⠘⠦⠈⠊⠽⠀⠙⠝⠲⠴']
++  - ['“You are over-scrupulous, surely.', '⠦⡽⠲⠐⠧⠤⠎⠉⠗⠥⠏⠥⠇⠳⠎⠂⠀⠎⠿⠑⠸⠲']
++  - ['“I desire you will do no such thing.', '⠦⡊⠀⠙⠑⠎⠊⠗⠑⠀⠽⠀⠺⠀⠙⠀⠈⠝⠎⠡⠀⠹⠬⠲']
++  - ['Lizzy is not a bit better than the others; and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia.', '⡇⠊⠵⠵⠽⠒⠝⠀⠁⠀⠃⠊⠞⠀⠈⠃⠀⠈⠹⠮⠘⠕⠎⠆⠀⠯⡊⠂⠎⠗⠀⠈⠩⠒⠝⠀⠓⠇⠋⠀⠎⠀⠓⠯⠎⠕⠍⠑⠀⠵⠀⡚⠁⠝⠑⠂⠀⠝⠪⠀⠓⠇⠋⠀⠎⠀⠛⠙⠤⠓⠥⠍⠳⠗⠫⠀⠵⠀⡇⠽⠙⠠⠲']
++  - ['But you are always giving _her_ the preference.”', '⡃⠀⠽⠲⠁⠇⠺⠀⠛⠧⠬⠀⣤⠸⠦⣤⠀⠮⠼⠋⠻⠰⠑⠲⠴']
++  - ['Bennet, how _can_ you abuse your own children in such a way?', '⡃⠢⠝⠑⠞⠂⠀⠈⠬⠀⣤⠉⣤⠀⠽⠀⠁⠃⠥⠵⠀⠸⠽⠕⠺⠝⠀⠸⠡⠗⠢⠀⠔⠀⠎⠡⠀⠁⠀⠺⠁⠽⠦']
++  - ['You take delight in vexing me.', '⡽⠀⠈⠞⠀⠙⠑⠇⠣⠞⠀⠔⠀⠧⠑⠭⠬⠀⠜⠲']
++  - ['You have no compassion for my poor nerves.”', '⡽⠀⠓⠀⠈⠝⠉⠍⠏⠁⠮⠼⠀⠿⠸⠜⠏⠕⠪⠀⠝⠻⠧⠱⠲⠴']
++  - ['I have a high respect for your nerves.', '⡊⠀⠓⠀⠁⠀⠓⠣⠀⠪⠣⠉⠞⠀⠿⠸⠽⠝⠻⠧⠱⠲']
++  - ['I have heard you mention them with consideration these last twenty years at least.”', '⡊⠀⠓⠀⠘⠓⠙⠀⠽⠀⠍⠢⠞⠼⠀⠣⠀⠾⠘⠒⠠⠼⠀⠘⠮⠇⠌⠀⠞⠺⠢⠰⠀⠘⠽⠎⠀⠄⠘⠇⠲⠴']
++  - ['“Ah, you do not know what I suffer.”', '⠦⡁⠓⠂⠀⠽⠀⠙⠝⠀⠅⠀⠫⠀⡊⠀⠎⠥⠋⠋⠻⠲⠴']
++  - ['“But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.”', '⠦⡃⠀⡊⠀⠓⠏⠀⠽⠀⠺⠀⠛⠞⠀⠐⠧⠀⠭⠂⠀⠯⠇⠧⠖⠎⠑⠑⠀⠸⠍⠐⠽⠀⠍⠢⠀⠷⠋⠳⠗⠀⠹⠳⠎⠯⠀⠁⠀⠘⠽⠀⠐⠤⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠙⠲⠴']
++  - ['“It will be no use to us, if twenty such should come, since you will not visit them.”', '⠦⡭⠺⠆⠈⠝⠥⠵⠖⠥⠂⠀⠈⠊⠞⠺⠢⠰⠀⠎⠡⠀⠩⠙⠀⠐⠤⠂⠀⠘⠎⠽⠀⠺⠝⠀⠧⠊⠎⠊⠞⠀⠣⠲⠴']
++  - ['“Depend upon it, my dear, that when there are twenty, I will visit them all.”', '⠦⡙⠏⠀⠘⠥⠭⠂⠀⠸⠜⠙⠂⠗⠂⠀⠞⠀⠈⠫⠐⠮⠲⠞⠺⠢⠰⠂⠀⡊⠀⠺⠀⠧⠊⠎⠊⠞⠀⠣⠀⠸⠁⠲⠴']
++  - ['_Her_ mind was less difficult to develop.', '⣤⡸⠦⣤⠀⠐⠜⠴⠐⠇⠀⠘⠙⠖⠙⠧⠏⠲']
++  - ['She was a woman of mean understanding, little information, and uncertain temper.', '⡈⠩⠴⠁⠀⠺⠍⠝⠀⠷⠘⠜⠀⠐⠥⠌⠯⠬⠂⠀⠇⠇⠀⠔⠋⠪⠍⠠⠼⠂⠀⠯⠬⠐⠉⠀⠞⠑⠍⠏⠻⠲']
++  - ['When she was discontented, she fancied herself nervous.', '⡈⠫⠈⠩⠴⠲⠒⠞⠢⠞⠫⠂⠀⠈⠩⠋⠁⠝⠉⠊⠫⠀⠓⠻⠋⠀⠝⠻⠧⠳⠎⠲']
++  - ['The business of her life was to get her daughters married; its solace was visiting and news.', '⡮⠃⠥⠎⠊⠰⠎⠀⠷⠸⠦⠇⠋⠴⠖⠛⠞⠀⠸⠦⠙⠡⠣⠞⠻⠎⠀⠍⠜⠗⠊⠫⠆⠀⠭⠎⠀⠎⠕⠇⠁⠉⠑⠴⠧⠊⠎⠊⠞⠬⠀⠯⠝⠺⠎⠲']
++  - ['Bennet was among the earliest of those who waited on Mr.', '⡃⠢⠝⠑⠞⠴⠐⠁⠮⠑⠜⠇⠊⠑⠌⠀⠷⠘⠹⠈⠱⠺⠞⠫⠀⠕⠀⠰⡍⠗⠲']
++  - ['It was then disclosed in the following manner.', '⡭⠴⠈⠮⠀⠲⠸⠩⠫⠀⠔⠮⠸⠋⠬⠀⠍⠁⠝⠝⠻⠲']
++  - ['Observing his second daughter employed in trimming a hat, he suddenly addressed her with:', '⡕⠃⠎⠻⠧⠬⠀⠐⠦⠎⠉⠙⠀⠙⠡⠣⠞⠻⠀⠑⠍⠏⠇⠕⠽⠫⠀⠔⠀⠞⠗⠊⠷⠬⠀⠁⠀⠓⠁⠞⠂⠀⠈⠦⠎⠙⠢⠸⠀⠁⠙⠙⠗⠮⠫⠀⠸⠦⠾⠒']
++  - ['“We are not in a way to know _what_ Mr.', '⠦⡻⠲⠝⠀⠔⠁⠀⠺⠁⠽⠖⠅⠀⣤⠫⣤⠀⠰⡍⠗⠲']
++  - ['Bingley likes,” said her mother resentfully, “since we are not to visit.”', '⡃⠔⠛⠇⠑⠽⠀⠇⠎⠂⠴⠀⠎⠙⠀⠸⠦⠐⠍⠀⠪⠎⠢⠞⠋⠇⠸⠂⠀⠦⠘⠎⠻⠲⠝⠖⠧⠊⠎⠊⠞⠲⠴']
++  - ['“But you forget, mamma,” said Elizabeth, “that we shall meet him at the assemblies, and that Mrs.', '⠦⡃⠀⠽⠀⠋⠪⠛⠞⠂⠀⠍⠁⠷⠁⠂⠴⠀⠎⠙⠀⡑⠇⠊⠵⠁⠃⠑⠹⠂⠀⠦⠞⠀⠻⠀⠩⠀⠍⠞⠀⠘⠦⠄⠮⠁⠮⠑⠍⠃⠇⠿⠂⠀⠯⠞⠀⠰⡍⠗⠎⠲']
++  - ['Long promised to introduce him.”', '⡇⠛⠀⠟⠍⠊⠎⠫⠖⠔⠞⠗⠕⠙⠉⠀⠘⠦⠲⠴']
++  - ['She has two nieces of her own.', '⡈⠩⠦⠞⠺⠕⠀⠝⠊⠑⠉⠱⠀⠷⠸⠦⠕⠺⠝⠲']
++  - ['She is a selfish, hypocritical woman, and I have no opinion of her.”', '⡈⠩⠒⠁⠀⠎⠑⠇⠋⠊⠩⠂⠀⠓⠽⠏⠕⠉⠗⠊⠞⠉⠇⠀⠺⠍⠝⠂⠀⠯⡊⠀⠓⠀⠈⠝⠕⠏⠔⠼⠀⠷⠸⠦⠲⠴']
++  - ['Bennet; “and I am glad to find that you do not depend on her serving you.”', '⡃⠢⠝⠑⠞⠆⠀⠦⠯⡊⠂⠛⠇⠁⠙⠖⠐⠖⠀⠞⠀⠽⠀⠙⠝⠀⠙⠏⠀⠕⠀⠸⠦⠎⠻⠧⠬⠀⠽⠲⠴']
++  - ['Bennet deigned not to make any reply, but, unable to contain herself, began scolding one of her daughters.', '⡃⠢⠝⠑⠞⠀⠙⠑⠊⠛⠝⠫⠀⠝⠖⠍⠅⠀⠈⠯⠪⠏⠸⠂⠀⠃⠂⠀⠬⠁⠘⠖⠒⠞⠁⠔⠀⠓⠻⠋⠂⠀⠘⠛⠎⠉⠕⠇⠙⠬⠀⠐⠕⠷⠀⠸⠦⠙⠡⠣⠞⠻⠎⠲']
++  - ['“Don''t keep coughing so, Kitty, for Heaven''s sake!', '⠦⡙⠄⠀⠅⠏⠀⠉⠳⠣⠬⠀⠎⠂⠀⡅⠊⠾⠽⠂⠀⠿⡓⠂⠧⠢⠄⠎⠀⠎⠁⠅⠑⠖']
++  - ['Have a little compassion on my nerves.', '⡓⠀⠁⠀⠇⠇⠀⠉⠍⠏⠁⠮⠼⠀⠕⠀⠸⠜⠝⠻⠧⠱⠲']
++  - ['“Kitty has no discretion in her coughs,” said her father; “she times them ill.”', '⠦⡅⠊⠾⠽⠦⠈⠝⠀⠲⠉⠗⠑⠞⠼⠀⠔⠸⠦⠉⠳⠣⠎⠂⠴⠀⠎⠙⠀⠸⠦⠐⠋⠆⠀⠦⠈⠩⠐⠞⠎⠀⠣⠀⠊⠿⠲⠴']
++  - ['“I do not cough for my own amusement,” replied Kitty fretfully.', '⠦⡊⠀⠙⠝⠀⠉⠳⠣⠀⠿⠸⠜⠕⠺⠝⠀⠁⠍⠥⠎⠑⠰⠞⠂⠴⠀⠪⠏⠸⠫⠀⡅⠊⠾⠽⠀⠋⠗⠑⠞⠋⠇⠸⠲']
++  - ['“When is your next ball to be, Lizzy?”', '⠦⡈⠫⠒⠸⠽⠝⠭⠀⠃⠁⠿⠖⠃⠑⠂⠀⡇⠊⠵⠵⠽⠦⠴']
++
++  # Prose (Sherlock Holmes)
++  - ['The Boscombe Valley Mystery V.', '⡮⡃⠕⠎⠉⠕⠍⠃⠑⠀⡧⠁⠿⠑⠽⠀⡍⠽⠌⠻⠽⠀⠰⡧⠲']
++  - ['The Man with the Twisted Lip VII.', '⡮⡍⠁⠝⠀⠾⠮⡞⠺⠊⠌⠫⠀⡇⠊⠏⠀⡧⡊⡊⠲']
++  - ['The Adventure of the Blue Carbuncle VIII.', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡃⠇⠥⠑⠀⡉⠜⠃⠬⠉⠇⠑⠀⡧⡊⡊⡊⠲']
++  - ['The Adventure of the Speckled Band IX.', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡎⠏⠑⠉⠅⠇⠫⠀⡃⠯⠀⡊⡭⠲']
++  - ['The Adventure of the Engineer''s Thumb X.', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡢⠛⠔⠑⠻⠄⠎⠀⡹⠥⠍⠃⠀⠰⡭⠲']
++  - ['The Adventure of the Noble Bachelor XI.', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡝⠕⠘⠀⡃⠁⠡⠑⠇⠪⠀⡭⡊⠲']
++  - ['The Adventure of the Beryl Coronet XII.', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡃⠻⠽⠇⠀⡉⠪⠐⠕⠞⠀⡭⡊⡊⠲']
++  - ['The Adventure of the Copper Beeches', '⡮⡁⠙⠧⠢⠞⠗⠀⠷⠮⡉⠕⠯⠻⠀⡃⠑⠑⠡⠱']
++  - ['To Sherlock Holmes she is always THE woman.', '⡖⡩⠻⠇⠕⠉⠅⠀⡓⠕⠇⠍⠱⠀⠈⠩⠒⠁⠇⠺⠀⡞⡓⡑⠀⠺⠍⠝⠲']
++  - ['I have seldom heard him mention her under any other name.', '⡊⠀⠓⠀⠎⠑⠇⠙⠕⠍⠀⠘⠓⠙⠀⠘⠦⠍⠢⠞⠼⠀⠸⠦⠐⠥⠀⠈⠯⠘⠕⠐⠝⠲']
++  - ['In his eyes she eclipses and predominates the whole of her sex.', '⡔⠐⠦⠑⠽⠱⠀⠈⠩⠑⠉⠇⠊⠏⠎⠱⠀⠯⠼⠙⠕⠍⠔⠠⠱⠀⠮⠸⠱⠷⠸⠦⠎⠭⠲']
++  - ['It was not that he felt any emotion akin to love for Irene Adler.', '⡭⠴⠝⠀⠞⠀⠈⠦⠘⠋⠞⠀⠈⠯⠑⠍⠕⠞⠼⠀⠁⠅⠔⠖⠸⠇⠀⠿⡊⠗⠢⠑⠀⡁⠙⠇⠻⠲']
++  - ['All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.', '⡸⠁⠑⠍⠕⠞⠼⠎⠂⠀⠯⠞⠀⠐⠕⠀⠸⠼⠸⠂⠀⠶⠀⠁⠃⠓⠪⠗⠢⠞⠖⠐⠦⠉⠕⠇⠙⠂⠀⠼⠉⠊⠵⠀⠃⠀⠁⠙⠍⠊⠗⠁⠃⠸⠀⠃⠁⠇⠨⠫⠀⠐⠜⠲']
++  - ['He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position.', '⡈⠦⠺⠁⠎⠂⠀⡊⠀⠈⠞⠀⠭⠂⠀⠮⠘⠍⠏⠻⠋⠉⠞⠀⠗⠝⠬⠀⠯⠕⠃⠎⠻⠧⠬⠀⠍⠁⠡⠔⠑⠀⠞⠮⠸⠺⠦⠎⠑⠢⠂⠀⠃⠀⠵⠁⠀⠸⠇⠻⠀⠈⠦⠺⠙⠀⠓⠀⠏⠇⠉⠫⠀⠓⠍⠋⠀⠔⠁⠀⠋⠁⠇⠎⠑⠀⠏⠕⠎⠰⠼⠲']
++  - ['He never spoke of the softer passions, save with a gibe and a sneer.', '⡈⠦⠝⠐⠑⠀⠣⠅⠀⠷⠮⠎⠷⠞⠻⠀⠏⠁⠮⠼⠎⠂⠀⠎⠁⠧⠑⠀⠾⠁⠀⠛⠊⠃⠑⠀⠯⠁⠀⠎⠝⠑⠻⠲']
++  - ['They were admirable things for the observer--excellent for drawing the veil from men''s motives and actions.', '⡈⠣⠶⠁⠙⠍⠊⠗⠁⠘⠀⠹⠬⠎⠀⠿⠮⠕⠃⠎⠻⠧⠻⠤⠤⠭⠉⠑⠿⠢⠞⠀⠿⠙⠗⠁⠺⠬⠀⠮⠧⠑⠊⠇⠀⠋⠀⠍⠢⠄⠎⠀⠍⠕⠞⠧⠎⠀⠯⠈⠁⠼⠎⠲']
++  - ['Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.', '⡛⠗⠊⠞⠀⠔⠁⠀⠎⠢⠎⠰⠧⠀⠔⠌⠗⠥⠰⠞⠂⠀⠪⠀⠁⠀⠉⠗⠁⠉⠅⠀⠔⠐⠕⠷⠀⠐⠦⠕⠺⠝⠀⠓⠣⠤⠏⠕⠺⠻⠀⠇⠢⠎⠱⠂⠀⠺⠙⠝⠆⠍⠀⠲⠞⠿⠃⠬⠀⠈⠹⠁⠀⠸⠌⠀⠑⠍⠕⠞⠼⠀⠔⠁⠀⠝⠠⠗⠀⠎⠡⠵⠀⠐⠦⠲']
++  - ['And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.', '⡯⠈⠽⠐⠮⠴⠃⠀⠐⠕⠀⠺⠍⠝⠖⠘⠦⠂⠀⠯⠞⠀⠺⠍⠝⠴⠮⠇⠾⠀⡊⠗⠢⠑⠀⡁⠙⠇⠻⠂⠀⠷⠙⠥⠃⠊⠳⠀⠯⠐⠟⠁⠘⠀⠍⠍⠗⠲']
++  - ['I had seen little of Holmes lately.', '⡊⠀⠸⠓⠎⠑⠢⠀⠇⠇⠀⠷⡓⠕⠇⠍⠱⠀⠇⠾⠸⠲']
++  - ['My marriage had drifted us away from each other.', '⡸⠜⠍⠜⠗⠊⠁⠛⠑⠀⠸⠓⠙⠗⠊⠋⠞⠫⠀⠥⠀⠸⠻⠀⠋⠀⠡⠀⠘⠕⠲']
++  - ['Beyond these signs of his activity, however, which I merely shared with all the readers of the daily press, I knew little of my former friend and companion.', '⡆⠽⠀⠘⠮⠎⠛⠎⠀⠷⠐⠦⠈⠁⠧⠰⠽⠂⠀⠈⠬⠐⠑⠂⠀⠱⠀⡊⠀⠍⠻⠑⠸⠀⠘⠩⠫⠀⠾⠸⠁⠮⠗⠙⠻⠎⠀⠷⠮⠙⠁⠊⠸⠀⠏⠗⠮⠂⠀⡊⠀⠸⠅⠇⠇⠀⠷⠸⠜⠋⠪⠍⠻⠀⠋⠗⠀⠯⠉⠍⠏⠁⠝⠼⠲']
++  - ['His rooms were brilliantly lit, and, even as I looked up, I saw his tall, spare figure pass twice in a dark silhouette against the blind.', '⡐⠦⠗⠍⠎⠶⠃⠗⠊⠿⠠⠝⠞⠸⠀⠇⠊⠞⠂⠀⠯⠂⠀⠸⠢⠵⠀⡊⠀⠇⠅⠫⠀⠈⠥⠂⠀⡊⠀⠎⠁⠺⠀⠐⠦⠞⠁⠿⠂⠀⠎⠏⠜⠑⠀⠋⠛⠗⠀⠏⠁⠮⠀⠞⠺⠊⠉⠑⠀⠔⠁⠀⠙⠜⠅⠀⠎⠊⠇⠓⠳⠑⠾⠑⠀⠁⠛⠌⠀⠮⠃⠇⠲']
++  - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠂⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
++  - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠥⠙⠑⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
++  - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠀⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
++  - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']
++  - ['It seldom was; but he was glad, I think, to see me.', '⡭⠀⠎⠑⠇⠙⠕⠍⠀⠺⠁⠎⠆⠀⠃⠀⠈⠦⠴⠛⠇⠁⠙⠂⠀⡊⠀⠹⠅⠂⠀⠖⠎⠑⠑⠀⠜⠲']
++  - ['Then he stood before the fire and looked me over in his singular introspective fashion.', '⡈⠮⠈⠦⠌⠙⠀⠆⠋⠀⠮⠋⠊⠗⠑⠀⠯⠇⠅⠫⠀⠜⠀⠐⠧⠀⠔⠐⠦⠎⠔⠛⠥⠇⠜⠀⠔⠞⠗⠕⠣⠉⠞⠧⠀⠋⠁⠩⠼⠲']
++  - ['"Wedlock suits you," he remarked.', '⠶⡺⠫⠇⠕⠉⠅⠀⠎⠥⠊⠞⠎⠀⠽⠂⠶⠀⠈⠦⠪⠍⠜⠅⠫⠲']
++  - ['"I think, Watson, that you have put on seven and a half pounds since I saw you."', '⠶⡊⠀⠹⠅⠂⠀⡺⠁⠞⠎⠕⠝⠂⠀⠞⠀⠽⠀⠓⠀⠏⠀⠕⠀⠎⠸⠢⠀⠯⠁⠀⠓⠇⠋⠀⠏⠨⠙⠎⠀⠘⠎⡊⠀⠎⠁⠺⠀⠽⠲⠶']
++  - ['"Indeed, I should have thought a little more.', '⠶⡔⠙⠂⠀⡊⠀⠩⠙⠀⠓⠀⠹⠐⠳⠀⠁⠀⠇⠇⠀⠍⠲']
++  - ['Just a trifle more, I fancy, Watson.', '⡚⠀⠁⠀⠞⠗⠊⠋⠇⠑⠀⠍⠂⠀⡊⠀⠋⠝⠉⠽⠂⠀⡺⠁⠞⠎⠕⠝⠲']
++  - ['And in practice again, I observe.', '⡯⠔⠀⠈⠼⠉⠀⠁⠛⠂⠀⡊⠀⠕⠃⠎⠻⠧⠑⠲']
++  - ['You did not tell me that you intended to go into harness."', '⡽⠀⠙⠙⠝⠀⠞⠇⠀⠜⠀⠞⠀⠽⠀⠔⠞⠢⠙⠫⠖⠛⠀⠔⠖⠓⠜⠰⠎⠲⠶']
++  - ['How do I know that you have been getting yourself very wet lately, and that you have a most clumsy and careless servant girl?"', '⡈⠬⠙⠀⡊⠀⠅⠀⠞⠀⠽⠀⠓⠀⠸⠆⠛⠞⠬⠀⠽⠗⠋⠀⠧⠀⠺⠑⠞⠀⠇⠾⠸⠂⠀⠯⠞⠀⠽⠀⠓⠀⠁⠀⠘⠍⠉⠇⠥⠍⠎⠽⠀⠯⠉⠜⠑⠐⠇⠀⠎⠻⠧⠝⠞⠀⠛⠊⠗⠇⠦⠶']
++  - ['"My dear Holmes," said I, "this is too much.', '⠶⡸⠜⠙⠂⠗⠀⡓⠕⠇⠍⠱⠂⠶⠀⠎⠙⠀⡊⠂⠀⠶⠹⠒⠸⠞⠍⠡⠲']
++  - ['You would certainly have been burned, had you lived a few centuries ago.', '⡽⠀⠺⠙⠀⠐⠉⠸⠀⠓⠀⠸⠆⠃⠿⠝⠫⠂⠀⠸⠓⠽⠀⠇⠧⠫⠀⠁⠀⠋⠺⠀⠉⠢⠞⠿⠿⠀⠁⠛⠕⠲']
++  - ['It is true that I had a country walk on Thursday and came home in a dreadful mess, but as I have changed my clothes I can''t imagine how you deduce it.', '⡭⠒⠞⠗⠀⠞⠀⡊⠀⠸⠓⠁⠀⠉⠨⠞⠗⠽⠀⠺⠇⠅⠀⠕⠀⡹⠿⠎⠐⠙⠀⠯⠸⠤⠓⠍⠀⠔⠁⠀⠙⠗⠙⠋⠇⠀⠍⠑⠮⠂⠀⠃⠀⠵⠀⡊⠀⠓⠀⠈⠡⠫⠀⠸⠜⠉⠇⠕⠹⠱⠀⡊⠀⠉⠄⠀⠊⠍⠁⠛⠔⠑⠀⠈⠬⠽⠀⠙⠫⠥⠉⠑⠀⠭⠲']
++  - ['As to Mary Jane, she is incorrigible, and my wife has given her notice, but there, again, I fail to see how you work it out."', '⡵⠖⡍⠜⠽⠀⡚⠁⠝⠑⠂⠀⠈⠩⠒⠔⠉⠪⠗⠊⠛⠊⠘⠂⠀⠯⠸⠜⠺⠊⠋⠑⠦⠛⠧⠢⠀⠸⠦⠝⠞⠉⠂⠀⠃⠀⠐⠮⠂⠀⠁⠛⠂⠀⡊⠀⠋⠁⠊⠇⠖⠎⠑⠑⠀⠈⠬⠽⠀⠐⠺⠀⠭⠀⠳⠲⠶']
++  - ['He chuckled to himself and rubbed his long, nervous hands together.', '⡈⠦⠡⠥⠉⠅⠇⠫⠖⠓⠍⠋⠀⠯⠗⠥⠃⠃⠫⠀⠐⠦⠇⠛⠂⠀⠝⠻⠧⠳⠎⠀⠓⠯⠎⠀⠞⠛⠲']
+-- 
+2.43.0
+

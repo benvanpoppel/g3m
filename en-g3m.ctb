@@ -1,4 +1,5 @@
-# Liblouis table for English Grade 3 Modern (G3M) Braille 
+# liblouis: English Grade 3 Modern (G3M), 8-dot, forward translation
+#
 # Copyright (c) 2026 by Ben van Poppel <benvanpoppel@gmail.com>
 # Copyright (C) 1995-2004 by The BRLTTY Team.
 # Copyright (C) 2004 ViewPlus Technologies, Inc., www.viewplustech.com
@@ -60,15 +61,17 @@
 # one that strives to adhere to the G3M reference in the G3M repo. The
 # version of this table found at the G3M repo should be considered experimental.
 
-#-name: English, Grade 3 Modern, 8-Dot
-#-index-name: English, Contracted, G3M
-#+language: EN
+#-name: English Grade 3 Modern (G3M), 8-dot
+#-index-name: English, contracted, Grade 3 Modern (G3M), 8-dot
+#-display-name: English 8-dot Grade 3 Modern (G3M) braille
+#
+#+language: en
 #+type: literary
 #+contraction: full
 #+grade: 3
 #+dots: 8
 #+direction: forward
-#+system: Grade 3 Modern
+#+system: g3m
 
 include unicode.dis
 include spaces.uti
