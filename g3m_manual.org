@@ -1052,7 +1052,7 @@ AN (⠂) and AT (⠄) always join the following word: ⠂⠁⠯⠇⠑ (an apple)
 *** As, in, it and or
 AS, IN, IT and OR join a following special sign (AND, FOR, OF, THE, WITH), or A or AN: ⠵⠮ (as the), ⠔⠁ (in a), ⠪⠾ (or with), ⠭⠯ (it and).
 
-AS keeps its space before AN when the word after AN begins with a consonant: ⠵⠀⠂⠓⠗ (as an hour). Joined, ⠵⠂ would read as the start of a word in ZEA- (⠵⠂⠇⠕⠞ zealot); spaced after it, as "as,".
+AS keeps its space before AN when the word after AN begins with a consonant: ⠵⠀⠂⠓⠕⠞⠑⠇ (as an hotel). Joined, ⠵⠂ would read as the start of a word in ZEA- (⠵⠂⠇⠕⠞ zealot); spaced after it, as "as,". A silent h doesn't count, so the join stays before HOUR, HONEST, HONOUR (HONOR) and HEIR: ⠵⠂⠓⠗ (as an hour). The rare word beginning ZEAH- is written out in letters.
 
 IN also joins a few common words that often follow it: ALL, AMONG(ST), FACT, GENERAL, HER(S), HERE, HIM, HIS, MANY, ME, MORE, MOST, MY, ONE, ORDER, OUR(S), PART, SHORT, THEIR(S), THERE, TIME, WHAT, WHOM, WHOSE and YOUR(S), and THAT when THE follows it: ⠔⠈⠖ (in fact), ⠔⠐⠞ (in time), ⠔⠸⠜ (in my).
 

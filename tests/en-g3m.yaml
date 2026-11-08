@@ -112,7 +112,9 @@ tests:
   - ['New Zealand', '⡝⠺⠀⡵⠂⠇⠯']
   - ['as an apple', '⠵⠂⠁⠯⠇⠑']
   - ['as an lot', '⠵⠀⠂⠇⠕⠞']
-  - ['as an hour', '⠵⠀⠂⠓⠗']
+  - ['as an hour', '⠵⠂⠓⠗']
+  - ['as an hotel', '⠵⠀⠂⠓⠕⠞⠑⠇']
+  - ['zeahour', '⠵⠑⠁⠓⠳⠗']
 
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
