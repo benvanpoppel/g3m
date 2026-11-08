@@ -414,7 +414,7 @@ These must appear alone, but may sequence with a following definite article. Mod
 | ⠬   | now    | the                                                                                                                                                                                                               |                                                                |
 
 *** Notes
-Where 'it' and 'not' sequence with other single cell words, sequencing can cascade as elsewhere. Example: ⡞⠭⠺⠝⠙⠭⠲ = That it will not do it.
+Where 'it' and 'not' sequence with other single cell words, sequencing can cascade as elsewhere. Example: ⡞⠭⠺⠝ ⠙⠭⠲ = That it will not do it.
 
 ** Special Single Cell Word Signs
 :PROPERTIES:
