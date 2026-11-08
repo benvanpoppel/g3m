@@ -3,9 +3,9 @@ GRADE 3 MODERN (G3M) BRAILLE
 A Working Reference
 ================================================================
 
-STATUS OF THIS DOCUMENT (v0.90)
+STATUS OF THIS DOCUMENT (v0.91)
 --------------------------------
-This is the ninetieth draft of the G3M reference. It folds in the
+This is the ninety-first draft of the G3M reference. It folds in the
 two-cell word-sign table, single-cell word signs, multi-cell
 abbreviated words, and the newest sequencing/negation rules
 (§3.8-3.11). Several genuine internal conflicts turned up while
@@ -18,6 +18,15 @@ WERE) now follow one simple rule (§3.3b, §3.8). The chain-defeat
 mechanism and its list of exceptions, described in the v0.79-v0.89
 drafts, are gone. §10 (v0.90 entry) has the full account, along
 with several smaller decisions recorded at the same time.
+
+New in v0.91: corrections found while building a second
+implementation of the code (janet-braille) against the liblouis
+table, with the table corrected to match: the capital phrase (§1.2),
+capitals keeping escapes and joining (§1.2), I AM standing alone
+(§3.12), -ure after l only in FAILURE (§4.3), -ural (§4.5), -ologies
+(§4.11), no letter sign beside an apostrophe and SGH taking one
+(§6.1e), words written out in full (§6.4), and FRIEND (§9). §10
+(v0.91 entry) has the full account.
 
 Confirmed since v0.1:
   - The cell ⠨ deliberately introduces THREE series of infixes,
@@ -68,6 +77,19 @@ Unmarked Latin letters a–z use the standard 6-dot Grade 1/2 shapes
   in full, each with its own dot 7.
 - A run of two or more capitalised words uses a phrase indicator:
       Start:  ⠠⠠        End (after last word):  ⠠⠄
+  Inside the phrase, letters carry no dot 7 and words are contracted
+  as in lower case:  THE BIG CAT sat  ⠠⠠⠮⠃⠊⠛⠀⠉⠁⠞⠠⠄⠀⠎⠁⠞
+  The run counts words of two or more letters; one-letter capitals
+  (A, I) inside it belong to it, but at either end they stay outside
+  it, so I THINK is a capital I and one capital word, and CHAPTER I.
+  is one capital word and a capital letter. Spaces and punctuation
+  may come between the words; a digit ends the run.
+- A single word in capitals has dot 7 on every letter and is not
+  contracted:  WHAT  ⡺⡓⡁⡞
+- A capital changes nothing else about a sign: an escape stays (O
+  ⠠⡕, Q ⠰⠠⡟, Xylophone ⠠⡭⠽⠇⠕⠏⠓⠐⠕), the BE-/CON-/DIS- prefix takes
+  the dot 7 (Became ⡆⠸⠤), and joining is as in lower case (For
+  became ⡿⠀⠆⠸⠤; the Are good ⠮⠀⡜⠑⠀⠛⠙; and This ⠯⡹).
 
 1.3 Numbers (dot 8)
 ---------------------
@@ -568,6 +590,12 @@ Both sequence with (join directly to) the following word, EXCEPT
 when followed by punctuation or when last in the text, in which
 case they are written out in full.
 
+3.12 I AM
+-------------
+  ⠊⠂  =  "I am"  (I am happy ⡊⠂⠓⠁⠯⠽)
+I AM joins the following word, and keeps its sign standing alone
+too (I am. ⡊⠂⠲).
+
 ================================================================
 4. SUFFIX AND INFIX CONTRACTIONS
 ================================================================
@@ -726,9 +754,13 @@ case they are written out in full.
     dictionary trawling, and will be added here if and when they do.
 
 4.2 -ive                   ⠧  (letter V). Only after s, t, c.
-4.3 -ure                   ⠗  (letter R). Only after s, t.
+4.3 -ure                   ⠗  (letter R). After d, s, t (endure,
+    measure, nature). After l only in FAILURE (⠋⠁⠊⠇⠗), which has its
+    own entry: a general -lure would make LURE and LETTER alike.
 4.4 -ical                  ⠉⠇. After a consonant.
 4.5 -al (stacking)         ⠇  (letter L). Ordinary letter value,
+    and so after -ure: -ural is ⠗⠇ (cultural ⠉⠥⠇⠞⠗⠇, structurally
+    ⠌⠗⠉⠞⠗⠇⠸),
     plus usable directly after the ION / IVE / MENT contractions to
     build -ional, -ival, -mental.
 4.6 -age                   ⠚  (letter J). After a consonant.
@@ -922,6 +954,7 @@ matching plural noun form (assembly → assemblies).
   ⠨⠍    ism
   ⠌⠉    istic
   ⠨⠛    ology
+  ⠨⠛⠎    ologies
   ⠨⠛⠌    ologist
   ⠨⠛⠇    ological
   ⠨⠽    ality
@@ -1158,6 +1191,18 @@ wasn't active. Adding `noletsignafter '’` (both straight and curly)
 resolved it — verified against O'Brien/O'Neill/O'clock and checked
 against don't/can't/it's/I'm/y'all/rock'n'roll for no regressions.
 
+6.1e The letter sign beside an apostrophe
+-----------------------------------------------
+A letter that an apostrophe joins to a word is part of that word
+and takes no letter sign, before or after the apostrophe: you'd
+⠽⠄⠙, he'd, y'all ⠽⠄⠸⠁, l'homme, rock'n'roll ⠗⠕⠉⠅⠄⠝⠄⠗⠕⠿,
+THAT'S ⡞⡓⡁⡞⠄⡎. (liblouis's `noletsignafter` has no effect here, so
+the table writes these cases as rules.)
+
+SGH standing alone takes the letter sign, ⠰⠎⠛⠓, since ⠎⠣ is SIGH.
+Other letter strings that spell a contraction are listed for the
+same purpose (§10, v0.88).
+
 6.1b SOME-/EVERY- + ONE/WHERE
 ------------------------------------
   ⠎⠐⠕  =  SOMEONE   (letter S + dot5 + letter O)
@@ -1288,6 +1333,16 @@ Confirmed list of two-cell signs that DO sequence (as implemented):
   more useful one, since it keeps the quantifier distinguishable on
   back-translation rather than collapsing ten different words to
   one shape.)
+
+6.4 Words written out in full
+-----------------------------------
+A few words don't take a contraction they contain, because the
+result would read as another word:
+  groom ⠛⠗⠕⠕⠍    (with ROOM it would read GRAM)
+  broom ⠃⠗⠕⠕⠍
+  pointe ⠏⠕⠊⠝⠞⠑   (with POINT it would read POINT + e; pointed
+                  still contracts, ⠏⠞⠫)
+Compounds and inflections follow: bridegroom, grooming, pointes.
 
 6.3 The stem rule
 ---------------------
@@ -1440,6 +1495,9 @@ pattern (DEFINITE from DEFINE) get their own separate entry.
   require ⠗⠟          requisition ⠗⠟⠰⠼
   off ⠋⠋              fuck ⠋⠅
   firm ⠋⠗⠍       family ⠋⠍⠸
+  friend ⠋⠗ — but spelled out before -ed and -ing (friended,
+    befriending); friends, friendly, friendship, unfriendly,
+    unfriendliness all contract (⠬⠋⠗⠸⠰⠎)
   frequent ⠋⠟       function ⠋⠝
   figure ⠋⠛⠗
   get ⠛⠞            give ⠛⠧
@@ -3233,6 +3291,61 @@ that was not itself a lower joining word.
     double curly quotes dropped one row (§2); the dot-6 AT-family
     stays as it is (§4.8).
 
+
+Done in v0.91: Corrections found while building janet-braille, a
+second implementation of G3M in Janet, against the liblouis table.
+The table's own output was taken as the authority, and these
+anomalies were corrected in both the table and this reference:
+
+  - FRIEND never contracted: `!(ed|ing)` in liblouis means "not e,
+    then not d", two characters, so friend and friends stayed
+    spelled. The rule now lists its cases (§9).
+  - ’ was ⠄ everywhere but the edges of the text: the `correct`
+    rule used $a (any character) where $l (a letter) was meant.
+    Between letters it is now ⠄, elsewhere ⣠, as §2 says.
+  - A letter sign followed every apostrophe (you'd ⠽⠄⠰⠙), and
+    stood before a letter joined by one (y'all). Fixed (§6.1e).
+  - Match contexts were case-sensitive: [dlst] ure fired in "sure"
+    but not "Sure". All 257 match rules now take either case.
+  - PRO + CESS: `[PP]r[eo]` was meant to be `[Pp]r[eo]`, so process
+    and its family never contracted.
+  - I AM standing alone was spelled out (§3.12).
+  - Capitals lost the escape (O, Q, X), the dot 7 on BE-/CON-/DIS-
+    (Became), and several joining rules (For became, the Are good,
+    and This). Now as in lower case (§1.2).
+  - The capital phrase indicator (§1.2) was not implemented; all-
+    capital words each took dot 7 per letter. janet-braille now
+    writes it, inside it contracted and without dot 7. The liblouis
+    table cannot: `capsnocont` keeps single capital words
+    uncontracted and can't be lifted inside a phrase, and liblouis's
+    phrase indicators don't combine with dot-7 capitals.
+  - -ural was ⠗ alone, so cultural and culture were alike; now ⠗⠇
+    (§4.5). -ologies was ⠨⠛, the same as -ology; now ⠨⠛⠎ (§4.11).
+  - GROOM and BROOM read as gram and bram, POINTE as point + e; now
+    written out (§6.4).
+  - -ure after l was general, so LURE and LETTER were alike; now only
+    in FAILURE (§4.3).
+  - SGH standing alone read as SIGH; it now takes the letter sign
+    (§6.1e).
+
+Recorded, no change yet:
+  - IN's list of words it joins (all, among, ... ) has "the[eo]se",
+    matching "theese"/"theose"; "th[eo]se" was surely meant.
+  - After THE or INTO with no word following ("the are."), the
+    liblouis table still joins THE to the spelled-out ARE;
+    janet-braille keeps them apart, as §3.3a says.
+
+Open: -ure after d (§4.3). The reference said "only after s, t"; the
+table has always allowed d as well (endure, procedure). Kept for now.
+
+Open: a capital phrase ending in IA (⠠) gives ⠠⠠⠄ at its close
+(BOHEMIA ⠃⠕⠓⠑⠍⠠⠠⠄), which also reads as the start of a phrase.
+
+Open: some words the code writes alike are a word and a string of
+letters spelling its contraction (begin/bg, little/ll, them/gh,
+sure/sr). Like SGH, each such string could take the letter sign when
+it stands alone.
+
 Open: after TO, "to be long" and "to belong" (also to be little / to
 belittle, to be set / to beset, to be gone / to begone) come out
 cell-for-cell identical (§3.3b). Not yet decided whether to accept
@@ -3254,5 +3367,5 @@ APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
   u ⠥   v ⠧   w ⠺   x ⠭   y ⠽   z ⠵
 
 ================================================================
-END OF DOCUMENT (v0.90 draft — pending confirmations in Section 10)
+END OF DOCUMENT (v0.91 draft — pending confirmations in Section 10)
 ================================================================
