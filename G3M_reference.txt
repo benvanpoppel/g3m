@@ -1,0 +1,3258 @@
+================================================================
+GRADE 3 MODERN (G3M) BRAILLE
+A Working Reference
+================================================================
+
+STATUS OF THIS DOCUMENT (v0.90)
+--------------------------------
+This is the ninetieth draft of the G3M reference. It folds in the
+two-cell word-sign table, single-cell word signs, multi-cell
+abbreviated words, and the newest sequencing/negation rules
+(§3.8-3.11). Several genuine internal conflicts turned up while
+cross-checking the new material — these are listed in Section 10
+rather than silently resolved, since guessing which of two
+competing assignments is correct would corrupt the reference.
+
+New in v0.90: the double-joining signs (ARE, BE, HAS, IS, TO, WAS,
+WERE) now follow one simple rule (§3.3b, §3.8). The chain-defeat
+mechanism and its list of exceptions, described in the v0.79-v0.89
+drafts, are gone. §10 (v0.90 entry) has the full account, along
+with several smaller decisions recorded at the same time.
+
+Confirmed since v0.1:
+  - The cell ⠨ deliberately introduces THREE series of infixes,
+    distinguished entirely by which suffix-contraction follows.
+  - All hyphenated dot-notation in this document is read as
+    separate cells (hyphen = cell boundary; digits with no hyphen
+    = dots within one cell) — confirmed correct throughout.
+
+Confirmed since v0.2:
+  - The overlap between has/was/were and the quote marks is
+    resolved by context; a dot-8 "verbatim" marker exists for the
+    rare case where a punctuation mark needs to be forced literal
+    (mechanism confirmed in v0.8 — see §2).
+  - "fuck" (⠋⠅) is a deliberate, intentional entry.
+
+Confirmed since v0.8: the dot-8 verbatim marker is added directly
+onto the punctuation cell in question (not a separate preceding
+cell). This does create a small number of genuine conflicts, where
+the resulting dot-8'd cell happens to coincide with some other
+already-assigned cell — these will need individual case-by-case
+workarounds as they're identified, rather than one general rule.
+
+Fixed since v0.2 (see Section 10 changelog for the full list):
+  feel/father, decide, present, and choose/child code collisions.
+
+G3M remains a code layered on Grade 2: where a rule refers simply
+to "the [x] contraction" with no dot pattern given, that is the
+existing, unchanged Grade 2 sign. G3M is an 8-dot code — dot 7 for
+capitalisation, dot 8 for numerals.
+
+
+================================================================
+1. FUNDAMENTALS
+================================================================
+
+1.1 Letters
+-----------
+Unmarked Latin letters a–z use the standard 6-dot Grade 1/2 shapes
+(Appendix A).
+
+1.2 Capitalisation (dot 7)
+---------------------------
+- Dot 7 on a single letter capitalises that letter.
+- Dot 7 on the FIRST cell of a multi-cell contraction capitalises
+  the first letter it represents.
+- Two adjacent letters that each need their own capital defeat any
+  contraction that would otherwise have merged them — write them
+  in full, each with its own dot 7.
+- A run of two or more capitalised words uses a phrase indicator:
+      Start:  ⠠⠠        End (after last word):  ⠠⠄
+
+1.3 Numbers (dot 8)
+---------------------
+Numerals are letters a–j with dot 8 added — no numeric indicator,
+no terminator. a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=8, i=9, j=0.
+  1 ⢁   2 ⢃   3 ⢉   4 ⢙   5 ⢑   6 ⢋   7 ⢛   8 ⢓   9 ⢊   0 ⢚
+
+================================================================
+2. PUNCTUATION AND SYMBOLS
+================================================================
+
+Word-final punctuation is unchanged from Grade 1/2. The following
+are specifically assigned in G3M:
+
+  Symbol              Dots     Cell(s)
+  ------------------  -------  -------
+  " (ASCII double-quote, U+0022)  ⠶
+  ' (ASCII apostrophe, U+0027)    ⠄
+  -'s (possessive)                 ⠄⠎
+  -'re                             ⠄⠗
+  -'ve                             ⠄⠧
+  I'm                              ⡊⠄⠍
+  &  ampersand        ⣯
+  +  plus             ⣖
+  *  asterisk         ⣔
+  /  slash            ⣌
+  /  slash BETWEEN    ⠐⠂
+     two words
+  =  equals           ⣶
+  <  less than        ⢔
+  >  greater than     ⡢
+  #  hash             ⣼
+  $  dollar           ⣙
+  @  at sign          ⣁
+  ^  caret            ⢄
+  `  backtick         ⠈⢀
+  ~  tilde            ⡠
+  |  vertical bar     ⢸
+  \  backslash        ⣡
+  {  open brace       ⣏
+  }  close brace      ⣹
+  °  degree sign      ⢎⡱
+  [  open bracket     ⣦
+  ]  close bracket    ⣴
+  “  open dbl quote   ⠦
+  ”  close dbl quote  ⠴
+  ‘  open sgl quote   ⣄
+  ’  close sgl quote  ⣠
+  _  underscore       ⣤
+
+The curly quotes (“ ” ‘ ’) are indexed by their real Unicode
+codepoints (U+201C/201D/2018/2019) and are distinct characters from
+the ASCII straight quote/apostrophe above — not alternate glyphs
+for the same input.
+
+The single curly quotes are the double curly quotes dropped one row
+of the cell: ⠦ (236) becomes ⣄ (378) and ⠴ (356) becomes ⣠ (678).
+The pairing is deliberate; the two sizes read as one shape at two
+heights. A curly apostrophe between two letters (it’s) is first
+normalised to the plain apostrophe ⠄, so ⣠ only ever appears as a
+closing single quote.
+
+Anything not listed is left to the transcriber's discretion. The
+punctuation set above covers essentially all ASCII punctuation, so
+this section (or a subset of it) doubles as a workable basis for
+brailling/reading source code, not just literary running text.
+
+NOTE: three of these single-cell punctuation marks coincide exactly
+with new single-cell word-signs introduced in §3.2 below (⠦, ⠴,
+⠶). CONFIRMED: this is resolved by context (a word-sign sits
+between ordinary word spaces; a quote mark sits directly against
+the quoted text). Where a punctuation mark must be forced to read
+literally in a position where it could otherwise be mistaken for
+one of these word-signs (e.g. inside a word), add dot 8 directly
+onto that punctuation cell's existing dots to mark it as verbatim —
+the same escape idea as the dot-6 prefix used for literal j/q/z in
+§6.1, but applied as a dot ADDED to the cell itself, not as a
+separate preceding cell. This does produce a small number of
+genuine conflicts, where the resulting dot-8'd cell happens to
+coincide with some other already-assigned cell — these are handled
+with individual, case-by-case workarounds as they turn up, rather
+than one general rule.
+
+Signs that carry both dot 7 and dot 8 (#, &, /, \, the brackets and
+braces, the arithmetic signs and most of the symbol set above) are
+kept distinct from the dot-8-only verbatim escape by that second
+dot. The signs that carry dot 8 without dot 7 are ( ^ < and |. Two
+of them coincide with another mark plus dot 8: ( with semicolon+8
+(238) and ^ with apostrophe+8 (38). Neither semicolon nor
+apostrophe currently has a dot-8 form (a semicolon touching a
+letter is written 56-23), so there is no live clash today. These
+are the first two to check if either ever gains one.
+
+Implementation note on the hyphen: the table defines it twice, as
+`punctuation - 36` and `hyphen - 36`, and both lines are needed.
+With the plain `punctuation` line deleted, 22 of 40 test phrases
+containing a hyphen (well-known, the-end, yes-no, state-of-the-art,
+father-in-law and others) changed, because words next to the hyphen
+stopped contracting. The exact mechanism has not been traced.
+
+================================================================
+3. DEPARTURES FROM GRADE 2
+================================================================
+
+3.1 Reassigned whole-word sign
+--------------------------------
+  ⠪   =  "or"
+
+  ⠪ is not permitted to open a word (i.e. never word-initial with
+  more letters following) — standalone "or" only. This is what
+  keeps it clear of any word-initial contraction that might later
+  reuse ⠪ mid-word (e.g. a "re-" prefix experiment, still under
+  review as of this draft — see the open item in Section 10).
+  Individual exceptions get added as real collisions are found in
+  practice, rather than trying to resolve every case up front.
+
+3.2 Grade 2 double-letter contractions abolished
+------------------------------------------------------
+Grade 2's double-letter word contractions are gone. In their place,
+these single-cell signs SEQUENCE with the word before AND the word
+after (i.e. join directly, no space, on both sides):
+
+  are   ⠲        be    ⠆
+  has   ⠦        is    ⠒
+  to    ⠖        was   ⠴
+  were  ⠶
+
+They join in both directions, in any combination, as set out in
+§3.3b. They may also stand alone as ordinary whole words, provided
+they are not immediately adjacent to punctuation (a contracted
+standalone ARE, BE, HAS, WAS or WERE with a space either side reads
+fine) — EXCEPT "is", which is spelled out i-s whenever its sign
+would stand unjoined (an isolated ⠒ is too easily mistaken for
+another cell when read quickly), and EXCEPT "to": TO's cell doesn't
+conflict with any prefix
+contraction, so it should always join the following word — even
+with nothing preceding it — but should NOT use its contracted form
+when there's no following word to join to (verified: alone with
+nothing after, TO correctly spells out; followed by another word,
+it correctly joins regardless of what precedes it, if anything).
+
+Confirmed via direct execution (v0.77): ARE/WAS/WERE all correctly
+used their contracted signs when genuinely standalone, but BE and
+HAS did not — both silently fell back to plain letters despite
+having no punctuation nearby. Root cause: ARE (and WAS/WERE) each
+had a dedicated `word` opcode entry for the fully-standalone case
+("before space after space word are 256") in addition to their
+mid-sentence match rule; BE and HAS only had the mid-sentence rule,
+with no equivalent for standing genuinely alone. Added the missing
+entries. Verified mid-sentence sequencing and punctuation-adjacency
+behavior are both unaffected by the fix.
+
+3.3 Sequencing of five common word signs
+-------------------------------------------
+AND, FOR, OF, THE and WITH may be written joined directly to the
+following word (Grade 2 dot patterns unchanged; only the
+sequencing behaviour is new).
+
+3.3a Low-prefix disambiguation (v0.79)
+-------------------------------------------
+AND, FOR and WITH (and OF, by the same logic) do NOT join a
+following word that begins with the BE-, CON- or DIS- prefix — the
+one narrow exception to §3.3's general rule. Reason: BE-prefix,
+CON-prefix and DIS-prefix output the exact same cells (⠆/23,
+⠒/25, ⠲/256 respectively) as the double-joining signs BE, IS and
+ARE themselves (§3.2). Joining AND/FOR/OF/WITH directly to a
+prefixed word would be visually indistinguishable, in the relevant
+position, from AND/FOR/OF/WITH followed by the standalone word
+BE/IS/ARE — so joining is suppressed specifically in this case to
+keep the two readings apart. Confirmed via lou_translate: "and
+cats" joins (no space), "and bedeck" does not (space present).
+
+THE runs the opposite way: it joins everything, INCLUDING words
+with the BE-/CON-/DIS- prefix (the become, the bedeck — both
+correctly join), because there's no practical ambiguity there —
+but directly before the standalone words "are", "be" or "is" it
+stands apart: those three are written out in full (⠜⠑, ⠃⠑, ⠊⠎) with
+a space on each side ("the are here," "the be fine," "the is good"),
+since a definite article directly followed by a copula doesn't occur
+in practice, so there's no sequencing case to protect by joining, and
+suppressing it there avoids a different collision.
+
+INTO follows exactly the same rule, for a related reason: before the
+copula, "into" is usually a postposition belonging to a preceding
+verb ("what I got into is ugly"), not something that should fuse
+with what follows. INTO otherwise joins everything, including
+low-prefix words (into disarray).
+
+Mechanism: BE-prefix, CON-prefix and DIS-prefix are tagged with a
+virtual dot 9 where they're defined (⠆→239, ⠒→259, ⠲→2569), and a
+final cleanup pass strips it back to the plain cell for display.
+This makes the tagged cells detectable by a swapdd class
+("lowprefix") during the pass4 stage, which the AND/FOR/OF/WITH
+defeat rule keys off. (The THE/INTO exclusion above works from the
+preceding word instead; see §3.3b.) See §10 for
+the two syntax pitfalls found getting this working (attribute vs.
+swapdd; trailing conditions after a bracket).
+
+3.3b The double-joining signs: one rule (rewritten in v0.90)
+------------------------------------------------------------------
+ARE, BE, HAS, IS, TO, WAS and WERE (§3.2) join the word before them
+and the word after them with no space, in any combination and in
+chains of any length, and keep their contracted signs throughout:
+
+  "she is a dog"                ⠈⠩⠒⠁⠀⠙⠕⠛
+  "john is happy"               ⠚⠕⠓⠝⠒⠓⠁⠯⠽
+  "this is what"                ⠹⠒⠫
+  "he is to be disturbed"       ⠈⠦⠒⠖⠆⠲⠞⠿⠃⠫
+  "it has to be done"           ⠭⠦⠖⠆⠸⠙
+  "she was to be a judge"       ⠈⠩⠴⠖⠆⠁⠀⠚⠛
+
+There is no rule giving the last link of a chain its plain-letter
+spelling, and no list of words before which a chain stays compact.
+A word beginning BE-, CON- or DIS- is joined like any other word.
+
+Why this is mostly safe. A word beginning BE-, CON- or DIS- is kept
+apart from an ordinary word before it (AND, FOR, OF, WITH and the
+two-cell sequencing signs do this explicitly, §3.3a and §6.2; tests
+on IT, THIS, WHAT, HE and AND show the same in practice), whereas a
+double-joining sign is glued to the word before it. So "it is tent"
+and "it content" differ by a space:
+
+  "it is tent"                  ⠭⠒⠞⠢⠞
+  "it content"                  ⠭⠀⠒⠞⠢⠞
+
+Known residual ambiguity. TO (and, once it has a word on its left,
+HAS, WAS and WERE) also glues to a following prefixed word, so after
+TO the BE sign and the BE- prefix cannot be told apart by spacing.
+These pairs are cell-for-cell identical:
+
+  "to be long"                  ⠖⠆⠇⠛
+  "to belong"                   ⠖⠆⠇⠛
+  "to be set"                   ⠖⠆⠎⠑⠞
+  "to beset"                    ⠖⠆⠎⠑⠞
+
+Context settles nearly all of them (also to be little / to belittle,
+to be gone / to begone). The old chain-defeat rule separated them
+by spelling the BE out; the rule adopted here does not. Recorded as
+open in §10.
+
+Nothing to join on the left. When a sign has nothing before it to
+join (it opens the text, or follows punctuation), it does not join
+rightwards either, with these exceptions:
+
+  - TO always joins the word after it (§3.2).
+  - ARE, IS and WAS join a following word from this closed list:
+    a, an, he, her, hers, him, his, it, its, my, our, ours, that,
+    the, their, theirs, they, them, these, those, this, us, we, you,
+    your, yours. None of these can complete a BE-/CON-/DIS- word, so
+    nothing is ambiguous. (BE, HAS and WERE have no such list. BE
+    does join a following THE, because it is marked as a single-cell
+    word sign; HAS and WERE do not.)
+
+Otherwise IS is spelled out i-s and spaced; ARE, BE, HAS, WAS and
+WERE stay contracted and stand as separate words:
+
+  "is happy"                    ⠊⠎⠀⠓⠁⠯⠽
+  "is a dog"                    ⠒⠁⠀⠙⠕⠛
+  "yes, is tent"                ⠽⠱⠂⠀⠊⠎⠀⠞⠢⠞
+  "are happy"                   ⠲⠀⠓⠁⠯⠽
+  "be happy"                    ⠆⠀⠓⠁⠯⠽
+  "was happy"                   ⠴⠀⠓⠁⠯⠽
+
+Nothing to join on the right. IS spells out; the other six keep
+their contracted signs, glued to the word before:
+
+  "that is"                     ⠞⠀⠊⠎
+  "she is"                      ⠈⠩⠊⠎
+  "she was"                     ⠈⠩⠴
+
+After THE or INTO (§3.3a), ARE, BE and IS are written out in full,
+with a space on each side:
+
+  "I got the is ugly"           ⡊⠀⠛⠕⠞⠀⠮⠀⠊⠎⠀⠥⠛⠸
+  "I got into is ugly"          ⡊⠀⠛⠕⠞⠀⠔⠖⠀⠊⠎⠀⠥⠛⠸
+  "I got into disarray"         ⡊⠀⠛⠕⠞⠀⠔⠖⠲⠜⠗⠁⠽
+
+Prefix tagging that remains in use. Any word whose own braille
+begins with the same cell as the BE-/CON-/DIS- prefix is treated as
+a prefixed word by AND/FOR/OF/WITH and the two-cell sequencing
+signs (they keep the space before it), whether or not it has
+anything to do with the prefix mechanism: BECAME, BECAUSE, BEFORE,
+BEHALF, BEHALVES, BEHAVIOR/BEHAVIORAL/BEHAVIOUR/BEHAVIOURAL, BEHIND,
+BELIEF, BELONG, BELOW, BENEATH, BESIDE, BETWEEN, BEYOND, BLINDS,
+ISN'T and AREN'T. CONCERN has its own compression that does NOT
+start with the same cell as CON- (⠒), so it is not tagged. (The
+tagging was introduced in v0.79 for the old chain mechanism; it is
+kept for these remaining uses.)
+
+Table implementation (for maintainers): the dictionary stage wraps
+each double-joining word that sits between two words in virtual
+dots (49 before, 149 after); the final cleanup pass strips them, so
+with no further pass-3 rules every such word simply stays
+contracted and joined. The only pass-3 rules left for these signs
+are the THE and INTO exclusions (one line each), which write
+ARE/BE/IS out as ordinary spelled words.
+
+Known gap (resolved in §3.3d: it was a misreading of the intended
+direction): the sketch also specifies AS, IN, IT and OR joining
+directly onto a preceding AND/FOR/OF/WITH/A/AN. This works for
+most of these pairs (confirmed: "and as," "of it," "an in," "with
+or") but not for A specifically ("a as" incorrectly shows a space)
+— A's own definition ends in two separate cells where the joining
+rule expects one combined cell. Not yet fixed; low practical
+impact given how rarely this exact pairing comes up, but flagged
+here rather than silently left.
+
+3.3c Fixed phrases added alongside this work (v0.79)
+-------------------------------------------------------
+(Superseded in v0.90.) IS, ARE and WAS now join A, AN, THE and the
+pronoun list directly through the closed-list exception in §3.3b;
+the separate fixed is-a / is-an / is-the entries are no longer in
+the table.
+
+A handful of common phrases are also written as fixed, unspaced
+units: AS FAR AS, AS LONG AS, AS MANY, AS MUCH AS, AS SUCH, SUCH
+AS, AS SOON AS, AS WELL, AS WELL AS. All confirmed rendering
+sensibly via lou_translate.
+
+3.3d Corrections and further work on the joining logic (v0.80)
+-------------------------------------------------------------------
+Several things changed here after v0.79, including one correction
+to that draft's own diagnosis:
+
+CORRECTION — IS/ARE + pronoun sequencing (he, her, hers, him, his,
+it, its, my, our, ours, that, their, theirs, this, them, they,
+these, those, us, we, you, your, yours) is fully working, for
+BOTH is and are, all 23 pronouns. §3.3's earlier note describing a
+"joinword vs. word opcode" split causing some pronouns to fail was
+based on a flawed test: checking for zero spaces across the WHOLE
+phrase, rather than specifically the cell right after is/are. Since
+test phrases like "is this here" always have a later space (between
+the pronoun and what follows), that flawed count made correctly-
+working cases look broken. Retested properly (checking only the
+cell immediately after is/are) — zero failures across all 23
+pronouns, both signs. The fix that actually mattered was a cleaner
+regex restructuring of the pronoun alternation, done directly by
+the designer.
+
+The letter-sign mystery behind "word a"/"word A" needing separate
+entries (mentioned only in passing before) is now properly
+resolved. Root cause: liblouis automatically exempts a single
+letter defined via `word` from needing a letter-sign — but only
+when that word's output is recognised as the letter's own plain
+cell. Because "a" carries a leading virtual dot 9 (word a → 9-1,
+not just 1), it doesn't qualify for that automatic exemption, so
+the default letter-sign heuristic still fired. Fixed properly with
+an explicit `noletsign aA` declaration (case doesn't propagate
+automatically for this opcode — both forms needed listing), which
+let the old case-duplicate workaround be removed entirely.
+
+Confirmed limitation, not expected to have a fix: virtual dot 9
+does not survive being used as the leading cell of a single-letter
+`word` definition — silently stripped, while an equivalent real dot
+(tested with dot 6) survives correctly in the same position. This
+appears to be a liblouis engine behaviour tied to the automatic
+noletsign handling above, not a table bug. Practical consequence:
+"A" can't reliably signal "this is the whole word, not merely a
+word starting with a" via a dot9 tag the way other joining logic
+in this table does — any future A-specific joining rule needs a
+different foundation. Clarified with the designer: "a as" (A before
+AS) is not meant to join and was never a real gap — the earlier
+concern was based on a misreading of which direction was intended.
+
+Simplification: the asinitor swapdd class and its three dedicated
+pass4 rules were removed entirely, with no loss of function. AND,
+FOR, OF, WITH and AN are all `joinword` entries already, which join
+with whatever follows as a basic consequence of that opcode — the
+dedicated asinitor machinery was solving a problem that didn't
+exist. Confirmed via lou_translate: "and as," "for in," "of it,"
+"with or," "as a," "as an," "an as," "in an hour" all still
+correctly fuse with the class removed. AN itself was tagged with
+virtual dot 9 (⠂ → 9-2) alongside a single retained cleanup rule
+(`noback pass4 [@139-0-9]@2 ?`), for the same reason as the
+BE-/CON-/DIS-prefix tagging in §3.3a — so AN's own compact sign is
+correctly distinguishable when something else needs to detect it
+specifically as the whole word.
+
+3.3e Rebuilt as two general regex rules, old entries retired (v0.81)
+--------------------------------------------------------------------------
+Superseding the v0.80 approach above: the 19 individual fixed-
+phrase entries were replaced by two general `match` rules — one for
+AUX+IT (could it, does it, etc.) and one for IT+AUX (it could, it
+does, etc.) — plus a matching general rule for X+NOT, replacing the
+old per-word could-not/did-not-style entries too. Net effect is the
+same joining behavior with far fewer, more maintainable rules.
+
+The auxiliary/modal list also grew beyond the original NOT-list:
+can, could, did, do, does, done, have/has, must, need(s), shall,
+should, will, would — with have/has and do/does deliberately kept
+asymmetric between directions for grammatical correctness ("have
+it" is fine AUX-first, but IT-first uses "has," not "have"; "do it"
+is fine AUX-first, but IT-first uses "does," not "do"). Both
+directions handle -n't contractions, including the two genuinely
+irregular ones (CAN'T drops a letter relative to CANNOT; WON'T
+bears no visible relation to WILL) — both needed their own explicit
+alternatives rather than fitting the regular n't-suffix pattern.
+
+This rebuild replaced, and fully absorbed the coverage of, the much
+older `match` rule (present since early in the project) that had
+handled IT+AUX in one direction only, with a narrower list. That
+old rule was deleted once the new one was confirmed to cover
+everything it did, plus the second direction, plus NEED and the
+irregular contractions it never had. Verified via lou_translate
+with the old rule temporarily removed before deleting it for real,
+specifically to catch any case that had been silently depending on
+it — this caught real gaps (see below) before they became
+regressions.
+
+Two genuine bugs were found and fixed in the first draft of the
+general rules, both confirmed via direct execution rather than
+static reading:
+  - The X+NOT rule's before-context required the space before "not"
+    to NOT be preceded by a letter — exactly backwards from every
+    real use case ("could not" has 'd', a letter, right before that
+    space). This broke all ten X-not phrases at once, including
+    ones that had worked, unchanged, since long before this
+    session. Fixed by requiring a letter there instead.
+  - CAN'T's irregular spelling (drops a letter relative to CANNOT)
+    doesn't fit a shared "n or apostrophe" pattern the way regular
+    n't-contractions and NOT do — reusing that pattern for CAN'T
+    produced "cann't" silently, which never matches real input.
+    Needed its own explicit alternative, separate from CANNOT's.
+
+Confirmed correctly excluded, not gaps: "it do" and "it haven't"
+are not standard English (should be "it does"/"it hasn't") and are
+deliberately not covered by the IT-first list.
+
+3.4 New single-cell whole word: each / child
+------------------------------------------------
+  ⠡   =  "each"  (see also §7, single-cell word signs)
+  ⠸⠡  =  "child"  — there is no separate sign for "children";
+                it is built from "child" via the ordinary stem rule
+                (§6.3) plus the standard -ren/-'s ending as needed.
+                (This code was previously double-booked with
+                "choose", now moved to ⠡⠎ — see Section 10.)
+
+3.5 Context-sensitive part-word signs
+------------------------------------------
+Value depends on whether the PRINT letter immediately before the
+sign is a vowel or a consonant (and, in one case, on position):
+
+  Cell        After a vowel   After a consonant            Notes
+  ----------  --------------  ---------------------------  --------------------------------
+  ⠯     pp              and                          mid-word
+  ⠮     ss              ess                          not valid in 2nd position of word
+  ⠿    ll              ur (mid-word) / ies (final)  two consonant readings, by position
+  ⠷     mm              of                           mid-word
+  ⠾     tt              ate                          mid-word
+
+3.6 Triple-duty sign: by / pre / ion
+-----------------------------------------
+  ⠼   =  "by" (whole word) / "pre" (prefix) / "ion" (elsewhere)
+
+3.7 Qu / Pro
+----------------
+  ⠟  (ordinary letter Q): before a VOWEL → "qu";
+                                  before a CONSONANT → prefix "pro"
+
+3.8 Sequencing refinements (rule 20; rewritten in v0.90)
+--------------------------------------------------------------
+- The seven signs of §3.2 chain freely in any order (§3.3b). The old
+  limit that only TO could follow another sequencing sign is gone.
+- IS never stands alone contracted: with nothing to join, it is
+  spelled out (§3.2). The isolated cell ⠒ is too easily mistaken for
+  another cell when read quickly.
+- ARE is no longer the odd one out. It joins like the other six; it
+  was previously required to be spaced on both sides.
+- A word beginning with BE-, CON- or DIS- is not glued to an ordinary
+  word before it by AND, FOR, OF, WITH or the two-cell sequencing
+  signs (§3.3a, §6.2), so the prefix cannot be mistaken for a
+  trailing BE, IS or ARE. The double-joining signs themselves are
+  glued to such words, because a glued lower sign is a word, not a
+  prefix (the one residual ambiguity, after TO, is noted in §3.3b).
+
+3.9 Colloquial negatives (dot 3 suffix)
+--------------------------------------------
+Adding dot 3 after the existing contraction for ARE, CAN, COULD,
+DO, DOES, DID, HAVE, HAS, HAD, IS, MIGHT, NEED, SHALL, SHOULD or
+WILL produces its colloquial negative (aren't, can't, couldn't,
+don't, doesn't, didn't, haven't, hasn't, hadn't, isn't, mightn't,
+needn't, shan't, shouldn't, won't). WOULD is deliberately not on
+this list — "wouldn't" is handled as its own explicit whole-word
+form rather than through this general mechanism.
+
+3.10 Sequencing with "not"
+--------------------------------
+COULD, DO, DID, DOES, HAVE, NEED, SHALL, SHOULD, WILL and WOULD may
+be joined directly (zero-space) to a following "not". CAN is
+deliberately excluded from this list — see the note on CANNOT in
+Section 9.
+
+3.11 New single-dot whole words: an / at
+----------------------------------------------
+  ⠂   =  "an"
+  ⠄   =  "at"
+Both sequence with (join directly to) the following word, EXCEPT
+when followed by punctuation or when last in the text, in which
+case they are written out in full.
+
+================================================================
+4. SUFFIX AND INFIX CONTRACTIONS
+================================================================
+
+4.1 -ise / -ize            ⠵  (letter Z). House-style choice.
+    Words fixed as -ise/-ize regardless of dialect are spelled in full.
+    Exception mechanism implemented as of this draft — see 4.1b.
+4.1a -se (after a vowel)   ⠵  (same cell as 4.1, disambiguated by
+    what precedes it: -ise/-ize needs a CONSONANT before the "i",
+    this needs a VOWEL directly before the "se"). Covers ordinary
+    words like house, phase, base, cause, pause — and is also the
+    intended landing spot for -ise/-ize exception-catalogue words
+    once they're excluded from 4.1, since the vowel that precedes
+    "se" in "-ise" (nearly always "i") satisfies this rule on its
+    own. The two rules can never compete for the same input, since
+    a letter can't be both a consonant and a vowel.
+4.1b -ise/-ize exceptions — the "consume the I" mechanism
+    ------------------------------------------------------------------
+    The -ise/-ize exception catalogue (words like surprise, promise,
+    advise — fixed spelling, not the productive real→realise-style
+    suffix) can't be handled by suppressing 4.1 directly: 4.1 is an
+    "endword" rule, which is dictionary-tier in this table's rule
+    resolution, and dictionary-tier opcodes were confirmed (through
+    direct testing) to beat "match" rules regardless of file order or
+    specificity — the same issue that affected EST/STITUT and
+    COMPACT/IMPACT elsewhere in this reference.
+
+    The working mechanism instead: a "match" rule that consumes the
+    stem THROUGH the "i" itself (not just up to it), so that by the
+    time 4.1 would need an intact "i-s-e" to match against, the "i"
+    is already gone — output as an ordinary letter. What's left
+    (just "se") then naturally falls through to 4.1a instead, since
+    the preceding "i" is a vowel. Rules of this shape:
+
+      match (^|!%a|%a) STEM s[aei] [STEM spelled as plain letters]
+
+    The before-context "(^|!%a|%a)" is fully unrestricted (word-start
+    OR after any letter) — tested against a narrower, enumerated-
+    prefix version first, and the unrestricted form reliably covers
+    more real derivations for free (e.g. a rule for "promi" written
+    this way automatically also catches "compromise" without a
+    separate "com" case) with no observed false positives, since the
+    rule's own output is just the plain letters that would have
+    appeared anyway if it "hadn't" fired — worst case, it's a no-op.
+
+    Stems implemented, each covering a small family sharing that
+    letter sequence before "-ise":
+      pri  → surprise, comprise, reprise, enterprise, prise
+      vi   → advise, revise, devise, supervise, improvise, televise
+      ci   → precise, concise, exercise, excise, incise, exorcise,
+             circumcise
+      promi → promise, compromise (longer stem, not just "mi", so it
+              doesn't also swallow premise/demise)
+      mi   → premise, demise
+      wi   → wise and the whole -wise compound family (otherwise,
+             likewise, clockwise, crosswise, streetwise, etc.)
+      ri   → rise, arise, cerise
+      ti   → treatise, expertise, advertise (chastise handled
+             separately below — see note)
+      chi  → franchise, chisel and its forms
+      di   → paradise (merchandise handled separately below)
+      siz  → SIZE's own dedicated sign (⠎⠵, S+Z — the "ize" cell
+             reused directly as the second letter, since Z is
+             already letter Z's own cell as well as the suffix
+             marker), with RE-/OVER-/SUPER-/UNDER-/CAP- as
+             recognized prefixes: resize, oversize, supersize,
+             undersize, capsize. CAP- needed its own separate match
+             rule rather than joining the other four in one
+             optional group — combining all five in a single
+             alternation compiled without error but silently failed
+             to fire for CAPSIZE specifically; isolating CAP- into
+             its own rule fixed it. Worth remembering if another
+             prefix group ever needs a fifth (or more) alternative.
+
+    -IZE catalogue (mirror of the -ise one, much shorter): PRIZE was
+    the only clean final-position case; CITIZEN, DENIZEN and WIZEN
+    looked like medial candidates at first glance but turned out not
+    to need any exclusion at all — none of them actually reach the
+    "endword ize" rule (structurally can't, since none end in "ize"
+    literally — there's always more after, like "-en"). CITIZEN's
+    Z-cell comes from a separate, pre-existing rule compressing "IT"
+    before an "is/iz+vowel" peek (§ line ~801, house-style-aware,
+    treats S/Z as interchangeable); DENIZEN and WIZEN's Z-cells are
+    just the ordinary letter Z, unrelated to any suffix mechanism.
+    Good example of why "output contains the shared cell" isn't
+    sufficient evidence of a problem — same lesson as DISEASE.
+
+    Known gaps: nothing outstanding as of this draft — ARISE,
+    CHASTISE and MERCHANDISE (plus ARISING, since -ing drops the "e"
+    and loses the literal substring the fixed ARISE entry needs) were
+    added as individual explicit whole-word entries once it became
+    clear these needed a different treatment than the stem rules
+    above. APPRISE turned out to already work correctly by accident
+    — its "-prise" tail is caught by the "ri" stem rule meant for
+    rise/arise/cerise.
+
+    These three needed individual handling for a specific reason,
+    confirmed by the designer: it's actually correct, not a defect,
+    for the letters before "-ise" to contract via whatever rule
+    already exists for them — ARISE genuinely should use the
+    existing AR- partword marker, CHASTISE the CH digraph and ST
+    marker, MERCHANDISE the ER marker/CH digraph/AND contraction —
+    same as any other word containing those sequences would. The
+    stem-consuming match rules above can't reach these three because
+    those very contractions consume the relevant letters first (same
+    failure shape as ATTRIBUTE's doubled T elsewhere in this
+    reference) — so rather than fight that, each got a fixed
+    "always" entry that keeps the existing contraction exactly as
+    it should be, and only changes what happens to the "ise" tail:
+
+      always arise         345-24-1356        (AR-marker + I + se)
+      always arising       345-24-234-346     (AR-marker + I + s + ing)
+      always chastise      16-1-34-24-1356    (CH + a + ST-marker + I + se)
+      always merchandise   134-12456-16-12346-24-1356
+                            (M + ER-marker + CH + AND-marker + I + se)
+
+    Confirmed unaffected by all of the above: REALISE (built from the
+    REAL sign, R+L, extended by the ordinary 4.1 rule — the designer's
+    stated intent, already the existing behaviour), ORGANISE, and
+    MISER/MISERY/MISERABLE/MISERLY (still protected by the pre-
+    existing MIS- prefix rule, unrelated to any of this).
+
+    ELISE added as an explicit exclusion (proper name — "Für Elise"
+    — spelled out normally rather than compressed). VALISE
+    deliberately left uncompressed-to-a-dedicated-sign but still
+    using the general suffix cell, i.e. left as-is; not every
+    consonant+ise word needs its own stem family, just the ones
+    that would otherwise misfire.
+
+    Follow-up sweep (v0.82): PRIZE was a genuine gap, same shape as
+    SIZE before it got its own sign — added as a plain-spelling
+    exclusion (⠏⠗⠊⠵⠑, all five letters, no compression, but
+    correctly showing the "i" rather than absorbing it into the
+    suffix cell). ASSIZE (a legal term, rare) was also genuine —
+    it already had its own natural compression using a coincidental
+    reuse of THE's cell for the medial "ssi," just missing the "i"
+    itself; added directly into the existing pattern rather than
+    building something new. Two other candidates from the same
+    sweep turned out NOT to be problems on closer inspection:
+    SOLEMNIZE and EPITOMIZE are genuine productive derivations
+    (SOLEMN and EPITOME are both real independent words), so the
+    suffix compressing them is correct, working-as-designed
+    behaviour, not a misfire — pure letter-pattern matching can't
+    tell productive derivations from fixed spellings apart; that
+    distinction needs the same by-hand judgement call the whole
+    catalogue has relied on throughout. BAPTIZE was checked again
+    and left alone — genuinely ambiguous, since both baptize/
+    baptise see real dialectal use, unlike the clearly-fixed words
+    elsewhere in this catalogue.
+
+    Catalogue considered closed as of this draft, per the designer:
+    the stem-family mechanism plus this small set of individual
+    exceptions covers what's been found by inspection; further
+    stragglers (if any) are expected to surface through ordinary
+    reading experience with the system rather than continued
+    dictionary trawling, and will be added here if and when they do.
+
+4.2 -ive                   ⠧  (letter V). Only after s, t, c.
+4.3 -ure                   ⠗  (letter R). Only after s, t.
+4.4 -ical                  ⠉⠇. After a consonant.
+4.5 -al (stacking)         ⠇  (letter L). Ordinary letter value,
+    plus usable directly after the ION / IVE / MENT contractions to
+    build -ional, -ival, -mental.
+4.6 -age                   ⠚  (letter J). After a consonant.
+4.7 Final / mid-word -es   ⠱. Final -es, and also usable
+    mid-word before B, D, F, G, M, N, P, R, V or W (as in "Tuesday",
+    "Healesville"). There may be exceptions for particular proper
+    names.
+
+4.8 SERIES ONE — stem + ordinary ending
+--------------------------------------------
+  ⠨  + the ordinary Grade 2 -ed/-er/-es/-ing sign
+        →  anced / ancer / ances / ancing
+  ⠰  + the ordinary Grade 2 -ed/-er/-es/-ing sign
+        →  enced / encer / ences / encing
+  (Confirmed: ANC- takes ⠨, ENC- takes ⠰ — they are NOT written
+  identically after all.)
+  ⠠  + the ordinary Grade 2 -ed/-er/-ing/-or/-ure sign
+        →  ated / ater / ating / ator / ature
+  The table also gives this dot-6 family: -ates (⠠⠱), -ation (⠠⠼),
+  -ational (⠠⠼⠇) and -ative (⠠⠧).
+
+  Considered and rejected (v0.90): rebuilding the family as
+  derivations of the ATE sign ⠾ (23456) instead of a bare dot 6,
+  which would have given one continuous family resemblance. Against
+  it: ⠾ (23456) and the letter T ⠞ (2345) form a minimal pair that
+  is more prone to misreading at speed, and dot 6 as an ending
+  marker has precedent in pre-UEB grade 2 braille. Decision: keep
+  dot 6.
+
+4.8a -ound / -ount (standard Grade 2, not a G3M addition)
+--------------------------------------------------------------
+These are unchanged Grade 2 signs (confirmed against
+en-ueb-g2.ctb: "midendword ound 46-145" and "midendword ount
+46-2345" — same cells, just spelled here as a match+peek rule
+that outputs the bare ⠨ marker and lets the following D/T continue
+as an ordinary letter, rather than as two separate fixed 2-cell
+entries):
+  ⠨  (same cell as ANC above, disambiguated by position/context)
+        + D  →  -ound: bound, mound, sound, round, ground
+        + T  →  -ount: count, mount, fount
+
+(Corrected here — an earlier draft of this reference mischaracterised
+this as an undiscovered G3M mechanism. It's ordinary Grade 2
+preservation; the only G3M-specific thing about it is the -OUNCE
+extension below.)
+
+4.8b -ounce (G3M addition, built on the Grade 2 OUN- stem)
+--------------------------------------------------------------
+  ⠨  + letter C (match+e-flag) = "-ounce", mid-word only (requires
+  a preceding letter): pronounce, announce, denounce, renounce, and
+  their -s/-ing forms. Word-initial OUNCE itself is NOT covered by
+  this rule — it falls through to the ordinary word-initial "ou"
+  digraph handling instead, spelling out plainly.
+
+4.9 SERIES TWO — inserted "i" + s-suffix
+----------------------------------------------
+  ⠨  + the ordinary -sion/-sive sign
+        →  ision / isive
+
+4.10 SERIES THREE — inserted "i" + t-suffix
+-----------------------------------------------
+  ⠰  + the ordinary -tion/-tive/-tor/-ture sign
+        →  ition / itive / itor / iture
+
+[The table implements Series Two/Three with this same 46-vs-56
+split (S-suffix family on ⠨, T-suffix family on ⠰) that ANC/ENC
+uses — swapped from how earlier drafts of this reference had it
+(both marked ⠨). Updated to match; flag if this reconciliation
+isn't quite right.]
+
+4.10a -cy / -ty / -ity (word-final reuse)
+------------------------------------------------
+  ⠨  =  "-cy"   word-finally only (with nothing following)
+  ⠰  =  "-ty"   word-finally only (with nothing following)
+  ⠰⠽  =  "-ity"  (⠰ + letter Y) word-finally only
+
+These reuse the same two cells as the ANC/ISI family (⠨) and the
+ENC/ITI family (⠰) above, disambiguated purely by position: those
+families are only ever followed by a further suffix cell (never
+standing as the word's last cell), whereas -cy, -ty and -ity here
+occupy the word-final position itself. -ity sits alongside the
+already-documented -ities (§4.12, ⠰⠿) as its singular counterpart.
+Same disambiguation principle as elsewhere in G3M (position rather
+than a distinguishing mark).
+
+4.10b -ia family
+--------------------
+  ⠠     =  "-ia"   word-finally, bare
+  ⠠⠇    =  "-ial"  (⠠ + letter L)
+  ⠠⠝    =  "-ian"  (⠠ + letter N)
+  ⠠⠍    =  "-ium"  (⠠ + letter M)
+
+Dot 6 alone marks the "-ia" ending; adding a further letter after
+it narrows this to -ial/-ian/-ium respectively. (-ial was
+previously listed only in §4.11 below; it belongs to this family
+and is cross-referenced here.)
+
+4.10c -ness family
+----------------------
+  ⠰⠎     =  "-ness"     (⠰ + letter S)
+  ⠊⠰⠎    =  "-iness"    (letter I + ⠰⠎)
+  ⠋⠇⠰⠎   =  "-fulness"  (the -ful sign, §4.11, + ⠰⠎)
+
+Built the same way as -ity above: the ⠰ cell (elsewhere the
+ENC/ITI/-ty marker) plus a following letter S, disambiguated by
+word-final position.
+
+4.10d -ble family
+----------------------
+  ⠘      =  "-ble"    (capable, trouble, terrible...)
+  ⠃⠸     =  "-bly"     (letter B + ⠸, capably, terribly...)
+  ⠘⠞     =  "-bility"  (⠘ + letter T, capability)
+  ⠘⠞⠎    =  "-bilities" (⠘⠞ + letter S, capabilities)
+
+  The same two cells (⠘⠞/⠘⠞⠎) are ALSO used word-initially for
+  ABILITY/ABILITIES themselves — an unrestricted "always" rule, so
+  it picks up "-ability" wherever it appears (disability,
+  inability, capability) as a bonus, alongside standalone ABILITY.
+  Disambiguated by position from -BILITY the suffix the same way
+  as elsewhere in this system.
+
+-BLE follows the standard dropped-e stem rule (§6.3): the sign
+implies its own trailing e, which is silently absorbed rather than
+respelled when a vowel-initial ending follows. This is what lets a
+single rule cover both -BLED (trouble+d = troubled, e physically
+present in print) and -BLING (trouble+ing = troubling, e dropped
+in print) without two separate entries — the sign matches on
+either an actual following e/a/i, or, for -ING specifically, no e
+at all (since real spelling already dropped it before -ing).
+
+-BLY and -BLIES are NOT built from the -BLE sign at all — they're
+their own dedicated sign, since dropping to -bly loses the e
+outright rather than eliding it before a suffix. Applies to any
+-ABLY/-IBLY/-BLY ending, e.g. reliably, notably, and to the
+matching plural noun form (assembly → assemblies).
+
+4.10e LOVE
+--------------
+  ⠸⠇  =  "lov" stem (match+e-flag, covers love/loved/loves/lover/
+          loving/lovable) — moved here from 123-1236 (⠇⠧), which
+          collided with LIVE.
+
+  A companion pair of rules suppresses this for the false-positive
+  cases found so far: C/G directly followed by "lov"+e (clove,
+  cloven, glove, gloves), and "slov"+en or "slov"+a followed by any
+  letter (Slovenia,
+  Slovene, Slovenian, Slovak, Slovakia) — so those fall through to
+  plain letter-by-letter spelling instead of misfiring as
+  LOVE-family words.
+
+4.10f SEQUENCE
+------------------
+  ⠎⠟  =  "sequenc" stem (match+e-flag, letters S+Q). Deliberately
+          narrower than a bare "sequ" stem — chosen for
+          readability and specifically so CONSEQUENCE compresses
+          to just three cells (CON+SQ). Covers sequence/sequences/
+          sequencing and, via the same e-flag trigger, consequence/
+          consequently.
+
+  ⠎⠟⠞  =  "-sequent" (⠎⠟ + letter T), a separate midendword rule,
+          covering consequent/subsequent and their -ly forms.
+
+  ⠎⠟⠇  =  SEQUEL (S+Q+L), added as its own explicit entry — doesn't
+          fall under either rule above, but is a reasonable enough
+          derivation to include on its own.
+
+  SEQUIN is deliberately NOT covered — judged not a reasonable
+  derivation of "sequ," unlike sequel. It spells normally (with the
+  ordinary "-in" ending contraction only).
+
+4.10g STITUT / TRIBUT
+--------------------------
+  ⠌⠞  =  "stitut" stem (S+T-marker combination, match+e-flag,
+          requires two preceding letters — "stitute" never stands
+          alone in real English). Covers constitute/institute/
+          substitute/destitute and their -ion/-ional/-ive forms.
+
+  ⠞⠗⠃⠞  =  "tribut" stem (letters T+R+B+T, match+e-flag). Covers
+          tribute/contribute/distribute/retribution.
+
+  ATTRIBUTE and its forms (attributed/attributes/attributing/
+  attribution) are explicit whole-word entries rather than
+  extensions of the TRIBUT stem — the doubled T in "aTTribute" gets
+  consumed by the general vowel-then-doubled-consonant contraction
+  before the TRIBUT match rule ever sees a complete "tribut" to
+  match against, so the stem rule alone doesn't reach it.
+
+4.11 Other fixed multi-cell suffixes
+-----------------------------------------
+  (⠠⠇ "ial" now covered under the -ia family, §4.10b, above)
+  ⠨⠍    ism
+  ⠌⠉    istic
+  ⠨⠛    ology
+  ⠨⠛⠌    ologist
+  ⠨⠛⠇    ological
+  ⠨⠽    ality
+  ⠰⠇    ual
+  ⠋⠇    ful
+  ⠨⠓    graph
+
+  ⠮ (2346) = word-final "-ess" after AC-/PRE-/PRO-/CON-/INTER- or
+  after a consonant+R (access, process, progress, distress) — PRESS
+  itself is its own separate sign, ⠏⠗⠮ (letters P+R + this marker),
+  in Section 9.
+
+  -MENT (⠰⠞) and -ONG (⠰⠛) are both unchanged, pre-existing Grade 2
+  signs rather than G3M inventions — included here for completeness
+  since they're easy to mistake for new assignments given the cells
+  they sit on.
+
+  Precedence note: -UAL and -IAL are checked AFTER the more
+  specific -UALIT(Y) and -IALIT(Y) patterns, so that "sexuality"
+  and "geniality"-type words contract as sex-u-ALITY / geni-i-
+  ALITY (splitting before the "ality" block) rather than sex-UAL-
+  ity / geni-IAL-ity (splitting after "ual"/"ial" and leaving "ity"
+  stranded). The rules are ordered accordingly in the table —
+  -UALIT(Y)/-IALIT(Y) declared first — since a shorter rule
+  matching the same starting position would otherwise pre-empt the
+  longer, more specific one before it ever gets a chance to fire.
+
+4.12 End-of-word-only suffixes
+-----------------------------------
+  ⠠⠾    iate
+  ⠰⠾    uate
+  ⠰⠿    ities
+  ⠨⠿    alities
+
+4.13 -ly
+-----------
+  ⠸    -ly. Normally word-final only, but may also appear mid-word
+  directly before -hood or -ness (likelihood, cleanliness).
+
+4.14 -hood / -ship
+----------------------
+  ⠓⠙    -hood  (h+d)
+  ⠩⠏    -ship  (sh+p)
+
+4.14a Medial "a" dropped before -nt / -ncy (previously undocumented)
+-------------------------------------------------------------------------
+When "ant" or "anc" appears immediately after a consonant, the "a"
+is dropped and the remaining consonants spelled plainly — NT or NC
+respectively — rather than spelling the "a" out:
+
+  ⠝⠞  =  "ant" after a consonant, before an optional "s" then a
+          word boundary, or before "ial" or "ly": constant, instant,
+          distant, grant, important(ly) — though IMPORTANT itself is
+          also a Section 8 grid word (⠐⠊), which naturally takes
+          priority over this rule for that specific word.
+  ⠝⠉  =  "anc" after a consonant, before "y", or before "i" + "al"
+          or "es": vacancy, fancy, nancy, infancy, pregnancy,
+          vacancies.
+
+Word-initial "ant"/"anc" are unaffected (the "after consonant"
+requirement can't be satisfied with nothing preceding), so ANT and
+ANCY spelled as their own bare words keep the "a." Other
+continuations that don't match the specific peek — FANCIED (i+ed,
+not i+al/es or y) — also correctly keep the "a," spelling out in
+full instead.
+
+Found via the deep audit sweep (v0.84): looked like a serious bug
+at first — VACANCY/FANCY/NANCY appeared to be silently dropping a
+letter with nothing replacing it, and five different candidate
+rules were disabled one at a time (and even all together) without
+explaining it, since none of the obvious cell-46 producers were
+actually responsible. Turned out to be this rule, confirmed
+correct and deliberate by the designer, just never written up here
+before now.
+
+4.15 Vowel-dropped Latin roots
+-----------------------------------
+When one of these common roots appears NON-INITIALLY inside a word
+(i.e. not right at the start), it is contracted by dropping its
+vowel and spelling the bare consonant skeleton with ordinary
+letters — no dedicated multi-cell sign, just the reduced spelling:
+
+  cept → cpt      duct → dct      sect → sct      struct → strct
+  tract → trct
+
+FECT, FLECT, JECT and LECT are NOT separate rules — they all fall
+out of one general pattern already in the table: any of F, J, L, R
+or T immediately followed by "ect" has that "ect" reduced to "ct",
+with the leading consonant left as an ordinary letter (so FLECT
+works because the "L" in "f-l-ect" triggers it, with the F simply
+spelled normally beforehand). This same rule also covers RECT
+(correct, direct, erect) for free, which wasn't on the original
+list. TECT also happens to fall under this same F/J/L/R/T pattern,
+though it has its own explicit rule in the table too.
+
+SPECT is a related but separate case, since "sp" is a two-letter
+cluster rather than a single letter, so it needs its own rule. It
+uses the existing "sp" cell (⠣, the same one shared by
+SPEAK/SPOKEN/SPECIAL) rather than plain s+p letters:
+  ⠣⠉⠞    spect  (sp+c+t)
+
+4.16 Prefix EX- (letter X reused)
+--------------------------------------
+  ⠭  (ordinary letter X) = prefix "ex-" at the start of a word,
+  before at least two more letters.
+A genuine word-initial X is escaped the same way as J/Q/Z (§6.1):
+prefix a dot-6 cell.
+
+  Worked example: EXPECT = EX-prefix (⠭) + PECT reduced to "pct"
+  (p+c+t, same vowel-drop logic as §4.15) = ⠭⠏⠉⠞ ("xpct").
+
+4.17a TRANS (anywhere in a word)
+--------------------------------------
+  ⠈⠴  (4-356)  =  "trans", wherever it occurs in a word: word-
+  initial (transfer, transport, translate) or mid-word
+  (intransigent, transatlantic). Not valid word-finally, but no
+  real English word ends in "trans" so this is not a live
+  restriction.
+
+4.17b -itar- infix
+--------------------------------------
+  ⠰⠜  (56-345)  =  "itar", mid-word or word-final: military,
+  sanitary, solitary, unitary. Not valid word-initially, but no
+  real English word begins with "itar" either.
+
+4.17 AU reusing CH's cell (word-initial only)
+--------------------------------------------------
+  ⠡  (the same cell used for CH, §8's change/search/character/
+  child row and choose/choice/chose/chosen) is ALSO used for
+  word-initial AU, but only when immediately followed by one of
+  B, C, D, G, N or T: aunt, Auburn, author, autobiography, etc.
+
+This is a genuine dual-use with no positional tell distinguishing
+it from CH — both produce the identical shape (⠡ + next letter) in
+the same word-initial environment. It is deliberately restricted
+to word-initial position only (not extended to post-consonant
+environments like daughter/haunt/naughty/Laura) and L is excluded
+from the trigger set specifically so that CHL- words (chlorine,
+chlorophyll) stay unambiguous. This is a narrower, higher-risk
+convention than most of the reused cells elsewhere in G3M, since
+disambiguating it on back-translation requires recognising real
+English letter sequences rather than relying on structural cues
+(spacing, sign length, word position) the way other reused cells
+do — kept deliberately small in scope for that reason.
+
+================================================================
+5. PREFIXES
+================================================================
+
+  ⠟    pro    before a consonant (see also §3.7)
+  ⠉⠍   com
+  ⠎⠃   sub
+  ⠪    re-    resolved as of v0.72, fully widened as of v0.74.
+                Reuses ⠪ ("or"), same cell as §3.1 — ⠪ still never
+                opens a word standalone-"or"-style (§3.1), so
+                there's no collision. Fires on "re" followed by
+                essentially any letter now (regain, rebel, remind,
+                reopen, reunite, reassure, reelect...), governed by
+                an explicit exclusion list rather than a vowel/
+                consonant restriction: REUTERS, REAP(+ed/ing/er),
+                REAR(+ed/ing/ward/most), REAM(+s), REAGENT,
+                REED(+s), REEF(+s), REEL(+s/ed/ing), REEK(+ed/ing),
+                and REEVE(+s) are all explicitly suppressed — real,
+                ready, reach, read and reason were never at risk in
+                the first place, each having its own more specific
+                sign that takes priority regardless of how this
+                rule is shaped. REMB- and REMM- are also suppressed
+                (blanket stem, not endword-anchored like the rest of
+                this list) specifically to keep proper names like
+                REMINGTON and REMBRANDT from being swept up — found
+                and fixed during the table-reorganization sweep
+                (v0.86), where these two entries turned out to have
+                no documentation explaining their purpose at all.
+                Exclusions are inflection-aware
+                (endword-anchored) rather than blanket substring
+                suppression — an earlier attempt at the latter
+                incorrectly also blocked genuine prefix words that
+                happen to start with an excluded stem (REAPPEAR
+                contains "reap," REELECT contains "reel," REEDUCATE
+                contains "reed") until corrected. REALIGN and
+                REALLOCATE were also being swept up by REAL's own
+                sign (since both literally start with "real") —
+                fixed with explicit entries decomposing each as
+                RE-prefix + the underlying word's own existing
+                sign (ALIGN's plain letters, ALLOCATE's own
+                compression), taking priority over REAL's sign by
+                specificity. REAL/REALLY/UNREAL confirmed unaffected.
+
+  ⠬    un-   may appear in any word position EXCEPT as a
+                standalone whole word (i.e. prefix or mid-word only).
+  This is what makes it safe to reuse ⠬ for the unrelated
+  standalone whole word "now" in §7: "un-" can never stand alone,
+  and "now" never appears attached to further letters, so the two
+  can never actually collide in context.
+
+  This cell is in fact shared THREE ways, not two: ⠬ is also the
+  ordinary, unchanged Grade 2 sign for the suffix "-ing" (this is
+  the source of the very first open question raised about this
+  cell, back in early drafts — "un- complementary with -ing"). The
+  three uses are disambiguated entirely by position: standalone =
+  "now"; word-final with nothing following = "-ing"; prefix or
+  mid-word position = "un-".
+
+  One more wrinkle this creates: -INGLY words (lovingly, knowingly)
+  end in the exact same ⠬⠸ sequence ("-ing" + "-ly") that "-un-"
+  immediately followed by "-ly" would also produce. The endword
+  -UNLY rule (⠥⠝⠸, spelling "un" out as ordinary letters U+N rather
+  than using ⠬) exists specifically to keep that case out of the
+  way, so ⠬ directly followed by ⠸ can be read unambiguously as
+  "-ingly" without a competing "-un-...-ly" reading.
+
+================================================================
+6. SPECIAL MECHANISMS
+================================================================
+
+6.1 Escaping j / q / z
+---------------------------
+Prefix a single dot-6 cell (⠠) to force a literal J/Q/Z reading
+where the plain cell would otherwise be read as a contraction.
+
+6.1a O'-surnames
+--------------------
+"O'Brien", "O'Neill" etc. are handled with `begword o'` rules
+(⠕⠄, letter O + apostrophe cell). This is unrelated to the general
+letter-sign mechanism, but interacts with it: liblouis, by default,
+inserts a disambiguating letter-sign before an isolated single
+letter — and a capital letter immediately followed by an apostrophe
+was being treated as exactly that case, producing a spurious
+letter-sign before every O'-surname despite the dedicated `begword`
+rule. The actual fix isn't a dictionary entry at all: liblouis's
+`noletsignafter` opcode already exempts apostrophe and period by
+default, but this table had never declared it, so the default
+wasn't active. Adding `noletsignafter '’` (both straight and curly)
+resolved it — verified against O'Brien/O'Neill/O'clock and checked
+against don't/can't/it's/I'm/y'all/rock'n'roll for no regressions.
+
+6.1b SOME-/EVERY- + ONE/WHERE
+------------------------------------
+  ⠎⠐⠕  =  SOMEONE   (letter S + dot5 + letter O)
+  ⠎⠐⠱  =  SOMEWHERE (letter S + dot5 + letter W)
+  ⠑⠐⠕  =  EVERYONE   (letter E + dot5 + letter O)
+  ⠑⠐⠱  =  EVERYWHERE (letter E + dot5 + letter W)
+
+Built from SOME/EVERY's own distinguishing letter (S/E) rather
+than their full established signs, specifically so SOME itself
+keeps its ordinary joining behaviour uninterrupted elsewhere.
+Deliberately parallel constructions — SOME and EVERY both
+contribute just their first letter, then dot5, then ONE's or
+WHERE's first letter.
+
+6.1c -BODY compounds
+------------------------
+  ⠎⠃⠙  =  SOMEBODY (S+B+D consonant skeleton)
+  ⠝⠃⠙  =  NOBODY   (N+B+D, same pattern)
+
+6.1d ANY + WHERE/HOW: fused vs. genuinely separate
+-------------------------------------------------------
+  ⠈⠯⠐⠱  =  ANYWHERE, as one word — ANY's full sign directly
+           followed by WHERE's, no space.
+  ⠈⠯⠈⠬  =  ANYHOW, as one word — same idea with HOW.
+
+ANY is a joinword (§6.2), so it would ordinarily fuse to
+*whatever* follows it with no space — which is correct when the
+input genuinely is the single word "anywhere"/"anyhow", but wrong
+if "any" and "where"/"how" happen to be two separate, space-
+separated words in the source text (rare, but possible — "pick
+any. However..." isn't this case, but a genuine "any" ending one
+thought immediately before an unrelated "where"/"how" starting the
+next could be). A pair of explicit rules defeats the automatic
+join specifically for this word pair when a real space is present
+in the input, preserving it in the output — verified via
+lou_translate: "anywhere" outputs with no space, "any where"
+(typed with a literal space) outputs with the space intact.
+
+6.2 Sequencing of two-cell word signs
+------------------------------------------
+A two-cell word sign whose FIRST cell is ⠈, ⠘, ⠐, or ⠸ may be joined directly to the FOLLOWING word (no space),
+provided that sign is only ever found as a whole word (never as a
+part-word contraction elsewhere).
+
+Confirmed exceptions (signs that do NOT get this joining privilege,
+because they also have one or two further derivations of their
+own): AMONGST, OURS, HERS, YOURS, DOINGS, GOINGS. There may be a
+few others not yet listed.
+
+  Worked example: "amongst" = AMONG-sign + standard -st contraction
+                  =  ⠐⠁⠌
+  But because AMONG is one of the excepted signs, it may NOT also
+  be joined directly to a following separate word: the two-word
+  sequence "among still" must be written with a space, even though
+  the AMONG sign could otherwise sequence.
+
+Confirmed list of two-cell signs that DO sequence (as implemented):
+  about, all, along, also, among, another, any, anybody, anyone,
+  anything, around, been, began, begun, being, brought, came,
+  comes, coming, despite, doing, done, during, else, entire, even,
+  everybody, everything, furthest, gave, going, gone, had, having,
+  he, her, here, him, his, how, however, if, inside, instead,
+  into, knew, knowing, least, liking, many, may, might, most, my,
+  no, none, nothing, often, once, only, other, our, outside,
+  putting, quality, quantity, query, same, several, she, similar,
+  since, some, something, than, their, then, these, they, those,
+  though, through, too, unless, until, up, upon, went, when,
+  where, whether, while, who, whole, whose, why, within, without,
+  wrote, yet, your
+
+  INTO is the one listed sign that does not sequence with a
+  following ARE, BE or IS (§3.3a).
+
+  PRESENT and PREVENT deliberately do NOT sequence, despite fitting
+  the pattern otherwise — added briefly during the v0.77 audit,
+  then removed again by the designer's explicit call: both compound
+  too frequently (representative, prevention, presently, and many
+  others) for automatic joining with a following separate word to
+  be safe. Left as plain "always" signs instead.
+
+  THROUGH sequences normally ("walked through the door" joins
+  correctly), but THROUGH immediately followed by the separate
+  words "out" or "put" is a deliberate exception — without it,
+  "through out" and "through put" would be visually identical to
+  the single words THROUGHOUT/THROUGHPUT. Handled the same way as
+  the ANY + WHERE/HOW case in §6.1d: an explicit space-preserving
+  entry for each two-word sequence. THROUGHOUT and THROUGHPUT
+  themselves were already correctly compressed as single words
+  before this fix and needed no changes.
+
+  This full list was cross-checked against the table directly as
+  of v0.77 (joinword entries) rather than assumed — ABOUT,
+  ENTIRE, INTO and KNOWING were already correctly implemented but
+  had never been added to this list; all four verified sequencing
+  correctly before being added here. Every joinword in the table
+  was individually re-tested against real translation as part of
+  the same pass — zero failures.
+
+  (AND, FOR, OF, THE, WITH, TO, AT, AN and "I am" sequence too, but
+  via a separate single-cell mechanism, not this two-cell one.)
+
+  ALONE is NOT on this list — it's a regular 2-cell abbreviated
+  word (⠁⠕, same family as the abbreviations in Section 9),
+  not part of the sequencing system. This also resolves the
+  ALONE/ONCE collision: ONCE keeps ⠈⠕ uncontested.
+
+  One collision resolved: JOINT deleted entirely — it derives from
+  JOIN via the ordinary stem rule, so DESPITE keeps ⠐⠚ uncontested.
+
+  WELL and EXAMPLE were deliberately left as non-sequencing
+  (WELL stays as its existing plain form; EXAMPLE stays a sufword).
+
+  THOUGH, WHILE and THROUGH are now sequencing (added in v0.77,
+  alongside a wider fix — see the v0.77 changelog entry). WHO'S
+  still does not appear in the table at all, sequencing or
+  otherwise.
+
+  A separate mechanism handles ALL/EACH/ENOUGH/FEW/MANY/MOST/NONE/
+  ONE/SEVERAL/SOME immediately followed by "of" (all of, most of,
+  some of...): each quantifier keeps its own established sign, with
+  OF's own marker (⠷) appended directly, no space — e.g. "all of" =
+  ALL's grid sign + ⠷, "each of" = ⠡ (EACH, §7) + ⠷. This is a
+  phrase-level joining rule, not part of the two-cell sequencing
+  system above. (Corrected here — this reference previously said
+  the whole pair collapses to a single fixed ⠷⠅ regardless of which
+  quantifier is used; verified via lou_translate that this isn't
+  what the table actually does, and the actual behaviour is the
+  more useful one, since it keeps the quantifier distinguishable on
+  back-translation rather than collapsing ten different words to
+  one shape.)
+
+6.3 The stem rule
+---------------------
+A two-cell (or longer) word sign or abbreviation whose first cell
+is not a right-hand prefix cell may stand for the STEM of its word
+plus an ordinary suffix (e.g. KNOW + s = "knows", KNOW + n-sign =
+"known", PUT + s = "puts"). Where the stem sign ends in an
+orthographic "e" that would otherwise stand alone as its own cell,
+that "e" is dropped.
+
+================================================================
+7. SINGLE-CELL WHOLE-WORD SIGNS
+================================================================
+
+  know   ⠅   (replaces Grade 2)
+  put    ⠏
+  each   ⠡
+  enough ⠢   (distinct from the "en" part-word use of the same
+                   cell — position disambiguates, as elsewhere)
+  them   ⠣
+  now    ⠬   (see §5 — safe reuse with the "un-" prefix, since
+                   "now" only ever stands alone)
+
+(Plus the seven sequencing signs are/be/has/is/to/was/were listed
+in §3.2, which also function as ordinary whole words under the
+conditions given there.)
+
+================================================================
+8. TWO-CELL WORD-SIGN TABLE
+================================================================
+
+Format per entry: word ⠈⠁(dot-code). Cells are grouped in rows by
+shared second cell; the four columns correspond to first cells
+⠈ / ⠘ / ⠐ / ⠸ respectively (blank where no sign has been
+assigned in that column).
+
+  act ⠈⠁  |  appear ⠘⠁  |  among ⠐⠁  |  all ⠸⠁
+  better ⠈⠃  |  bear ⠘⠃  |  bring ⠐⠃  |  brought ⠸⠃
+  cause ⠈⠉  |  clear ⠘⠉  |  certain ⠐⠉  |  course ⠸⠉
+  doing ⠈⠙  |  difficult ⠘⠙  |  day ⠐⠙  |  done ⠸⠙
+  else ⠈⠑  |  everybody ⠘⠑  |  ever ⠐⠑  |  everything ⠸⠑
+  fact ⠈⠋  |  feel ⠘⠋  |  father ⠐⠋  |  follow ⠸⠋
+  going ⠈⠛  |  began ⠘⠛  |  general ⠐⠛  |  gone ⠸⠛
+  having ⠈⠓  |  hear ⠘⠓  |  here ⠐⠓  |  had ⠸⠓
+  if ⠈⠊  |  idea ⠘⠊  |  important ⠐⠊  |  (unassigned)
+  join ⠈⠚  |  object ⠘⠚  |  despite ⠐⠚  |  large ⠸⠚
+  knowing ⠈⠅  |  back ⠘⠅  |  knowledge ⠐⠅  |  knew ⠸⠅
+  liking ⠈⠇  |  least ⠘⠇  |  less ⠐⠇  |  (unassigned)
+  may ⠈⠍  |  most ⠘⠍  |  mother ⠐⠍  |  many ⠸⠍
+  no ⠈⠝  |  ⠘⠝ (unclaimed) |  name ⠐⠝  |  nothing ⠸⠝
+  once ⠈⠕  |  other ⠘⠕  |  one ⠐⠕  |  only ⠸⠕
+  putting ⠈⠏  |  person ⠘⠏  |  part ⠐⠏  |  purpose ⠸⠏
+  quantity ⠈⠟  |  query ⠘⠟  |  question ⠐⠟  |  quality ⠸⠟
+  range ⠈⠗  |  respond ⠘⠗  |  right ⠐⠗  |  rule ⠸⠗
+  same ⠈⠎  |  since ⠘⠎  |  some ⠐⠎  |  something ⠸⠎
+  take ⠈⠞  |  ⠘⠞ (unclaimed) |  time ⠐⠞  |  too ⠸⠞
+  up ⠈⠥  |  upon ⠘⠥  |  under ⠐⠥  |  usual ⠸⠥
+  vary ⠈⠧  |  leave ⠘⠧  |  over ⠐⠧  |  left ⠸⠧
+  want ⠈⠺  |  word ⠘⠺  |  work ⠐⠺  |  world ⠸⠺
+  exact ⠈⠭  |  except ⠘⠭  |  exist ⠐⠭  |  example ⠸⠭
+  yet ⠈⠽  |  year ⠘⠽  |  young ⠐⠽  |  your ⠸⠽
+  similar ⠈⠵  |  single ⠘⠵  |  ask ⠐⠵  |  several ⠸⠵
+  (SINGLE extends to singly/singularity/singularities via its own
+  match rule; SEVERAL extends to severally the same way — see
+  §9's note on the letter-mnemonic+e-flag paradigm)
+  any ⠈⠯  |  anybody ⠘⠯  |  anyone ⠐⠯  |  anything ⠸⠯
+  force ⠈⠿  |  further ⠘⠿  |  fortune ⠐⠿  |  furthest ⠸⠿
+  offer ⠈⠷  |  office ⠘⠷  |  often ⠐⠷  |  occur ⠸⠷
+  then ⠈⠮  |  these ⠘⠮  |  there ⠐⠮  |  their ⠸⠮
+  within ⠈⠾  |  without ⠘⠾  |  wrong ⠐⠾  |  wrote ⠸⠾
+  change ⠈⠡  |  search ⠘⠡  |  character ⠐⠡  |  child ⠸⠡
+  they ⠈⠣  |  speak ⠘⠣  |  sight ⠐⠣  |  special ⠸⠣
+  she ⠈⠩  |  share ⠘⠩  |  short ⠐⠩  |  close ⠸⠩
+  than ⠈⠹  |  those ⠘⠹  |  through ⠐⠹  |  though ⠸⠹
+  who ⠈⠱  |  whose ⠘⠱  |  where ⠐⠱  |  whole ⠸⠱
+  when ⠈⠫  |  whether ⠘⠫  |  why ⠐⠫  |  while ⠸⠫
+  answer ⠈⠻  |  weak ⠘⠻  |  went ⠐⠻  |  away ⠸⠻
+  outside ⠈⠳  |  about ⠘⠳  |  ought ⠐⠳  |  our ⠸⠳
+  origin ⠈⠪  |  ordinary ⠘⠪  |  order ⠐⠪  |  organ ⠸⠪
+  (organic extends organ: ⠸⠪⠉)
+  around ⠈⠂  |  another ⠘⠂  |  along ⠸⠂
+  concern ⠈⠒  |  consider ⠘⠒  |  control ⠐⠒  |  continue ⠸⠒
+  different ⠈⠲  |  direct ⠘⠲  |  during ⠐⠲  |  down ⠸⠲
+  happen ⠈⠢  |  enter ⠘⠢  |  entire ⠐⠢  |  even ⠸⠢
+  face ⠈⠖  |  fear ⠘⠖  |  find ⠐⠖  |  found ⠸⠖
+  agree ⠈⠶  |  begun ⠘⠶  |  govern ⠐⠶  |  gave ⠸⠶
+  (GOVERN is an "always" sign rather than joinword/word, so it
+  extends into government/governments/ungovernability/ungovernable
+  automatically — needed given how often it appears as part of a
+  longer word rather than standalone.)
+  he ⠈⠦  |  him ⠘⠦  |  his ⠐⠦  |  her ⠸⠦
+  inside ⠈⠔  |  instead ⠘⠔  |  inter ⠐⠔  |  interest ⠸⠔
+  write ⠐⠴  |  written ⠸⠴
+  strange ⠈⠌  |  strength ⠘⠌  |  straight ⠐⠌  |  strong ⠸⠌
+  how ⠈⠬  |  however ⠘⠬  |  until ⠐⠬  |  unless ⠸⠬
+  practise ⠈⠼  |  present ⠘⠼  |  prevent ⠐⠼  |  particular ⠸⠼
+  also ⠸⠄  [⠈⠄, ⠘⠄, ⠐⠄ intentionally left blank — reserved
+                   for user-definable/personal abbreviations, not
+                   part of the standard G3M spec]
+
+‡ = still open — see Section 10 for details.
+
+NOTE: "identify" is no longer part of this systematic table — it's
+now the 3-cell abbreviation IDF in Section 9, alongside IDENTITY
+(IDT) and their derived forms. "DESPITE" (⠐⠚, an invariant word
+that sequences) takes over the slot "identify" used to occupy;
+"decide" is also no longer here — it's the 3-cell abbreviation in
+Section 9.
+
+================================================================
+9. ABBREVIATED WORDS (two- and three-cell)
+================================================================
+
+Several entries below (DEFINE, DECIDE, ISSUE, LOVE, etc.) use a
+"letter-mnemonic + silent-e flag" pattern: the word is reduced to
+its most identifying consonant(s), and a silent final "e" becomes
+an internal flag rather than a literal cell. This lets ED, ER, S,
+ES and ING attach directly with no special handling, and often
+ABLE/ABILITY and other vowel-initial extensions too (e.g. LOVE →
+LOVABLE, ISSUE → ISSUANCE) since the flag's trigger can include
+"a" as well as "e"/"i". Irregular derivatives that don't fit this
+pattern (DEFINITE from DEFINE) get their own separate entry.
+
+  absolute ⠁⠃⠞      accord ⠁⠉⠙
+  achieve ⠁⠡⠧       acquire ⠁⠟
+  acquisition ⠁⠟⠰⠼   altogether ⠁⠞⠛
+  alone ⠁⠕            clarify ⠉⠇ (+ify)
+  appropriate ⠁⠏       approach ⠁⠏⠡
+  approximate ⠁⠏⠭ available ⠁⠧⠘
+  begin ⠃⠛            behave ⠆⠓⠧
+  believe ⠆⠇⠧     belief ⠆⠇⠋
+  best ⠃⠌               body ⠃⠙
+  book ⠃⠅               both ⠃⠹
+  break ⠃⠗⠅        brief ⠃⠋
+  broken ⠃⠗⠅⠢     kept ⠅⠏⠞
+  slept ⠎⠇⠏⠞
+  cannot ⠉⠝†          charge ⠡⠛
+  chief ⠡⠋             choose ⠡⠎
+  chose ⠡⠵            chosen ⠡⠎⠢
+  choice ⠡⠉           check ⠡⠅
+  did ⠙⠙              does ⠙⠎
+  decide ⠙⠉⠙       decision ⠙⠉⠨⠼
+  decisive ⠙⠉⠨⠧
+  determine ⠙⠞⠍  develop ⠙⠧⠏
+  define ⠙⠋           detail ⠙⠞⠇
+  depend ⠙⠏          dependent ⠙⠏⠞
+  enquire ⠢⠟         environment ⠢⠧⠞
+  environmental ⠢⠧⠞⠇  inquisitive ⠔⠟⠧
+  requisite ⠗⠟⠞
+  require ⠗⠟          requisition ⠗⠟⠰⠼
+  off ⠋⠋              fuck ⠋⠅
+  firm ⠋⠗⠍       family ⠋⠍⠸
+  frequent ⠋⠟       function ⠋⠝
+  figure ⠋⠛⠗
+  get ⠛⠞            give ⠛⠧
+  goes ⠛⠎            gift ⠛⠋⠞
+  group ⠛⠏          human ⠓⠍⠝
+  gram ⠛⠗⠍           grammatic ⠛⠗⠍⠞⠉
+  half ⠓⠇⠋        help ⠓⠇⠏
+  hope ⠓⠏            hour ⠓⠗
+  identify ⠊⠙⠋     identity ⠊⠙⠞
+  immediate ⠊⠍⠍
+  identities ⠊⠙⠞⠎  identical ⠊⠙⠞⠉⠇
+  inquire ⠔⠟         issue ⠊⠎⠥
+  inquisition ⠔⠟⠰⠼
+  junction ⠚⠝        judge ⠚⠙⠛
+  kind ⠅⠙
+  keep ⠅⠏             knows ⠅⠎
+  known ⠅⠝†           life ⠇⠋
+  maybe ⠍⠃            walk ⠺⠇⠅
+  talk ⠞⠇⠅            sleep ⠎⠇⠏
+  nice ⠝⠉             home ⠓⠍
+  place ⠏⠇⠉           room ⠗⠍
+  hold ⠓⠇⠙            game ⠛⠍
+  five ⠋⠧
+  long ⠇⠛‡           look ⠇⠅
+  learn ⠇⠝           level ⠇⠧⠇
+  love ⠸⠇ (clove/glove/Slovenia excepted, see §4.10e)
+  language ⠇⠝⠚
+  likes ⠇⠎
+  let ⠇⠞             live ⠇⠧
+  last ⠇⠌              maybe ⠍⠃
+  made ⠍⠙             manage ⠍⠛
+  make ⠍⠅              material ⠍⠇
+  member ⠍⠍           method ⠍⠹⠙
+  message ⠍⠎⠛         forward ⠋⠺⠙
+  middle ⠍⠙⠇          month ⠍⠹
+  meet ⠍⠞
+  move ⠍⠧ (trigger class [ghaei], also covers movie)  necessary ⠝⠑⠉
+  need ⠝⠙            norm ⠝⠍
+  non ⠝⠝            note ⠝⠞
+  notice ⠝⠞⠉     near ⠝⠗
+  next ⠝⠭           piece ⠏⠉
+  proof ⠏⠋           people ⠏⠏⠇
+  prior ⠏⠗⠗
+  puts ⠏⠎            possible ⠏⠎ (+ble)
+  press ⠏⠗⠮           compact ⠏⠉⠞
+  perhaps ⠏⠻⠓ (standard Grade 2 contraction, P + -er sign + H)
+  approve ⠁⠯⠧          appoint ⠁⠯⠞
+  point ⠏⠞          prove ⠏⠧
+  provide ⠏⠧⠙   past ⠏⠌
+  quest ⠟⠌           quick ⠟⠅
+  reach ⠗⠡
+  recent ⠗⠉           read ⠗⠙
+  record ⠗⠉⠙
+  refer ⠗⠋           regard ⠗⠛
+  response ⠘⠗⠵
+  reason ⠗⠝         report ⠗⠏
+  real ⠗⠇            second ⠎⠉⠙
+  sign ⠎⠛            seem ⠎⠍
+  social ⠎⠉            suggest ⠎⠛⠌
+  sex ⠎⠭
+  specialist ⠸⠣⠌
+  stuff ⠌⠋
+  responsible ⠘⠗⠎ (+ble)  responsive ⠘⠗⠎⠧
+  soon ⠎⠝            system ⠎⠌⠍
+  together ⠞⠛       therefore ⠹⠋
+  think ⠹⠅            toward ⠞⠺
+  thus ⠹⠎            third ⠹⠙
+  took ⠞⠅             taken ⠞⠅⠢
+  tell ⠞⠇            told ⠞⠇⠙
+  type ⠞⠏           true ⠞⠗
+  trust ⠞⠗⠌      truth ⠞⠗⠹
+  voice ⠧⠉            value ⠧⠇
+  view ⠧⠺
+  week ⠺⠅             woman ⠺⠍⠝
+  women ⠺⠍⠢       worse ⠺⠎
+  worst ⠺⠌            wait ⠺⠞
+  watch ⠺⠡            worth ⠺⠹
+  wholly ⠸⠱⠸
+  yesterday ⠽⠙      spoke ⠣⠅
+  spoken ⠣⠅⠢        shalt ⠩⠞
+  stood ⠌⠙             stop ⠌⠏
+
+† and ‡ = see notes below.
+
+  Note (†): CANNOT (⠉⠝, "cn") and KNOWN (⠅⠝, "kn") are
+  each mnemonic two-letter abbreviations, not compounds of smaller
+  signs. Because of this, the literal word-sequences "can" + "not"
+  and "know" + "not" must always keep a space between them — if
+  written without a space they would be visually indistinguishable
+  from CANNOT / KNOWN respectively. (This is also why "can" is not
+  among the words permitted to zero-space-sequence with a following
+  "not" in §3.10 — only could/do/did/does/have/need/shall/should/
+  will/would may do that.)
+
+================================================================
+10. OPEN QUESTIONS / ITEMS TO CONFIRM
+================================================================
+
+Resolved since v0.8:
+  - §3.5, sign 12346 after a consonant: confirmed literally A-N-D.
+  - §4.7 (dots 156): mid-word -es is triggerable before B, D, F, G,
+    M, N, P, R, V or W, with possible exceptions for proper names.
+  - §4.5: "ment" is confirmed as the plain pre-existing Grade 2 sign.
+  - The dot-8 verbatim punctuation marker is added directly onto
+    the punctuation cell itself (not a separate prefix cell). This
+    does create a small number of genuine conflicts, handled with
+    individual case-by-case workarounds as they surface.
+  - §4.8-4.10: ANC-family takes 46, ENC-family takes 56 — they are
+    NOT written identically. The same 46-vs-56 split has been
+    applied to reconcile Series Two/Three (S-suffix family on 46,
+    T-suffix family on 56), which earlier drafts had both on 46 —
+    please double check that reconciliation is correct.
+  - §3.9: "wood" was a straightforward mistake, not a stand-in for
+    "would" — removed from the list entirely (WOULD was never
+    meant to take the general dot-3 negative suffix; "wouldn't"
+    keeps its own explicit whole-word form).
+
+Resolved since v0.1: dots-46 three-series behaviour; hyphen =
+cell-boundary reading throughout; §6.2 exceptions (amongst, ours,
+hers, yours, doings, goings).
+
+Resolved since v0.2: has/was/were vs. quote-mark overlap (context);
+"fuck" (124-13) confirmed intentional; and the following code
+collisions, now fixed:
+  - feel/father: now 45-124 / 5-124 (no longer clash with difficult/day)
+  - decide: now 5-245 (Section 8); removed from the abbreviations
+    list entirely (Section 9) — no more cross-table conflict
+  - present: now appears only once (45-3456); 45-12345 is now "query"
+  - choose/child: 456-16 now belongs solely to "child"; "choose"
+    re-added to Section 9 as 16-234, with "chosen" = choose + the
+    26-stem-suffix, consistent with the stem rule
+
+Resolved since v0.4:
+  - cannot/known: not actually a code clash — CANNOT is the mnemonic
+    abbreviation "cn" (14-1345), distinct from KNOWN's "kn"
+    (13-1345). The apparent duplicate was a digit typo (13 for 14)
+    in the source. See the note in Section 9.
+  - §3.8 chaining: TO may follow another sequencing sign as a second,
+    consecutively-chained sign; no other pair of the seven chains.
+    (Superseded in v0.90: all seven now chain freely, §3.3b.)
+
+Added in v0.5: underscore (dots 3678, ⣤) — see Section 2.
+
+Resolved since v0.6:
+  - Quote assignment: confirmed " (U+0022) = 2356 and ' (U+0027) =
+    dot 3 — this reference had it backwards before; now fixed
+    (§2). The curly quotes were already correct (indexed by their
+    own Unicode codepoints, distinct characters).
+  - decide/despite: DESPITE legitimately owns 5-245 (an invariant
+    word that sequences) and stays in Section 8. DECIDE is now the
+    3-cell abbreviation 145-14-145 (Section 9), with DECISION and
+    DECISIVE derived from it by appending the existing ISION/ISIVE
+    suffix signs.
+  - identify/identity: no longer share a code. IDENTIFY is now
+    24-145-124 ("idf"), IDENTITY is 24-145-2345 ("idt"), with
+    IDENTITIES and IDENTICAL derived from IDENTITY (Section 9).
+  - backtick: now 4-8, no longer collides with "<".
+  - The practise row (practise/present/prevent/particular, 3456)
+    and the quantity row (quantity/query/question/quality, 12345)
+    are confirmed correct as documented — the table had drifted on
+    these (practise's derivations and "particular" had picked up
+    the wrong family code), not the reference. Table fixed to match.
+
+Resolved since v0.7:
+  - "long": Section 8's 456-123 entry confirmed stale; removed. The
+    only valid code is 123-1245 (Section 9).
+  - "un-" (346) may appear in any word position EXCEPT as a
+    standalone whole word. That's also what makes it safe to reuse
+    346 for the unrelated standalone word "now" (§5, §7) — the two
+    contexts never overlap.
+
+RESOLVED as of v0.80: A's joining onto a following AS was clarified
+by the designer as never having been a real requirement — "a as"
+(A before AS) isn't meant to join at all; the earlier note was
+based on a misreading of intended direction, not a genuine gap.
+
+STILL OPEN as of v0.81: nothing outstanding on the joining-logic
+work specifically. General lessons from this stretch of work, worth
+keeping for any future multipass work on this table:
+  - The "attribute" opcode only works on character strings, not
+    dot-pattern numbers — use "swapdd" for any class defined by raw
+    dot patterns, even if it's only ever used in test parts.
+  - Conditions placed after a closing "]" in a pass-rule test don't
+    appear to be evaluated at all in this liblouis build — confirmed
+    by testing both a positive and negated form of the same
+    condition and getting identical output either way. The working
+    alternative is a separate, more specific rule that matches the
+    full pattern (including what would have been the trailing
+    condition) and reproduces it unchanged, so it wins by length
+    over the more general rule when that condition is met.
+  - When hunting for a rule that isn't behaving as expected, check
+    for older, cruder versions of the same idea still sitting in
+    the file before assuming the new rule's own logic is wrong —
+    found and removed four separate "zombie" rules this session
+    that were silently overriding careful new work, in every case
+    doing the same thing the new rule was meant to do but without
+    the nuance being added.
+  - Virtual dot 9 does not survive as the leading cell of a single-
+    letter `word` definition (confirmed: a real dot in the same
+    position survives fine) — apparently tied to liblouis's
+    automatic noletsign handling for single-letter words. If a
+    future rule needs to detect "this is genuinely the whole word,"
+    dot9-tagging won't work for a single-letter target the way it
+    does everywhere else in this table.
+  - When a test's "zero spaces" check spans a whole phrase rather
+    than the specific boundary being tested, unrelated spaces
+    elsewhere in the phrase can produce false failures — cost a full
+    round of misdiagnosis on the IS/ARE+pronoun work before being
+    caught. Check the specific cell boundary in question, not the
+    whole output.
+
+RESOLVED as of v0.76: MANAGE settled (M+G — this reference had
+said M+J since early on, but the table was right; documentation
+corrected to match, not the other way around). CAPSIZE merged into
+the SIZE mechanism. -ise/-ize catalogue considered closed, per the
+designer, barring exceptions found through ordinary use — see
+§4.1b for the final note.
+
+RESOLVED as of v0.74: RE-rule fully widened. See v0.74 changelog
+entry for details.
+
+Filled in v0.9: 456-123 (the slot vacated by "long") is now "love".
+
+Done in v0.10: removed the dead 29/129 virtual-marker system entirely
+(it never actually controlled sequencing — that's the native
+`joinword` opcode's job). Compiled the real sequencing list from
+`joinword` usage (§6.2). Promoted BROUGHT to sequence (KNEW already
+did); WELL and EXAMPLE deliberately left non-sequencing.
+
+Done in v0.11: ALONE resolved as a plain 2-cell abbreviation
+(1-135), removed from the sequencing list — this also clears the
+ALONE/ONCE collision. DESPITE/JOINT collision still open.
+
+Done in v0.12: JOINT deleted entirely (derives from JOIN via the
+stem rule) — clears the DESPITE/JOINT collision, DESPITE keeps
+5-245. No collisions currently outstanding.
+
+Done in v0.13: 456-12456 filled with "away" (§8). Added "enough"
+as a single-cell whole word (dots 26, §7) — it was believed to
+already be there but wasn't; now added, distinct from the existing
+"en" part-word use of the same cell.
+
+Done in v0.14: Added judge (GJ, 1245-245), level (LVL,
+123-1236-123), and method (MTHD, 134-1456-145) to Section 9.
+Method was already in the table; judge and level were not (same
+situation as "enough" last round) — added to both files.
+
+Done in v0.15: Added 19 more abbreviations to Section 9 — depend,
+dependent, figure, gram, grammatic, half, help, immediate,
+language, month, prior, quick, record, response, social, suggest,
+think, toward, view. All were already present in the table.
+
+Deliberately NOT added, per designer's call:
+  - confident (an old, abandoned experiment)
+  - expect, struct (both derivations from a not-yet-provided list
+    of part-word contractions)
+  - behavior/behaviour/behavioral/behavioural (mechanical
+    derivations from BEHAVE + stem rule, no separate entry needed)
+  - referral (mechanical derivation from REFER + stem rule)
+  - good, great (already plain Grade 2 contractions, not new to G3M)
+
+Done in v0.16: "whole" fixed — the stray "always" entry (wrong
+code, 456-125) is now a proper "word" entry at the correct code
+(456-156), matching the joinword entry. This is the standard
+pattern for this class of sign: "joinword" alone only contracts
+when actually joining to the next word; the paired "word" entry is
+needed for it to also read as its contracted form when standing
+alone. No collisions currently outstanding.
+
+Done in v0.17: Filled three of the ten open two-cell slots —
+issue (456-24), control (5-25), around (4-2).
+
+Done in v0.18: Corrected a long-standing documentation error — ASK
+is actually 5-1356 in the table, not 4-1356 as this reference had
+always shown. The row is now filled out correctly: similar
+(4-1356), single (45-1356), ask (5-1356, unchanged), several
+(456-1356). The "also" row's three empty slots (4-3, 45-3, 5-3)
+are being left as intentionally-blank, user-definable space rather
+than filled with standard G3M signs — a new category, not an
+oversight.
+
+Done in v0.19: SIMILAR, SINGLE, and SEVERAL promoted to sequencing
+signs (joinword+word pairs), per test-translation feedback. Also
+caught AROUND missing from the §6.2 sequencing list despite already
+being a joinword since v0.17 — added.
+
+Done in v0.20: Converted Sections 1-9 and the Appendix to Unicode
+braille only, removing the redundant parallel dot-number notation
+throughout (tables, suffix/prefix lists, and inline prose mentions
+that had a specific sign shown alongside its digits). Left as-is:
+Section 10's historical changelog (numeric-only, no accompanying
+Unicode was ever shown there, so nothing was actually duplicated),
+and generic mentions like "dot 7 for capitalisation" or "dot 8
+verbatim marker" that describe a mechanism applied to arbitrary
+other letters rather than naming one specific fixed sign.
+
+Done in v0.21: Documented -ly (⠸, §4.13) — previously in the table
+but missing from the reference entirely. Also added the mid-word
+"-liness" pattern (cleanliness etc.) to the table, mirroring the
+existing "-lihood" rule (likelihood) which already covered the
+hood case.
+
+Done in v0.22: Documented -hood/-ship (§4.14), the vowel-dropped
+Latin roots cept/duct/fect/flect/ject/lect/sect/struct/tect/tract
+and the related SPECT sign (§4.15), and the EX- prefix reusing
+letter X, with its J/Q/Z-style escape for genuine word-initial X
+(§4.16). Most of this was already in the table (hood, ship, cept,
+duct, sect, struct, tect, tract, the EX- prefix, the X-escape, and
+EXPECT itself were all already there, just undocumented) — only
+FECT, FLECT, JECT, LECT and SPECT were genuinely missing, and have
+now been added to match the established pattern.
+
+Done in v0.23: FECT, FLECT, JECT and LECT were actually already
+covered — a single existing rule reduces "ect" to "ct" after any
+of F/J/L/R/T, which also gives RECT for free (correct, direct,
+erect). My four "new" additions were pure duplicates and have been
+removed, leaving just SPECT (genuinely new, since "sp" is a
+two-letter cluster the general rule doesn't reach). §4.15 rewritten
+to describe the actual mechanism.
+
+Done in v0.24: ISSUE and LOVE converted from arbitrary two-cell
+table-slot codes to the letter-mnemonic + silent-e-flag paradigm
+(same style as DEFINE/DECIDE): ISSUE → "isu" (matches issue/issued/
+issues/issuer/issuing/issuance), LOVE → "lv" (matches love/loved/
+loves/lover/loving/lovable). This automatically handles ED/ER/S/
+ES/ING and most vowel-initial extensions without separate entries.
+Vacates 456-24 and 456-123 in Section 8 again — both back to
+"unassigned."
+
+Done in v0.25: Full audit of two-cell/abbreviation entries for the
+mnemonic+e-flag paradigm. FIGURE (now "fgr") and JUDGE (now "jdg")
+converted — both were content words with regular -ed/-er/-ing
+derivations stuck on whole-word-only rules. Confirmed already
+correct: absolute, appropriate, active, behave, believe, braille,
+ceive, change, choice/close, continue, course, decide, define,
+determine, duce, face, give, halve, hope, issue, justice,
+knowledge, leave, love, little, live, manage, move, name, people,
+purpose, range. Confirmed exempt (function/pronoun/irregular
+words with no productive -ed/-er/-ing family): the, she, he, me,
+we, have, some, none, once, gone, done, same, these, those, there,
+where, whose, whole, else, more, quite, true, worse, severe,
+single (adj.), because, before, beside, came, gave, made, spoke,
+wrote. FLAGGED for a judgment call rather than
+changed: LIKE
+(currently a single-cell whole word, not a multi-cell mnemonic —
+converting it is a bigger structural change), INSIDE/OUTSIDE
+(insider/outsider already work as separate hardcoded entries;
+unifying them is possible but low value), RESPONSE/PARTICLE/
+LANGUAGE (nouns only, minimal benefit from conversion).
+
+Done in v0.26: CHOOSE converted to the same match+e-flag pattern
+as DEFINE ("choos" + [e/i] trigger → ch+s+flag), now covering
+CHOOSES and CHOOSING as well as CHOOSE itself. While checking this,
+found CHOSE (past tense) was documented in this reference (16-1356)
+but had gone missing from the table entirely — restored. CHOSEN
+(16-234-26, its own stem-suffix derivation) was unaffected
+throughout.
+
+Done in v0.27: Added CHOICE (16-14, ch+c) alongside choose/chose/
+chosen for symmetry.
+
+Done in v0.28: Removed L from the word-initial AU-as-CH trigger
+set (§4.17), so CHLORINE/CHLOROPHYLL braille unambiguously as
+CH+l. Kept B/C/D/G/N/T, covering AUNT, AUBURN, AUTHOR,
+AUTOBIOGRAPHY etc. Documented the whole AU/CH dual-use properly
+for the first time (§4.17) — it existed in the table but had never
+been written up.
+
+Done in v0.29: Documented TRANS (§4.17a, 4-356) and -itar- (§4.17b,
+56-345) — both already implemented in the table (begmidword/
+midendword opcodes respectively) but never written up here.
+Checked for a general RE-prefix sign as well: found no dedicated
+RE cell in the table. "re" only appears bundled as one of several
+optional prefixes (alongside un-/mis-/in-/dis-/com- as applicable)
+in four unrelated existing rules — the ABB, LET, OWN and PRE stem
+rules — none of which give RE its own independent sign. Flagging
+this rather than guessing; see note to the designer.
+
+Done in v0.30: Documented word-final -cy (⠨) and -ty (⠰), new
+§4.10a. Both already implemented in the table (endword opcode)
+but never written up — same reuse pattern as ANC/ISI (⠨) and
+ENC/ITI (⠰) above them, disambiguated by word-final position.
+
+Done in v0.31: Systematic audit of every general (non-word-
+specific) part-word rule in the table against this reference,
+looking for more of the same kind of gap as AU/CH, TRANS, -itar-
+and -cy/-ty. Found and documented four more, all already
+implemented in the table:
+  - -ity (⠰⠽), the missing singular counterpart to the already-
+    documented -ities — folded into §4.10a alongside -cy/-ty.
+  - The -ia family (§4.10b, new): bare ⠠ = "-ia", ⠠⠇ = "-ial"
+    (previously listed standalone in §4.11, now cross-referenced
+    here as part of the family), ⠠⠝ = "-ian", ⠠⠍ = "-ium".
+  - The -ness family (§4.10c, new): ⠰⠎ = "-ness", ⠊⠰⠎ = "-iness",
+    ⠋⠇⠰⠎ = "-fulness".
+  - §5: noted that ⠬ ("un-"/"now") is in fact shared THREE ways,
+    not two — it's also the ordinary Grade 2 "-ing" sign, which is
+    what the very first-ever open question about this cell ("un-
+    complementary with -ing", from the earliest drafts) was
+    actually about. Disambiguated by position throughout.
+"-ment" (⠰⠞) was checked too but needs no new entry — it was
+already confirmed back in an earlier pass as the plain, unchanged
+Grade 2 sign, consistent with this reference's stated convention
+of not re-documenting unmodified Grade 2 material.
+
+Done in v0.32: Added CHECK (⠡⠅, ch+k) to Section 9 — already
+implemented in the table but missing from this reference.
+
+Done in v0.33: Worked through the designer's list of derived-form
+checks. Most were already handled correctly and needed no table
+change (documented here for the record): ABSOLUTIST (via the
+existing ABSOLUT+[e/i] trigger, "ist" just spells normally),
+BEHAVIOUR/BEHAVIOURAL, BELIEF, FREQUENCY/FREQUENCIES (via the
+existing FREQUEN+c match), GIVEN and GIVENESS/FORGIVENESS, FELT,
+FAMILIAR, KEPT, BEGINNING/GETTING/LETTING, ORDINARILY/NECESSARILY,
+SOCIALIST and SYSTEMATIC/SYSTEMISE (both already correct because
+the whole-word SOCIAL/SYSTEM signs are unrestricted "always"
+rules that fire as a substring anywhere in a longer word, not
+just standalone — so the remaining letters just spell normally
+afterward), and WHILST.
+
+Genuine gaps found and fixed:
+  - ACQUIRE, ENQUIRE and INQUIRE were documented in this reference
+    (Section 9) but had never actually been added to the table —
+    added now as proper match+e-flag stems (⠁⠟/⠢⠟/⠔⠟) so they
+    extend correctly to -d/-s/-ing like GIVE and DEFINE do.
+  - REQUIRE (⠗⠟, letter R + letter Q) is new — there was no
+    existing sign for it at all, in the table or here.
+  - ACQUISITION, INQUISITION and REQUISITION added as their own
+    whole-word entries (stem + the -ition marker, ⠰⠼) since the
+    quire→quisit change is irregular and can't be derived
+    automatically from the plain ACQUIRE/INQUIRE/REQUIRE signs —
+    same treatment as DECISION/DECISIVE from DECIDE.
+  - The general -ISTIC suffix (⠌⠉) was listed in §4.11 but had
+    never actually been implemented in the table — added now, so
+    DETERMINE + -istic correctly compresses to DETERMINISTIC
+    instead of spelling "istic" out in full.
+  - CLARIFY (⠉⠇, new stem) added — CLEAR's existing sign can't
+    cover it since the spelling itself changes (clear → clarif-,
+    not a simple suffix addition), so this needed a fresh sign
+    rather than an extension of CLEAR.
+  - WHOLLY (⠸⠱⠸) added — WHOLE is a "word"-restricted sign (part
+    of the systematic two-cell table, §8) and doesn't extend on
+    its own, so this needed its own explicit entry.
+
+Done in v0.34: Merged in the designer's own working revisions to
+the table. Adopted wholesale: global conversion of the uppercase
+virtual-dot flags (E/6A/6B/6C/F) to lowercase (e/6a/6b/6c/f) —
+a Rust-implementation compatibility requirement, not a semantic
+change; removal of an old, no-longer-wanted ABB experiment
+(match rule for words like "abbreviate" bundling re-/in-/mis- —
+this was one of the four rules "re" was found bundled into during
+the v0.29 audit; only LET, OWN and PRE remain); ENVIRONMENT (⠢⠧⠞)
+and ENVIRONMENTAL (⠢⠧⠞⠇) added to the table (documented here since
+an earlier pass, but never actually implemented until now, same
+pattern as ACQUIRE/INQUIRE previously); INQUISITIVE (⠔⠟⠧) and
+REQUISITE (⠗⠟⠞) added; SINGULARITY/SINGULARITIES added as an
+extension of SINGLE.
+
+Two things flagged back to the designer rather than silently
+accepted:
+  - STOP appears twice with two DIFFERENT mnemonic codes: "always
+    stop 34-1234" but "match - stopp [aei] 13-1234" for
+    stopping/stopped — 34 vs 13 don't match. Likely a typo in one
+    of the two; left both as received pending confirmation of
+    which is correct.
+  - SINGLE was converted from a joinword+word sequencing pair to a
+    match+e-flag stem (to support singly/singularity). This is a
+    real behavior change: SINGLE is on the confirmed §6.2
+    sequencing list (added there in v0.19 specifically as a
+    joinword), and a match rule doesn't carry the same joinword
+    sequencing behavior. Not reverted — the designer may want this
+    tradeoff (extensibility over sequencing) — but §6.2 hasn't
+    been updated to drop SINGLE from the list, since that's a
+    designer call, not a documentation-sync call.
+
+Done in v0.35: STOPP typo fixed (was 13-1234, now matches STOP's
+34-1234). SINGLE's demotion from sequencing sign confirmed as
+intentional — needed for singled/singles/singling — and removed
+from the §6.2 sequencing list accordingly. Documented a rule that
+had never made it into this reference before: ⠪ ("or") may never
+open a word (standalone use only), which is what keeps it clear of
+any word-initial mid-word contraction that might reuse the same
+cell — RE included, whenever that gets resolved — with individual
+exceptions to be added as real collisions turn up in practice,
+rather than solved exhaustively up front. Added SEX (⠎⠭) to
+Section 9 — a plain "always" abbreviation that existed in neither
+the table nor here until now.
+
+Done in v0.36: Fixed a precedence bug affecting -uality/-iality
+words. -IAL and -UAL were "midendword" rules with no positional
+sensitivity beyond "not word-initial," so in a word like
+"sexuality" the shorter -UAL pattern could match first (at "sex-
+UAL-ity"), pre-empting the more specific -UALIT(Y) rule that was
+supposed to produce the correct "sex-u-ALITY" split. A -UALIT(Y)
+rule (mirroring the existing -IALIT(Y) one) was added and both
+specific rules moved ahead of their shorter counterparts in the
+table, so the more specific pattern always gets first chance
+regardless of how liblouis breaks ties. Documented as a precedence
+note in §4.11.
+
+Done in v0.37: -IATE (⠠⠾) and -UATE (⠰⠾) were documented in §4.12
+but had never actually been implemented — added now, as plain
+"endword" rules (6-23456 / 56-23456). No precedence fix needed
+here unlike -UALIT(Y)/-IALIT(Y): since these only fire at the true
+end of a word, there's no shorter rule that could pre-empt them
+mid-word the way -UAL/-IAL could.
+
+Done in v0.38: Documented the whole -ble family for the first
+time (new §4.10d) — BLE, BILITY and BILITIES already existed in
+the table but had never been written up here. Upgraded BLE from a
+plain fixed-text match to the standard e-flag pattern so it
+correctly covers -BLING (dropped e) as well as -BLED (e retained),
+per the designer's note that BLE follows the dropped-e stem rule.
+Added -BLY and -BLIES (⠃⠸) as a new dedicated sign — not derived
+from BLE, since the -bly form drops the e outright rather than
+eliding it before a suffix.
+
+Done in v0.39: PH dropped after review — the search for a free
+cell came up empty (every one of the 63 possible single-cell
+patterns is already carrying at least one job: letters,
+punctuation, the Section 8 grid's four columns, a dozen more as
+grid-family second-cell anchors, or an existing suffix marker), so
+there was nowhere to put it without degrading something already
+working. Picked up three items instead: added GRAPH (⠨⠓,
+photograph/paragraph/telegraph/autograph); confirmed -IUM (⠠⠍) was
+already in the table from the v0.31 audit, no change needed;
+upgraded MIDDLE from a fixed whole-word to a match+e-flag stem
+(134-145-123) so MIDDLING now works, not just MIDDLE.
+
+Done in v0.40: Fixed MIDDLE — the -e flag was missing from the
+v0.39 addition, so it wasn't actually following the dropped-e rule
+it was meant to. Now 134-145-123-e.
+
+Done in v0.41: Full drift audit, table vs. reference. Checked
+every rule's output code for internal collisions, not just
+table/reference mismatches. Three genuine bugs found and fixed,
+one flagged rather than fixed:
+
+  - STRAIGHT was duplicating STRENGTH's code (both 45-34) in the
+    table. Reference already had the correct grid codes (STR-
+    family: strange/strength/straight/straight = 4/45/5/456-34) —
+    table just had straight wrong. Fixed to 5-34.
+  - CHARGE was duplicating CHILD's code (both 456-16) in the
+    table. Reference already had CHARGE correctly as 16-1245
+    (⠡⠛) — fixed, and added the missing -e flag while there (it
+    had an [ab|e|ing] trigger with no e-flag, which wouldn't have
+    worked right for charged/charging).
+  - Four stale entries (BLED/BLER/BLES/BLING, all pre-dating the
+    v0.38 BLE rewrite) were still sitting in the table, colliding
+    with BEGAN, WHOSE, and HOWEVER respectively, and fully
+    redundant now that the general -ble e-flag rule already covers
+    all four forms. Removed.
+  - NOT fixed, flagged instead: LOVE and LIVE share the identical
+    code (123-1236, ⠇⠧) — in BOTH the table and this reference.
+    This isn't new; it traces back to v0.24, when LOVE was given
+    the mnemonic "lv" without checking that LIVE already had it.
+    Two very common, unrelated words currently render identically.
+    Needs a real decision (which one keeps "lv" and what the other
+    becomes), not something to guess at silently.
+
+Lower-priority, not acted on: LYING (endword, e.g. underlying) and
+UNLESS (whole word) share 456-346; ORIGIN and the OWN-family share
+4-246. Both are the same kind of position-adjacent risk as several
+already-accepted overlaps elsewhere, not clear bugs. Also spotted
+one apparent conflict with the v0.35 "⠪ never opens a word" rule:
+`match - red r(a(w|ft)|[aiu]nk) 246` outputs 246 as the first cell
+of the word for REDRAFT/REDRAW-type words. Left as-is pending the
+designer's read on whether this is one of the "individual
+exceptions" anticipated in v0.35, or an actual oversight.
+
+Done in v0.42: Resolved two of the three items flagged in v0.41.
+OWN removed entirely — confirmed as a defunct leftover from
+original Grade 3, predating this project's removal of OW from the
+Grade 2 base corpus; never documented here, so no write-up to
+undo. This also resolves the ORIGIN/OWN collision by elimination.
+LYING changed from endword to midendword: a bare standalone
+"lying" no longer matches this rule at all (midendword excludes
+word-initial matches by definition), so the code it shares with
+UNLESS only ever arises from embedded forms like flying/trying/
+underlying — which can't be confused with the 6-letter word
+"unless" in practice. LOVE (123-1236 vs. the designer's recollection
+of 456-123) not yet resolved — see the conversation for the
+trade-off.
+
+Done in v0.43: LOVE/LIVE collision resolved. LOVE moved to 456-123
+(⠸⠇), kept as a match+e-flag stem (not reverted to a fixed
+whole-word sign, so loved/loves/lover/loving/lovable still work
+automatically). Added a suppression rule for CLOVE/CLOVEN/GLOVE/
+GLOVES/SLOVENIA/SLOVAK — words starting with C/G/S directly
+followed by "lov" — so they fall through to plain spelling instead
+of misfiring. Documented as new §4.10e.
+
+Done in v0.44: Merged the designer's table revision. ENTER (45-26)
+and ENTIRE (5-26, extending to entirety/entireties/entireness) were
+already documented here — part of the happen/enter/entire/even
+grid row — but missing from the table; now implemented, matching
+the existing documentation exactly. LOVE's exception handling was
+refactored from one combined rule to two narrower ones (C/G+lov+e,
+and slov+en specifically); §4.10e updated to match, with a note
+that SLOVAK/SLOVAKIA aren't covered by the new "slov en" pattern
+the way the old combined rule covered all slov- words — flagged
+for the designer rather than assumed intentional.
+
+Done in v0.45: The slov- exception's after-pattern broadened from
+"en" to "en|a[^b]", so it now also catches SLOVAK/SLOVAKIA — closes
+the gap flagged in v0.44.
+
+Done in v0.46: Merged the designer's FACE fix and FULFILL addition.
+FACE corrected to 4-235 (was wrong at 235-14) — matches the
+already-documented FACE/FULFILL/FIND/FOUND grid row. FULFILL
+(45-235) added to match. Note: the uploaded file this was based on
+appears to predate the v0.45 slov- fix (it still had the narrower
+"en"-only pattern) — merged selectively rather than adopting
+wholesale, so the v0.45 fix is preserved; flagging in case that
+reversion wasn't intentional on the designer's end.
+
+FLAGGED, not resolved: adding FULFILL (45-235) creates a genuine
+new collision — FEAR already uses 45-235 (word+begmidword), and
+was never documented here to check against. Since there's no
+reference entry to arbitrate which one is "right" the way there
+was for FACE/CHARGE/STRAIGHT, this needs the designer's call rather
+than a guess.
+
+Done in v0.47: FULFILL removed. FEAR keeps 45-235 — the "45"
+position in each of these grid rows consistently goes to the word
+that fits the row's letter-family the way BEAR/HEAR/SHARE/TREAT do
+for their own rows (B/H/SH/T), and FEAR fits that role for F far
+better than FULFILL did. Grid row updated to face/fear/find/found.
+
+Done in v0.48: Documented the two items flagged in the last audit,
+per the designer's clarification — neither was a fossil. -ONG is
+an unchanged Grade 2 sign (added alongside the existing -MENT note
+in §4.11). -UNLY's actual role: disambiguating ⠬ from -INGLY words
+(lovingly, knowingly), spelling "un" out in ordinary letters so
+⠬+⠸ can be read unambiguously as "-ing"+"-ly" rather than
+competing with a "-un-...-ly" reading — added to §5's ⠬ triple-duty
+discussion.
+
+Done in v0.49: Merged the designer's latest revision ("tightening
+of rules and deletion of zombie entries").
+
+Caught and fixed one regression before merging: DECISION/DECISIVE
+had been shortened to 145-14-46-3456/145-14-46-1236, dropping one
+of the two "145"s that DECIDE's own mnemonic requires (⠙⠉⠙ is
+D-C-D, not D-C — both this reference and the DECIDE stem rule
+agree). Restored to 145-14-145-46-3456/...-1236.
+
+Confirmed as intentional, not flagged: CONFIDENT/CONFIDENCE
+removed entirely — this reference already listed it as "an old,
+abandoned experiment" (§9 notes), so the deletion just executes a
+decision that was already made. SEEM's code change (45-1356 →
+234-134) matches what this reference already said; the table was
+the one that was wrong. Several other changes (CONTROL upgraded to
+extensible match+e-flag form, MOST/PRESENT/PREVENT consolidated
+from joinword+word+prfword triplets to a single "always") are
+mechanism cleanups with no output change — nothing to update here.
+
+New material documented: PRESS and the general -ESS family (§4.11),
+APPOINT, APPROVE, COMPACT, FORWARD, MESSAGE, RESPONSIBLE/
+RESPONSIVE, SPECIALIST (§9), the ALL-OF/EACH-OF/MOST-OF phrase
+contraction (§6.2), and the degree sign (§2). KNOWING and RIGHT
+were already documented here but missing from the table — now
+implemented to match.
+
+Flagged, not resolved: MANAGE has said "⠍⠚" (M + letter J) in this
+reference for a long time, but the table — both before and after
+this merge — uses M + letter G (134-1245) instead. This predates
+the current revision, so it's not something introduced just now,
+but it's a real, longstanding mismatch between the two that's
+never been reconciled. Needs the designer's call on which is
+right.
+
+Done in v0.50: Correction to v0.49 — the DECISION/DECISIVE
+shortening was NOT a regression, it was reverted in error. Carrying
+DECIDE's second D (145) over into the derived forms proved
+anomalous to read in practice; the shorter 145-14-46-3456/...-1236
+is correct and has been restored, along with the reference entries
+that had been (also incorrectly) held up as the justification for
+"fixing" it. Lesson: matching an internal mnemonic pattern (D-C-D)
+isn't sufficient grounds to override a change made on actual
+reading feedback — should have asked before assuming drift.
+
+Done in v0.51: First real liblouis execution of this table —
+built liblouis 3.39.0 from source and ran the full table through
+lou_translate/lou_trace, rather than static pattern-matching.
+Confirmed the great majority of what's been discussed this whole
+project translates exactly as intended (LOVE/LIVE distinct,
+CLOVE/GLOVE/SLOVENIA correctly falling through to plain spelling,
+DECISION/DECISIVE, CHARGE/CHILD, FEAR, and everything else from
+recent turns all checked out).
+
+Found one real bug that static analysis had missed entirely: the
+SLOVAK/SLOVAKIA half of the slov- exception (added v0.45,
+"en|a[^b]") was silently not firing. lou_trace showed the LOVE
+sign matching directly on "lov" for "slovak" — the "slov" rule
+never even got tried. The negated single-character class inside an
+alternation ("a[^b]") isn't matching the way it was written; "en"
+alone worked, "a[^b]" didn't. Replaced with "en|a%a" (a followed by
+any letter) — broader than originally intended (no longer
+reserves a hypothetical "slovab-" word for the LOVE reading) but
+verified working via lou_trace, and there's no real English word
+that distinction was protecting anyway. Table now reads
+"match - slov en|a%a =".
+
+This is exactly the class of bug the whole project has been
+vulnerable to up to this point: correct on paper, silently wrong
+in the actual translator, invisible to any amount of reading the
+rule text. Recommend re-verifying other multi-branch regex rules
+in the table the same way, since this one sat wrong for six
+versions before being caught.
+
+Done in v0.52: The recommended sweep, executed. Ran every complex
+match rule (58 with 3+ regex features) against real trigger words
+via lou_translate/lou_trace, using proper phrase spacing for the
+cross-word rules this time (an early mistake in this same sweep —
+concatenating "all"+"of" as one word — produced false results
+before being caught and redone correctly).
+
+Four more real bugs found, all typos/structural errors in regex
+that no static reading had caught in however many versions they'd
+been present:
+
+  - IT + auxiliary joining (§ line ~760): "it should"/"it
+    shouldn't" were falling through to a spaced, unjoined
+    translation while "it would"/"it could" correctly joined. Root
+    cause: the pattern had "([CcWw]|[Ss])ould", i.e. one letter +
+    "ould" — correct for would/could, but SHOULD needs "sh"+"ould",
+    not "s"+"ould". Fixed to "([CcWw]ould|[Ss]hould)(n't)?".
+  - BEHOVE was falling through to plain B (not the BE-prefix sign)
+    while BEHOLD worked fine. The pattern had "o(ld|ov)" — correct
+    for "hold", but produces "hoov" instead of "hove" for the third
+    branch. Fixed to "o(ld|ve)".
+  - BEDIZEN was falling through the same way. Pattern had "izzen"
+    (double z) where the real word has one: "izen". Fixed.
+  - BEDRAGGLE was falling through too — its alternative ("draggl")
+    was nested inside a "d(...)" group that already consumed the
+    d, effectively requiring "ddraggl". Moved to a top-level
+    alternative alongside the "d(...)" group instead of nested
+    inside it.
+
+Broader sweep (com-/con- family, -al/-ic/-ic suffix family,
+-ship/-hood family, all-of/each-of phrase family, foundation/
+found) all checked out correctly against real dictionary words —
+no further issues found in this pass. Full regression (the
+original 93-word suite plus everything tested this round) still
+compiles clean and translates as expected.
+
+Note for future sweeps: the failure shape in every case this
+session was the same — a regex that looks locally reasonable but
+is either missing a letter, has an extra one, or nests a group
+that double-counts a shared character. None of these would be
+caught by re-reading the rule; all four were only found by running
+real words through the actual translator.
+
+Done in v0.53: Closed the 15 frequency-tiering gaps found in v0.52
+(talk, maybe, nice, home, place, room, hold, game, five, movie,
+cool, crazy, pick, walk, sleep — all top-313 spoken-English words
+with zero compression). MAYBE/WALK/TALK/SLEEP per the designer's
+exact codes (134-12, and vowel-stripped consonant skeletons for
+the other three). The rest designed fresh and checked for
+collisions before adding — two were caught before implementation:
+NICE's natural N+C skeleton collided with the ANC-family match
+rule, moved to N+S; GAME's natural G+M skeleton collided with the
+existing GRAM sign, kept the vowel (G+A+M) instead. Two more
+required design choices where naive vowel-stripping would have
+collided with existing signs: MOVIE keeps its I (M+V+I) to stay
+distinct from MOVE's own M+V sign; COOL keeps one O (C+O+L) to
+stay distinct from CLARIFY's C+L stem — both verified via
+lou_translate to produce genuinely different codes with no
+ambiguity, not just reasoned about on paper.
+
+Also caught two silent-e bugs the same testing found in earlier
+rounds: PLACE and GAME were first added as plain "always" whole-
+word signs, which would have compressed PLACED but silently missed
+PLACING/GAMING (no literal "e" in those spellings for a fixed rule
+to match against). Upgraded both to the standard match+e-flag stem
+pattern before this was ever a live bug, not after — and HOME got
+the same upgrade for HOMING while at it, since it has the identical
+shape. Full regression (both existing 93- and 184-word suites) and
+lou_checktable confirm no other rule moved.
+
+Done in v0.54: Impasse-breaking round. GAME simplified from G-A-M
+to the natural G-M mnemonic — GRAM (which held G-M) renamed to
+GRAEME, now G-R-M. CRAZY, COOL and MOVIE removed entirely (didn't
+work well in practice). NICE changed from N-S to N-C: this
+reference had actually documented "necessary" as N-C for some time
+(§9) despite the table never implementing it, which is exactly
+what created the appearance of a conflict — NECESSARY now properly
+gets the real Grade 2 NEC contraction (N-E-C, matching what
+NECESSARILY/NECESSITATE already used), freeing N-C for NICE
+legitimately rather than by mistake.
+
+One more collision caught in the process: NECESSARILY was coded as
+bare NEC with no LY marker, which would have collided directly
+with plain NECESSARY the moment it was added. Fixed to NEC+LY.
+
+Two things flagged rather than silently decided:
+  - GRAM (the measurement word) now has no sign at all and falls
+    through to plain spelling — a side effect of the GRAEME swap,
+    not something separately requested. Worth confirming that's
+    the intended trade-off.
+  - GAME's new G-M sign shares its first two cells with GRAMMATIC/
+    GRAMM- (both land on 1245-134 as a prefix before continuing
+    differently). Verified via lou_translate that the two are
+    still distinguishable by what follows, same as several other
+    accepted overlaps in this table — but it's a new instance of
+    that pattern worth being aware of.
+
+All changes verified via lou_translate/lou_checktable, including
+the specific collision risks above (vacancy/financial/fancy still
+correctly use the ANC-family cell despite NICE now sharing its
+2-cell code with it — positionally safe, same as elsewhere).
+
+Done in v0.55: Clarification — GRAEME was always meant as a plain
+addition (G-R-M), not a removal of GRAM's meaning. GRAM the word
+still has no sign of its own (unchanged from v0.54, still worth a
+future look), but the GRAMMATIC/GRAMM- family — which shares
+GRAEME's root — has been moved onto the same G-R-M pattern
+(1245-1235-134) instead of continuing to coincidentally overlap
+with GAME's G-M. Resolves the prefix-sharing flagged last round
+cleanly rather than just noting it. Verified via lou_translate:
+GAME (⠛⠍) and GRAMMATIC (⠛⠗⠍...) no longer share any prefix cells.
+Full regression clean.
+
+Done in v0.56: Correction — "GRAEME" (v0.54/v0.55) was itself a
+dictation error for GRAM. There is no Graeme in this system. The
+word is GRAM (the measurement unit), naturally reduced to its own
+G-R-M consonant skeleton (1245-1235-134) — the same treatment
+WALK/TALK/SLEEP got, and the whole reason it frees G-M for GAME in
+the first place: GRAM already contracts down to exactly that shape
+on its own. GRAMMATIC/GRAMM- unaffected, still correctly aligned
+on the same G-R-M pattern. Verified via lou_translate; regression
+clean. Earlier changelog entries left as-written since they're
+historical record of what actually happened at the time, errors
+included.
+
+Done in v0.57: PICK removed — collides in practice with PECK and
+PACK once vowels are stripped (all three would share the same
+P-C-K shape). NICE, HOME, PLACE, ROOM, HOLD, GAME, and FIVE
+confirmed as final. Verified via lou_translate; regression clean.
+
+Done in v0.58: Added SQ for the SEQUENCE family (⠎⠟, S+Q,
+match+e-flag) — was not actually in the table despite the
+designer's recollection, same pattern as several earlier "I
+thought this was already in" checks this project. Covers sequence/
+sequel/sequin plus the compound forms (consequent, subsequently,
+inconsequential, etc.) automatically, since the "e" opening those
+endings satisfies the same trigger every other e-flag stem in this
+table uses — no special handling needed for the "final T" the
+designer described; it falls out of the existing mechanism for
+free. New §4.10f. Verified via lou_translate against the full
+sequence/consequent/subsequent family; regression clean.
+
+Done in v0.59: TRIBUT added (⠞⠗⠃⠞, T+R+B+T, match+e-flag) for
+tribute/contribute/distribute/retribution. STITUT confirmed
+already in the table (34-2345, S+T-marker) — the designer's memory
+was right about it existing, unlike SQ last round.
+
+Two real bugs found via lou_translate while verifying these,
+neither previously known:
+
+  - "always est 15-34" (used for biggest/nicest/rest/test/best,
+    among others) was intercepting DESTITUTE mid-word before the
+    STITUT rule could ever see it, since "always" fires
+    unconditionally wherever it matches — same failure shape as
+    the sexuality/-UAL precedence bug from earlier, but this time
+    reordering the rules in the file didn't fix it (confirmed
+    empirically: "always"-type opcodes outrank "match"-type ones
+    regardless of file position, not just declaration order).
+    Fixed by restricting EST to endword — it's only ever
+    legitimate at the true end of a word anyway, so this cost
+    nothing and fixed destitute cleanly. Verified rest/test/best/
+    guest/biggest/nicest/fastest all unaffected.
+  - ATTRIBUTE and its forms weren't reachable by the new TRIBUT
+    rule at all — the doubled T in "aTTribute" gets consumed by
+    the existing after-vowel double-letter contraction before
+    TRIBUT's match rule ever sees an intact "tribut" to match.
+    Confirmed via a minimal pair (hypothetical single-T "atribute"
+    compresses fine; real double-T "attribute" doesn't). Rather
+    than weakening the general doubled-letter rule — used
+    correctly by many unrelated words (better, matter, bottle,
+    all verified still working) — added ATTRIBUTE/ATTRIBUTED/
+    ATTRIBUTES/ATTRIBUTING/ATTRIBUTION as explicit entries, which
+    take priority the same way EST's fix relied on.
+
+Also reconfirmed mid-session: lou_trace and lou_translate can give
+different results for the identical input against the identical
+table (caught again here, first seen with "it should" earlier this
+project). lou_translate is the ground truth; trace output alone
+isn't sufficient evidence of a bug or a fix.
+
+Done in v0.60: Added WATCH (⠺⠡, W+CH) and BREAK (⠃⠗⠅, B+R+K) —
+both already documented here from earlier in the project but never
+implemented in the table. STUFF (⠌⠋, ST-marker+F) added fresh.
+Verified via lou_translate against inflected forms (watches/
+watched/watching, stuffed/stuffing/stuffy, breaks/breaking/
+breakfast) and confirmed BREAK correctly does NOT misfire on
+BROKE/BROKEN, since those don't contain "break" as a literal
+substring — consistent with how other irregular verbs behave
+elsewhere in this table. Full regression clean.
+
+Done in v0.61: Added BROKEN (⠃⠗⠅⠢, break-stem+EN) matching the
+established TAKEN/SPOKEN pattern (stem consonants + EN marker),
+and SLEPT (⠎⠇⠏⠞, S+L+P+T) matching KEPT's pattern (stem consonants,
+no vowel, +T). KEPT itself turned out to have never been
+documented here at all — added alongside SLEPT and BROKEN now.
+Verified via lou_translate against break/breaking/sleep/sleeping/
+keep for no regressions; full regression clean.
+
+Done in v0.62: Merged the designer's latest revision. Real content
+diff was much smaller than it looked (the raw diff was almost
+entirely line-ending noise, normalized before comparing). Genuine
+changes, cherry-picked in individually rather than adopting the
+file wholesale:
+
+  - I'M/-'RE/-'VE endings, -ATING (AT-family extension), a missing
+    e-flag on ATUR, -BLISH, -IONAL broadened from endword to
+    midendword, ORGAN/ORGANIC, OUGHT, an "out of" phrase
+    contraction, and the PRO- prefix family expanded with
+    capitalized variants and DIS- as an option — all adopted as-is,
+    verified via lou_translate.
+  - ORGAN confirmed already documented here (§8, the origin/
+    ordinary/order/organ grid row) — the designer's memory was
+    right, table just hadn't caught up.
+  - O'-surnames: genuinely fixed, not just attempted. Root cause
+    wasn't the dictionary rule (which was already firing correctly)
+    but a missing `noletsignafter` declaration — see new §6.1a for
+    the full mechanism. This is a real liblouis opcode discovery,
+    not a workaround.
+
+Two problems caught and fixed before merging, not present in the
+designer's stated intent:
+
+  - SQ's stem had been narrowed from "sequ" to "sequenc", which
+    silently broke SEQUEL and SEQUIN (neither contains "sequenc"
+    as a substring) while a separate new rule covered "-sequent"
+    forms only. The original general "sequ"+[aei] stem already
+    covered sequence/sequel/sequin AND consequent/subsequent for
+    free (documented back in §4.10f) — kept the original, did not
+    adopt the split.
+  - ALLOW (456-246) had been silently dropped from the file, and
+    its code was independently claimed by the new ORGAN rule —
+    collision would have been invisible without real translation
+    testing. Restored ALLOW under a new code (1-123, A+L) rather
+    than let it collide, since ORGAN was the deliberate addition
+    and ALLOW's removal looked accidental.
+
+Full regression (both existing suites) and lou_checktable clean
+after every step.
+
+Done in v0.63: Correction — the SEQUENC narrowing flagged as a bug
+in v0.62 was deliberate, not accidental: chosen for readability and
+specifically so CONSEQUENCE compresses to three cells (CON+SQ).
+Re-adopted. SEQUEL added back as its own explicit entry (⠎⠟⠇,
+S+Q+L) per the designer's call that it's a reasonable derivation;
+SEQUIN stays excluded by design, not oversight. §4.10f rewritten to
+describe the actual three-part structure (sequenc stem / -sequent
+rule / standalone sequel) rather than the single general stem it
+described before. Verified via lou_translate: consequence now 3
+cells, sequel compresses, sequin correctly does not. Full
+regression clean.
+
+Done in v0.64: Full sweep — every word/code pair documented in
+this reference, run through real liblouis and compared against
+what's actually implemented. ~400 words checked; 31 genuine
+mismatches after filtering extraction noise (prose text
+incidentally containing braille characters near unrelated words).
+
+Real bugs fixed:
+  - BEHAVE was using R (1235) instead of H (125) — a straight
+    typo, not a design choice. Now ⠆⠓⠧ as documented.
+  - PRACTISE was missing its e-flag, unlike every comparable rule
+    in the table.
+  - COMPACT/IMPACT never actually worked: the rule was written as
+    "com"/"im" before-context + "pact" stem, but the general COM-
+    prefix rule's own stem starts at the same position and always
+    wins that race — reordering doesn't fix this class of conflict
+    (unlike the earlier -UALIT/-IALIT case) because the two rules'
+    stems begin at different offsets in the word. Restructured as
+    direct literal-stem matches ("compact"/"impact" from position
+    0) instead of relying on before-context. Verified COMPRESS/
+    COMMENT/COMBINE/COMFORT still correctly use the general rule.
+
+New implementations (documented here for a long time, never in
+the table): OFFER, SEARCH, THOUGH, WHILE, FOUND (as its own
+standalone entry — it already worked as a suffix via `%a` context,
+just not bare), GOVERN, and INTER as a standalone word (the
+existing `begword inter` rule only ever covered it as a prefix,
+e.g. interval/intern — confirmed via lou_translate that bare
+"inter" alone was falling through).
+
+New collisions discovered, NOT resolved (flagged in §8 with *
+instead): NEVER/TREAT/SIGHT are documented but their codes are
+already claimed — by NONE, the -bility suffix family, and SOMEONE
+respectively. These aren't relics to remove; they're three genuine
+design conflicts between old grid-row documentation and later
+additions that happened to land on the same cells. Needs the
+designer's call on each.
+
+Stale reference documentation fixed (table was actually fine or
+improved; this reference hadn't kept up): KEPT was missing its
+trailing T. CLARIFY/POSSIBLE/RESPONSIBLE were documented as if the
+stem sign were the whole word, when they're stem+plain-continuation
+(POSSIBLE and RESPONSIBLE now correctly end in the -BLE sign since
+that family was upgraded — old entries predated that).
+
+Confirmed still-open gaps, not yet acted on at the time (documented,
+never implemented, no blocking collision found — just not done yet):
+GIFT, CHIEF, PIECE, MATERIAL, JUNCTION, ACHIEVE, APPROXIMATE,
+BEST, QUEST, SHALT. Also still open from earlier: MANAGE's M+J
+vs. M+G mismatch (flagged since v0.46, unresolved).
+[All except APPROXIMATE resolved in the v0.83 deep-audit sweep —
+see that entry. MANAGE was separately settled in v0.76 (M+G).
+CORRECTION: APPROXIMATE was in fact implemented at some point
+after this — confirmed present and working in the table
+("match - approximate [aei] 1-12346-1346", correctly extending to
+approximately/approximated/approximation) — this reference simply
+never got updated to say so. No remaining open items from this
+list.]
+
+Full regression (both test suites) and lou_checktable clean.
+
+Done in v0.65: Resolved all three v0.64 grid collisions per the
+designer's decisions. NONE keeps 45-1345; NEVER dropped. TREAT
+dropped outright, no replacement. SOMEONE removed and rebuilt
+(it had been silently duplicated — "word someone 5-126" appeared
+twice in the table, itself a relic) using S+dot5+O instead of its
+old code, specifically so SOME's own joining behavior stays
+intact; SOMEWHERE rebuilt the same way. EVERYONE/EVERYWHERE added
+as the parallel E-based construction. This freed SIGHT's slot
+(5-126) as a side effect — added it too, now that nothing's
+blocking it.
+
+45-2345 (freed by dropping TREAT) now carries ABILITY/ABILITIES
+instead, word-initially — as an unrestricted "always" rule it
+also picks up -ability inside disability/inability/capability for
+free, alongside the already-existing -bility suffix family on the
+same two cells.
+
+GOVERN confirmed as "always" rather than joinword/word — verified
+via lou_translate that government/governments/ungovernability/
+ungovernable all correctly extend from it, per the designer's
+specific reasoning for why it needed to be that opcode.
+
+Full regression (both test suites) and lou_checktable clean after
+every step.
+
+Done in v0.66: MOVE's trigger simplified from a complex multi-
+alternative pattern ("e?ab|e|ing") to a plain [ghaei] class, per
+the designer's instruction — lets MOVIE compress too (MOVE-sign +
+"ie"), and MOVIES compresses further still via the ordinary -ies
+ending. Verified move/moves/moved/moving/movable/moveable all
+unaffected by the simplification. Added PERHAPS (⠏⠻⠓, P + the
+-er sign + H) — a standard Grade 2 contraction that had been
+missing. Full regression clean.
+
+Done in v0.67: Checked everything against real liblouis before
+touching anything — turned out SOMEBODY already matched the
+requested S+B+D pattern, and ANYWHERE/ANYHOW plus the space-
+defeat mechanism for genuinely separate "any where"/"any how"
+already existed and worked correctly (verified: fused word gives
+no space, space-separated input keeps its space). Only NOBODY
+(⠝⠃⠙, N+B+D) was actually missing — added, matching SOMEBODY's
+pattern exactly. Documented all of it for the first time in new
+§6.1c/6.1d, since none of it had been written up before. Full
+regression clean.
+
+Done in v0.68: Began building a catalogue of words with fixed
+(non-dialectal) -ISE spelling that currently, incorrectly, trigger
+the productive -ise/-ize suffix cell — confirmed via lou_translate,
+corrected after an initial pass included false positives (Z-spelled
+words like SIZE/PRIZE, and vowel-preceded words like NOISE/POISE
+that were never actually matching the "after consonant" rule).
+Final-position list: wise, otherwise, likewise, clockwise, unwise,
+advise, surprise, promise, compromise, premise, comprise, despise,
+disguise, franchise, precise, concise, exercise, chastise, revise,
+supervise, improvise, televise, devise, excise, incise, demise,
+rise, arise, enterprise, paradise, merchandise, guise, reprise,
+apprise — plus their derived forms. Medial, independent words (not
+derived from anything in that list): MISER/MISERY/MISERABLE/
+MISERLY (currently incidentally protected by the existing MIS-
+prefix rule, confirmed via lou_translate — not a deliberate
+protection, worth knowing it's fragile) and CHISEL and its forms
+(confirmed currently NOT protected — actively triggers the suffix
+cell today).
+
+Investigated DISEASE specifically per the designer's request to
+check DIS-prefix protection. Traced the actual mechanism (lou_trace
+gave inconsistent results here — yet again — so worked from
+lou_translate plus incremental substring testing instead). Found
+DIS-prefix protection was never actually the relevant question:
+DISEASE ends in "-ASE," not "-ISE" — my own earlier inclusion of it
+in the catalogue was a mistake. Its ISE-cell-looking output comes
+from a separate, previously undocumented rule instead: "after vowel
+endword se," confirmed deliberate by the designer, covering ordinary
+words like house/phase/base/cause/pause. Documented for the first
+time as new §4.1a, alongside a note on §4.1 itself that the
+exclusion catalogue is still in progress. Per the designer: once a
+catalogue word is excluded from the -ise/-ize rule, it's intended to
+fall through to this -se rule instead wherever applicable (nearly
+always, since the vowel before "se" in "-ise" words is almost always
+present) — confirmed the two rules are structurally unable to
+compete for the same input, since one requires a preceding consonant
+and the other a preceding vowel.
+
+Done in v0.69: Implemented the -ise/-ize exception mechanism (§4.1b)
+for real, across 10 stem families covering ~35 of the ~66 catalogue
+words plus their derived forms (surprised, surprising, compromised,
+wiser, wisest, etc. — all fall out automatically, no separate rules
+needed, since the mechanism works at the match-rule level rather
+than per-word). First confirmed empirically that suppressing 4.1
+directly doesn't work (dictionary-tier opcodes beat "match" rules
+regardless of order — same finding as EST/STITUT), before landing on
+the working approach: consume the stem through the "i" itself so 4.1
+never sees an intact "ise" to match, letting the remainder fall
+through to the already-documented 4.1a instead. Tested an
+enumerated-prefix version first, then a fully unrestricted before-
+context, which turned out both simpler and more complete (caught
+compromise/devise/supervise for free where the enumerated version
+needed each added by hand). REALISE, ORGANISE and the MISER family
+confirmed unaffected throughout. Two known gaps (APPRISE, CHASTISE,
+MERCHANDISE — blocked by unrelated pair-compression rules consuming
+letters first, same failure shape as ATTRIBUTE) documented but not
+yet fixed. Full regression across all four test-word suites
+accumulated this session, plus lou_checktable, clean throughout.
+
+Done in v0.70: Closed the three remaining gaps from v0.69, per the
+designer's correction — MERCHANDISE fails for the same reason as
+APPRISE (an existing contraction, AND in this case, consumes
+letters first), and ARISE was also unaddressed. Confirmed APPRISE
+was actually already fine by accident (caught by the "ri" stem
+rule's tail match). Rather than keep fighting the pre-existing
+contractions these three legitimately trigger, added them as
+individual fixed entries per the designer's stated principle: the
+letters before "-ise" SHOULD contract normally wherever an existing
+rule already covers them — ARISE via the AR- marker, CHASTISE via
+CH + ST, MERCHANDISE via ER + CH + AND — only the "ise" tail itself
+changes, to explicit I + the -se fallback. ARISING added too, since
+dropping the "e" for -ing loses the literal substring the fixed
+ARISE entry needs. Full regression clean across all four
+accumulated test suites.
+
+Done in v0.71: SIZE given its own dedicated sign (⠎⠵, S+Z) with
+RE-/OVER-/SUPER-/UNDER- as recognized prefixes — resize, oversize,
+supersize, undersize all correctly extend; verified via
+lou_translate. CAPSIZE deliberately left uncovered, out of scope
+for this round. Checked whether CITIZEN/DENIZEN/WIZEN needed
+exclusion the way the -ise catalogue words did — they don't: none
+of them actually reach the -ize suffix rule (it can't fire without
+the word ending in "ize" literally), and the Z-cell each shows
+comes from either a separate, unrelated compression (CITIZEN) or
+is just the ordinary letter Z (DENIZEN, WIZEN). No table changes
+needed for those three. Full regression clean.
+
+Done in v0.72: The RE- prefix mystery — open since very early
+drafts — finally resolved and closed out. Confirmed via real
+execution that the existing rule (previously found but never fully
+verified) does correctly suppress for RENT/RENDER/REINDEER as
+originally intended, though for a more complex reason than
+expected: REN/REM specifically get claimed by other, unrelated
+pre-existing rules before the RE-rule ever sees them, and REINDEER
+is excluded by the same vowel-after-"re" structural check as
+REOPEN/REACT/etc. Then extended the rule per the designer's
+recollection: "before consonant" replaced with a new custom
+attribute ("reallow") covering consonants plus O/U specifically, so
+REOPEN/REORGANIZE/REORDER/REUNITE/REUNION/REUSE now correctly
+compress. Added an explicit REUTERS exception (proper noun, not the
+prefix) — first attempt used a capitalized literal pattern and
+silently failed due to how capitalization interacts with match-rule
+text (same class of issue as the O'Brien letter-sign case much
+earlier), fixed by using lowercase, consistent with table
+convention. RA-/REA-/REE- deliberately NOT extended — real, reason,
+ready, reach, reap, reed, reef, reel are common non-prefix words
+that would need the same careful cataloguing as -ise/-ize before
+it's safe to widen there. New §5 entry documents the whole
+mechanism properly for the first time. STILL OPEN list (§10)
+rewritten from its stale "nothing outstanding" state to reflect
+reality: MANAGE, CAPSIZE, further -ise/-ize stragglers, and RA-/
+REA-/REE- all listed explicitly. Full regression clean.
+
+Done in v0.73: REA-/REE- catalogue confirmed by the designer.
+REACH/READ/REAL/REASON verified already self-sufficient via their
+own existing signs — never needed exclusion. Fixed a real drift
+bug found in the process: REALLY had been quietly using REAL's
+OTHER code (246-1-123, meant for REALIGN) instead of its own,
+since a single rule handled "real"+L and "real"+ign together with
+one shared output. Split them — REALLY now correctly ⠗⠇⠸ (matching
+REAL's base code plus the -LY sign, as the designer specified),
+REALIGN unaffected. Added dedicated signs for READY (⠗⠙⠽) and
+READINESS (⠗⠙⠊⠰⠎) per the designer's preference. Confirmed the full
+exclusion/inclusion split for the remaining REA-/REE- words against
+real dictionary candidates. REALITY's intended future decomposition
+(RE-prefix + existing -ALIT(Y) family, not REAL's stem) recorded as
+a preference for whenever the RE-rule is actually widened — not
+implemented yet, since that widening hasn't happened. Full
+regression clean across all six accumulated test suites.
+
+Done in v0.74: The RE-rule fully widened — "before reallow"
+(consonants + o/u) removed entirely, now fires on "re" + essentially
+any letter, governed by an exclusion list instead of a vowel/
+consonant restriction. Added REES and REEVES to the exclusion
+catalogue per the designer (REEVE, lowercase, was already there).
+
+Tested in two passes, since the first one was wrong: an initial
+attempt used broad "match - STEM - =" suppressions (matching
+regardless of what follows), which worked for the catalogue itself
+but broke several genuine prefix words that happen to start with an
+excluded stem as a coincidence of spelling — REAPPEAR/REAPPLY/
+REAPPOINT (contain "reap"), REELECT (contains "reel"), and
+REEDUCATE (contains "reed") were all incorrectly suppressed.
+Corrected by making every exclusion inflection-aware instead —
+anchored to the actual end of the word (or a short, specific set of
+real inflections: reap→reaped/reaping/reaper, rear→reared/rearing/
+rearward/rearmost, etc.) rather than "anything following." Retested
+against both the 52-word exclusion catalogue (0 misfires) and the
+15-word genuine-prefix list (14/15 now correctly fire — the one
+exception, REALLOCATE, is the pre-existing REAL-sign overlap
+flagged in v0.73, not a new issue).
+
+§10's REA-/REE- entry marked resolved; §5's RE- entry rewritten to
+describe the final, widened mechanism. Full regression clean across
+all six accumulated test suites plus lou_checktable.
+
+Done in v0.75: Closed the REALLOCATE gap flagged in v0.74, and
+caught REALIGN having the same problem (a dedicated "real"+"ign"
+rule that predated the RE-mechanism entirely, giving it REAL's
+OTHER code rather than treating it as RE-prefix + ALIGN). Both
+fixed the same way: explicit whole-word entries decomposing each
+as RE-prefix (246) + the underlying word's own existing treatment
+— ALIGN's plain letters, ALLOCATE's own compression (A+LL-marker+
+O+C+ATE-marker) — rather than letting either fall through to
+REAL's unrestricted substring match. Derived forms (realigned/
+realigning/realignment, reallocated/reallocating/reallocation)
+given their own entries too, same reasoning as everywhere else
+this session — the "always" opcode doesn't auto-extend the way
+match+e-flag stems do. REAL, REALLY and UNREAL confirmed
+completely unaffected; ALIGN and ALLOCATE confirmed unaffected
+standalone. Full regression clean.
+
+Done in v0.76: Closed out all three items from the tracker.
+MANAGE settled in the table's favor (M+G) — reference corrected,
+no table change needed. CAPSIZE merged into the SIZE mechanism
+(⠉⠁⠏⠎⠵) by adding CAP- as a recognized prefix — found a real
+liblouis quirk in the process: combining all five prefixes
+(RE/OVER/SUPER/UNDER/CAP) in one optional group compiled cleanly
+but silently failed to fire for CAPSIZE specifically; isolating
+CAP- into its own separate match rule fixed it immediately. Worth
+remembering for any future prefix group that grows past four
+alternatives. ELISE added as an -ise exclusion (proper name,
+spelled out normally); VALISE deliberately left as-is, since not
+every consonant+ise word needs a dedicated stem, only the ones
+that actually misfire. -ise/-ize catalogue marked closed per the
+designer — further stragglers expected to surface through reading
+experience rather than continued dictionary trawling, to be added
+if and when they turn up. STILL OPEN list is genuinely empty for
+the first time since early in the project. Full regression clean
+across all six accumulated test suites.
+
+Done in v0.77: Full sequencing audit, per the designer's request —
+"I daresay my sequencing rules are as much a mess of silent bugs as
+the rest of the table." They were, somewhat.
+
+Real bugs found and fixed:
+  - MOST, PRESENT, PREVENT had silently lost their sequencing
+    behavior during an opcode consolidation earlier this session
+    (joinword+word+prfword → always, done for a different reason
+    at the time). "most people" was rendering with a space where
+    it shouldn't. Restored by adding joinword entries back
+    alongside always. This was the finding that prompted checking
+    everything else the same way, rather than trusting that a
+    single caught instance meant the rest were fine.
+  - THOUGH, WHILE and THROUGH had the identical problem from a
+    different cause: added later (v0.64 and after) as plain
+    "always" entries, inconsistent with their own Section 8 grid
+    row-mates (than/those, when/whether/why) which were already
+    correct joinwords. Fixed the same way.
+  - BE and HAS silently never used their contracted signs when
+    standing genuinely alone (no punctuation, no adjacent words) —
+    confirmed real via lou_translate, not a trace artifact. Root
+    cause: ARE/WAS/WERE each had a dedicated standalone-case `word`
+    entry ("before space after space word are 256") in addition to
+    their mid-sentence rule; BE and HAS were missing the equivalent
+    entry entirely. Added it for both. Verified mid-sentence
+    sequencing and punctuation-adjacency are both unaffected.
+
+Confirmed correct via direct execution, not assumption:
+  - All 111 current joinword entries individually tested against
+    real phrases — zero failures.
+  - All 7 of §3.2's both-sides signs (are/be/has/is/to/was/were)
+    tested mid-sentence — all correctly join on both sides.
+  - All 6 confirmed exceptions (AMONGST/OURS/HERS/YOURS/DOINGS/
+    GOINGS) correctly do NOT sequence; AMONG's own worked example
+    ("among still" needs a space) verified accurate.
+  - TO's behavior clarified and confirmed already correct per the
+    designer: joins the following word regardless of what (if
+    anything) precedes it, but does not contract with nothing to
+    join to — this was never a bug, just needed the rule stated.
+
+Documentation gaps closed: ABOUT, ENTIRE, INTO and KNOWING were
+already correctly sequencing in the table but had never been added
+to §6.2's list — added, after individually re-verifying each.
+
+Not yet reached in this pass: §3.3 (AND/FOR/OF/THE/WITH's separate
+single-cell mechanism) and the ALL-OF/EACH-OF phrase contraction
+were not re-audited this round — carrying over as the next piece
+if the audit continues. Full regression clean across all six
+accumulated test suites plus lou_checktable throughout.
+
+Done in v0.78: Two designer decisions from reviewing v0.77's
+changes. PRESENT and PREVENT demoted back to plain "always" signs
+— both compound too frequently (representative, prevention,
+presently, etc.) for automatic joining to be safe; MOST was not
+affected by this call and remains a joinword. THROUGH's sequencing
+confirmed correct in general, but given an explicit exception for
+being immediately followed by the separate words "out" or "put":
+without it, "through out"/"through put" were byte-identical to
+THROUGHOUT/THROUGHPUT in the output. Fixed the same way as ANY +
+WHERE/HOW (§6.1d) — a dedicated space-preserving entry for each
+two-word sequence. THROUGHOUT and THROUGHPUT themselves needed no
+changes; both were already correctly compressed as single words.
+Full regression clean.
+
+Done in v0.79: Implemented the designer's full joining-logic
+sketch (§3.3a/§3.3b/§3.3c) — AND/FOR/OF/WITH's low-prefix
+exclusion, THE's inverse behavior, and the double-joining-sign
+chain mechanism, all previously unimplemented. Documented
+extensively above; briefly here:
+
+  - Genuine syntax lessons hit along the way: "attribute" turned
+    out not to support dot-pattern classes at all (only character
+    strings) — everything needed "swapdd" instead. A trailing
+    condition placed after a pass-rule's closing bracket compiled
+    fine but was never actually evaluated — worked around with a
+    more specific rule matching the full pattern instead of relying
+    on a negative lookahead.
+  - Four old "zombie" rules — explicitly commented as an earlier
+    attempt at this exact mechanism — were found still active and
+    silently overriding the careful new logic with an unconditional
+    version. Removing them was what actually made the chain
+    mechanism work; several rule-level fixes that looked correct in
+    isolation had no visible effect until these were found and
+    cleared, per the designer's specific suggestion to check for
+    leftover definitions rather than assume the new rule was wrong.
+  - Also found and fixed, working through the surrounding rules
+    while implementing this: leftover pre-sketch "midword \sX\s"
+    entries for BE/IS/HAS/WAS/WERE (never part of the sketch, sitting
+    alongside the intended forms) and a genuine silent duplicate —
+    an old marker-less "to" rule sitting right before the properly-
+    marked version, winning by declaration order and stripping the
+    context markers the chain mechanism depends on.
+  - 24 existing dedicated words tagged with the same virtual-dot
+    convention, per the designer's follow-up call: any word whose
+    OWN compression happens to start with the same cell as BE-/CON-/
+    DIS-prefix should be treated as if it does, for chain purposes,
+    regardless of whether it has anything to do with the prefix
+    mechanism (became, behind, belief, between, isn't, aren't, and
+    others) — confirmed via lou_translate that CONCERN, whose own
+    compression starts with a genuinely different cell, correctly
+    remains untagged and still defeats the chain.
+
+One gap found and left open (§10): A's joining onto a following AS
+doesn't work, due to a cell-count mismatch between A's own
+definition and what the joining rule expects. Full regression
+clean across all six accumulated test suites throughout.
+
+Done in v0.80: Documented in §3.3d. Summary: corrected a flawed
+test methodology from v0.79's own IS/ARE+pronoun work (all 23
+pronouns actually work correctly for both signs — the "joinword vs
+word" failure pattern reported was an artifact of counting spaces
+across the whole test phrase rather than the specific boundary
+being tested). Properly diagnosed and fixed the letter-sign issue
+behind the old A/A-duplicate workaround, via liblouis's documented
+`noletsign` opcode — and found a genuine, permanent engine
+limitation along the way (virtual dot 9 doesn't survive as the
+leading cell of a single-letter `word` definition). Confirmed with
+the designer that A joining onto a following AS was never actually
+a requirement, closing that item. The asinitor class and its three
+dedicated pass4 rules were removed entirely, with zero loss of
+function — AND/FOR/OF/WITH/AN are already joinwords, which was
+always sufficient on its own. AN itself tagged with virtual dot 9,
+consistent with the BE-/CON-/DIS- tagging approach from v0.79. Added
+IT + auxiliary/modal joining (same list as NOT: could, did, do,
+does, must, need, shall, should, will, would), both directions, 19
+new phrase entries — found to coexist cleanly with a much older,
+narrower existing mechanism rather than duplicate it; one small
+residual gap ("it needn't") documented rather than chased further.
+Full regression clean across all six accumulated test suites.
+
+Done in v0.81: The designer independently rebuilt the 19 phrase
+entries as two general regex rules, then asked for the old, now-
+fully-superseded IT+AUX match rule to be deleted. Verified via
+lou_translate before deleting anything: with the old rule
+temporarily removed, 8 previously-working IT-first phrases (it
+could, it does, it must, it shall, it should, it will, it would, it
+can) broke immediately, confirming the new rules didn't yet fully
+replace it. Filled those gaps directly in the new rules rather than
+individually. Found and fixed two real bugs along the way,
+documented fully in §3.3e: the X+NOT rule's before-context was
+exactly backwards (broke all ten X-not phrases, including some
+unchanged since before this session started), and CAN'T's
+irregular spelling didn't fit the shared contraction pattern used
+for regular n't-forms and NOT (silently produced "cann't," which
+never matches). Old rule deleted only after the replacement was
+confirmed to fully cover its ground, plus the second direction it
+never had, plus NEED and the irregular contractions (can't/won't)
+it never handled either. Full regression clean.
+
+Done in v0.82: Another -ise/-ize sweep, per the designer's request.
+Ran ~50 candidates through a corrected test (checking specifically
+for the plain-letter-I-or-S immediately before the final suffix
+cell, distinguishing genuinely-unhandled words from ones already
+correctly using a stem-family or dedicated sign) — a repeat of the
+same false-positive trap from the original catalogue work, caught
+before it produced bad output this time. PRIZE and ASSIZE were the
+only genuine finds; documented fully in §4.1b, including why
+SOLEMNIZE/EPITOMIZE aren't actually problems (real productive
+derivations, not fixed spellings) and why BAPTIZE stays
+deliberately unaddressed (genuinely dialectal). Full regression
+clean.
+
+Done in v0.83: Began the full deep audit, per the designer's plan
+to fix everything the audit turns up before real-world testing.
+Section 8 (the two-cell grid, 202 entries) checked entirely clean —
+zero mismatches, likely reflecting how much of it got touched
+during the recent joining-logic work. Section 9 (abbreviated
+words, 188 entries) turned up 11 real gaps, mostly the same ones
+flagged and left open since v0.64 (GIFT, CHIEF, PIECE, MATERIAL,
+JUNCTION, ACHIEVE, SHALT — genuinely never implemented) plus three
+more of the same "match rule needs a standalone companion" shape
+seen repeatedly earlier this session (BEGIN, QUEST — existing
+sufword/midendword rules only fire embedded in a longer word,
+never bare — and BEST, whose existing rule required a specific
+ed/ing/ies/y continuation). PAST had no entry at all. All 11 added
+and verified, including derived forms (beginning, questing,
+bested, pastime). BEGIN's documented code corrected in the process
+— the reference had said BE-marker+G for a long time, but the
+table had always used plain B+G; given everything since learned
+about the BE-prefix tagging system, BE-marker would need careful
+handling to avoid participating in that system by accident, so the
+table's existing plain-B choice was kept and the reference fixed
+to match, rather than the reverse. Full regression clean.
+
+Done in v0.84: Continued the deep audit into Section 4 (suffix/
+infix families). Built a comprehensive representative-word test set
+across every documented family (-ive, -ure, -ical, -al stacking,
+-age, -es, the three Series families, -cy/-ty/-ity, -ia, -ness,
+-ble, LOVE, SEQUENCE, STITUT/TRIBUT, -ism/-istic/-ology/-ality/-ual/
+-ful/-graph, -ess, end-of-word-only suffixes, -ly, -hood/-ship,
+vowel-dropped Latin roots, EX-, TRANS, -itar-, and AU/CH) rather
+than a simple word-list diff, since this section describes
+mechanisms and worked examples rather than a clean table.
+
+Found and fixed a real interaction bug: the "vi" stem family rule
+(§4.1b, built for advise/revise/devise) was silently intercepting
+DIVISION, PROVISION, REVISION, TELEVISION(S) and DIVISIVE before
+the pre-existing Series Two -ision/-isive mechanism could fire —
+its peek only checks one character ahead (s+vowel), so it can't
+tell "revising" (should go through vi-family) from "revision"/
+"revisive" (should go through Series Two) apart. Root cause
+confirmed by testing synthetic words (xisive/zisive worked fine,
+isolating the issue to something specific about "vi" appearing
+before the match position) and by disabling the vi-family rule
+directly, which immediately fixed all five words. Given the
+collision only affects a small, enumerable set of real words,
+fixed with explicit dictionary-tier overrides for each rather than
+attempting a more fragile general regex exclusion; genuine
+vi-family words (advise, revising, deviser, etc.) confirmed
+unaffected.
+
+One finding that looked like a serious bug and wasn't: VACANCY,
+FANCY, NANCY and similar words appeared to be silently dropping a
+letter (the "a") with nothing replacing it — genuinely alarming on
+first discovery, since compression should never just lose
+information. Five different candidate rules were disabled one at a
+time, and even all together, without explaining it. Turned out to
+be a genuine, deliberate, but previously undocumented mechanism
+(medial "a" dropped before -nt/-ncy after a consonant) — confirmed
+by the designer and now written up for the first time in new
+§4.14a, including the specific trigger conditions and why FANCIED
+and word-initial ANT/ANCY are correctly unaffected.
+
+Section 8 (202 entries) and Section 9 (188 entries, this round's
+starting point) both confirmed clean or fixed as detailed in
+v0.83. Sections 5, 6 and 7 not yet reached — carrying forward as
+the next piece of the deep audit. Full regression clean across all
+six accumulated test suites.
+
+Done in v0.85: Completed the deep audit's pass through Sections 5,
+6 and 7 (prefixes, special mechanisms, single-cell whole-word
+signs). Built representative test coverage for PRO/COM/SUB, the
+UN-/-ING/"now" three-way disambiguation, the O'-surname and ANY+
+WHERE/HOW mechanisms (both previously audited this session and
+reconfirmed here), the quantifier+OF phrase, the stem rule, and
+all six single-cell words.
+
+Three outputs looked wrong on first glance and turned out to be
+completely correct, working exactly as designed:
+  - COMMIT's missing "o" is the COM-prefix marker doing exactly
+    what it's documented to do (compress "com" to C+M, 2 cells),
+    not a dropped letter — same shape as the VACANCY false alarm
+    in v0.84, caught faster this time.
+  - COMMON has its own separate dedicated sign, entirely unrelated
+    to the COM-prefix mechanism.
+  - RUNNING legitimately triggers two independent, correctly
+    disambiguated uses of the same cell — the mid-word UN- marker
+    (since "un" appears inside "running" whether or not it's
+    etymologically a prefix there) and the genuine word-final -ING
+    suffix — exactly the "any position" rule §5 already describes,
+    just not previously checked against a real example.
+
+One genuine documentation error found and fixed: the quantifier+OF
+phrase mechanism (ALL OF, EACH OF, etc.) was described as
+collapsing to one fixed code regardless of which quantifier is
+used. Verified via lou_translate that this isn't what the table
+does — each quantifier actually keeps its own distinguishing sign,
+with OF's marker appended, which is a better design than the one
+described (preserves which quantifier was used, rather than
+collapsing ten words to one shape). Reference corrected to match
+the table, consistent with how every other reference-vs-table
+discrepancy has been resolved this session — check which one is
+actually right rather than assume the older document is correct.
+
+All four sections targeted by the deep audit (4, 5, 6, 7) now
+complete, alongside 8 and 9 from the previous round. Full
+regression clean across all six accumulated test suites.
+
+Done in v0.86: Collated the actual .ctb table file — previously a
+single alphabetically-interleaved stream with no section structure
+at all — into blocks matching this reference's own section
+numbering (0 for ordinary baseline vocabulary carrying no G3M-
+specific innovation, then 3 through 9), with exceptions kept
+adjacent to the head rules they qualify.
+
+Safety approach: rather than a fresh alphabetical sort, which
+risked silently reordering match rules relative to each other in
+ways that could break undiscovered precedence dependencies (the
+UALIT/IALIT-before-UAL/IAL case in §4.11 being a known example of
+why order can matter), used a stable partition instead — tag each
+line with a section, then group while preserving each line's
+original relative order within its group. Since the file was
+already substantially alphabetical as a side effect of how it grew
+over many sessions, this achieves section-grouping, alphabetical
+order, and exceptions-adjacency simultaneously with much lower
+risk than a fresh sort.
+
+Verified with a sorted-content diff between the original and
+reorganized files confirming zero lines lost or duplicated (same
+multiset, different order only), lou_checktable passing clean, and
+full regression — 772 words and phrases, spanning all six existing
+test suites plus phrase-level and session-specific spot checks —
+showing zero output differences from the pre-reorganization table.
+
+Removed 334 "contraction XX" lines (roughly a fifth of the file)
+believing them dead, based on a before/after comparison across 751
+words and 21 phrases that showed zero output differences.
+
+CORRECTION (caught by the designer, fixed in v0.88 — see below):
+this conclusion was wrong. These lines are not dead; they mark
+strings like "abv" as known contraction sequences so that, if that
+exact string is later encountered spelled out as a literal
+initialism (e.g. writing ABV to mean the letters A-B-V rather than
+the word "above"), the table correctly inserts a disambiguating
+letter sign rather than producing output indistinguishable from the
+contraction. The v0.86 test set was entirely lowercase ordinary
+English words, which never exercises this path — a real gap in
+test coverage, not evidence of the rule being unused. All 334 lines
+were restored in v0.88; see that entry for details.
+
+Several genuine misclassifications were caught and corrected during
+review, all traceable to the same cause — a trigger word shared
+between two unrelated mechanisms, with the classifier's keyword
+priority picking the wrong one:
+  - The CITIZEN/IMITATE-pattern "IT" + AT/IS/IZ suffix rules
+    (§4's Series Three family) had been swept into §3 by the
+    general "IT" keyword meant for the IT-word joining mechanism.
+  - The O'-surname rules and the quantifier+OF phrase rule (§6)
+    had landed in the baseline and §3 buckets respectively.
+  - The entire IS-sequencing family (§3) had been pulled into §4
+    by the "is" stem shared with the -ise/-ize exception catalogue.
+  - AND's joining rules (§3) had been pulled into §9 by a false
+    positive in the automated word-list extraction — the word
+    "and" appears in this reference's own prose describing the
+    catalogue's pattern, not as an actual catalogue entry, and got
+    swept up by a regex that couldn't tell the difference.
+
+One case was checked and deliberately left alone rather than
+"fixed": the two IT+auxiliary phrase rules are genuinely
+interleaved with order-critical pass4 cleanup rules — the pass4
+rule immediately following them strips the exact virtual-dot
+marker they produce — so moving them into the main §3 block would
+have risked breaking that sequence for a purely cosmetic gain.
+
+One incidental discovery while classifying an otherwise-unexplained
+rule: a genuine, working, but completely undocumented mechanism
+compressing "-ound"/"-ount" (bound, mound, sound, round, ground,
+count, mount, fount), sharing the ANC family's cell and
+disambiguated by position. Now documented for the first time in
+new §4.8a.
+
+A handful of lower-confidence cases (GH/IGH digraph handling, two
+unexplained REMB/REMM exclusion entries, one context-based
+capitalization rule) were reviewed but left in the baseline bucket
+rather than moved on a guess, since no clear evidence tied them to
+a specific documented mechanism.
+
+Done in v0.87: Two corrections from the designer to v0.86's work.
+
+§4.8a was wrong — OUND/OUNT are unchanged Grade 2 signs, not a
+newly-discovered G3M mechanism as the previous draft claimed.
+Confirmed directly against en-ueb-g2.ctb ("midendword ound 46-145"
+/ "midendword ount 46-2345" — same cells; this table just spells
+it as a match+peek rule outputting the bare marker instead of two
+fixed entries). Corrected in place, and used the opportunity to
+document the genuine G3M-specific piece that WAS being missed: an
+-OUNCE extension (pronounce, announce, denounce, renounce) built on
+top of the Grade 2 OUN- stem, now in new §4.8b. Spot-checked a
+handful of the other Series family signs (ATION/ATIVE/ITION/ITIVE/
+ISION/ISIVE) against the same UEB table to make sure the same
+mistake hadn't been made elsewhere — none of those exist in
+Grade 2 at all, confirming they're correctly documented as genuine
+G3M inventions.
+
+The previously-unexplained REMB/REMM exclusion entries (found
+during the v0.86 sweep, left undocumented at the time) are RE-
+prefix exceptions protecting proper names — REMINGTON and
+REMBRANDT — from being swept up by the RE-prefix rule. Moved from
+the baseline bucket into §5 alongside the rule's other exclusions,
+and documented in the existing RE-prefix writeup. Unlike the
+REAP/REAR/etc. exclusions, these are blanket-stem rather than
+endword-anchored, which is now noted explicitly.
+
+Full regression clean, including targeted checks on REMINGTON/
+REMBRANDT/REMMINGTON (both spellings) and the OUND/OUNT/OUNCE
+family.
+
+Done in v0.88: Restored all 334 "contraction XX" lines removed in
+v0.86. The designer caught the mistake directly — these mark known
+contraction strings for letter-sign disambiguation purposes: if the
+literal letters of a contraction (e.g. "abv") are ever encountered
+spelled out as their own sequence rather than meaning the word the
+contraction stands for (e.g. an initialism actually spelled A-B-V),
+the table needs to know that string is a defined contraction so it
+can insert a letter sign and keep the two readings distinct.
+Confirmed directly: translating "ABV" with these lines present
+correctly produces a letter-sign-prefixed result; without them, the
+same input silently collapses to output indistinguishable from
+plain capital letters, with no way to tell it apart from the
+"above" contraction on backward translation. v0.86's before/after
+testing used only ordinary lowercase English words, which never
+exercises this path at all — a genuine test-coverage gap, not
+evidence the lines were unused.
+
+Restoration method: rather than re-inserting by hand, built a
+mapping from the true original file (before any v0.86 changes) of
+which single non-blank line immediately preceded each contraction
+line or run of contraction lines, then located that same head line
+in the current (reorganized, corrected) table and reinserted the
+contraction lines immediately after it — preserving both the
+"exceptions adjacent to head rule" principle from the reorganization
+and every fix made since (dead-code removal aside), rather than
+reverting any of that work. All 190 distinct head lines were found
+exactly once in the current table with no ambiguity.
+
+Verified with a sorted-content diff against the true original file
+— now identical as a multiset, meaning the table has zero net
+content drift across the whole v0.86–v0.88 sequence, only the
+section reorganization and the genuine fixes (RE-prefix exclusions,
+IT/IS/AND misclassifications, etc.) — and full regression: the same
+770-item test battery as v0.87 plus explicit uppercase letter-sign
+checks on a broad sample of the restored contraction strings (ABV,
+ABT, FQ, KP, and others), all clean.
+
+Lesson for future sweeps: a before/after output comparison across a
+word list only proves a rule is unused *for that word list*. A rule
+whose entire purpose is disambiguating an edge case (here: literal
+letter-sequences that collide with a contraction) needs the edge
+case actually represented in the test set, not just ordinary running
+text, before concluding it does nothing.
+
+Done in v0.89: Replaced the section-based table structure (0, 3–9)
+from v0.86 with a flatter one — it was getting in the way rather
+than helping. New layout: preamble, then every contractive rule in
+one alphabetical sequence by the first letter of its matching text,
+then the sequencing rules (AND/FOR/OF/WITH/THE/TO/AT/AN, ARE/BE/
+HAS/IS/WAS/WERE, IT/NOT) as one block just before the cleanup
+passes, which stay last and untouched.
+
+Safety: strict alphabetical order is wrong wherever one match rule's
+stem is a proper prefix of another's — shorter sorts first
+alphabetically but needs to fire after, per the UALIT/IALIT
+principle already documented in §4.11. Found 52 such pairs
+mechanically and enforced longer-before-shorter for all of them via
+an explicit dependency-repair pass, not just local swaps (the "re"
+family alone has ~25 members that can't all be adjacent, so this
+needed a real fixed-point pass, not a one-time bubble). Two more
+patterns surfaced only through regression testing, not through
+static analysis: same-stem rules that differ by before-context
+specificity rather than length (the CLOVE/GLOVE exclusion has the
+same "lov" stem as the general LOVE rule and must stay before it),
+and cross-trigger positional dependencies with no textual
+relationship at all (DISQUALIFY/UNQUALIFY depend on the QUAL rule's
+own before-context beating the general DIS/UN prefix rules to the
+punch). Handled both by making same-trigger lines of any opcode
+preserve their original relative order unconditionally, rather than
+trying to enumerate every interaction pattern by hand.
+
+Verified with the same method as v0.86 and v0.88 — sorted-content
+diff against the pre-reorganization file (zero drift), lou_checktable
+clean, and regression against 799 words/phrases plus a further 78
+words specifically constructed to exercise every trigger involved
+in a precedence relationship, all zero differences.
+
+Done in v0.90: Rethought the double-joining signs (§3.3b, §3.8).
+The designer judged that the v0.79 chain-defeat design had been
+built mainly for back-translation and was costing more in
+complexity than it earned for a strong reader. Four candidate
+renderings of 25 test sentences (current logic with its one-link
+bug fixed; contracted-and-spaced; trio backward-only; always
+joined) were set side by side and read cold. The always-joined
+version read best by a clear margin: the other three left lower
+signs orphaned before a space, indistinguishable from terminal
+punctuation, or glued spelled-out words to a word on their left
+that was not itself a lower joining word.
+
+  - Rule adopted: see §3.3b. Five pass-3 rules and the
+    `arebeisplain` class were deleted; nothing replaced them.
+  - THE/INTO exclusion: the old THE rule never fired. It looked for
+    marker 149 after THE, but THE leaves 139 there; the spelled-out
+    behaviour seen before came from the old defeat rule. Rewritten
+    to match 139, with a matching INTO rule, and now gives the
+    designer's intended result (space, spelled word, space).
+  - One-link bug found in the delivered v0.89 logic: a lone ARE/BE/
+    IS before a closed-list word was spelled out ("he is a dog"),
+    because the list rules required a preceding chain link and sat
+    behind the defeat rule. Gone with the rest of that mechanism.
+  - Two further bugs found in the closed-list rules while checking
+    the sentence-start forms, both fixed: the ARE list was missing
+    a "|" ("an?he" instead of "an?|he"), so ARE did not join A, AN,
+    HE, HER or HERS; and the WAS list emitted 25 (IS) instead of
+    356, so "was the end" at the start of a text came out as "is
+    the end".
+  - WAS used a looser before-context than the other six (`%_`
+    instead of `%a%_`), so after punctuation it glued itself to the
+    mark and to the next word ("so, was it" came out as "so,was
+    it"). Aligned with the others; no other output in the test set
+    changed.
+  - BEHALF and BEHALVES now take the BE- prefix sign (they were
+    spelled out). BEHOOVE was added alongside BEHOVE in the same
+    list. A regression check over 683 dictionary words showed no
+    other change.
+  - More words take the BE- prefix sign (the list in §3.3 is
+    matched on the start of the word, so inflections follow):
+    BECALM, BECLOUD, BEDABBLE, BEDAUB, BEDAZZLE, BEDIM, BEFIT,
+    BEFOG, BEFOOL, BEFOUL, BEGIRD, BEGRIME, BEGUILE, BEHEAD,
+    BEHELD, BEHEMOTH, BELATED, BELAUD, BELEAGUER, BELIE/BELIED/
+    BELIES/BELYING, BEMEAN, BEMIRE, BEMOCK, BEMUSE, BENIGHTED,
+    BEQUEATH, BEQUEST, BESEECH, BESEEM, BESIEGE, BESMEAR, BESOT,
+    BESOUGHT, BESPANGLE, BESPATTER, BESPECTACLED, BESPREAD,
+    BESPRINKLE, BESTIR, BESTREW, BESTRODE, BETAKE, BETOOK, BETRAY,
+    BETROTH, BETWIXT, BEWAIL, BEWARE, BEWHISKERED, BEWIGGED,
+    BEWILDER, BEWITCH. BELIE is anchored so BELIEF and BELIEVE are
+    unaffected. The typo "seach" in the list was corrected to
+    "seech". Checked against all 510 be- stems in the spelling
+    dictionary: only these changed, and non-prefix words (BED,
+    BEE, BELL, BEST, BETTER, BEHEST, BEYOND, BEING...) are as
+    before. BEHEMOTH is a judgement call (established usage, not
+    a true prefix); the rarer words (BEDABBLE, BEFOUL, BELAUD,
+    BEMEAN, BEMOCK, BESEEM, BESMEAR, BESPANGLE, BESPREAD,
+    BESPRINKLE, BEWHISKERED, BEWIGGED) can be dropped if wanted.
+  - Table tidy-up (11 lines removed, output unchanged): the second
+    copies of `contraction f` and `contraction hx`; the be- line
+    `be g(et|ot(ten)?)` (already covered by the first be- line);
+    `sufword begin` (covered by `always begin`); and the seven `%a \sX\s %a` lines
+    for ARE, BE, HAS, IS, TO, WAS, WERE, which the `%a%_ X\s %a`
+    line beneath each already handles. Checked by comparing output
+    before and after over ~62,000 dictionary words, 36,000 phrases
+    and chains of the seven signs, and ~16,000 punctuation and
+    symbol contexts. `sign _`, `math <` and `math >` look redundant
+    next to their punctuation lines but are kept on purpose: they
+    make words contract sensibly next to underscores and angle
+    brackets, so code such as draw_shape and file->name can be
+    written with contractions (checked: 61,000 code-style strings
+    gave identical output with and without them in this liblouis
+    build; they stay as insurance for other builds). The phrase entries "are not", "is not" and
+    "was not" are NOT redundant (they produce the joined ARE+N
+    forms) and stay.
+  - Recorded, no table change: the hyphen is defined twice on
+    purpose (§2); signs with dots 7+8 are kept apart from the
+    dot-8 verbatim escape (§2); the single curly quotes are the
+    double curly quotes dropped one row (§2); the dot-6 AT-family
+    stays as it is (§4.8).
+
+Open: after TO, "to be long" and "to belong" (also to be little / to
+belittle, to be set / to beset, to be gone / to begone) come out
+cell-for-cell identical (§3.3b). Not yet decided whether to accept
+that, or to have the BE sign keep its plain-letter spelling when it
+follows another double-joining sign and is followed by a word that
+could carry the BE- prefix.
+
+Open: BE, HAS and WERE have no closed-list join at the start of a
+text ("be a dog" gives ⠆ then a space), although the designer's
+statement of the rule names the whole trio (ARE, BE, IS). Left as
+is pending a decision.
+
+================================================================
+APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
+================================================================
+
+  a ⠁   b ⠃   c ⠉   d ⠙   e ⠑   f ⠋   g ⠛   h ⠓   i ⠊   j ⠚
+  k ⠅   l ⠇   m ⠍   n ⠝   o ⠕   p ⠏   q ⠟   r ⠗   s ⠎   t ⠞
+  u ⠥   v ⠧   w ⠺   x ⠭   y ⠽   z ⠵
+
+================================================================
+END OF DOCUMENT (v0.90 draft — pending confirmations in Section 10)
+================================================================
