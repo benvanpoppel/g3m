@@ -82,6 +82,10 @@ tests:
   - ['q', '⠰⠠⠟']
   - ['AG', '⡁⡛']
 
+  # Typos in two signs
+  - ['teenaged', '⠞⠑⠢⠁⠛⠫']
+  - ['mighty', '⠈⠜⠽']
+
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
   - ['x ;y', '⠰⠭⠀⠠⠆⠰⠽']

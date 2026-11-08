@@ -359,7 +359,7 @@ word afw 56-1-124-2456
 word afws 56-1-124-2456-234
 after consonanty match %a ag (e([drs]?|ly|ments?)|ing)(!%a|$) 245-e
 word teenage 2345-15-26-1-1245-15
-word teenaged 2345-15-26-1245-1-1245-1246
+word teenaged 2345-15-26-1-1245-1246
 word again 1-1245
 word ag 56-1-1245
 word against 1-1245-34
@@ -1184,7 +1184,7 @@ word mdls 56-134-145-123-234
 joinword might 4-345-129
 word might 4-345
 word mightn't 4-345-3
-prfword mighty 4-345-1345
+prfword mighty 4-345-13456
 word might\syou 4-345-0-13456-19
 always mind 5-345
 word mindy 134-35-145-13456
