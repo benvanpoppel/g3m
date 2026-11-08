@@ -1666,7 +1666,7 @@ word which\sit 9-156-1346-139
 # AS keeps its space before AN and a consonant: 1356-2 joined to a word
 # would read as zea- (as an lot, zealot), and 1356-2 spaced as "as,"
 # Not before a silent h (as an hour), where zeah- is written out
-match ^|!%a as\s [aA][nN]%_[hH]([oO][uU][rR]|[oO][nN][eE][sS][tT]|[oO][nN][oO][uU]?[rR]|[eE][iI][rR]) 39-1356
+match ^|!%a as\s [aA][nN]%_[hH]([oO][uU][rR]|[oO][nN][eE][sS][tT]|[oO][nN][oO][uU]?[rR]|[eE][iI][rR]|[eE][rR][bB]) 39-1356
 match ^|!%a as\s [aA][nN]%_[bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] 1356-0
 match ^|!%a as\s [aA][nN]?(!%a|$) 39-1356
 match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
