@@ -23,6 +23,8 @@
 #  - 'll joined by an apostrophe takes no letter sign (they'll)
 #  - dot-6 escape for ; touching a letter (6-23) and > starting a word
 #    (6-267); a capital En ending a word is written out
+#  - degree 24578, pound, section and the arrows added; clarify and
+#    qualify contract
 #  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
 #    the sequencing rules (For became, the Are, and This)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -291,6 +293,13 @@ sign € 1578
 sign ® 123578
 sign ™ 234578
 sign ¥ 1345678
+sign ° 24578
+sign £ 12378
+sign § 23478
+sign ← 358-36
+sign → 36-267
+sign ⇐ 358-3678
+sign ⇒ 3678-267
 
 punctuation “ 236
 punctuation ” 356

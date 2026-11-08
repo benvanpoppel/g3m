@@ -92,6 +92,11 @@ tests:
   - ['qualify', '⠸⠟⠋']
   - ['unqualified', '⠬⠸⠟⠋⠫']
 
+  # Symbols from the manual
+  - ['20°C', '⢃⢚⣚⠰⡉']
+  - ['£5', '⣇⢑']
+  - ['a → b', '⠁⠀⠤⡢⠀⠰⠃']
+
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
   - ['x ;y', '⠰⠭⠀⠠⠆⠰⠽']

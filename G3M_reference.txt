@@ -141,7 +141,14 @@ are specifically assigned in G3M:
   \  backslash        ⣡
   {  open brace       ⣏
   }  close brace      ⣹
-  °  degree sign      ⢎⡱
+  °  degree sign      ⣚
+  £  pound sign       ⣇
+  §  section sign     ⣎
+  •  bullet           ⢎⡱
+  ←  left arrow       ⢔⠤
+  →  right arrow      ⠤⡢
+  ⇐  left dbl arrow   ⢔⣤
+  ⇒  right dbl arrow  ⣤⡢
   [  open bracket     ⣦
   ]  close bracket    ⣴
   “  open dbl quote   ⠦
@@ -3372,6 +3379,9 @@ for ; and > (§2), from the manual: a semicolon touching a letter was
 word is written out. The liblouis table's EN rule wrote it out after
 any letter, dropped that letter (AmEn ⡁⡑⠝) and put dot 7 on what
 followed (AmEn. ⡁⡑⠝⡲); fixed.
+
+Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
+and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 
 Open: a spaced > (x > 5) is ⡢, which is also ENOUGH with a capital
 (x Enough 5). Whether a spaced > should take the escape too.
