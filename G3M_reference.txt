@@ -190,8 +190,18 @@ dot. The signs that carry dot 8 without dot 7 are ( ^ < and |. Two
 of them coincide with another mark plus dot 8: ( with semicolon+8
 (238) and ^ with apostrophe+8 (38). Neither semicolon nor
 apostrophe currently has a dot-8 form (a semicolon touching a
-letter is written 56-23), so there is no live clash today. These
-are the first two to check if either ever gains one.
+letter is written with the dot-6 escape, ⠠⠆), so there is no live
+clash today. These are the first two to check if either ever gains
+one.
+
+The dot-6 escape (v0.92; it was the letter sign, ⠰, before):
+  - A semicolon touching a letter, or after a space, is ⠠⠆: a;b
+    ⠁⠠⠆⠰⠃. Before a space it is plain ⠆.
+  - > starting a word (nothing but punctuation or a space before it,
+    a letter or digit after) is ⠠⡢, since ⡢ there is a capital EN:
+    >abc ⠠⡢⠁⠃⠉, (>5) ⢆⠠⡢⢑⡰. Elsewhere it is ⡢ (3>2 ⢉⡢⢃).
+  - Conversely a capital EN ending a word is written out, E then N:
+    AmEn ⡁⠍⡑⠝ (AmEnd ⡁⠍⡢⠙).
 
 Implementation note on the hyphen: the table defines it twice, as
 `punctuation - 36` and `hyphen - 36`, and both lines are needed.
@@ -3356,7 +3366,15 @@ Recorded, no change yet:
     liblouis table still joins THE to the spelled-out ARE;
     janet-braille keeps them apart, as §3.3a says.
 
-Done in v0.92: three items from v0.91 decided.
+Done in v0.92: three items from v0.91 decided, and the dot-6 escape
+for ; and > (§2), from the manual: a semicolon touching a letter was
+⠰⠆ and is now ⠠⠆; > starting a word is ⠠⡢; a capital EN ending a
+word is written out. The liblouis table's EN rule wrote it out after
+any letter, dropped that letter (AmEn ⡁⡑⠝) and put dot 7 on what
+followed (AmEn. ⡁⡑⠝⡲); fixed.
+
+Open: a spaced > (x > 5) is ⡢, which is also ENOUGH with a capital
+(x Enough 5). Whether a spaced > should take the escape too.
 
   - -ure after d (§4.3) is approved: endure, procedure.
   - IA in a capital phrase is spelt out where ⠄ or the close would

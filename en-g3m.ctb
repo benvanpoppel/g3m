@@ -21,6 +21,8 @@
 #  - letter strings taking the letter sign are word rules, not
 #    contraction ones, so all-capital TV and AG stay as they are
 #  - 'll joined by an apostrophe takes no letter sign (they'll)
+#  - dot-6 escape for ; touching a letter (6-23) and > starting a word
+#    (6-267); a capital En ending a word is written out
 #  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
 #    the sequencing rules (For became, the Are, and This)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -201,11 +203,13 @@ include digits8Dots.uti
 punctuation : 25
 match - : %a 258
 punctuation ; 23
-match - ; %a 56-23
-match %_ ; - 56-23
+match - ; %a 6-23
+match %_ ; - 6-23
 math < 358
 punctuation < 358
 punctuation > 267
+# > starting a word takes the dot-6 escape: 267 there is a capital EN
+match ^|!%[a#] > %[a#] 6-267
 math = 235678
 math > 267
 punctuation ? 236
@@ -695,7 +699,8 @@ joinword else 4-15-129
 word else 4-15
 word else\swhere 4-15-0-5-156
 word elsewhere 4-15-5-156
-noback context $l"En" @157-1345
+noback context $l["En"]!$l @157-1345
+noback context $l["En"]~ @157-1345
 partword en 26
 match %a enc [eE]|[iI][nN][gG] 56
 word enough 9-26-19
@@ -2882,6 +2887,9 @@ match %a%_ were\s %a 49-2356-149
 swapdd openvirtual 9,39,49 9,39,49
 swapdd the 2346,23467 2346,23467
 
+# the capital E of a word-final En is written out; its indicator
+# must not fall on what follows
+noback pass2 @157-1345-6a @157-1345
 noback pass2 @6a-6%capsa @6%capsa
 noback pass2 @6a-6%capsb @6%capsb
 noback pass2 @6a-6%capsc @6%capsc
