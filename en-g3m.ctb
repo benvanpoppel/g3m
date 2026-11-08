@@ -16,6 +16,10 @@
 #  - -ural is -ure then -al, 1235-123 (§4.3, §4.5)
 #  - -ologies is 46-1245-234; groom, broom and pointe are written out;
 #    -ure after l only in failure; sgh alone takes the letter sign
+#  - consonant clusters standing alone take the letter sign (Mr, gh)
+#  - letter strings taking the letter sign are word rules, not
+#    contraction ones, so all-capital TV and AG stay as they are
+#  - 'll joined by an apostrophe takes no letter sign (they'll)
 #  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
 #    the sequencing rules (For became, the Are, and This)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -148,6 +152,7 @@ match %a 'w !%a|$ 3-2456
 match %a 'x !%a|$ 3-1346
 match %a 'y !%a|$ 3-13456
 match %a 'z !%a|$ 3-1356
+match %a 'll !%a|$ 3-123-123
 match ^|!%a b '%a 12
 match ^|!%a c '%a 14
 match ^|!%a d '%a 145
@@ -317,22 +322,22 @@ word about 45-1256
 match [hH][eE][rR][eE]|[oO][uU][nN][dD]|[pP][lL][aA][yY] about - 45-1256
 prfword above 1-12-1236
 match - absolut [eEiI] 1-12-2345-e
-contraction abt
-contraction abts
-contraction abv
+word abt 56-1-12-2345
+word abts 56-1-12-2345-234
+word abv 56-1-12-1236
 always accord 1-14-145
-contraction acd
-contraction acding
-contraction acds
+word acd 56-1-14-145
+word acding 56-1-14-145-24-1345-1245
+word acds 56-1-14-145-234
 match - achiev [aAeEiI] 1-16-1236-e
-contraction achv
-contraction achvs
+word achv 56-1-14-125-1236
+word achvs 56-1-14-125-1236-234
 match - acquir [aAeEiI] 1-12345-e
-contraction aq
-contraction aqs
+word aq 56-1-12345
+word aqs 56-1-12345-234
 always acquisition 1-12345-3456
 word across 1-14-1235
-contraction acr
+word acr 56-1-14-1235
 match (^|!%a)([eE][nN]|[iI][nN]([tT][eE][rR])?|([oO][vV]|[uU][nN][dD])[eE][rR]|[pP]?[rR][eE])? act - 4-1
 match - activ [aAeEiI] 4-1-1236-e
 match [dD][eE] act [iI][vV][aA][tT][aAeEiI] 4-1
@@ -340,18 +345,18 @@ sufword after 1-124
 match [hH][eE][rR][eE] after - 1-124
 sufword afternoon 1-124-1345
 sufword afterward 1-124-2456
-contraction af
-contraction afn
-contraction afns
-contraction afw
-contraction afws
+word af 56-1-124
+word afn 56-1-124-1345
+word afns 56-1-124-1345-234
+word afw 56-1-124-2456
+word afws 56-1-124-2456-234
 after consonanty match %a ag (e([drs]?|ly|ments?)|ing)(!%a|$) 245-e
 word teenage 2345-15-26-1-1245-15
 word teenaged 2345-15-26-1245-1-1245-1246
 word again 1-1245
-contraction ag
+word ag 56-1-1245
 word against 1-1245-34
-contraction agst
+word agst 56-1-1245-234-2345
 always agree 4-2356
 always agreed 4-2356-1246
 match %a alit [yY]|[iI][eE][sS](!%a|$) 46
@@ -361,22 +366,22 @@ word all 456-1
 sufword allow 456-346
 midword allow 456-346
 word almost 1-123-134
-contraction alm
+word alm 56-1-123-134
 word alone 1-135
 always aloneness 1-135-56-234
-contraction ao
+word ao 56-1-135
 joinword along 456-2-129
 word along 456-2
 word already 1-123-1235
-contraction alr
+word alr 56-1-123-1235
 joinword also 456-3-129
 word also 456-3
 word although 1-123-1456
-contraction alth
+word alth 56-1-123-2345-125
 word altogether 1-2345-1245
-contraction atg
+word atg 56-1-2345-1245
 word always 1-123-2456
-contraction alw
+word alw 56-1-123-2456
 joinword among 5-1-129
 word among 5-1
 match ^|!%a among\s [sS][tT][iI][lL][lL](!%a|$) 5-1-0
@@ -405,12 +410,12 @@ word anywhere 4-12346-5-156
 word any\swhere 4-12346-0-5-156
 always appear 45-1
 always approach 1-12346-16
-contraction appch
+word appch 56-1-1234-1234-14-125
 match - approv [aAeEiI] 1-12346-1236-e
-contraction appv
-contraction appvs
+word appv 56-1-1234-1234-1236
+word appvs 56-1-1234-1234-1236-234
 match - approximate [aAeEiI] 1-12346-1346
-contraction appx
+word appx 56-1-1234-1234-1346
 partword ar 345
 match ^|%_ are %_|$ 9-256-19
 word aren't 2569-3
@@ -440,8 +445,8 @@ word aug =
 after consonant midendword augh 16-126
 after consonant midword aund 16-1345-145
 match - availa [bB][iI]?[lL] 1-1236
-contraction avb
-contraction avbt
+word avb 56-1-1236-12
+word avbt 56-1-1236-12-2345
 always away 456-12456
 
 #B
@@ -467,12 +472,12 @@ begword beginn 12-1245
 joinword begun 45-2356-129
 word begun 45-2356
 match - behav [eEiI] 23-125-1236-e
-contraction behv
-contraction behvs
+word behv 56-12-15-125-1236
+word behvs 56-12-15-125-1236-234
 always behavior 239-125-1236-1235
-contraction behvr
+word behvr 56-12-15-125-1236-1235
 always behavioral 239-125-1236-1235-123
-contraction behvrl
+word behvrl 56-12-15-125-1236-1235-123
 always behaviour 239-125-1236-1235
 always behavioural 239-125-1236-1235-123
 word behind 239-125
@@ -486,8 +491,8 @@ word below 239-123
 word beneath 239-1345
 sufword beside 239-234
 match (^|!%a)([uU][nN])? best ([eE]([dD]|[rR][sS]?)|[iI][nN][gG]|[iI][eE][sS]|[sSyY])?(!%a|$) 12-34
-contraction bst
-contraction bsts
+word bst 56-12-234-2345
+word bsts 56-12-234-2345-234
 always better 4-12
 word between 239-2345
 word beyond 239-13456
@@ -499,29 +504,29 @@ prfword blind 12-123
 word blindfold 12-123-124-4-135
 prfword blindness 12-123-56-234
 prfword blinds 12-123-234
-contraction bl
-contraction bls
+word bl 56-12-123
+word bls 56-12-123-234
 midendword blish 12-123-146
 prfword bodies 12-145-234
 word bodily 12-145-456
 always bodiment 12-145-56-2345
 prfword body 12-145
-contraction bd
-contraction bds
+word bd 56-12-145
+word bds 56-12-145-234
 always book 12-13
-contraction bk
-contraction bks
+word bk 56-12-13
+word bks 56-12-13-234
 word both 12-1456
-contraction bth
+word bth 56-12-2345-125
 match - braill [aAeEiI] 12-1235-123-e
-contraction brl
-contraction brls
+word brl 56-12-1235-123
+word brls 56-12-1235-123-234
 always break 12-1235-13
-contraction brk
-contraction brks
+word brk 56-12-1235-13
+word brks 56-12-1235-13-234
 always brief 12-124
-contraction bf
-contraction bfs
+word bf 56-12-124
+word bfs 56-12-124-234
 sufword bring 5-12
 always broken 12-1235-13-26
 joinword brought 456-12-129
@@ -536,7 +541,7 @@ word came 456-36
 word can 9-14-19
 word can't 14-3
 word cannot 14-1345
-contraction cn
+word cn 56-14-1345
 word can\snot 9-14-0-1345-19
 match - caus [aAeEiI] 4-14-e
 match %a%a cept - 14-1234-2345
@@ -549,16 +554,16 @@ partword ch 16
 match - chang [aA][bB]|[eE]|[iI][nN][gG] 4-16-e
 always character 5-16
 match - charg [aA][bB]|[eE]|[iI][nN][gG] 16-1245-e
-contraction chg
-contraction chgs
+word chg 56-14-125-1245
+word chgs 56-14-125-1245-234
 match - chasti [sS][aAeEiI] 16-1-34-24
 always check 16-13
-contraction chk
-contraction chks
+word chk 56-14-125-13
+word chks 56-14-125-13-234
 match (^|!%a|%a) chi [sS][aAeEiI] 16-24
 always chief 16-124
-contraction chf
-contraction chfs
+word chf 56-14-125-124
+word chfs 56-14-125-124-234
 always child 456-16
 always choice 16-14
 match - choos [aAeEiI] 16-234-e
@@ -581,8 +586,8 @@ prfword comes 14-134-156
 prfword coming 14-134-346
 match (^|!%a)([dDrR][eE]|[dDmM][iI][sS]|[iIuU][nN])? con [cCdDfFgGjJnNrRsStTvV]%a%a 259
 match - conceiv [aAeEiI] 25-14-1236-e
-contraction concv
-contraction concvs
+word concv 56-14-135-1345-14-1236
+word concvs 56-14-135-1345-14-1236-234
 always concern 4-25
 always consider 45-25
 match - continu [aAeEiI] 456-25-e
@@ -591,14 +596,14 @@ match - controll [aAeEiI] 5-25-e
 match - copi [eE][dDrR] 14-1234
 always copies 14-1234-234
 always copy 14-1234
-contraction cp
-contraction cps
+word cp 56-14-1234
+word cps 56-14-1234-234
 word could 14-145
-contraction cd
+word cd 56-14-145
 word couldn't 14-145-3
 match - coupl [eEiI] 14-1234-123-e
-contraction cpl
-contraction cpls
+word cpl 56-14-1234-123
+word cpls 56-14-1234-123-234
 match - cours [eEiI] 456-14-e
 endword cy 46
 
@@ -606,39 +611,39 @@ endword cy 46
 always day 5-145
 match - decept [iI] 145-14-1234-2345
 always deceipt 145-14-1234-2345
-contraction dcpt
-contraction dcpts
+word dcpt 56-145-14-1234-2345
+word dcpts 56-145-14-1234-2345-234
 match - deceiv [aAeEiI] 145-14-1236-e
-contraction dcv
-contraction dcvs
+word dcv 56-145-14-1236
+word dcvs 56-145-14-1236-234
 match - decid [aAeEiI] 145-14-145-e
 always decision 145-14-46-3456
 always decisive 145-14-46-1236
 match - defin [eEiI] 145-124-e
 always definite 145-124-2345
-contraction df
-contraction dfs
-contraction dft
+word df 56-145-124
+word dfs 56-145-124-234
+word dft 56-145-124-2345
 always depend 145-1234
 always dependent 145-1234-2345
-contraction dp
-contraction dpt
+word dp 56-145-1234
+word dpt 56-145-1234-2345
 always design 145-234-1245
-contraction dsg
-contraction dsgs
+word dsg 56-145-234-1245
+word dsgs 56-145-234-1245-234
 joinword despite 5-245-129
 word despite 5-245
 always detail 145-2345-123
-contraction dtl
-contraction dtls
+word dtl 56-145-2345-123
+word dtls 56-145-2345-123-234
 match - determin [aAeEiI] 145-2345-134-e
-contraction dtm
-contraction dtms
+word dtm 56-145-2345-134
+word dtms 56-145-2345-134-234
 always develop 145-1236-1234
-contraction dvp
-contraction dvps
+word dvp 56-145-1236-1234
+word dvps 56-145-1236-1234-234
 word did 145-145
-contraction dd
+word dd 56-145-145
 word didn't 145-145-3
 always different 4-256
 match - differenc [eE] 4-256-14-e
@@ -654,7 +659,7 @@ always divisive 145-24-1236-46-1236
 word do 9-145-19
 contraction d
 word does 145-234
-contraction ds
+word ds 56-145-234
 word doesn't 145-234-3
 joinword doing 4-145-129
 word doing 4-145
@@ -680,8 +685,8 @@ match [fFjJlLrRtT] ect - 14-2345
 always ed 1246
 word ed =
 match (^|!%a)[nN]? either !%a|$ 15-24
-contraction ei
-contraction nei
+word ei 56-15-24
+word nei 56-1345-15-24
 word elise =
 joinword else 4-15-129
 word else 4-15
@@ -692,20 +697,20 @@ partword en 26
 match %a enc [eE]|[iI][nN][gG] 56
 word enough 9-26-19
 match - enquir [aAeEiI] 26-12345-e
-contraction enq
-contraction enqs
-contraction enqy
+word enq 56-15-1345-12345
+word enqs 56-15-1345-12345-234
+word enqy 56-15-1345-12345-13456
 match (^|!%a)([rR][eE]|[uU][nN])? enter - 45-26
 joinword entire 5-26-129
 word entire 5-26
 match - entire [tT]([yY]|[iI][eE][sS])|[nN][eE][sS][sS] 5-26
 always environment 26-1236-2345
-contraction envt
+word envt 56-15-1345-1236-2345
 always environmental 26-1236-2345-123
-contraction envtl
+word envtl 56-15-1345-1236-2345-123
 match - equal [iIsS]|[lL][yY]|!%a|$ 15-12345-123
-contraction eql
-contraction eqls
+word eql 56-15-12345-123
+word eqls 56-15-12345-123-234
 match - equit [aA][bB][iI]?[lL] 15-12345-2345
 partword er 12456
 endword es 156
@@ -741,16 +746,16 @@ sufword fact 4-235
 midword fact 4-235
 always familiar 124-134-456-345
 word families 124-134-123-123456
-contraction fmlies
+word fmlies 56-124-134-123-24-15-234
 word family 124-134-456
-contraction fmly
+word fmly 56-124-134-123-13456
 always father 5-124
 always favor 124-1236-1235-e
-contraction fvr
-contraction fvrs
+word fvr 56-124-1236-1235
+word fvrs 56-124-1236-1235-234
 match - favorit [eEiI] 124-1236-1235-2345-e
-contraction fvrt
-contraction fvrts
+word fvrt 56-124-1236-1235-2345
+word fvrts 56-124-1236-1235-2345-234
 always favour 124-1236-1235-e
 match - favourit [eEiI] 124-1236-1235-2345-e
 sufword fear 45-235
@@ -760,35 +765,35 @@ always felt 45-124-2345
 match %a%a%a fess - 124-2346
 
 sufword few 124-2456
-contraction fw
-contraction fwer
+word fw 56-124-2456
+word fwer 56-124-2456-15-1235
 match - figur [eEiI] 124-1245-1235-e
-contraction fg
-contraction fgs
+word fg 56-124-1245
+word fgs 56-124-1245-234
 always find 5-235
 always firm 124-1235-134
-contraction frm
-contraction frms
+word frm 56-124-1235-134
+word frms 56-124-1235-134-234
 always first 124-34
-contraction fst
-contraction fsts
+word fst 56-124-234-2345
+word fsts 56-124-234-2345-234
 always five 124-1236
-contraction fv
-contraction fvs
+word fv 56-124-1236
+word fvs 56-124-1236-234
 always follow 456-124
 joinword for 39-123456-139
 word for 39-123456
 match - forc [eEiI] 4-123456-e
 match - fortun ([aA][tT])?[eE] 5-123456-e
 always forward 124-2456-145
-contraction fwd
-contraction fwds
+word fwd 56-124-2456-145
+word fwds 56-124-2456-145-234
 always found 456-235
 match - frequen [cC] 124-12345
 always frequent 124-12345
-contraction fq
-contraction fqcy
-contraction fqs
+word fq 56-124-12345
+word fqcy 56-124-12345-14-13456
+word fqs 56-124-12345-234
 # friend contracts except before ed or ing (liblouis reads !(ed|ing)
 # as two characters, not e then not d, so each case is listed):
 match - friend $ 124-1235
@@ -800,49 +805,49 @@ match - friend [iI]![nN] 124-1235
 match - friend [iI]$ 124-1235
 match - friend [iI][nN]![gG] 124-1235
 match - friend [iI][nN]$ 124-1235
-contraction fr
-contraction frly
-contraction frs
+word fr 56-124-1235
+word frly 56-124-1235-123-13456
+word frs 56-124-1235-234
 word from 9-124-19
 always fuck 124-13
-contraction fk
-contraction fks
+word fk 56-124-13
+word fks 56-124-13-234
 endword ful 124-123
 endword fully 124-123-456
 midendword fulness 124-123-56-234
 endword fuls 124-123-234
 always function 124-1345
-contraction fn
-contraction fnl
-contraction fns
+word fn 56-124-1345
+word fnl 56-124-1345-123
+word fns 56-124-1345-234
 always further 45-123456
 joinword furthest 456-123456-129
 word furthest 456-123456
 
 #G
 match - gam [aAeEiI] 1245-134-e
-contraction gm
-contraction gms
+word gm 56-1245-134
+word gms 56-1245-134-234
 joinword gave 456-2356-129
 prfword gave 456-2356
 always general 5-1245
 match [bB][eE]|[fF][oO][rR]|^|!%a gett [aAeEiI] 1245-2345
 match [bB][eE]|[fF][oO][rR]|^|!%a get - 1245-2345
-contraction gt
-contraction gts
+word gt 56-1245-2345
+word gts 56-1245-2345-234
 after consonant midword gh =
 always gh 126
 always gift 1245-124-2345
-contraction gft
-contraction gfts
+word gft 56-1245-124-2345
+word gfts 56-1245-124-2345-234
 match - giv [aAeEiI] 1245-1236-e
-contraction gv
-contraction gvs
+word gv 56-1245-1236
+word gvs 56-1245-1236-234
 always giveness 1245-1236-56-234
 word go 9-1245-19
 contraction g
 word goes 1245-234
-contraction gs
+word gs 56-1245-234
 
 match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] goes !%a|$ 1245-234
 joinword going 4-1245-129
@@ -852,32 +857,32 @@ joinword gone 456-1245-129
 word gone 456-1245
 endword gone 456-1245
 always good 1245-145
-contraction gd
-contraction gds
+word gd 56-1245-145
+word gds 56-1245-145-234
 always gotten 1245-2345-26
-contraction gten
+word gten 56-1245-2345-15-1345
 always govern 5-2356
 always gram 1245-1235-134
-contraction grm
-contraction grms
-contraction grmtc
-contraction grmtcl
+word grm 56-1245-1235-134
+word grms 56-1245-1235-134-234
+word grmtc 56-1245-1235-134-2345-14
+word grmtcl 56-1245-1235-134-2345-14-123
 match - gramm [aAeEiI] 1245-1235-134
 always grammatic 1245-1235-134-2345-14
 midendword graph 46-125
 always great 1245-1235-2345
-contraction grt
-contraction grts
+word grt 56-1245-1235-2345
+word grts 56-1245-1235-2345-234
 always group 1245-1234
-contraction gp
-contraction gps
+word gp 56-1245-1234
+word gps 56-1245-1234-234
 
 #H
 joinword had 456-125-129
 word had 456-125
 always half 125-123-124
-contraction hlf
-contraction hlfs
+word hlf 56-125-123-124
+word hlfs 56-125-123-124-234
 match - halv [aA][bB]|[eEiI] 125-123-1236-e
 always happen 4-26
 match ^|%_ has %_|$ 236
@@ -890,8 +895,8 @@ word he 4-236
 always hear 45-125
 begword rehears 1235-125-2-1235-234
 always help 125-123-1234
-contraction hlp
-contraction hlps
+word hlp 56-125-123-1234
+word hlps 56-125-123-1234-234
 joinword her 456-236-129
 word her 456-236
 joinword here 5-125-129
@@ -900,39 +905,39 @@ match (^|!%a) here\s ([aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR])(!%a|$)
 match - hered [iI][tT] 125-12456-1246
 match - here [tT][iI][cC]|[sS][iIyY] 125-12456-15
 word herself 125-12456-124
-contraction herf
+word herf 56-125-15-1235-124
 word herselves 125-12456-1236-234
-contraction hervs
+word hervs 56-125-15-1235-1236-234
 joinword him 45-236-129
 word him 45-236
 word himself 125-134-124
-contraction hmf
+word hmf 56-125-134-124
 word himselves 125-134-1236-234
-contraction hmvs
+word hmvs 56-125-134-1236-234
 joinword his 5-236-129
 word his 5-236
 always hold 125-123-145
-contraction hld
-contraction hlds
+word hld 56-125-123-145
+word hlds 56-125-123-145-234
 match - hom [aAeEiI] 125-134-e
-contraction hm
-contraction hms
+word hm 56-125-134
+word hms 56-125-134-234
 midendword hood 125-145
 midendword thood 2345-125-145
 match - hop [eE]|[iI][nN][gG] 125-1234-e
-contraction hp
-contraction hps
-contraction hpfl
+word hp 56-125-1234
+word hps 56-125-1234-234
+word hpfl 56-125-1234-124-123
 always hour 125-1235
-contraction hr
-contraction hrs
+word hr 56-125-1235
+word hrs 56-125-1235-234
 joinword how 4-346-129
 word how 4-346
 word however 4-346-5-15
 match ^|!%a how\s [eE][vV][eE][rR] 4-346-0
 always human 125-134-1345
-contraction hmn
-contraction hmns
+word hmn 56-125-134-1345
+word hmns 56-125-134-1345-234
 
 #I
 word i 24
@@ -945,14 +950,14 @@ endword iate 6-23456
 match %a%a[bBdDfFgGlLmMpPtTxX] ic [aA][lL]|[aA][tT][eEiI]|[iI][tT][iIyY]|[lL][yY]|[sS]|!%a|$ 14
 always idea 45-24
 word identical 24-145-2345-14-123
-contraction idtcl
+word idtcl 56-24-145-2345-14-123
 match - ident [iI][fF][iIyY] 24-145
-contraction idf
-contraction idfs
+word idf 56-24-145-124
+word idfs 56-24-145-124-234
 word identities 24-145-2345-234
-contraction idts
+word idts 56-24-145-2345-234
 always identity 24-145-2345
-contraction idt
+word idt 56-24-145-2345
 after consonant endword ies 123456
 joinword if 4-24-129
 word if 4-24
@@ -965,16 +970,16 @@ word in 39-35-139
 partword in 35
 word indeed 35-145
 always individual 35-145-1236
-contraction ind
+word ind 56-24-1345-145
 match %a ing ([sS]|[lL][yY]|[nN][eE][sS][sS])?(!%a|$) 346
 nofor word now 346
 nofor context [@346]@456!$l "ing"
 nofor context [@346]!$l "ing"
 nofor context [@346] "un"
 match - inquir [aAeEiIyY] 35-12345-e
-contraction inq
-contraction inqs
-contraction inqy
+word inq 56-24-1345-12345
+word inqs 56-24-1345-12345-234
+word inqy 56-24-1345-12345-13456
 always inquisition 35-12345-56-3456
 match - inquisitiv [eEiI] 35-12345-1236-e
 joinword inside 4-35-129
@@ -1004,8 +1009,8 @@ word it 39-1346-139
 word its 39-1346-234
 word itself 39-1346-124
 contraction x
-contraction xs
-contraction xf
+word xs 56-1346-234
+word xf 56-1346-124
 match %a it [aA]([rR]|[tT][eEiI])|[iI]([eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
 always citizen 14-24-2345-24-1356-26
 midendword ium 6-134
@@ -1015,29 +1020,29 @@ after consonant match %a iz abi?l|ation|e|ing 1356-e
 #J
 always join 4-245
 match - judg [aAeEiImM] 245-1245-e
-contraction jg
-contraction jgs
+word jg 56-245-1245
+word jgs 56-245-1245-234
 match (^|!%a)([iIuU][nN])? just - 9-245-19
 contraction j
-contraction inj
-contraction unj
-contraction jf
-contraction jfs
-contraction jly
+word inj 56-24-1345-245
+word unj 56-136-1345-245
+word jf 56-245-124
+word jfs 56-245-124-234
+word jly 56-245-123-13456
 match - justic [eEiI] 245-14-e
-contraction jc
-contraction jcs
-contraction injc
+word jc 56-245-14
+word jcs 56-245-14-234
+word injc 56-24-1345-245-14
 
 #K
 always keep 13-1234
-contraction kp
-contraction kps
+word kp 56-13-1234
+word kps 56-13-1234-234
 always kept 13-1234-2345
-contraction kpt
+word kpt 56-13-1234-2345
 always kind 13-145
-contraction kd
-contraction kds
+word kd 56-13-145
+word kds 56-13-145-234
 joinword knew 456-13-129
 word knew 456-13
 word know 9-13-19
@@ -1048,22 +1053,22 @@ midendword knowing 4-13
 word knowingly 4-13-456
 match - knowledg [aAeEiI] 5-13-e
 prfword known 13-1345
-contraction kn
+word kn 56-13-1345
 word knows 13-234
-contraction ks
+word ks 56-13-234
 
 #L
 always language 123-1345-245
-contraction lgj
-contraction lgjs
+word lgj 56-123-1245-245
+word lgjs 56-123-1245-245-234
 match - larg [eE]|[iI][nN][gG] 456-245-e
 sufword last 123-34
-contraction lst
+word lst 56-123-234-2345
 prfword lasting 123-34-346
 always blasting 12-123-1-34-346
 always learn 123-1345
-contraction ln
-contraction lns
+word ln 56-123-1345
+word lns 56-123-1345-234
 joinword least 45-123-129
 word least 45-123
 match - leav [aAeEiI] 45-1236-e
@@ -1071,44 +1076,44 @@ always left 456-1236
 word cleft =
 always less 5-123
 match (^|!%a)([rR][eE]|[iIuU][nN]|[oO][uU][tT])? let [sS]?(!%a|$) 123-2345
-contraction lt
-contraction lts
+word lt 56-123-2345
+word lts 56-123-2345-234
 prfword letting 123-2345-346
 always letter 123-1235
-contraction lr
-contraction lrs
+word lr 56-123-1235
+word lrs 56-123-1235-234
 always level 123-1236-123
-contraction lvl
-contraction lvls
+word lvl 56-123-1236-123
+word lvls 56-123-1236-123-234
 always life 123-124
-contraction lf
+word lf 56-123-124
 match (^|!%a)([dD][iI][sS]|[uU][nN])? like (!%a|$) 9-123-19
 contraction l
 match (^|!%a)([uU][nN])? like [lL]([iI]([hH][oO][oO][dD][sS]?|[nN][eE][sS][sS])|[yY]) 123
-contraction lly
+word lly 56-123-123-13456
 word likewise 123-2456-1356
-contraction lwz
+word lwz 56-123-2456-1356
 match (^|!%a)([dD][iI][sS])? likes !%a|$ 123-234
-contraction ls
+word ls 56-123-234
 joinword liking 4-123-129
 match (^|!%a)([dD][iI][sS])? liking !%a|$ 4-123
 match - littl [eE]|[iI][nN][gG] 123-123-e
 match - liv [aA][bB]|[eE]|[iI][nN][gG] 123-1236-e
-contraction lv
-contraction lvs
+word lv 56-123-1236
+word lvs 56-123-1236-234
 always deliver 145-15-123-24-1236-12456
 after vowely midendword ll 123456
 sufword long 123-1245
-contraction lg
-contraction lgs
+word lg 56-123-1245
+word lgs 56-123-1245-234
 sufword belong 239-123-1245
 word headlong 125-2-145-123-1245
 always length 123-1245-1456
-contraction lgth
+word lgth 56-123-1245-2345-125
 word longth 123-56-1245-1456 Thank you Spike Milligan!
 always look 123-13
-contraction lk
-contraction lks
+word lk 56-123-13
+word lks 56-123-13-234
 match - lov [aAeEiI] 456-123-e
 nofor always lov 456-123
 begword clov =
@@ -1122,52 +1127,52 @@ midendword lying 456-346
 
 #M
 prfword made 134-145
-contraction md
+word md 56-134-145
 match - mak [aA][bB]|[eE]|[iI][nN][gG] 134-13-e
-contraction mk
-contraction mks
+word mk 56-134-13
+word mks 56-134-13-234
 match - manag [aAeEiI] 134-1245-e
-contraction mg
-contraction mgs
+word mg 56-134-1245
+word mgs 56-134-1245-234
 joinword many 456-134-129
 word many 456-134
 sufword material 134-123
-contraction ml
-contraction mls
+word ml 56-134-123
+word mls 56-134-123-234
 joinword may 4-134-129
 word may 4-134
 word maybe 134-12
-contraction mb
+word mb 56-134-12
 word me 9-345-19
 always mean 45-345
 always meet 134-2345
-contraction mt
-contraction mts
+word mt 56-134-2345
+word mts 56-134-2345-234
 always member 134-134
-contraction mm
-contraction mms
+word mm 56-134-134
+word mms 56-134-134-234
 word memory 134-134-1235
-contraction mmr
+word mmr 56-134-134-1235
 word memories 134-134-1235-234
-contraction mmrs
+word mmrs 56-134-134-1235-234
 match - memor [aA]([bB][iI]?[lL]|[nN][dD])|[iI][sSzZ][aAeEiI]|[iI][aA][lL] 134-134-1235
-contraction mmrz
-contraction mmrzs
+word mmrz 56-134-134-1235-1356
+word mmrzs 56-134-134-1235-1356-234
 midendword ment 56-2345
 always mention 134-26-2345-3456
 always merchandise 134-12456-16-12346-24-1356
 match - messag [aAeEiI] 134-234-1245-e
-contraction msg
-contraction msgs
+word msg 56-134-234-1245
+word msgs 56-134-234-1245-234
 always method 134-1456-145
-contraction mthd
-contraction mthds
+word mthd 56-134-2345-125-145
+word mthds 56-134-2345-125-145-234
 always micro 134-14-1235
-contraction mcr
-contraction mcrs
+word mcr 56-134-14-1235
+word mcrs 56-134-14-1235-234
 match - middl [eEiI] 134-145-123-e
-contraction mdl
-contraction mdls
+word mdl 56-134-145-123
+word mdls 56-134-145-123-234
 joinword might 4-345-129
 word might 4-345
 word mightn't 4-345-3
@@ -1188,34 +1193,34 @@ match ([cC][oO][mM])?[pP][rR][oO]|[dD][eE]|[sS][uU][rR] mi [sS][aAeEiI] =
 after vowel midendword mm 12356
 always monsoon =
 always month 134-1456
-contraction mth
-contraction mths
+word mth 56-134-2345-125
+word mths 56-134-2345-125-234
 word more 9-134-19
 contraction m
 word moreover 134-135
-contraction mo
+word mo 56-134-135
 joinword most 45-134-129
 word most 45-134
 word mostly 45-134-456
 endword most 45-134
 always mother 5-134
 match - mov [aAeEiI] 134-1236-e
-contraction mv
-contraction mvs
+word mv 56-134-1236
+word mvs 56-134-1236-234
 word much 134-16
 word muchly 134-16-456
-contraction mch
+word mch 56-134-14-125
 always multi 134-123-2345
-contraction mlt
+word mlt 56-134-123-2345
 word must 134-34
-contraction mst
+word mst 56-134-234-2345
 word mustn't 134-34-3
 joinword my 456-345-129
 word my 456-345
 word myself 134-13456-124
-contraction myf
+word myf 56-134-13456-124
 word myselves 134-13456-1236-234
-contraction myvs
+word myvs 56-134-13456-1236-234
 
 #N
 match - nam [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-1345-e
@@ -1223,51 +1228,51 @@ always vietnam = vietnamese
 match %a enam [eEiI] 15-5-1345-e
 endnum nd =
 sufword near 1345-1235
-contraction nr
-contraction nrs
+word nr 56-1345-1235
+word nrs 56-1345-1235-234
 always necessaries 1345-15-14-2345
-contraction necs
+word necs 56-1345-15-14-234
 always necessarily 1345-15-14-456
-contraction necly
+word necly 56-1345-15-14-123-13456
 always necessary 1345-15-14
-contraction nec
+word nec 56-1345-15-14
 match ^|!%a necessit [aA][tT]|[iI][eE][sS]|[yY] 1345-15-14-56
 always need 1345-145
-contraction nd
-contraction nds
+word nd 56-1345-145
+word nds 56-1345-145-234
 word needn't 1345-145-3
 midendword ness 56-234
 midendword iness 24-56-234
 always new 1345-2456
-contraction nw
-contraction nws
+word nw 56-1345-2456
+word nws 56-1345-2456-234
 sufword next 1345-1346
-contraction nx
+word nx 56-1345-1346
 match ^|!%a nic [eE] 1345-14-e
 joinword no 4-1345-129
 word no 4-1345
 word nobody 1345-12-145
-contraction nbd
+word nbd 56-1345-12-145
 word non 1345-1345
-contraction nn
+word nn 56-1345-1345
 joinword none 45-1345-129
 word none 45-1345
 match - norm [aA][lLtT]|[sS]|!%a|$ 1345-134
-contraction nm
-contraction nml
-contraction nms
+word nm 56-1345-134
+word nml 56-1345-134-123
+word nms 56-1345-134-234
 word not 9-1345-19
 contraction n
 match - not [aA][bBtT]|[eE]|[iI][nN][gG] 1345-2345-e
-contraction nt
-contraction nts
+word nt 56-1345-2345
+word nts 56-1345-2345-234
 match - enot [eE]?[aA][bB]|[eE]|[iI][nN][gG] 15-1345-2345-e
 match - notic [eE]?[aA][bB]|[eE]|[iI][nN][gG] 1345-2345-14-e
-contraction ntc
-contraction ntcs
+word ntc 56-1345-2345-14
+word ntcs 56-1345-2345-14-234
 match - not [iI][fF][iIyY] 1345-2345
-contraction ntf
-contraction ntfs
+word ntf 56-1345-2345-124
+word ntfs 56-1345-2345-124-234
 joinword nothing 456-1345-129
 word nothing 456-1345
 sufword nothingness 456-1345-56-234
@@ -1332,9 +1337,9 @@ joinword our 456-1256-129
 word ours 456-1256-234
 word our\sso 456-1256-0-234-19
 word ourself 1256-1235-124
-contraction ourf
+word ourf 56-135-136-1235-124
 word ourselves 1256-1235-1236-234
-contraction ourvs
+word ourvs 56-135-136-1235-1236-234
 word out 9-1256-19
 begword out 1256
 joinword outside 4-1256-129
@@ -1347,34 +1352,34 @@ always over 5-1236
 #P
 match ([cC][oO]|[iI])[mM] pact - 1234-14-2345
 prfword paid 1234-145
-contraction pd
+word pd 56-1234-145
 always part 5-1234
 always particular 456-3456
 always past 1234-34
-contraction pst
-contraction pstr
+word pst 56-1234-234-2345
+word pstr 56-1234-234-2345-1235
 match ^|!%a past [eEiIyY] 1234-1-34
 match - peopl [eEiI] 1234-1234-123-e
-contraction ppl
-contraction ppls
+word ppl 56-1234-1234-123
+word ppls 56-1234-1234-123-234
 match - perceiv [aAeEiI] 1234-12456-14-1236-e
 word perhaps 1234-12456-125
-contraction perh
+word perh 56-1234-15-1235-125
 always person 45-1234
 match ^|!%a piec [eEiI] 1234-14-e
-contraction pc
-contraction pcs
+word pc 56-1234-14
+word pcs 56-1234-14-234
 match - plac [aAeEiI] 1234-123-14-e
-contraction plc
-contraction plcs
+word plc 56-1234-123-14
+word plcs 56-1234-123-14-234
 always point 1234-2345
 # pointe (the shoe) is written out
 match - pointe s?(!%a|$) 1234-135-24-1345-2345-15
-contraction pt
-contraction pts
+word pt 56-1234-2345
+word pts 56-1234-2345-234
 always appoint 1-12346-2345
-contraction appt
-contraction appts
+word appt 56-1-1234-1234-2345
+word appts 56-1-1234-1234-2345-234
 match - possi [bB][iI]?[lL]%a 1234-234
 after vowel midword pp 12346
 match - practicalit [iI][eE][sS]|[yY] 4-3456-14-46
@@ -1391,8 +1396,8 @@ always prevent 5-3456
 match ^|!%a priz [eEiI] =
 match (^|!%a|%a) pri [sS][aAeEiI] 1234-1235-24
 always prior 1234-1235-1235
-contraction prr
-contraction prrs
+word prr 56-1234-1235-1235
+word prrs 56-1234-1235-1235-234
 match - proba [bB][iIlL]%a 12345
 sufword proceed 456-1246
 match - procedur [aA][lL]|[eE] 456-1246-1235-e
@@ -1400,22 +1405,22 @@ match - procedural ([lL][yY]|[sS])?(!%a|$) 456-1246-1235-123
 match (^|!%a|%a) promi [sS][aAeEiI] 12345-134-24
 partword pront =
 always proof 1234-124
-contraction pf
-contraction pfs
+word pf 56-1234-124
+word pfs 56-1234-124-234
 word prost 1234-1235-135-34
 match - provid [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-145-e
-contraction pvd
-contraction pvds
+word pvd 56-1234-1236-145
+word pvds 56-1234-1236-145-234
 match - prov [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-e
-contraction pv
-contraction pvs
+word pv 56-1234-1236
+word pvs 56-1234-1236-234
 before consonant match (^|!%a)(([Cc]o|[Ii])m|[Dd]is|[Rr]e|[Uu]n)? pro %a%a 12345
 always provision 1234-1235-135-1236-46-3456
 match - purpos [eE]?[aA][bB]|[eEiI] 456-1234-e
 word put 9-1234-19
 endword put 1234
 prfword puts 1234-234
-contraction ps
+word ps 56-1234-234
 joinword putting 4-1234-129
 prfword putting 4-1234
 
@@ -1436,9 +1441,9 @@ always queries 45-12345-234
 always quest 12345-34
 always question 5-12345
 always quick 12345-13
-contraction qk
-contraction qkly
-contraction qks
+word qk 56-12345-13
+word qkly 56-12345-13-123-13456
+word qks 56-12345-13-234
 word quite 9-12345-19
 contraction q
 
@@ -1448,16 +1453,16 @@ word rather 9-1235-19
 contraction r
 endnum rd =
 always reach 1235-16
-contraction rch
-contraction rchs
+word rch 56-1235-14-125
+word rchs 56-1235-14-125-234
 begmidword treacher 2345-2-16-12456
 match - read [oO][pP][tT]|[dDjJmMvV] 1235-15-1-145
 always read 1235-145
-contraction rd
-contraction rds
+word rd 56-1235-145
+word rds 56-1235-145-234
 always readiness 1235-145-24-56-234
 always ready 1235-145-13456
-contraction rdy
+word rdy 56-1235-145-13456
 always real 1235-123
 always realign 246-1-123-24-1245-1345
 always realloc 246-1-123456-135-14
@@ -1465,17 +1470,17 @@ match - ream [sS]?(!%a|$) 1235-2-134
 match - reap ([eE][dDrR]|[iI][nN][gG]|[sS])?(!%a|$) 1235-2-1234
 match - rear ([eE][dD]|[iI][nN][gG]|[wW][aA][rR][dD]|[mM][oO][sS][tT])?(!%a|$) 1235-2-1235
 always reason 1235-1345
-contraction rn
-contraction rns
+word rn 56-1235-1345
+word rns 56-1235-1345-234
 match - reasona [bB][iI]?[lL]%a 1235-1345
 always treason 2345-1235-2-16-135-1345
 match - receiv [aAeEiI] 1235-14-1236-e
-contraction rcv
-contraction rcvs
+word rcv 56-1235-14-1236
+word rcvs 56-1235-14-1236-234
 match - recept [iI] 1235-14-1234-2345
 always receipt 1235-14-1234-2345
-contraction rcpt
-contraction rcpts
+word rcpt 56-1235-14-1234-2345
+word rcpts 56-1235-14-1234-2345-234
 match - reed ([iI][nN][eE][sS][sS]|[sSyY])?(!%a|$) 1235-15-1246
 always reef =
 always reek =
@@ -1484,25 +1489,25 @@ match - reev [eE]?[sS]?(!%a|$) =
 word reuters 1235-15-136-2345-12456-234
 
 always recent 1235-14
-contraction rc
-contraction rcs
-contraction rcly
+word rc 56-1235-14
+word rcs 56-1235-14-234
+word rcly 56-1235-14-123-13456
 always record 1235-14-145
-contraction rcd
-contraction rcds
+word rcd 56-1235-14-145
+word rcds 56-1235-14-145-234
 match - redey [eE] 1235-1246-15-13456
 match - red [rR]([aA]([wW]|[fF][tT])|[aAiIuU][nN][kK]) 246
 before consonanty begmidword red 1235-1246
 always refer 1235-124
 begmidword referr 1235-124
-contraction rf
-contraction rfs
+word rf 56-1235-124
+word rfs 56-1235-124-234
 always referral 1235-124-123
-contraction rfl
-contraction rfls
+word rfl 56-1235-124-123
+word rfls 56-1235-124-123-234
 always regard 1235-1245
-contraction rg
-contraction rgs
+word rg 56-1235-1245
+word rgs 56-1235-1245-234
 match ^|!%a rein [sS]?(!%a|$) 1235-15-35
 match - rein [bBfFhHkKlLmMpPrRwWzZ] 1235-15-35
 always remb =
@@ -1511,11 +1516,11 @@ always remm =
 before consonant begmidword ren 1235-26
 match - ren [aA][tT][aA]|[aA][uU][lL][tT]|[eE][eE] 1235-26
 always report 1235-1234
-contraction rp
-contraction rps
+word rp 56-1235-1234
+word rps 56-1235-1234-234
 match - requir [aAeEiI] 1235-12345-e
-contraction rq
-contraction rqs
+word rq 56-1235-12345
+word rqs 56-1235-12345-234
 always requisite 1235-12345-2345
 always requisition 1235-12345-56-3456
 always respond 45-1235
@@ -1532,76 +1537,76 @@ always room 1235-134
 # groom and broom are written out
 always groom 1245-1235-135-135-134
 always broom 12-1235-135-135-134
-contraction rm
-contraction rms
+word rm 56-1235-134
+word rms 56-1235-134-234
 match - rul [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 456-1235-e
 
 #S
 prfword said 234-145
-contraction sd
-contraction sgh
+word sd 56-234-145
+word sgh 56-234-1245-125
 joinword same 4-234-129
 word same 4-234
 word sameness 4-234-56-234
 match - satis [fF][aA][cC][tT] 234-2345-234
 always satisfy 234-2345-234-124
 match - satisfi [aAeEiI] 234-2345-234-124-e
-contraction stsf
-contraction stsfs
+word stsf 56-234-2345-234-124
+word stsfs 56-234-2345-234-124-234
 match %a%a scrib [aAeEiI] 234-14-1235-12-e
 always script 234-14-1235-1234-2345
-contraction scrpt
+word scrpt 56-234-14-1235-1234-2345
 after vowel endword se 1356
 endword zz =
 endword z 6-1356
 always search 45-16
 always second 234-14-145
-contraction scd
-contraction scds
+word scd 56-234-14-145
+word scds 56-234-14-145-234
 always sect 234-14-2345
-contraction sct
-contraction scts
+word sct 56-234-14-2345
+word scts 56-234-14-2345-234
 always seem 234-134
-contraction sm
-contraction sms
+word sm 56-234-134
+word sms 56-234-134-234
 always sequel 234-12345-123
-contraction sql
-contraction sqls
+word sql 56-234-12345-123
+word sqls 56-234-12345-123-234
 match - sequenc [aAeEiI] 234-12345-e
-contraction sq
-contraction sqs
+word sq 56-234-12345
+word sqs 56-234-12345-234
 midendword sequent 234-12345-2345
 match - servic [aA][bB][iIlL]|[eE]|[iI][nN][gG] 234-1236-14-e
-contraction svc
-contraction svcs
+word svc 56-234-1236-14
+word svcs 56-234-1236-14-234
 joinword several 456-1356-129
 word several 456-1356
 word severally 456-1356-456
 always sex 234-1346
-contraction sx
+word sx 56-234-1346
 partword sh 146
 word shall 9-146-19
-contraction sh
+word sh 56-234-125
 word shalt 146-2345
-contraction sht
+word sht 56-234-125-2345
 match - shar [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 45-146-e
 joinword she 4-146-129
 word she 4-146
 match %a ship [sS]?(!%a|$) 146-1234
 always short 5-146
 word should 146-145
-contraction shd
+word shd 56-234-125-145
 word shouldn't 146-145-3
 always sight 5-126
 always sign 234-1245
-contraction sg
-contraction sgs
-contraction sgf
-contraction sgfs
-contraction sgl
-contraction sgls
+word sg 56-234-1245
+word sgs 56-234-1245-234
+word sgf 56-234-1245-124
+word sgfs 56-234-1245-124-234
+word sgl 56-234-1245-123
+word sgls 56-234-1245-123-234
 match - signific [aA][nN]([tT]|[cC][eE]) 234-1245-124-14
-contraction sgfcnt
+word sgfcnt 56-234-1245-124-14-1345-2345
 joinword similar 4-1356-129
 always similar 4-1356
 joinword since 45-234-129
@@ -1609,42 +1614,42 @@ word since 45-234
 match - singl [aAeEiI] 45-1356-e
 match - singularit [yY]|[iI][eE][sS] 45-1356-345-56
 match (^|!%a)([cC][aA][pP]|[rR][eE]|[oO][vV][eE][rR]|[sS][uU][pP][eE][rR]|[uU][nN][dD][eE][rR])? siz [aAeEiI] 234-1356-e
-contraction sz
-contraction szs
+word sz 56-234-1356
+word szs 56-234-1356-234
 always sleep 234-123-1234
-contraction slp
-contraction slps
+word slp 56-234-123-1234
+word slps 56-234-123-1234-234
 always slept 234-123-1234-2345
-contraction slpt
+word slpt 56-234-123-1234-2345
 word so 9-234-19
 contraction s
 always social 234-14
-contraction sc
-contraction scs
-contraction scz
-contraction sczs
+word sc 56-234-14
+word scs 56-234-14-234
+word scz 56-234-14-1356
+word sczs 56-234-14-1356-234
 joinword some 5-234-129
 word some 5-234
 word somebody 234-12-145
-contraction sbd
+word sbd 56-234-12-145
 word somehow 234-4-346
 always someone 234-5-135
 joinword something 456-234-129
 word something 456-234
 word sometimes 234-2345-234
-contraction sts
+word sts 56-234-2345-234
 word somewhat 234-1246
-contraction sed
+word sed 56-234-15-145
 always somewhere 234-5-156
 always soon 234-1345
-contraction sn
+word sn 56-234-1345
 match - sourc [eEiI] 234-1235-14-e
-contraction src
-contraction srcs
+word src 56-234-1235-14
+word srcs 56-234-1235-14-234
 always speak 45-126
 match - spec [iI][fF][iIyY] 126-14
-contraction ghcf
-contraction ghcfs
+word ghcf 56-1245-125-14-124
+word ghcfs 56-1245-125-14-124-234
 partword spect 126-14-2345
 always special 456-126
 always specialist 456-126-34
@@ -1656,11 +1661,11 @@ endnum st 34
 word still 9-34-19
 match %a%a stitut [aAeEiI] 34-2345-e
 always stood 34-145
-contraction std
+word std 56-234-2345-145
 always stop 34-1234
 match - stopp [aAeEiI] 34-1234
-contraction stp
-contraction stps
+word stp 56-234-2345-1234
+word stps 56-234-2345-1234-234
 always straight 5-34
 match - strang [eE]|[iI][nN][gG] 4-34-e
 word strct =
@@ -1668,43 +1673,43 @@ always strength 45-34
 always strong 456-34
 always struct 34-1235-14-2345
 always stuff 34-124
-contraction stf
-contraction stfs
+word stf 56-234-2345-124
+word stfs 56-234-2345-124-234
 begmidword sub 234-12
 always subject 126-245
-contraction ghj
-contraction ghjs
-contraction ghjv
+word ghj 56-1245-125-245
+word ghjs 56-1245-125-245-234
+word ghjv 56-1245-125-245-1236
 word such 234-16
-contraction sch
+word sch 56-234-14-125
 always sudden 234-145-26
-contraction sden
+word sden 56-234-145-15-1345
 always suggest 234-1245-34
-contraction sgst
-contraction sgsts
+word sgst 56-234-1245-234-2345
+word sgsts 56-234-1245-234-2345-234
 always system 234-34-134
-contraction sstm
-contraction sstms
+word sstm 56-234-234-2345-134
+word sstms 56-234-234-2345-134-234
 match - systemat [iI]([sSzZ][aAeEiI]|[cC]) 234-34-134-2345
-contraction sstmtc
-contraction sstmtz
-contraction sstmtzs
+word sstmtc 56-234-234-2345-134-2345-14
+word sstmtz 56-234-234-2345-134-2345-1356
+word sstmtzs 56-234-234-2345-134-2345-1356-234
 
 #T
 match - tak [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 4-2345-e
 always taken 2345-13-26
-contraction tken
+word tken 56-2345-13-15-1345
 always talk 2345-123-13
-contraction tlk
-contraction tlks
+word tlk 56-2345-123-13
+word tlks 56-2345-123-13-234
 midendword tect 2345-14-2345
 always television 2345-15-123-15-1236-46-3456
 always tell 2345-123
-contraction tl
-contraction tls
+word tl 56-2345-123
+word tls 56-2345-123-234
 always text 2345-1346-2345
-contraction txt
-contraction txts
+word txt 56-2345-1346-2345
+word txts 56-2345-1346-2345-234
 partword th 1456
 endnum th 1456
 joinword than 4-1456-129
@@ -1718,9 +1723,9 @@ sufword their 456-2346
 word their\sso 456-2346-0-234-19
 word them 9-126-19
 word themself 126-124
-contraction ghf
+word ghf 56-1245-125-124
 word themselves 126-1236-234
-contraction ghvs
+word ghvs 56-1245-125-1236-234
 joinword then 4-2346-129
 word then 4-2346
 joinword there 5-2346-129
@@ -1728,18 +1733,18 @@ sufword there 5-2346
 word thereupon 5-2346-45-136
 match ^|!%a there\s ([aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR]|[uU][pP][oO][nN])(!%a|$) 5-2346-0
 word therefore 1456-124
-contraction thf
+word thf 56-2345-125-124
 joinword these 45-2346-129
 word these 45-2346
 joinword they 4-126-129
 word they 4-126
 always think 1456-13
-contraction thk
-contraction thks
+word thk 56-2345-125-13
+word thks 56-2345-125-13-234
 always third 1456-145
-contraction thd
-contraction thds
-contraction thdly
+word thd 56-2345-125-145
+word thds 56-2345-125-145-234
+word thdly 56-2345-125-145-123-13456
 word this 9-1456-19
 joinword those 45-1456-129
 word those 45-1456
@@ -1749,52 +1754,52 @@ joinword through 5-1456-129
 sufword through 5-1456
 word through\sout 5-1456-0-1256-19
 word thus 1456-234
-contraction ths
+word ths 56-2345-125-234
 word thyself 1456-13456-124
-contraction thyf
+word thyf 56-2345-125-13456-124
 match - tim [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-2345-e
 always timeshare 5-2345-45-146
 match %a%a timet [rR][eE]|[eE][rR] =
 match (^|!%a|%a) ti [sS][aAeEiI] 2345-24
 joinword to 235
 word today 2345-145
-contraction td
+word td 56-2345-145
 word together 2345-1245
-contraction tg
+word tg 56-2345-1245
 always told 2345-123-145
-contraction tld
+word tld 56-2345-123-145
 sufword tomorrow 2345-134
-contraction tm
+word tm 56-2345-134
 word tonight 2345-1345
-contraction tn
+word tn 56-2345-1345
 joinword too 456-2345-129
 word too 456-2345
 prfword took 2345-13
-contraction tk
+word tk 56-2345-13
 always toward 2345-2456
-contraction tw
-contraction tws
+word tw 56-2345-2456
+word tws 56-2345-2456-234
 always tract 2345-1235-14-2345
-contraction trct
+word trct 56-2345-1235-14-2345
 begmidword trans 4-356
 match - tribut [aAeEiI] 2345-1235-12-2345-e
-contraction trbt
-contraction trbts
+word trbt 56-2345-1235-12-2345
+word trbts 56-2345-1235-12-2345-234
 prfword true 2345-1235
-contraction tr
+word tr 56-2345-1235
 prfword truly 2345-1235-456
 always trust 2345-1235-34
-contraction trst
-contraction trsts
+word trst 56-2345-1235-234-2345
+word trsts 56-2345-1235-234-2345-234
 always truth 2345-1235-1456
-contraction trth
-contraction trths
+word trth 56-2345-1235-2345-125
+word trths 56-2345-1235-2345-125-234
 after vowel midendword tt 23456
 endword ty 56
 match - typ [eE]?[aA][bB][iI]?[lL]|[eE]|[iI]([cC]|[nN][gG])|[oO] 2345-1234-e
-contraction tp
-contraction tps
-contraction tpcl
+word tp 56-2345-1234
+word tps 56-2345-1234-234
+word tpcl 56-2345-1234-14-123
 
 #U
 midendword ual 56-123
@@ -1824,8 +1829,8 @@ always usual 456-136
 
 #V
 match - valu [aAeEiI] 1236-123-e
-contraction vl
-contraction vls
+word vl 56-1236-123
+word vls 56-1236-123-234
 match - varia [bBdDnN] 4-1236
 match - varie [tT] 4-1236
 prfword varied 4-1236-1246
@@ -1835,41 +1840,41 @@ word very 9-1236
 contraction v
 match - vi [sS]([aAeE]|[iI][nN][gG]) 1236-24
 always view 1236-2456
-contraction vw
-contraction vws
+word vw 56-1236-2456
+word vws 56-1236-2456-234
 match - voic [aAeEiI] 1236-14-e
-contraction vc
-contraction vcs
+word vc 56-1236-14
+word vcs 56-1236-14-234
 always vocal 1236-14-123
-contraction vcl
-contraction vcls
-contraction vclz
-contraction vclzs
+word vcl 56-1236-14-123
+word vcls 56-1236-14-123-234
+word vclz 56-1236-14-123-1356
+word vclzs 56-1236-14-123-1356-234
 match ([dDrR]?[eE]) volution - 1236-2345-3456
 match ([dDrR]?[eE]|[iI][nN]) volv [aAeEiI] 1236-1236-e
 
 #W
 always wait 2456-2345
-contraction wt
-contraction wts
+word wt 56-2456-2345
+word wts 56-2456-2345-234
 always walk 2456-123-13
-contraction wlk
-contraction wlks
+word wlk 56-2456-123-13
+word wlks 56-2456-123-13-234
 always want 4-2456
 after consonant match %a ward - 2456
 match ^|%_ was %_|$ 9-356-19
 word wasn't 356-3
 always watch 2456-16
-contraction wch
+word wch 56-2456-14-125
 word we 9-12456-19
 always weak 45-12456
 always wear 45-356
 always swear 234-2456-2-1235
 always week 2456-13
-contraction wk
-contraction wks
+word wk 56-2456-13
+word wks 56-2456-13-234
 always well 2456-123
-contraction wl
+word wl 56-2456-123
 sufword dwell 145-2456-15-123456
 match (^|!%a)([gG][rR][oO][uU][nN][dD]|[uU][pP])? swell - 234-2456-15-123456
 joinword went 5-12456-129
@@ -1889,17 +1894,17 @@ joinword whether 45-1246-129
 word whether 45-1246
 word which 9-156-19
 match - whil [eEiI] 156-123-e
-contraction whl
-contraction whls
+word whl 56-2456-125-123
+word whls 56-2456-125-123-234
 word whilst 156-123-34
-contraction whlst
+word whlst 56-2456-125-123-234-2345
 joinword who 4-156-129
 word who 4-156
 joinword whole 456-156-129
 word whole 456-156
 always wholly 456-156-456
 word whom 156-134
-contraction whm
+word whm 56-2456-125-134
 word whomsoever 156-134-234-5-15
 joinword whose 45-156-129
 word whose 45-156
@@ -1917,22 +1922,22 @@ word within 4-23456
 joinword without 45-23456-129
 word without 45-23456
 always woman 2456-134-1345
-contraction wmn
+word wmn 56-2456-134-1345
 always women 2456-134-26
-contraction wmen
+word wmen 56-2456-134-15-1345
 always word 45-2456
 always work 5-2456
 always world 456-2456
 word worse 2456-234
-contraction ws
+word ws 56-2456-234
 always worsen 2456-234-26
-contraction wsen
+word wsen 56-2456-234-15-1345
 sufword worst 2456-34
-contraction wst
+word wst 56-2456-234-2345
 always worth 2456-1456
-contraction wth
+word wth 56-2456-2345-125
 word would 2456-145
-contraction wd
+word wd 56-2456-145
 word wouldn't 2456-145-3
 match - writ [eE]?[aA][bB]|[eE]|[iI][nN][gG] 5-356-e
 always written 456-356
@@ -1943,7 +1948,7 @@ word wrote 456-23456
 #Y
 always year 45-13456
 sufword yesterday 13456-145
-contraction yd
+word yd 56-13456-145
 joinword yet 4-13456-129
 word yet 4-13456
 word you 9-13456-19
@@ -1953,9 +1958,9 @@ joinword your 456-13456-129
 sufword your 456-13456
 word your\sso 456-13456-0-234-19
 word yourself 13456-1235-124
-contraction yrf
+word yrf 56-13456-1235-124
 word yourselves 13456-1235-1236-156
-contraction yrves
+word yrves 56-13456-1235-1236-15-234
 
 #Sequencing
 
@@ -1966,24 +1971,24 @@ match %a \sam\si !%a|$ 2-24
 
 # Fixed sequenced expressions:
 word as\sfar\sas 39-1356-124-345-1356-139
-contraction zfarz
+word zfarz 56-1356-124-1-1235-1356
 word as\slong\sas 39-1356-123-1245-1356-139
-contraction zlgz
+word zlgz 56-1356-123-1245-1356
 match ^|!%a as| [mM][aA][nN][yY](!%a|$) 39-1356
 word as\smuch\sas 39-1356-134-16-1356-139
-contraction zmchz
+word zmchz 56-1356-134-14-125-1356
 word as\ssuch 39-1356-234-16
-contraction zsch
+word zsch 56-1356-234-14-125
 word such\sas 234-16-1356-139
-contraction schz
+word schz 56-234-14-125-1356
 word as\ssoon\sas 39-1356-234-1345-1356-139
-contraction zsnz
+word zsnz 56-1356-234-1345-1356
 word as\swell 39-1356-2456-123
-contraction zwl
+word zwl 56-1356-2456-123
 word as\swell\sas 39-1356-2456-123-1356-139
-contraction zwlz
+word zwlz 56-1356-2456-123-1356
 word so\slong\sas 234-123-1245-1356
-contraction slgz
+word slgz 56-234-123-1245-1356
 word that\sit 9-2345-1346-139
 word which\sit 9-156-1346-139
 match ^|!%a as\s [aA][nN]?(!%a|$) 39-1356
@@ -2003,17 +2008,17 @@ match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|
 
 # Verbs before 'not':
 match (^|!%a)(([cCwW]|[sS][hH])[oO][uU][lL][dD]|[dD]([iI][dD]|[oO]([nN][eE]|[eE][sS])?)|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[sS][hH][aA][lL][lL]|[wW][iI][lL][lL]) \snot !%a|$ 1345-19
-contraction cdn
-contraction ddn
-contraction dn
-contraction dsn
-contraction hn
-contraction mstn
-contraction ndn
-contraction shn
-contraction shdn
-contraction wn
-contraction wdn
+word cdn 56-14-145-1345
+word ddn 56-145-145-1345
+word dn 56-145-1345
+word dsn 56-145-234-1345
+word hn 56-125-1345
+word mstn 56-134-234-2345-1345
+word ndn 56-1345-145-1345
+word shn 56-234-125-1345
+word shdn 56-234-125-145-1345
+word wn 56-2456-1345
+word wdn 56-2456-145-1345
 word are\snot 49-256-1345-19
 word is\snot 49-25-1345-19
 word was\snot 49-356-1345-19
@@ -2023,38 +2028,830 @@ match ^|!%a it\s ([cC][aA][nN]([nN][oO][tT]|'[tT])?|([cCwW]|[sS][hH])[oO][uU][lL
 
 # Verbs before 'it':
 match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[dD][iI][dD]([nN]'[tT])?|[dD][oO]([nN][eE]|[eE][sS])?([nN]'[tT])?|[hH][aA][vV][eE]([nN]'[tT])?|[mM][uU][sS][tT]([nN]'[tT])?|[nN][eE][eE][dD][sS]?([nN]'[tT])?|[sS][hH]([aA][lL][lL]|[oO][uU][lL][dD]([nN]'[tT])?)|[wW]([iI][lL][lL]|[oO][nN]'[tT]|[oO][uU][lL][dD]([nN]'[tT])?)) \sit !%a|$ 1346-139
-contraction cx
-contraction cdx
-contraction dx
-contraction ddx
-contraction dnx
-contraction dsx
-contraction hx
-contraction mstx
-contraction ndx
-contraction shx
-contraction shdx
-contraction wx
-contraction wdx
-contraction xc
-contraction xcd
-contraction xd
-contraction xdd
-contraction xdn
-contraction xds
-contraction xdsn
-contraction xmst
-contraction xmstn
-contraction xnd
-contraction xndn
-contraction xsh
-contraction xshn
-contraction xshd
-contraction xshdn
-contraction xw
-contraction xwn
-contraction xwd
-contraction xwdn
+word cx 56-14-1346
+word cdx 56-14-145-1346
+word dx 56-145-1346
+word ddx 56-145-145-1346
+word dnx 56-145-1345-1346
+word dsx 56-145-234-1346
+word hx 56-125-1346
+word mstx 56-134-234-2345-1346
+word ndx 56-1345-145-1346
+word shx 56-234-125-1346
+word shdx 56-234-125-145-1346
+word wx 56-2456-1346
+word wdx 56-2456-145-1346
+word xc 56-1346-14
+word xcd 56-1346-14-145
+word xd 56-1346-145
+word xdd 56-1346-145-145
+word xdn 56-1346-145-1345
+word xds 56-1346-145-234
+word xdsn 56-1346-145-234-1345
+word xmst 56-1346-134-234-2345
+word xmstn 56-1346-134-234-2345-1345
+word xnd 56-1346-1345-145
+word xndn 56-1346-1345-145-1345
+word xsh 56-1346-234-125
+word xshn 56-1346-234-125-1345
+word xshd 56-1346-234-125-145
+word xshdn 56-1346-234-125-145-1345
+word xw 56-1346-2456
+word xwn 56-1346-2456-1345
+word xwd 56-1346-2456-145
+word xwdn 56-1346-2456-145-1345
+
+# Clusters of consonants (no a e i o u y) take the letter sign standing
+# alone (§6.1e). The rule is general; liblouis needs each one listed,
+# so these are the clusters found in the word lists it was tested on.
+# These and the strings of letters that spell a contraction (ag, abt)
+# are word rules giving the letter sign, not contraction rules:
+# contraction ignores capsnocont, so TV and AG came out as Tv and Ag.
+# (A single letter stays a contraction: q keeps its escape, ⠰⠠⠟.)
+word bb 56-12-12
+word bbb 56-12-12-12
+word bbc 56-12-12-14
+word bbq 56-12-12-12345
+word bbs 56-12-12-234
+word bbw 56-12-12-2456
+word bc 56-12-14
+word bdd 56-12-145-145
+word bdsm 56-12-145-234-134
+word bff 56-12-124-124
+word bg 56-12-1245
+word bh 56-12-125
+word bhd 56-12-125-145
+word bht 56-12-125-2345
+word bj 56-12-245
+word bldg 56-12-123-145-1245
+word blk 56-12-123-13
+word blt 56-12-123-2345
+word blts 56-12-123-2345-234
+word blvd 56-12-123-1236-145
+word bm 56-12-134
+word bmc 56-12-134-14
+word bmg 56-12-134-1245
+word bmp 56-12-134-1234
+word bmw 56-12-134-2456
+word bmx 56-12-134-1346
+word bn 56-12-1345
+word bp 56-12-1234
+word bpm 56-12-1234-134
+word bq 56-12-12345
+word br 56-12-1235
+word brr 56-12-1235-1235
+word brrr 56-12-1235-1235-1235
+word bs 56-12-234
+word bsc 56-12-234-14
+word bscs 56-12-234-14-234
+word bsd 56-12-234-145
+word bss 56-12-234-234
+word bt 56-12-2345
+word btw 56-12-2345-2456
+word bv 56-12-1236
+word bw 56-12-2456
+word bx 56-12-1346
+word bz 56-12-1356
+word cb 56-14-12
+word cbc 56-14-12-14
+word cbd 56-14-12-145
+word cbs 56-14-12-234
+word cc 56-14-14
+word ccc 56-14-14-14
+word ccd 56-14-14-145
+word ccm 56-14-14-134
+word cctv 56-14-14-2345-1236
+word cdc 56-14-145-14
+word cdp 56-14-145-1234
+word cdr 56-14-145-1235
+word cdrw 56-14-145-1235-2456
+word cds 56-14-145-234
+word cdt 56-14-145-2345
+word cf 56-14-124
+word cfc 56-14-124-14
+word cfr 56-14-124-1235
+word cfs 56-14-124-234
+word cg 56-14-1245
+word ch 56-14-125
+word chr 56-14-125-1235
+word cj 56-14-245
+word cjd 56-14-245-145
+word ck 56-14-13
+word cl 56-14-123
+word cld 56-14-123-145
+word cllr 56-14-123-123-1235
+word clr 56-14-123-1235
+word cls 56-14-123-234
+word cm 56-14-134
+word cmd 56-14-134-145
+word cmp 56-14-134-1234
+word cms 56-14-134-234
+word cnc 56-14-1345-14
+word cnd 56-14-1345-145
+word cnn 56-14-1345-1345
+word cns 56-14-1345-234
+word cpc 56-14-1234-14
+word cpg 56-14-1234-1245
+word cpm 56-14-1234-134
+word cpp 56-14-1234-1234
+word cpr 56-14-1234-1235
+word cpt 56-14-1234-2345
+word cq 56-14-12345
+word cr 56-14-1235
+word crc 56-14-1235-14
+word crm 56-14-1235-134
+word crn 56-14-1235-1345
+word crs 56-14-1235-234
+word crt 56-14-1235-2345
+word crts 56-14-1235-2345-234
+word crwth 56-14-1235-2456-2345-125
+word crwths 56-14-1235-2456-2345-125-234
+word cs 56-14-234
+word csc 56-14-234-14
+word csr 56-14-234-1235
+word css 56-14-234-234
+word cst 56-14-234-2345
+word csv 56-14-234-1236
+word ct 56-14-2345
+word ctc 56-14-2345-14
+word ctr 56-14-2345-1235
+word ctrl 56-14-2345-1235-123
+word cts 56-14-2345-234
+word ctx 56-14-2345-1346
+word cv 56-14-1236
+word cvs 56-14-1236-234
+word cw 56-14-2456
+word cwm 56-14-2456-134
+word cwms 56-14-2456-134-234
+word cwtch 56-14-2456-2345-14-125
+word cz 56-14-1356
+word db 56-145-12
+word dblp 56-145-12-123-1234
+word dbms 56-145-12-134-234
+word dbz 56-145-12-1356
+word dc 56-145-14
+word dcd 56-145-14-145
+word dcp 56-145-14-1234
+word dcr 56-145-14-1235
+word dcs 56-145-14-234
+word ddr 56-145-145-1235
+word dds 56-145-145-234
+word ddt 56-145-145-2345
+word dg 56-145-1245
+word dh 56-145-125
+word dhcp 56-145-125-14-1234
+word dhs 56-145-125-234
+word dhtml 56-145-125-2345-134-123
+word dj 56-145-245
+word djs 56-145-245-234
+word dk 56-145-13
+word dkl 56-145-13-123
+word dl 56-145-123
+word dll 56-145-123-123
+word dlp 56-145-123-1234
+word dm 56-145-134
+word dmc 56-145-134-14
+word dmd 56-145-134-145
+word dmx 56-145-134-1346
+word dmz 56-145-134-1356
+word dns 56-145-1345-234
+word dps 56-145-1234-234
+word dq 56-145-12345
+word dr 56-145-1235
+word drm 56-145-1235-134
+word dsc 56-145-234-14
+word dsl 56-145-234-123
+word dsm 56-145-234-134
+word dsp 56-145-234-1234
+word dss 56-145-234-234
+word dst 56-145-234-2345
+word dt 56-145-2345
+word dtd 56-145-2345-145
+word dtp 56-145-2345-1234
+word dts 56-145-2345-234
+word dv 56-145-1236
+word dvb 56-145-1236-12
+word dvd 56-145-1236-145
+word dvds 56-145-1236-145-234
+word dvr 56-145-1236-1235
+word dvrs 56-145-1236-1235-234
+word dvt 56-145-1236-2345
+word dw 56-145-2456
+word dz 56-145-1356
+word fb 56-124-12
+word fc 56-124-14
+word fcc 56-124-14-14
+word fd 56-124-145
+word fdr 56-124-145-1235
+word ff 56-124-124
+word ffl 56-124-124-123
+word fgr 56-124-1245-1235
+word fh 56-124-125
+word fj 56-124-245
+word fl 56-124-123
+word fls 56-124-123-234
+word fm 56-124-134
+word fp 56-124-1234
+word fps 56-124-1234-234
+word fs 56-124-234
+word fsb 56-124-234-12
+word fsf 56-124-234-124
+word fsh 56-124-234-125
+word ft 56-124-2345
+word ftc 56-124-2345-14
+word ftd 56-124-2345-145
+word ftp 56-124-2345-1234
+word ftps 56-124-2345-1234-234
+word fx 56-124-1346
+word fz 56-124-1356
+word gb 56-1245-12
+word gbh 56-1245-12-125
+word gbp 56-1245-12-1234
+word gc 56-1245-14
+word gcc 56-1245-14-14
+word gdb 56-1245-145-12
+word gdp 56-1245-145-1234
+word gdps 56-1245-145-1234-234
+word gf 56-1245-124
+word gg 56-1245-1245
+word gh 56-1245-125
+word ghq 56-1245-125-12345
+word ghz 56-1245-125-1356
+word gj 56-1245-245
+word gk 56-1245-13
+word gl 56-1245-123
+word gln 56-1245-123-1345
+word gmbh 56-1245-134-12-125
+word gmc 56-1245-134-14
+word gmt 56-1245-134-2345
+word gn 56-1245-1345
+word gnd 56-1245-1345-145
+word gnp 56-1245-1345-1234
+word gnps 56-1245-1345-1234-234
+word gnvq 56-1245-1345-1236-12345
+word gpl 56-1245-1234-123
+word gprs 56-1245-1234-1235-234
+word gpt 56-1245-1234-2345
+word gpts 56-1245-1234-2345-234
+word gq 56-1245-12345
+word gr 56-1245-1235
+word gsm 56-1245-234-134
+word gst 56-1245-234-2345
+word gtk 56-1245-2345-13
+word gw 56-1245-2456
+word gx 56-1245-1346
+word gz 56-1245-1356
+word hb 56-125-12
+word hc 56-125-14
+word hcfc 56-125-14-124-14
+word hcl 56-125-14-123
+word hd 56-125-145
+word hdd 56-125-145-145
+word hdl 56-125-145-123
+word hdtv 56-125-145-2345-1236
+word hf 56-125-124
+word hfc 56-125-124-14
+word hg 56-125-1245
+word hgh 56-125-1245-125
+word hgv 56-125-1245-1236
+word hgvs 56-125-1245-1236-234
+word hh 56-125-125
+word hhs 56-125-125-234
+word hj 56-125-245
+word hk 56-125-13
+word hklm 56-125-13-123-134
+word hl 56-125-123
+word hlv 56-125-123-1236
+word hmm 56-125-134-134
+word hmmm 56-125-134-134-134
+word hnc 56-125-1345-14
+word hncs 56-125-1345-14-234
+word hnd 56-125-1345-145
+word hnds 56-125-1345-145-234
+word hpv 56-125-1234-1236
+word hq 56-125-12345
+word hrh 56-125-1235-125
+word hrt 56-125-1235-2345
+word hs 56-125-234
+word hsbc 56-125-234-12-14
+word hsn 56-125-234-1345
+word hst 56-125-234-2345
+word ht 56-125-2345
+word htm 56-125-2345-134
+word html 56-125-2345-134-123
+word http 56-125-2345-2345-1234
+word httpd 56-125-2345-2345-1234-145
+word https 56-125-2345-2345-1234-234
+word hv 56-125-1236
+word hw 56-125-2456
+word hz 56-125-1356
+word jb 56-245-12
+word jbl 56-245-12-123
+word jcb 56-245-14-12
+word jcbs 56-245-14-12-234
+word jd 56-245-145
+word jdbc 56-245-145-12-14
+word jfk 56-245-124-13
+word jh 56-245-125
+word jhvh 56-245-125-1236-125
+word jj 56-245-245
+word jk 56-245-13
+word jl 56-245-123
+word jm 56-245-134
+word jn 56-245-1345
+word jnr 56-245-1345-1235
+word jp 56-245-1234
+word jpg 56-245-1234-1245
+word jps 56-245-1234-234
+word jq 56-245-12345
+word jr 56-245-1235
+word js 56-245-234
+word jsp 56-245-234-1234
+word jt 56-245-2345
+word jv 56-245-1236
+word jvc 56-245-1236-14
+word jw 56-245-2456
+word jx 56-245-1346
+word jz 56-245-1356
+word kb 56-13-12
+word kbps 56-13-12-1234-234
+word kc 56-13-14
+word kf 56-13-124
+word kfc 56-13-124-14
+word kg 56-13-1245
+word kgb 56-13-1245-12
+word kh 56-13-125
+word khz 56-13-125-1356
+word kj 56-13-245
+word kk 56-13-13
+word kkk 56-13-13-13
+word kl 56-13-123
+word km 56-13-134
+word kms 56-13-134-234
+word kpx 56-13-1234-1346
+word kq 56-13-12345
+word kr 56-13-1235
+word kt 56-13-2345
+word kv 56-13-1236
+word kvm 56-13-1236-134
+word kw 56-13-2456
+word kwh 56-13-2456-125
+word kx 56-13-1346
+word kz 56-13-1356
+word lb 56-123-12
+word lbj 56-123-12-245
+word lbs 56-123-12-234
+word lbw 56-123-12-2456
+word lc 56-123-14
+word lcd 56-123-14-145
+word lcds 56-123-14-145-234
+word lcm 56-123-14-134
+word ld 56-123-145
+word ldc 56-123-145-14
+word ldl 56-123-145-123
+word lds 56-123-145-234
+word lgbt 56-123-1245-12-2345
+word lh 56-123-125
+word lj 56-123-245
+word ll 56-123-123
+word llb 56-123-123-12
+word llbs 56-123-123-12-234
+word llc 56-123-123-14
+word lld 56-123-123-145
+word llm 56-123-123-134
+word llms 56-123-123-134-234
+word llp 56-123-123-1234
+word lm 56-123-134
+word lms 56-123-134-234
+word lng 56-123-1345-1245
+word lnj 56-123-1345-245
+word lp 56-123-1234
+word lpg 56-123-1234-1245
+word lpn 56-123-1234-1345
+word lpns 56-123-1234-1345-234
+word lps 56-123-1234-234
+word lq 56-123-12345
+word lsd 56-123-234-145
+word ltd 56-123-2345-145
+word lvn 56-123-1236-1345
+word lw 56-123-2456
+word lx 56-123-1346
+word lxx 56-123-1346-1346
+word lz 56-123-1356
+word mbps 56-134-12-1234-234
+word mc 56-134-14
+word mcs 56-134-14-234
+word mcsg 56-134-14-234-1245
+word mdf 56-134-145-124
+word mds 56-134-145-234
+word mdt 56-134-145-2345
+word mf 56-134-124
+word mfc 56-134-124-14
+word mfg 56-134-124-1245
+word mfr 56-134-124-1235
+word mft 56-134-124-2345
+word mgm 56-134-1245-134
+word mgmt 56-134-1245-134-2345
+word mh 56-134-125
+word mhm 56-134-125-134
+word mhz 56-134-125-1356
+word mj 56-134-245
+word mlb 56-134-123-12
+word mlm 56-134-123-134
+word mmc 56-134-134-14
+word mmf 56-134-134-124
+word mmm 56-134-134-134
+word mn 56-134-1345
+word mnt 56-134-1345-2345
+word mp 56-134-1234
+word mpc 56-134-1234-14
+word mpg 56-134-1234-1245
+word mph 56-134-1234-125
+word mpls 56-134-1234-123-234
+word mps 56-134-1234-234
+word mpv 56-134-1234-1236
+word mpvs 56-134-1234-1236-234
+word mq 56-134-12345
+word mr 56-134-1235
+word mrs 56-134-1235-234
+word ms 56-134-234
+word msc 56-134-234-14
+word mscs 56-134-234-14-234
+word msdn 56-134-234-145-1345
+word msds 56-134-234-145-234
+word msgr 56-134-234-1245-1235
+word msgstr 56-134-234-1245-234-2345-1235
+word msm 56-134-234-134
+word msn 56-134-234-1345
+word msnbc 56-134-234-1345-12-14
+word msp 56-134-234-1234
+word msps 56-134-234-1234-234
+word msrp 56-134-234-1235-1234
+word mss 56-134-234-234
+word msw 56-134-234-2456
+word mtv 56-134-2345-1236
+word mvc 56-134-1236-14
+word mvp 56-134-1236-1234
+word mw 56-134-2456
+word mx 56-134-1346
+word mz 56-134-1356
+word nb 56-1345-12
+word nbc 56-1345-12-14
+word nbs 56-1345-12-234
+word nc 56-1345-14
+word ncr 56-1345-14-1235
+word nct 56-1345-14-2345
+word ndp 56-1345-145-1234
+word nf 56-1345-124
+word nfc 56-1345-124-14
+word nfl 56-1345-124-123
+word nfs 56-1345-124-234
+word nft 56-1345-124-2345
+word nfts 56-1345-124-2345-234
+word ng 56-1345-1245
+word ngc 56-1345-1245-14
+word nh 56-1345-125
+word nhl 56-1345-125-123
+word nhs 56-1345-125-234
+word nj 56-1345-245
+word nk 56-1345-13
+word nl 56-1345-123
+word nlp 56-1345-123-1234
+word nlrb 56-1345-123-1235-12
+word nmr 56-1345-134-1235
+word nnw 56-1345-1345-2456
+word np 56-1345-1234
+word npr 56-1345-1234-1235
+word nq 56-1345-12345
+word nrc 56-1345-1235-14
+word ns 56-1345-234
+word nsc 56-1345-234-14
+word nsf 56-1345-234-124
+word nsfw 56-1345-234-124-2456
+word nsw 56-1345-234-2456
+word nth 56-1345-2345-125
+word ntp 56-1345-2345-1234
+word ntsc 56-1345-2345-234-14
+word nv 56-1345-1236
+word nvq 56-1345-1236-12345
+word nvqs 56-1345-1236-12345-234
+word nwt 56-1345-2456-2345
+word nz 56-1345-1356
+word pb 56-1234-12
+word pbs 56-1234-12-234
+word pbx 56-1234-12-1346
+word pcb 56-1234-14-12
+word pcbs 56-1234-14-12-234
+word pcg 56-1234-14-1245
+word pcm 56-1234-14-134
+word pcp 56-1234-14-1234
+word pcr 56-1234-14-1235
+word pct 56-1234-14-2345
+word pdb 56-1234-145-12
+word pdf 56-1234-145-124
+word pdfs 56-1234-145-124-234
+word pdp 56-1234-145-1234
+word pdq 56-1234-145-12345
+word pdt 56-1234-145-2345
+word pfc 56-1234-124-14
+word pfd 56-1234-124-145
+word pg 56-1234-1245
+word pgp 56-1234-1245-1234
+word pgsql 56-1234-1245-234-12345-123
+word ph 56-1234-125
+word phd 56-1234-125-145
+word phds 56-1234-125-145-234
+word php 56-1234-125-1234
+word phpbb 56-1234-125-1234-12-12
+word phs 56-1234-125-234
+word pj 56-1234-245
+word pk 56-1234-13
+word pkg 56-1234-13-1245
+word pl 56-1234-123
+word pls 56-1234-123-234
+word plz 56-1234-123-1356
+word pm 56-1234-134
+word pmc 56-1234-134-14
+word pmp 56-1234-134-1234
+word pms 56-1234-134-234
+word pmt 56-1234-134-2345
+word pn 56-1234-1345
+word png 56-1234-1345-1245
+word pp 56-1234-1234
+word ppc 56-1234-1234-14
+word ppm 56-1234-1234-134
+word ppp 56-1234-1234-1234
+word pps 56-1234-1234-234
+word ppt 56-1234-1234-2345
+word ppv 56-1234-1234-1236
+word pq 56-1234-12345
+word pr 56-1234-1235
+word prc 56-1234-1235-14
+word psc 56-1234-234-14
+word psp 56-1234-234-1234
+word psst 56-1234-234-234-2345
+word ptr 56-1234-2345-1235
+word pvc 56-1234-1236-14
+word pvr 56-1234-1236-1235
+word pvt 56-1234-1236-2345
+word pw 56-1234-2456
+word pwn 56-1234-2456-1345
+word pwns 56-1234-2456-1345-234
+word px 56-1234-1346
+word pxs 56-1234-1346-234
+word pz 56-1234-1356
+word qb 56-12345-12
+word qc 56-12345-14
+word qcs 56-12345-14-234
+word qd 56-12345-145
+word qf 56-12345-124
+word qg 56-12345-1245
+word qh 56-12345-125
+word qj 56-12345-245
+word ql 56-12345-123
+word qld 56-12345-123-145
+word qm 56-12345-134
+word qn 56-12345-1345
+word qnt 56-12345-1345-2345
+word qp 56-12345-1234
+word qq 56-12345-12345
+word qr 56-12345-1235
+word qs 56-12345-234
+word qt 56-12345-2345
+word qtr 56-12345-2345-1235
+word qv 56-12345-1236
+word qw 56-12345-2456
+word qx 56-12345-1346
+word qz 56-12345-1356
+word rb 56-1235-12
+word rcmp 56-1235-14-134-1234
+word rcw 56-1235-14-2456
+word rdf 56-1235-145-124
+word rfc 56-1235-124-14
+word rfd 56-1235-124-145
+word rfp 56-1235-124-1234
+word rgb 56-1235-1245-12
+word rh 56-1235-125
+word rj 56-1235-245
+word rk 56-1235-13
+word rl 56-1235-123
+word rlhf 56-1235-123-125-124
+word rpc 56-1235-1234-14
+word rpg 56-1235-1234-1245
+word rpm 56-1235-1234-134
+word rqt 56-1235-12345-2345
+word rr 56-1235-1235
+word rrp 56-1235-1235-1234
+word rs 56-1235-234
+word rsfsr 56-1235-234-124-234-1235
+word rss 56-1235-234-234
+word rsv 56-1235-234-1236
+word rsvp 56-1235-234-1236-1234
+word rt 56-1235-2345
+word rtf 56-1235-2345-124
+word rts 56-1235-2345-234
+word rv 56-1235-1236
+word rvs 56-1235-1236-234
+word rw 56-1235-2456
+word rx 56-1235-1346
+word rz 56-1235-1356
+word sb 56-234-12
+word sbc 56-234-12-14
+word sbjct 56-234-12-245-14-2345
+word sbs 56-234-12-234
+word scm 56-234-14-134
+word scr 56-234-14-1235
+word scrb 56-234-14-1235-12
+word sdk 56-234-145-13
+word sdl 56-234-145-123
+word sdlp 56-234-145-123-1234
+word sdn 56-234-145-1345
+word sds 56-234-145-234
+word sf 56-234-124
+word sgd 56-234-1245-145
+word sgfc 56-234-1245-124-14
+word sgml 56-234-1245-134-123
+word sgt 56-234-1245-2345
+word shf 56-234-125-124
+word shh 56-234-125-125
+word shhh 56-234-125-125-125
+word sj 56-234-245
+word sjw 56-234-245-2456
+word sk 56-234-13
+word sl 56-234-123
+word slr 56-234-123-1235
+word smb 56-234-134-12
+word smc 56-234-134-14
+word smf 56-234-134-124
+word smp 56-234-134-1234
+word smtp 56-234-134-2345-1234
+word snmp 56-234-1345-134-1234
+word snp 56-234-1345-1234
+word snr 56-234-1345-1235
+word sp 56-234-1234
+word spc 56-234-1234-14
+word spd 56-234-1234-145
+word spf 56-234-1234-124
+word spp 56-234-1234-1234
+word sqrt 56-234-12345-1235-2345
+word sqt 56-234-12345-2345
+word sr 56-234-1235
+word srl 56-234-1235-123
+word srs 56-234-1235-234
+word ss 56-234-234
+word ssh 56-234-234-125
+word ssk 56-234-234-13
+word ssl 56-234-234-123
+word ssm 56-234-234-134
+word ssn 56-234-234-1345
+word ssr 56-234-234-1235
+word sss 56-234-234-234
+word sst 56-234-234-2345
+word ssw 56-234-234-2456
+word st 56-234-2345
+word stds 56-234-2345-145-234
+word stl 56-234-2345-123
+word str 56-234-2345-1235
+word sv 56-234-1236
+word svcd 56-234-1236-14-145
+word svg 56-234-1236-1245
+word svn 56-234-1236-1345
+word sw 56-234-2456
+word swf 56-234-2456-124
+word tb 56-2345-12
+word tbd 56-2345-12-145
+word tc 56-2345-14
+word tcl 56-2345-14-123
+word tcm 56-2345-14-134
+word tcp 56-2345-14-1234
+word tct 56-2345-14-2345
+word tdd 56-2345-145-145
+word tdk 56-2345-145-13
+word tds 56-2345-145-234
+word tf 56-2345-124
+word tft 56-2345-124-2345
+word tgp 56-2345-1245-1234
+word th 56-2345-125
+word thb 56-2345-125-12
+word thc 56-2345-125-14
+word thn 56-2345-125-1345
+word thr 56-2345-125-1235
+word thx 56-2345-125-1346
+word tj 56-2345-245
+word tlc 56-2345-123-14
+word tmp 56-2345-134-1234
+word tnt 56-2345-1345-2345
+word tq 56-2345-12345
+word tqm 56-2345-12345-134
+word ts 56-2345-234
+word tsn 56-2345-234-1345
+word tsp 56-2345-234-1234
+word tt 56-2345-2345
+word ttf 56-2345-2345-124
+word ttl 56-2345-2345-123
+word tv 56-2345-1236
+word tvs 56-2345-1236-234
+word twp 56-2345-2456-1234
+word twx 56-2345-2456-1346
+word tx 56-2345-1346
+word tz 56-2345-1356
+word vb 56-1236-12
+word vcd 56-1236-14-145
+word vcr 56-1236-14-1235
+word vcrs 56-1236-14-1235-234
+word vd 56-1236-145
+word vdt 56-1236-145-2345
+word vdts 56-1236-145-2345-234
+word vf 56-1236-124
+word vfw 56-1236-124-2456
+word vg 56-1236-1245
+word vh 56-1236-125
+word vhf 56-1236-125-124
+word vhs 56-1236-125-234
+word vj 56-1236-245
+word vjs 56-1236-245-234
+word vk 56-1236-13
+word vlf 56-1236-123-124
+word vm 56-1236-134
+word vn 56-1236-1345
+word vp 56-1236-1234
+word vpn 56-1236-1234-1345
+word vq 56-1236-12345
+word vr 56-1236-1235
+word vs 56-1236-234
+word vt 56-1236-2345
+word vv 56-1236-1236
+word vx 56-1236-1346
+word vz 56-1236-1356
+word wb 56-2456-12
+word wc 56-2456-14
+word wcs 56-2456-14-234
+word wf 56-2456-124
+word wg 56-2456-1245
+word wh 56-2456-125
+word wj 56-2456-245
+word wm 56-2456-134
+word wmd 56-2456-134-145
+word wmv 56-2456-134-1236
+word wnw 56-2456-1345-2456
+word wp 56-2456-1234
+word wpc 56-2456-1234-14
+word wpcs 56-2456-1234-14-234
+word wq 56-2456-12345
+word wr 56-2456-1235
+word wsw 56-2456-234-2456
+word wtf 56-2456-2345-124
+word wv 56-2456-1236
+word ww 56-2456-2456
+word wwf 56-2456-2456-124
+word www 56-2456-2456-2456
+word wz 56-2456-1356
+word xb 56-1346-12
+word xg 56-1346-1245
+word xh 56-1346-125
+word xhtml 56-1346-125-2345-134-123
+word xj 56-1346-245
+word xk 56-1346-13
+word xl 56-1346-123
+word xm 56-1346-134
+word xml 56-1346-134-123
+word xn 56-1346-1345
+word xnxx 56-1346-1345-1346-1346
+word xp 56-1346-1234
+word xpct 56-1346-1234-14-2345
+word xq 56-1346-12345
+word xr 56-1346-1235
+word xsl 56-1346-234-123
+word xslt 56-1346-234-123-2345
+word xt 56-1346-2345
+word xtc 56-1346-2345-14
+word xv 56-1346-1236
+word xx 56-1346-1346
+word xxl 56-1346-1346-123
+word xxx 56-1346-1346-1346
+word xxxx 56-1346-1346-1346-1346
+word xz 56-1346-1356
+word zb 56-1356-12
+word zc 56-1356-14
+word zd 56-1356-145
+word zf 56-1356-124
+word zg 56-1356-1245
+word zh 56-1356-125
+word zj 56-1356-245
+word zk 56-1356-13
+word zl 56-1356-123
+word zm 56-1356-134
+word zn 56-1356-1345
+word zp 56-1356-1234
+word zq 56-1356-12345
+word zr 56-1356-1235
+word zs 56-1356-234
+word zt 56-1356-2345
+word zv 56-1356-1236
+word zw 56-1356-2456
+word zx 56-1356-1346
+word zz 56-1356-1356
+word zzz 56-1356-1356-1356
 
 # Double-joining lower signs:
 
@@ -2104,6 +2901,14 @@ noback pass2 @6a%openvirtual%capsf %openvirtual%capsf
 noback pass2 @6a%capsf %capsf
 noback pass2 @6a%openvirtual%capsg %openvirtual%capsg
 noback pass2 @6a%capsg %capsg
+# a capital after the letter sign
+noback pass2 @6a-56%capsa @56%capsa
+noback pass2 @6a-56%capsb @56%capsb
+noback pass2 @6a-56%capsc @56%capsc
+noback pass2 @6a-56%capsd @56%capsd
+noback pass2 @6a-56%capse @56%capse
+noback pass2 @6a-56%capsf @56%capsf
+noback pass2 @6a-56%capsg @56%capsg
 
 # Unspace single-cell word and following 'the'
 noback pass3 [@19-0-39]%the ?

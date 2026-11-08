@@ -3,9 +3,9 @@ GRADE 3 MODERN (G3M) BRAILLE
 A Working Reference
 ================================================================
 
-STATUS OF THIS DOCUMENT (v0.91)
+STATUS OF THIS DOCUMENT (v0.92)
 --------------------------------
-This is the ninety-first draft of the G3M reference. It folds in the
+This is the ninety-second draft of the G3M reference. It folds in the
 two-cell word-sign table, single-cell word signs, multi-cell
 abbreviated words, and the newest sequencing/negation rules
 (§3.8-3.11). Several genuine internal conflicts turned up while
@@ -27,6 +27,11 @@ capitals keeping escapes and joining (§1.2), I AM standing alone
 (§4.11), no letter sign beside an apostrophe and SGH taking one
 (§6.1e), words written out in full (§6.4), and FRIEND (§9). §10
 (v0.91 entry) has the full account.
+
+New in v0.92: three open items settled. -ure after d is confirmed
+(§4.3); IA is spelt out in a capital phrase where ⠄ or the phrase's
+close would follow it (§1.2); and any cluster of consonants standing
+alone takes the letter sign (§6.1e). §10 (v0.92 entry).
 
 Confirmed since v0.1:
   - The cell ⠨ deliberately introduces THREE series of infixes,
@@ -84,6 +89,11 @@ Unmarked Latin letters a–z use the standard 6-dot Grade 1/2 shapes
   it, so I THINK is a capital I and one capital word, and CHAPTER I.
   is one capital word and a capital letter. Spaces and punctuation
   may come between the words; a digit ends the run.
+  IA (⠠) is spelt out, ⠊⠁, where ⠄ would follow it inside a phrase,
+  so that ⠠⠄ is only ever the close: A SCANDAL IN BOHEMIA
+  ⡁⠀⠠⠠⠎⠉⠯⠇⠀⠔⠀⠃⠕⠓⠑⠍⠊⠁⠠⠄, AUSTRALIA'S FAVOURITE!
+  ⠠⠠⠁⠥⠌⠗⠁⠇⠊⠁⠄⠎⠀⠋⠧⠗⠞⠠⠄⠖. Outside a phrase IA is as usual
+  (Australia's ⡁⠥⠌⠗⠁⠇⠠⠄⠎).
 - A single word in capitals has dot 7 on every letter and is not
   contracted:  WHAT  ⡺⡓⡁⡞
 - A capital changes nothing else about a sign: an escape stays (O
@@ -755,8 +765,9 @@ too (I am. ⡊⠂⠲).
 
 4.2 -ive                   ⠧  (letter V). Only after s, t, c.
 4.3 -ure                   ⠗  (letter R). After d, s, t (endure,
-    measure, nature). After l only in FAILURE (⠋⠁⠊⠇⠗), which has its
-    own entry: a general -lure would make LURE and LETTER alike.
+    measure, nature; d confirmed in v0.92). After l only in FAILURE
+    (⠋⠁⠊⠇⠗), which has its own entry: a general -lure would make
+    LURE and LETTER alike.
 4.4 -ical                  ⠉⠇. After a consonant.
 4.5 -al (stacking)         ⠇  (letter L). Ordinary letter value,
     and so after -ure: -ural is ⠗⠇ (cultural ⠉⠥⠇⠞⠗⠇, structurally
@@ -1202,6 +1213,16 @@ the table writes these cases as rules.)
 SGH standing alone takes the letter sign, ⠰⠎⠛⠓, since ⠎⠣ is SIGH.
 Other letter strings that spell a contraction are listed for the
 same purpose (§10, v0.88).
+
+Any cluster of two or more consonants standing alone (no a, e, i,
+o, u or y) takes the letter sign and is written letter for letter,
+since it could otherwise be read as a contraction: gh ⠰⠛⠓ (not
+THEM), bg ⠰⠃⠛ (not BEGIN), Mr. ⠰⡍⠗⠲, hmm ⠰⠓⠍⠍, nth ⠰⠝⠞⠓.
+Standing alone allows punctuation and 's: Mr's ⠰⡍⠗⠄⠎, bb's
+⠰⠃⠃⠄⠎; but a cluster joined to a word by an apostrophe is part of
+it (they'll ⠈⠣⠄⠇⠇). A word in capitals is uncontracted anyway and
+takes none (TV ⡞⡧). (The liblouis table needs each cluster listed;
+it lists those found in its test word lists, about 1,300 strings.)
 
 6.1b SOME-/EVERY- + ONE/WHERE
 ------------------------------------
@@ -3335,16 +3356,19 @@ Recorded, no change yet:
     liblouis table still joins THE to the spelled-out ARE;
     janet-braille keeps them apart, as §3.3a says.
 
-Open: -ure after d (§4.3). The reference said "only after s, t"; the
-table has always allowed d as well (endure, procedure). Kept for now.
+Done in v0.92: three items from v0.91 decided.
 
-Open: a capital phrase ending in IA (⠠) gives ⠠⠠⠄ at its close
-(BOHEMIA ⠃⠕⠓⠑⠍⠠⠠⠄), which also reads as the start of a phrase.
-
-Open: some words the code writes alike are a word and a string of
-letters spelling its contraction (begin/bg, little/ll, them/gh,
-sure/sr). Like SGH, each such string could take the letter sign when
-it stands alone.
+  - -ure after d (§4.3) is approved: endure, procedure.
+  - IA in a capital phrase is spelt out where ⠄ or the close would
+    follow it (§1.2): BOHEMIA at a phrase's end gave ⠍⠠⠠⠄, and
+    AUSTRALIA'S gave ⠇⠠⠄⠎, both reading as phrase indicators.
+    janet-braille only, as the liblouis table has no phrases.
+  - Clusters of consonants standing alone take the letter sign
+    (§6.1e), which settles the collisions begin/bg, little/ll,
+    them/gh, sure/sr and Mr. In the liblouis table the strings that
+    take the letter sign are now `word` rules rather than
+    `contraction` ones, which ignored `capsnocont` and wrote TV and
+    AG as Tv and Ag with a letter sign.
 
 Open: after TO, "to be long" and "to belong" (also to be little / to
 belittle, to be set / to beset, to be gone / to begone) come out
@@ -3367,5 +3391,5 @@ APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
   u ⠥   v ⠧   w ⠺   x ⠭   y ⠽   z ⠵
 
 ================================================================
-END OF DOCUMENT (v0.91 draft — pending confirmations in Section 10)
+END OF DOCUMENT (v0.92 draft — pending confirmations in Section 10)
 ================================================================
