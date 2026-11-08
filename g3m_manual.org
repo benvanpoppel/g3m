@@ -467,104 +467,104 @@ These may freely sequence with a following word. A small number of these that do
 
 Sequencing must not occur except where these signs form a whole word.
 
-| Sign | Word       | Context                       | Notes                                                           |
-|------+------------+-------------------------------+-----------------------------------------------------------------|
-| ⠈⠙   | doing      | W.                            | Also 'doings' ⠈⠙⠎                                               |
-| ⠈⠑   | else       | W.                            | Also 'elsewhere' ⠈⠑⠐⠱                                           |
-| ⠈⠛   | going      | W.; or after fore, under      | Also 'goings' ⠈⠛⠎                                               |
-| ⠈⠓   | having     | W.                            |                                                                 |
-| ⠈⠊   | if         | W.                            |                                                                 |
-| ⠈⠅   | knowing    | NI.; or W.                    | Also '[un]knowingly' ⠈⠅⠸, ⠬⠈⠅⠸                                  |
-| ⠈⠇   | liking     | W.; F. after dis-             |                                                                 |
-| ⠈⠍   | may        | W.                            | it may ⠭⠈⠍                                                      |
-| ⠈⠝   | no         | W.                            |                                                                 |
-| ⠈⠕   | once       | W.                            |                                                                 |
-| ⠈⠏   | putting    | W.                            | Also 'inputting' ⠔⠈⠏, 'outputting' ⠳⠈⠏                          |
-| ⠈⠟   | quantity   | W.                            | Also 'quantif/y' ⠈⠟⠋, 'quantitative' ⠈⠟⠠⠧                       |
-| ⠈⠎   | same       | W.                            | Also 'sameness' ⠈⠎⠰⠎                                            |
-| ⠈⠥   | up         | W.                            |                                                                 |
-| ⠈⠽   | yet        | W.                            |                                                                 |
-| ⠈⠵   | similar    | W.                            | Also 'dissimilar' ⠲⠈⠵, 'dissimilarity' ⠲⠈⠵⠰⠽, 'similarity' ⠈⠵⠰⠽ |
-| ⠈⠯   | any        | W.                            | Also 'anywhere' ⠈⠯⠐⠱, 'anyhow' ⠈⠯⠈⠬                             |
-| ⠈⠮   | then       | W.                            |                                                                 |
-| ⠈⠾   | within     | W.                            |                                                                 |
-| ⠈⠣   | they       | W.                            |                                                                 |
-| ⠈⠩   | she        | W.                            |                                                                 |
-| ⠈⠹   | than       | W.                            |                                                                 |
-| ⠈⠱   | who        | W.                            |                                                                 |
-| ⠈⠫   | when       | W.                            |                                                                 |
-| ⠈⠳   | outside    | I.                            | Also 'outsider' ⠈⠳⠻                                             |
-| ⠈⠂   | around     | W.                            |                                                                 |
-| ⠈⠆   | being      | W.                            | Also 'beings' ⠈⠆⠎                                               |
-| ⠈⠦   | he         | W.                            |                                                                 |
-| ⠈⠔   | inside     | I.                            | Also 'insider' ⠈⠔⠻                                              |
-| ⠈⠜   | might      | W.                            | it might ⠭⠈⠜; also 'mighty' ⠈⠜⠽                                 |
-| ⠈⠬   | how        | W.                            | Also 'however' ⠈⠬⠐⠑                                             |
-| ⠘⠑   | everybody  | W.                            |                                                                 |
-| ⠘⠛   | began      | W.                            |                                                                 |
-| ⠘⠇   | least      | W.                            |                                                                 |
-| ⠘⠍   | most       | F.; or W.                     | Also 'mostly' ⠘⠍⠸                                               |
-| ⠘⠝   | none       | W.                            |                                                                 |
-| ⠘⠕   | other      | W.                            | Also 'others' ⠘⠕⠎, 'otherwise' ⠘⠕⠺⠵                             |
-| ⠘⠎   | since      | W.                            |                                                                 |
-| ⠘⠥   | upon       | W.                            |                                                                 |
-| ⠘⠯   | anybody    | W.                            |                                                                 |
-| ⠘⠮   | these      | W.                            |                                                                 |
-| ⠘⠾   | without    | W.                            |                                                                 |
-| ⠘⠹   | those      | W.                            |                                                                 |
-| ⠘⠱   | whose      | W.                            |                                                                 |
-| ⠘⠫   | whether    | W.                            |                                                                 |
-| ⠘⠳   | about      | W.; or after here, ound, play |                                                                 |
-| ⠘⠂   | another    | W.                            |                                                                 |
-| ⠘⠶   | begun      | W.                            |                                                                 |
-| ⠘⠦   | him        | W.                            |                                                                 |
-| ⠘⠔   | instead    | W.                            |                                                                 |
-| ⠘⠬   | unless     | W.                            |                                                                 |
-| ⠸⠁   | all        | W.                            |                                                                 |
-| ⠸⠃   | brought    | W.                            |                                                                 |
-| ⠸⠙   | done       | W.; or F.                     |                                                                 |
-| ⠸⠑   | everything | W.                            |                                                                 |
-| ⠸⠛   | gone       | F.; or W.                     |                                                                 |
-| ⠸⠓   | had        | W.                            |                                                                 |
-| ⠸⠅   | knew       | W.                            |                                                                 |
-| ⠸⠍   | many       | W.                            |                                                                 |
-| ⠸⠝   | nothing    | W.                            | Also 'nothings' ⠸⠝⠎, 'nothingness' ⠸⠝⠰⠎                         |
-| ⠸⠕   | only       | W.                            |                                                                 |
-| ⠸⠎   | something  | W.                            |                                                                 |
-| ⠸⠞   | too        | W.                            |                                                                 |
-| ⠸⠽   | your       | I.                            |                                                                 |
-| ⠸⠵   | several    | W.                            | Also 'severally' ⠸⠵⠸                                            |
-| ⠸⠯   | anything   | W.                            |                                                                 |
-| ⠸⠿   | furthest   | W.                            |                                                                 |
-| ⠸⠮   | their      | I.                            |                                                                 |
-| ⠸⠾   | wrote      | W.                            |                                                                 |
-| ⠸⠹   | though     | W.                            |                                                                 |
-| ⠸⠱   | whole      | W.                            | Also 'wholly' ⠸⠱⠸                                               |
-| ⠸⠳   | our        | W.                            | only where a word follows; otherwise ⠳⠗; also 'ours' ⠸⠳⠎        |
-| ⠸⠂   | along      | W.                            |                                                                 |
-| ⠸⠆   | been       | W.                            |                                                                 |
-| ⠸⠢   | even       | NI.; or W.                    |                                                                 |
-| ⠸⠶   | gave       | W.; or F.                     |                                                                 |
-| ⠸⠦   | her        | W.                            |                                                                 |
-| ⠸⠜   | my         | W.                            |                                                                 |
-| ⠸⠤   | came       | W.                            |                                                                 |
-| ⠸⠄   | also       | W.                            |                                                                 |
-| ⠐⠁   | among      | W.                            | Also 'amongst' ⠐⠁⠌                                              |
-| ⠐⠓   | here       | I.                            |                                                                 |
-| ⠐⠚   | despite    | W.                            |                                                                 |
-| ⠐⠎   | some       | W.                            |                                                                 |
-| ⠐⠯   | anyone     | W.                            |                                                                 |
-| ⠐⠷   | often      | W.                            |                                                                 |
-| ⠐⠮   | there      | I.                            | Also 'thereupon' ⠐⠮⠘⠥                                           |
-| ⠐⠹   | through    | I.                            |                                                                 |
-| ⠐⠱   | where      | I.                            |                                                                 |
-| ⠐⠫   | why        | W.                            |                                                                 |
-| ⠐⠻   | went       | W.                            |                                                                 |
-| ⠐⠲   | during     | W.                            |                                                                 |
-| ⠐⠢   | entire     | W.; or before ness, ties, ty  |                                                                 |
-| ⠐⠦   | his        | W.                            |                                                                 |
-| ⠐⠬   | until      | W.                            |                                                                 |
-| ⠐⠤   | come       | W.                            |                                                                 |
+| Sign | Word       | Context                       | Notes                                                                                                  |
+|------+------------+-------------------------------+--------------------------------------------------------------------------------------------------------|
+| ⠈⠙   | doing      | W.                            | Also 'doings' ⠈⠙⠎                                                                                      |
+| ⠈⠑   | else       | W.                            | Also 'elsewhere' ⠈⠑⠐⠱                                                                                  |
+| ⠈⠛   | going      | W.; or after fore, under      | Also 'goings' ⠈⠛⠎                                                                                      |
+| ⠈⠓   | having     | W.                            |                                                                                                        |
+| ⠈⠊   | if         | W.                            |                                                                                                        |
+| ⠈⠅   | knowing    | NI.; or W.                    | Also '[un]knowingly' ⠈⠅⠸, ⠬⠈⠅⠸                                                                         |
+| ⠈⠇   | liking     | W.; F. after dis-             |                                                                                                        |
+| ⠈⠍   | may        | W.                            | it may ⠭⠈⠍                                                                                             |
+| ⠈⠝   | no         | W.                            |                                                                                                        |
+| ⠈⠕   | once       | W.                            |                                                                                                        |
+| ⠈⠏   | putting    | W.                            | Also 'inputting' ⠔⠈⠏, 'outputting' ⠳⠈⠏                                                                 |
+| ⠈⠟   | quantity   | W.                            | Also 'quantif/y' ⠈⠟⠋, 'quantitative' ⠈⠟⠠⠧                                                              |
+| ⠈⠎   | same       | W.                            | Also 'sameness' ⠈⠎⠰⠎                                                                                   |
+| ⠈⠥   | up         | W.                            |                                                                                                        |
+| ⠈⠽   | yet        | W.                            |                                                                                                        |
+| ⠈⠵   | similar    | W.                            | Also 'dissimilar' ⠲⠈⠵, 'dissimilarity' ⠲⠈⠵⠰⠽, 'similarity' ⠈⠵⠰⠽                                        |
+| ⠈⠯   | any        | W.                            | Also 'anywhere' ⠈⠯⠐⠱, 'anyhow' ⠈⠯⠈⠬                                                                    |
+| ⠈⠮   | then       | W.                            |                                                                                                        |
+| ⠈⠾   | within     | W.                            |                                                                                                        |
+| ⠈⠣   | they       | W.                            |                                                                                                        |
+| ⠈⠩   | she        | W.                            |                                                                                                        |
+| ⠈⠹   | than       | W.                            |                                                                                                        |
+| ⠈⠱   | who        | W.                            |                                                                                                        |
+| ⠈⠫   | when       | W.                            |                                                                                                        |
+| ⠈⠳   | outside    | I.                            | Also 'outsider' ⠈⠳⠻                                                                                    |
+| ⠈⠂   | around     | W.                            |                                                                                                        |
+| ⠈⠆   | being      | W.                            | Also 'beings' ⠈⠆⠎                                                                                      |
+| ⠈⠦   | he         | W.                            |                                                                                                        |
+| ⠈⠔   | inside     | I.                            | Also 'insider' ⠈⠔⠻                                                                                     |
+| ⠈⠜   | might      | W.                            | it might ⠭⠈⠜; also 'mighty' ⠈⠜⠽, 'almighty' ⠁⠇⠈⠜⠽, 'mightier' ⠈⠜⠊⠻, 'mightiest' ⠈⠜⠊⠑⠌, 'mightily' ⠈⠜⠊⠸ |
+| ⠈⠬   | how        | W.                            | Also 'however' ⠈⠬⠐⠑                                                                                    |
+| ⠘⠑   | everybody  | W.                            |                                                                                                        |
+| ⠘⠛   | began      | W.                            |                                                                                                        |
+| ⠘⠇   | least      | W.                            |                                                                                                        |
+| ⠘⠍   | most       | F.; or W.                     | Also 'mostly' ⠘⠍⠸                                                                                      |
+| ⠘⠝   | none       | W.                            |                                                                                                        |
+| ⠘⠕   | other      | W.                            | Also 'others' ⠘⠕⠎, 'otherwise' ⠘⠕⠺⠵                                                                    |
+| ⠘⠎   | since      | W.                            |                                                                                                        |
+| ⠘⠥   | upon       | W.                            |                                                                                                        |
+| ⠘⠯   | anybody    | W.                            |                                                                                                        |
+| ⠘⠮   | these      | W.                            |                                                                                                        |
+| ⠘⠾   | without    | W.                            |                                                                                                        |
+| ⠘⠹   | those      | W.                            |                                                                                                        |
+| ⠘⠱   | whose      | W.                            |                                                                                                        |
+| ⠘⠫   | whether    | W.                            |                                                                                                        |
+| ⠘⠳   | about      | W.; or after here, ound, play |                                                                                                        |
+| ⠘⠂   | another    | W.                            |                                                                                                        |
+| ⠘⠶   | begun      | W.                            |                                                                                                        |
+| ⠘⠦   | him        | W.                            |                                                                                                        |
+| ⠘⠔   | instead    | W.                            |                                                                                                        |
+| ⠘⠬   | unless     | W.                            |                                                                                                        |
+| ⠸⠁   | all        | W.                            |                                                                                                        |
+| ⠸⠃   | brought    | W.                            |                                                                                                        |
+| ⠸⠙   | done       | W.; or F.                     |                                                                                                        |
+| ⠸⠑   | everything | W.                            |                                                                                                        |
+| ⠸⠛   | gone       | F.; or W.                     |                                                                                                        |
+| ⠸⠓   | had        | W.                            |                                                                                                        |
+| ⠸⠅   | knew       | W.                            |                                                                                                        |
+| ⠸⠍   | many       | W.                            |                                                                                                        |
+| ⠸⠝   | nothing    | W.                            | Also 'nothings' ⠸⠝⠎, 'nothingness' ⠸⠝⠰⠎                                                                |
+| ⠸⠕   | only       | W.                            |                                                                                                        |
+| ⠸⠎   | something  | W.                            |                                                                                                        |
+| ⠸⠞   | too        | W.                            |                                                                                                        |
+| ⠸⠽   | your       | I.                            |                                                                                                        |
+| ⠸⠵   | several    | W.                            | Also 'severally' ⠸⠵⠸                                                                                   |
+| ⠸⠯   | anything   | W.                            |                                                                                                        |
+| ⠸⠿   | furthest   | W.                            |                                                                                                        |
+| ⠸⠮   | their      | I.                            |                                                                                                        |
+| ⠸⠾   | wrote      | W.                            |                                                                                                        |
+| ⠸⠹   | though     | W.                            |                                                                                                        |
+| ⠸⠱   | whole      | W.                            | Also 'wholly' ⠸⠱⠸                                                                                      |
+| ⠸⠳   | our        | W.                            | only where a word follows; otherwise ⠳⠗; also 'ours' ⠸⠳⠎                                               |
+| ⠸⠂   | along      | W.                            |                                                                                                        |
+| ⠸⠆   | been       | W.                            |                                                                                                        |
+| ⠸⠢   | even       | NI.; or W.                    |                                                                                                        |
+| ⠸⠶   | gave       | W.; or F.                     |                                                                                                        |
+| ⠸⠦   | her        | W.                            |                                                                                                        |
+| ⠸⠜   | my         | W.                            |                                                                                                        |
+| ⠸⠤   | came       | W.                            |                                                                                                        |
+| ⠸⠄   | also       | W.                            |                                                                                                        |
+| ⠐⠁   | among      | W.                            | Also 'amongst' ⠐⠁⠌                                                                                     |
+| ⠐⠓   | here       | I.                            |                                                                                                        |
+| ⠐⠚   | despite    | W.                            |                                                                                                        |
+| ⠐⠎   | some       | W.                            |                                                                                                        |
+| ⠐⠯   | anyone     | W.                            |                                                                                                        |
+| ⠐⠷   | often      | W.                            |                                                                                                        |
+| ⠐⠮   | there      | I.                            | Also 'thereupon' ⠐⠮⠘⠥                                                                                  |
+| ⠐⠹   | through    | I.                            |                                                                                                        |
+| ⠐⠱   | where      | I.                            |                                                                                                        |
+| ⠐⠫   | why        | W.                            |                                                                                                        |
+| ⠐⠻   | went       | W.                            |                                                                                                        |
+| ⠐⠲   | during     | W.                            |                                                                                                        |
+| ⠐⠢   | entire     | W.; or before ness, ties, ty  |                                                                                                        |
+| ⠐⠦   | his        | W.                            |                                                                                                        |
+| ⠐⠬   | until      | W.                            |                                                                                                        |
+| ⠐⠤   | come       | W.                            |                                                                                                        |
 
 *** Notes
 

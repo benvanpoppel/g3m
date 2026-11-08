@@ -103,6 +103,9 @@ tests:
   # goings, and going so kept apart
   - ['goings', '⠈⠛⠎']
   - ['going so', '⠈⠛⠀⠎']
+  - ['mightier', '⠈⠜⠊⠻']
+  - ['mightiest', '⠈⠜⠊⠑⠌']
+  - ['almighty', '⠁⠇⠈⠜⠽']
 
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']

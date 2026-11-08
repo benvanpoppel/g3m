@@ -1199,6 +1199,7 @@ joinword might 4-345-129
 word might 4-345
 word mightn't 4-345-3
 prfword mighty 4-345-13456
+match - mighti ([eE][rR]|[eE][sS][tT]|[lL][yY]|[nN][eE][sS][sS])(!%a|$) 4-345-24
 word might\syou 4-345-0-13456-19
 always mind 5-345
 word mindy 134-35-145-13456
