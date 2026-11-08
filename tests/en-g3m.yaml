@@ -107,10 +107,12 @@ tests:
   - ['mightiest', '⠈⠜⠊⠑⠌']
   - ['almighty', '⠁⠇⠈⠜⠽']
 
-  # zea- written out: ⠵⠂ starting a word is AS AN
-  - ['zealot', '⠵⠑⠁⠇⠕⠞']
-  - ['New Zealand', '⡝⠺⠀⡵⠑⠁⠇⠯']
+  # AS keeps its space before AN and a consonant (⠵⠂ joined is zea-)
+  - ['zealot', '⠵⠂⠇⠕⠞']
+  - ['New Zealand', '⡝⠺⠀⡵⠂⠇⠯']
   - ['as an apple', '⠵⠂⠁⠯⠇⠑']
+  - ['as an lot', '⠵⠀⠂⠇⠕⠞']
+  - ['as an hour', '⠵⠀⠂⠓⠗']
 
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']

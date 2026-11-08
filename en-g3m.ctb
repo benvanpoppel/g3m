@@ -663,8 +663,6 @@ word during 5-256
 
 #E
 midword ea 2
-# zea- is written out: 1356-2 starting a word is AS joined to AN
-begword zea 1356-15-1
 midword eand =
 word each 9-16-19
 endword eana =
@@ -1664,6 +1662,9 @@ word as\swell\sas 39-1356-2456-123-1356-139
 word so\slong\sas 234-123-1245-1356
 word that\sit 9-2345-1346-139
 word which\sit 9-156-1346-139
+# AS keeps its space before AN and a consonant: 1356-2 joined to a word
+# would read as zea- (as an lot, zealot), and 1356-2 spaced as "as,"
+match ^|!%a as\s [aA][nN]%_[bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] 1356-0
 match ^|!%a as\s [aA][nN]?(!%a|$) 39-1356
 match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
 
