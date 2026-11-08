@@ -24,7 +24,8 @@
 #  - dot-6 escape for ; touching a letter (6-23) and > starting a word
 #    (6-267); a capital En ending a word is written out
 #  - degree 24578, pound, section and the arrows added; clarify and
-#    qualify contract
+#    qualify contract; verify is 1236-124; > not after a letter or
+#    digit takes the dot-6 escape, as do the arrows ending in it
 #  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
 #    the sequencing rules (For became, the Are, and This)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -210,8 +211,9 @@ match %_ ; - 6-23
 math < 358
 punctuation < 358
 punctuation > 267
-# > starting a word takes the dot-6 escape: 267 there is a capital EN
-match ^|!%[a#] > %[a#] 6-267
+# > not after a letter or digit takes the dot-6 escape: 267 there is a
+# capital EN or ENOUGH
+match ^|!%[a#] > - 6-267
 math = 235678
 math > 267
 punctuation ? 236
@@ -297,9 +299,9 @@ sign ° 24578
 sign £ 12378
 sign § 23478
 sign ← 358-36
-sign → 36-267
+sign → 36-6-267
 sign ⇐ 358-3678
-sign ⇒ 3678-267
+sign ⇒ 3678-6-267
 
 punctuation “ 236
 punctuation ” 356
@@ -588,6 +590,7 @@ always chosen 16-234-26
 match - circumstanc [eEiI] 14-14-34-e
 match (^|!%a|%a) ci [sS][aAeEiI] 14-24
 match - clar [iI][fFtT][iIyY] 45-14
+match (^|!%a)([uU][nN])? ver [iI][fF][iIyY] 1236
 always clear 45-14
 match [nN][uU] clear - 14-123-15-345
 match - clos [aA][bB]|[eE]|[iI][nN][gG]|[uU][rR] 456-146-e
@@ -978,8 +981,8 @@ word idt 56-24-145-2345
 after consonant endword ies 123456
 joinword if 4-24-129
 word if 4-24
-match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR] ifi [aA][bB][iI]?[lL]|[cC][aA][tT][iI][oO][nN]|[eE][dDrRsS] 124-e
-match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR] ify - 124
+match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR]|[vV][eE][rR] ifi [aA][bB][iI]?[lL]|[cC][aA][tT][iI][oO][nN]|[eE][dDrRsS] 124-e
+match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR]|[vV][eE][rR] ify - 124
 after consonant midendword igh 126
 match - importanc [eE] 5-24-46
 always important 5-24

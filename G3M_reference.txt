@@ -146,9 +146,9 @@ are specifically assigned in G3M:
   §  section sign     ⣎
   •  bullet           ⢎⡱
   ←  left arrow       ⢔⠤
-  →  right arrow      ⠤⡢
+  →  right arrow      ⠤⠠⡢
   ⇐  left dbl arrow   ⢔⣤
-  ⇒  right dbl arrow  ⣤⡢
+  ⇒  right dbl arrow  ⣤⠠⡢
   [  open bracket     ⣦
   ]  close bracket    ⣴
   “  open dbl quote   ⠦
@@ -204,9 +204,10 @@ one.
 The dot-6 escape (v0.92; it was the letter sign, ⠰, before):
   - A semicolon touching a letter, or after a space, is ⠠⠆: a;b
     ⠁⠠⠆⠰⠃. Before a space it is plain ⠆.
-  - > starting a word (nothing but punctuation or a space before it,
-    a letter or digit after) is ⠠⡢, since ⡢ there is a capital EN:
-    >abc ⠠⡢⠁⠃⠉, (>5) ⢆⠠⡢⢑⡰. Elsewhere it is ⡢ (3>2 ⢉⡢⢃).
+  - > not after a letter or digit is ⠠⡢, since ⡢ there is a capital
+    EN or ENOUGH: >abc ⠠⡢⠁⠃⠉, (>5) ⢆⠠⡢⢑⡰, x > 5 ⠰⠭⠀⠠⡢⠀⢑. After a
+    letter or digit it is ⡢ (3>2 ⢉⡢⢃). The arrows ending in > take the
+    escape too: → ⠤⠠⡢, ⇒ ⣤⠠⡢.
   - Conversely a capital EN ending a word is written out, E then N:
     AmEn ⡁⠍⡑⠝ (AmEnd ⡁⠍⡢⠙).
 
@@ -1608,7 +1609,7 @@ pattern (DEFINITE from DEFINE) get their own separate entry.
   type ⠞⠏           true ⠞⠗
   trust ⠞⠗⠌      truth ⠞⠗⠹
   voice ⠧⠉            value ⠧⠇
-  view ⠧⠺
+  view ⠧⠺            verify ⠧⠋ (+ify)
   week ⠺⠅             woman ⠺⠍⠝
   women ⠺⠍⠢       worse ⠺⠎
   worst ⠺⠌            wait ⠺⠞
@@ -3383,8 +3384,9 @@ followed (AmEn. ⡁⡑⠝⡲); fixed.
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
 and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 
-Open: a spaced > (x > 5) is ⡢, which is also ENOUGH with a capital
-(x Enough 5). Whether a spaced > should take the escape too.
+Also v0.92: > takes the dot-6 escape wherever it doesn't follow a
+letter or digit (a spaced > was ⡢, also capital ENOUGH), and so do the
+arrows ending in it. VERIFY is ⠧⠋, built on VERY (§9).
 
   - -ure after d (§4.3) is approved: endure, procedure.
   - IA in a capital phrase is spelt out where ⠄ or the close would
