@@ -86,6 +86,12 @@ tests:
   - ['teenaged', '⠞⠑⠢⠁⠛⠫']
   - ['mighty', '⠈⠜⠽']
 
+  # -ify after clar; qual- at the start of a word
+  - ['clarify', '⠘⠉⠋']
+  - ['clarification', '⠘⠉⠋⠉⠠⠼']
+  - ['qualify', '⠸⠟⠋']
+  - ['unqualified', '⠬⠸⠟⠋⠫']
+
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
   - ['x ;y', '⠰⠭⠀⠠⠆⠰⠽']

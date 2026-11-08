@@ -969,8 +969,8 @@ word idt 56-24-145-2345
 after consonant endword ies 123456
 joinword if 4-24-129
 word if 4-24
-match [bBcCdDgGlLmMpPsStTvVxX] ifi [aA][bB][iI]?[lL]|[cC][aA][tT][iI][oO][nN]|[eE][dDrRsS] 124-e
-match [bBcCdDgGlLmMpPsStTvVxX] ify - 124
+match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR] ifi [aA][bB][iI]?[lL]|[cC][aA][tT][iI][oO][nN]|[eE][dDrRsS] 124-e
+match [bBcCdDgGlLmMpPsStTvVxX]|[cC][lL][aA][rR] ify - 124
 after consonant midendword igh 126
 match - importanc [eE] 5-24-46
 always important 5-24
@@ -1438,7 +1438,7 @@ always Q 6-12345
 before vowel always qu 12345
 always quality 456-12345
 always qualities 456-12345-234
-match (^|!%a)([dD][iI][sS])([uU][nN])? qual [iI][fF][iIyY] 456-12345
+match (^|!%a)([dD][iI][sS])?([uU][nN])? qual [iI][fF][iIyY] 456-12345
 always qualitative 456-12345-6-1236
 partword quant 12345-1345-2345
 joinword quantity 4-12345-129
