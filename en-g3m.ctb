@@ -872,6 +872,8 @@ word gs 56-1245-234
 match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] goes !%a|$ 1245-234
 joinword going 4-1245-129
 word going 4-1245
+word going\sso 4-1245-0-234-19
+word goings 4-1245-234
 match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] going - 4-1245
 joinword gone 456-1245-129
 word gone 456-1245
