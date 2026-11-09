@@ -1527,6 +1527,8 @@ word upon 45-136
 after consonant midword ur 123456
 # -ure after l only in failure
 always failure 124-1-24-123-1235
+# fire + arm: no ea across the join
+always firearm 124-24-1235-15-345-134
 match [dDsStT] ure [sS]?(!%a|$) 1235
 match [dDsStT] ural [iI][sSzZ][aAeEiI]|[iI][sS][mMtT]|[lL][yY]|[sS]?(!%a|$) 1235-123
 match [dDsStT] ures !%a|$ 1235-234

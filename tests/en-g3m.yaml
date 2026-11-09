@@ -116,6 +116,7 @@ tests:
   - ['as an herb', '⠵⠂⠓⠻⠃']
   - ['as an hotel', '⠵⠀⠂⠓⠕⠞⠑⠇']
   - ['zeahour', '⠵⠑⠁⠓⠳⠗']
+  - ['firearms', '⠋⠊⠗⠑⠜⠍⠎']
 
   # ending a word is written out (§2)
   - ['a;b', '⠁⠠⠆⠰⠃']
