@@ -5,7 +5,7 @@
 #+EMAIL:benvanpoppel@gmail.com
 
 * Introduction
-G3M is highly conmtracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish ghrade 2 Braille.
+G3M is eight-dot, highly conmtracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille.
 
 ** Format and Conventions
 This reference exists in two forms:
@@ -13,7 +13,9 @@ This reference exists in two forms:
 + A print version with Braille examples in Unicode.
 Both formats are definitive. Unless and until the Liblouis translation table for G3M  becomes merged with the Liblouis project itself, the table found on the G3M Project Github repository should attempted to comply with this reference. Once/if merged with Liblouis, then the bundled table should comply with this reference and the table hosted on the G3M Project repository should be viewed as experimental and unverified.
 
-There are no print or Braille typygraphic conventions that have a meaning peculiar to this document, except that in the Braille version a new heading is introduced with ⠒⠒ + a space plus the section number terminated with a full stop.
+There are no print or Braille typygraphic conventions that have ffa meaning peculiar to this document, except that in the Braille version, the following conventions are adopted:
++ The full eight-dot cell ⣿ is used as a guide to the dots in the following cell, where this would be ambiguous if the cell were flanked with spaces.
++ A new heading is introduced with two dot 25 signs ⣿⠒⠒ + a space plus the section number terminated with a full stop.
 
 Whereas the list of master list of signs in appendix Blah is in alphabetical order, lists in each section of this reference are in decade-oriented Braille order, as follows:
 
@@ -27,9 +29,9 @@ Whereas the list of master list of signs in appendix Blah is in alphabetical ord
 | 6th (right-hand dots only)                  | ⠈ | ⠘ | ⠸ | ⠨ | ⠐ | ⠰ | ⠠ |    |    |    |
 | 7th (righthands with dot 3 if not absorbed) | ⠌ | ⠜ | ⠼ | ⠬ |    |    | ⠤ | ⠄ |    |    |
 
-G3M is conceived using grade 2 English Braille as a substrate. It does not treat grade 2 as inviolable however, and a number of departures from it occur without apology. Be that as it may, if this reference is silent on a thing, that thing may be held to be unchanged from grade 2.
+While G3M is conceived using grade 2 English Braille as a substrate, it does not treat grade 2 as inviolable, and a number of departures from it occur without apology. Be that as it may, if this reference is silent on a thing, that thing may be held to be unchanged from grade 2.
 
-** Glossary
+** Terminology
 When categorising and describing Braille symbols, a tall sign is one that is three dots in height, where as one that is only two dots in height is short. A short sign can be described as upper/raised when it appears at the top of the six-dot cell, and lower/dropped when it appears at the bottom.
 
 This terminology became popular before 8-dot Braille was commonplace. Hence we add the term 'full-height' to refer to a sign that is four dots in height. It follows that =a tall sign in an 8-dot cell may also be described as upper/raised or lower/dropped. We also add the term 'fully lowered' to refer to a short sign written at the bottom of an 8-dot cell.
@@ -48,10 +50,10 @@ In tables of signs throughout this reference, the following abbreviations are us
 + F. :: final: contract at the end of a word;
 + NI. :: Non-initial: contract medially or finally;
 + NF. :: Non-final: contract initially or medially.
-+ W. :: whole word only (it may carry punctuation);
++ W. :: whole word only (which may carry punctuation unless specified);
 + P. :: part of a word only, never a whole word.
 
-A blank context means the sign may be used anywhere a word allows. Where a sign may be used in more than one way, the ways are separated by "or". Other conditions (before or after particular letters) are spelled out.
+A blank context means the sign may be used anywhere a word allows. Where a sign may be used in more than one way, the ways are separated by "or". Other conditions (before or after particular letters) are spelled out, and the notes column may contain an exhaustive list of words or contexts where the sign may additionally appear.
 
 ** Contributing
 I have worked with G3M extensively, more or less in its current form, for some years now on a private basis. Its signs and practices exist because they 'read well' in my subjective opinion. Render a system that 'I think reads well' into rules for others to learn is a thorny business. Of course, taking the easy exit and telling interested people to just 'let it wash over them until they get it' is not an option either. In short, I am sure this reference is not cast in the most accessible way it could at present.
@@ -64,7 +66,13 @@ Thanks are owed as well to Bue Vester-Andersen, both for his own implementation 
 Finally, rowing up in and near Melbourne Australia, my first experience with extended contractions was BUOC rather than Grade 3. This work is dedicated to the memory of Rebecca Maxwell, a great friend and confidant whose brainchild BUOC was. I suspect she would not like G3M very much, but she provided the central notion I jealously guard, that of Braille as the reader's willing servant, not the other way round. I owe her more than I could ever have expressed to her.
 
 * Preliminary
-Despite the name, G3M can be thought of as essentially 'gradeless'. Unavoidably G3M does have at its heart a layer of verbatim characters. Its extent in limited in that G3M does not claim to be capable of brailling arbitrary Unicode printing characters. It does claim to provide verbatim representations for every character found on the standard English keyboard, and a few higher-order (non-ascii) symbols that appear frequently enough in a literary context that the reader should have ready access to them as symbols. It is entirely feasible, therefore, for a user to elect to use only that verbatim layer, or one with some judiciously selected contractions, to represent content like source code, but the exact composition is a choice that rests with the individual user.
+Despite the name, G3M can be thought of as essentially 'gradeless'. Unavoidably G3M does have at its heart a layer of verbatim characters. Its extent in limited in that G3M does not claim to be capable of brailling arbitrary Unicode printing characters. It does claim to provide verbatim representations for every character found on the standard English keyboard, and a few higher-order (non-ascii) symbols that appear frequently enough in a literary context that the reader should have ready access to them as symbols. It is entirely feasible, therefore, for a user to elect to use only that verbatim layer, or one with some judiciously selected contractions, to represent content like source code or other specialised contexts, but the exact composition is a choice that rests with the individual user.
+
+User choice is at the heart of G3M's philosophy. While it is conceived and will hopefully be useful and appreciated as a whole system, how and to what extent it is used is declared to be in the wild. It should be viewed as a starting point from which a user should freely decide how they wish to consume the written word. 'Should' and 'must' are therefore used in an advisory fashion only.
+
+Braille symbols not defined in this reference are just that. Their creative and productive personal use is encouraged, as is the sharing of them.
+
+Automated translation tables are provided with choices that should be seen as (hopefully sensible and defensible) defaults. A goal of the project is to provide a web-based or desktop configurate so varies features and categories of signs can be enabled or disabled without the user having to delve into the table source.
 
 ** Latin Alphabet
 The Latin letters are Brailled in the standard fashion. Note that the letters J, Q, X and Z have contracted meanings in G3M. The verbatim meaning of any of these can be restored by preceding it with dot 6 (⠠). If a document does not include contractions under one or more of these letters, then the escape character may profitably be left off.
@@ -83,7 +91,10 @@ A dot seven added to a later component of a multi-cell contraction is undefined.
 As dot 7 is only capable of capitalising the first or only letter of the textual unit it relates to, the consequence is that uppercase blocks of letters may not contain contractions.
 Examples: ⡹ = This; ⡞⡓⠊⠎ = THis; ⡹⡊⡎ = ThIS.
 
-Two words or more entirely in uppercase, optionally containig punctuation, may be indicated by prefixing the phrase with two dot 6's (⠠⠠) and suffixing it with dot 6 and dot 3 (⠠⠄).
+Two words or more entirely in uppercase, optionally containig punctuation, may be indicated by prefixing the phrase with two dot 6's ⣿⠠⠠ and suffixing it with dot 6 and dot 3 ⣿⠠⠄.
+
+** Other Script Characters
+How to represent accented Latin letters, or characters from other literary scripts, is unhandled. To transition to running text using another Braille system, the transition can be indicated by any appropriate means (including none). For isolated characters, in non-English words or proper names for example, can likewise be written with whatever specificity is warranted. The method favoured by this author is to write the word or proper name uncontracted in the Braille system of the target language.
 
 ** Literary Punctuation
 The fullstop, question mark, exclamation mark, comma, colon, semicolon apostrophe and hyphen all appear as in grade 2.
@@ -136,7 +147,6 @@ A small number of multi-cell iconic signs are provided, as follows:
 | ⇒         | Right double arrow | ⣤⠠⡢        |                              |
 | •         | Bullet point       | ⢎⡱, ⢾⡷     | Nominally hollow and shaded. |
 
-The remainder of possible signs bearing dot 8 or dots 78 not defined in this reference are free to be assigned by the author/translator.
 
 *** Notes
 [1] Because of the frequent use of parentheses, it was decided that conflict with a semicolon marked verbatim with dot 8 was acceptable. To mark the semicolon as verbatim, it can be preceded by the verbatim prefix (⠠). 
@@ -150,7 +160,7 @@ The customary Braille number sign ⠼ is not used to indicate Arabic numerals. I
 Examples: ⢃⢚⢃⢋, ⢉⠲⢁⢙⢁⢑, ⢁⢃⢉⠤⢙⢑⢋⢛, ⠐⠺⠬⠀⢊⠶⢑
 
 ** Verbatim Indicator Signs
-Aside from the use of dot 6 as a verbatim indicator, the customary letter sign ⠰ may be used at the beginning of a group of letters to indicate they are an acronym, or otherwise not to assume a contracted meaning.
+Aside from the use of dot 6 as a verbatim indicator, the customary English letter sign ⣿⠰ may be used at the beginning of a group of letters to indicate they are an acronym, or otherwise not to assume a contracted meaning. Where the letter sign appears before a sequence, no further verbatim indication in that sequence is required.
 
 * Contraction Principles
 ** Context
@@ -170,7 +180,10 @@ Additionally, a number of contractions are constrained to one or more of the fol
 + Before or after a consonant.
 
 ** Sequencing
-Certain whole-word contractions may sequence with others, which is to say that they may written unspaced from an adjacent word if no punctuation intervenes. The relevant sections set out which contractions may sequence and under what other circumstances. A complete list of sequencing rules is found in the appendix, [[#sequencing-summary][Summary of Sequencing Rules]].
+Certain whole-word contractions may sequence with others, which is to say that they may written unspaced from an adjacent word if no punctuation intervenes. The relevant sections set out which contractions may sequence and under what other circumstances. A complete list of sequencing rules is found in the appendix, [[#sequencing-summary][Summary of Sequencing Rules]]. These rules are not lifted wholesale from G3 but are substantially based on them.
+
+** Correlative Signs
+A large number of infix and suffix signs are provided that form families based on their first cell. Many of these first cells derive from their related, more restricted use in grade 2, whether Unified English Braille (UEB) or pre-UEB grade 2. It is hoped that this will be a mnemonic aid to recognising them as whole symbols, despite the matrix they inhabit being dense.
 
 ** The silent-E Rule
 Many contractions stand for a whole word or suffix which may be followed by either another suffix or the letter E. Example: achiev/e, receiv/e, clos/e, organis/e. If such a contraction is followed by an E that is written verbatim is does not get consumed by a following -ed or -er, that E is dropped.\\
@@ -183,7 +196,7 @@ Lists of signs throughout this reference notate contractions that follow this ru
 ** The I/Y Rule
 Some words whose dictionary form ends in the letter y, may contract and take suffixes and derivations, even if the final y would change into an i. Example: ⠐⠉⠋ = 'certify', ⠐⠉⠋⠎ = certifies, ⠐⠉⠋⠫ = 'certified', ⠐⠉⠋⠉⠠⠼' = 'certification'.
 
-Signs that follow this rule are notated as 'certif/y' in this reference.
+Signs that follow this rule are notated as 'certif/y', 'var/y' etc in this reference.
 
 * Groupsigns
 
@@ -205,7 +218,7 @@ The following signs have different or additional meanings to grade 2:
 *** Notes
 The double-letter signs bb, cc, dd, ff and gg from grade 2 do not survive in G3M.
 
-The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ and, ⠷ of, ⠡ ch, ⠣ gh, ⠩ sh, ⠹ th, ⠱ wh, ⠫ ed, ⠻ er, ⠳ ou, ⠂ ea, ⠢ en, ⠔ in, ⠌ st, ⠜ ar, ⠬ ing.
+The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ (and, ⠷ of, ⠡ ch, ⠣ gh, ⠩ sh, ⠹ th, ⠱ wh, ⠫ ed, ⠻ er, ⠳ ou, ⠂ ea, ⠢ en, ⠔ in, ⠌ st, ⠜ ar, ⠬ ing) except where that signs now serves a new function in that particular context. Example ⠉⠓⠹⠕⠝⠠⠝ = 'chthonian', not ⠡⠹⠕⠝⠠⠝.
 
 ** Prefixes
 :PROPERTIES:
@@ -567,7 +580,7 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠐⠤   | come       | W.                            |                                                                                                        |
 
 *** Notes
-Whether or not signs for two-letter words contract when they do not join what follows is a matter of personal preference.
+A number of signs in the above table are words that either have two letters, or would otherwise contract to a two-cell sequence. They are of course only included for their ability to sequence. It is a matter of personal style or preference whether these should be contracted when tey do not sequence.
 
 ** Compoundable Words
 :PROPERTIES:
@@ -714,7 +727,7 @@ Discuss where these may be used non-syllable-initially (even, ever, under, other
 :PROPERTIES:
 :CUSTOM_ID: multi-cell
 :END:
-These are words, stems and roots written with two or more cells, other than the two-cell word signs. The general principle is that they may compound unless there is a conflict.
+These, often also referred to as 'short forms', are words, stems and roots written with two or more cells, other than the two-cell word signs. The general principle is that they may compound unless there is a conflict, in which case the component giving rise to the conflict should not be so abbreviated.
 
 | Sign   | Word          | Context                                                                                                | Notes                                                                                                                  |
 |--------+---------------+--------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------|
@@ -1022,7 +1035,7 @@ The following multi-word phrases may be contracted as follows.
 | ⠵⠺⠇  | as well    |                                   |
 | ⠵⠺⠇⠵ | as well as |                                   |
 
-** Notes
+*** Notes
 Abrove phrases beginning or ending with 'as' will sequence with the preceding or following word, as the case may be, according to the rules for sequencing the word 'as'.
 
 * Appendices
@@ -1103,7 +1116,11 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 
 ** Summary of Changes to Grade Two Contractions
 
-
+*** The groupsign ⠪ no longer stands for 'ow', but now stands for 're' initially and 'or' in other groupsign positions or as a whole word.
+*** The word sign ⣿⠦ 'his' is now changed to mean 'has'. 'His' now has the representation ⣿⠐⠦ to create a pattern with other contracted pronoun forms.
+*** The signs ⠅for 'knowledge' and ⠐⠅ for 'know' are swapped, so that 'knowledg/e' can compound more readily.
+*** The signs ⠐⠇ for 'lord' and ⠸⠎ for 'spirit' now read as 'less' and 'something' specifically. Similarly, traditional grade 3 signs specific to Christian tradition and scripture ⠐⠉ for 'Christ', ⠐⠛ for "god" and ⠐⠚ for 'Jesus' now read 'certain', 'general' and 'despite' respectively.
+*** The sign ⠟ for 'people' now stands for 'put'. 'Peopl/e' is now written ⠏⠏⠇, in line with the common print abbreviation.
 ** Six-Dot Adaptation
 
 ** Alphabetical Index with Derived Forms
