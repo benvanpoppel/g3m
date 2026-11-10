@@ -341,7 +341,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠨⠧    | ISIVE     | NI.                                                                                                                                                               |
 | ⠨⠼    | ISION     | NI.                                                                                                                                                               |
 | ⠰     | ENC       | NI.; before e, ing                                                                                                                                                |
-| ⠰     | IT        | NI.; before -ies; or NI.; before ar, ate, ati, ial, ion, ive, ivi, or, ura, ure, uri, y                                                                                |
+| ⠰     | IT        | NI.; before -ies; or NI.; before ar, ate, ati, ion, ive, ivi, or, ura, ure, uri, y                                                                                |
 | ⠰     | TY        | F.                                                                                                                                                                |
 | ⠰⠛    | ONG       | NI.                                                                                                                                                               |
 | ⠰⠇    | UAL       | NI.                                                                                                                                                               |
@@ -1119,8 +1119,11 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 *** The groupsign ⠪ no longer stands for 'ow', but now stands for 're' initially and 'or' in other groupsign positions or as a whole word.
 *** The word sign ⣿⠦ 'his' is now changed to mean 'has'. 'His' now has the representation ⣿⠐⠦ to create a pattern with other contracted pronoun forms.
 *** The signs ⠅for 'knowledge' and ⠐⠅ for 'know' are swapped, so that 'knowledg/e' can compound more readily.
-*** The signs ⠐⠇ for 'lord' and ⠸⠎ for 'spirit' now read as 'less' and 'something' specifically. Similarly, traditional grade 3 signs specific to Christian tradition and scripture ⠐⠉ for 'Christ', ⠐⠛ for "god" and ⠐⠚ for 'Jesus' now read 'certain', 'general' and 'despite' respectively.
+*** The signs ⠐⠇ for 'lord' and ⠸⠎ for 'spirit' now read as 'less' and 'something' respectively. Similarly, traditional grade 3 signs specific to Christian tradition and scripture ⠐⠉ for 'Christ', ⠐⠛ for "god" and ⠐⠚ for 'Jesus' now read 'certain', 'general' and 'despite' respectively. The archaism ⠸⠥ ('unto') also now reads as 'usual'.
 *** The sign ⠟ for 'people' now stands for 'put'. 'Peopl/e' is now written ⠏⠏⠇, in line with the common print abbreviation.
+*** Infix groupsigns ⠨⠑ ('ance') and ⠰⠑ ('ence') now follow the silent-e rule.
+*** The signs ⠨⠝ ('sion') and ⠰⠝ ('tion') are dropped, since the G3M sign ⠼ ('ion') provides the same savings and is more widely applicable.
+
 ** Six-Dot Adaptation
 
 ** Alphabetical Index with Derived Forms
