@@ -122,7 +122,7 @@ Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
 | \         | Backslash                         | ⣡    |       |
 | \vert     | Vertical Bar                      | ⢸    |       |
 | _         | Underscore                        | ⣤    |       |
-| `         | Grave/Backquote                   | ⠈⢀   |       |
+| `         | Grave/Backquote                   | ⢈    |       |
 | ~         | Tilde                             | ⡠    |       |
 | ^         | Caret/Circumflex                  | ⢄    |       |
 | @         | At sign                           | ⣁    |       |

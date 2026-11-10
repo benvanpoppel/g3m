@@ -135,7 +135,7 @@ are specifically assigned in G3M:
   $  dollar           ⣙
   @  at sign          ⣁
   ^  caret            ⢄
-  `  backtick         ⠈⢀
+  `  backtick         ⢈
   ~  tilde            ⡠
   |  vertical bar     ⢸
   \  backslash        ⣡
@@ -3399,7 +3399,9 @@ Also v0.92: ITUD/E is ⠊⠞⠙ (24-2345-145), a silent-e sign not at the
 start of a word: attitude ⠁⠾⠊⠞⠙, attitudes ⠁⠾⠊⠞⠙⠎, latitudinal
 ⠇⠁⠞⠊⠞⠙⠔⠇, gratitude ⠛⠗⠁⠞⠊⠞⠙. MULTITUD/E has a sign of its own,
 ⠍⠇⠞⠞⠙ (134-123-2345-2345-145), since MULTI would take its I first:
-multitude ⠍⠇⠞⠞⠙, multitudinous ⠍⠇⠞⠞⠙⠔⠳⠎. The closed lists also hold the -or form of each -our
+multitude ⠍⠇⠞⠞⠙, multitudinous ⠍⠇⠞⠞⠙⠔⠳⠎.
+
+Also v0.92: the backtick is ⢈ (48), one cell; it was ⠈⢀ (4-8). The closed lists also hold the -or form of each -our
 ending (watercolor, as watercolour).
 
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
