@@ -3385,6 +3385,16 @@ Also v0.92: a full stop with a space on both sides is escaped like
 any other mark, the plain sign plus dot 8: ⢲ (2568). Both tables had
 2567 (⡲), which is a capital ARE.
 
+Also v0.92: IT (⠰) contracts before -ial: initial ⠔⠰⠠⠇, initialise
+⠔⠰⠠⠇⠵, interstitial. The suffix and infix signs (IT, the AT series,
+ALIT, ANC, ENC, ES, IS, IZ, OUN and the like) contract only before a
+closed, generous list of word endings, taken from every word in the
+word list they contracted in, with the -ize form of each -ise one so
+that regional spelling never stops a suffix contracting. In
+janet-braille the lists are tables/g3m/endings.janet; the liblouis
+table keeps its open patterns, so the two differ only on compounds
+outside the word list (watercolor).
+
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
 and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 

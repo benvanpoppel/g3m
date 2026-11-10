@@ -341,7 +341,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠨⠧    | ISIVE     | NI.                                                                                                                                                               |
 | ⠨⠼    | ISION     | NI.                                                                                                                                                               |
 | ⠰     | ENC       | NI.; before e, ing                                                                                                                                                |
-| ⠰     | IT        | NI.; before -ies; or NI.; before ar, ate, ati, ion, ive, ivi, or, ura, ure, uri, y                                                                                |
+| ⠰     | IT        | NI.; before -ies; or NI.; before ar, ate, ati, ial, ion, ive, ivi, or, ura, ure, uri, y                                                                                |
 | ⠰     | TY        | F.                                                                                                                                                                |
 | ⠰⠛    | ONG       | NI.                                                                                                                                                               |
 | ⠰⠇    | UAL       | NI.                                                                                                                                                               |

@@ -941,7 +941,7 @@ word it 39-1346-139
 word its 39-1346-234
 word itself 39-1346-124
 contraction x
-match %a it [aA]([rR]|[tT][eEiI])|[iI]([eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
+match %a it [aA]([rR]|[tT][eEiI])|[iI]([aA][lL]|[eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
 always citizen 14-24-2345-24-1356-26
 midendword ium 6-134
 match [sStT] iv [eEiI] 1236-e

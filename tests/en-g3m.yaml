@@ -134,6 +134,11 @@ tests:
   - ['Wow . no', '⡺⠕⠺⠀⢲⠀⠈⠝']
   - ['Wow ! no', '⡺⠕⠺⠀⢖⠀⠈⠝']
 
+  # IT before -ial
+  - ['initial', '⠔⠰⠠⠇']
+  - ['initialisation', '⠔⠰⠠⠇⠵⠠⠼']
+  - ['interstitial', '⠐⠔⠌⠰⠠⠇']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
