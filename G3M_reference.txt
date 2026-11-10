@@ -3401,7 +3401,22 @@ start of a word: attitude ⠁⠾⠊⠞⠙, attitudes ⠁⠾⠊⠞⠙⠎, latitud
 ⠍⠇⠞⠞⠙ (134-123-2345-2345-145), since MULTI would take its I first:
 multitude ⠍⠇⠞⠞⠙, multitudinous ⠍⠇⠞⠞⠙⠔⠳⠎.
 
-Also v0.92: the backtick is ⢈ (48), one cell; it was ⠈⢀ (4-8). The closed lists also hold the -or form of each -our
+Also v0.92: the backtick is ⢈ (48), one cell; it was ⠈⢀ (4-8).
+
+Also v0.92, §2's dot 8 where a mark could be misread, applied in more
+places:
+  - a straight double quote (⠶) is plain only where it opens a quote
+    (after a space or a dash, with something other than a closing mark
+    next) or closes one (after a word, with a space, a dash or a
+    closing mark next); anywhere else it is ⢶, so that a quote standing
+    alone isn't WERE and one inside a word isn't read with it: " " ⢶⠀⢶,
+    "" ⢶⢶, \"x ⣡⢶⠭;
+  - ” standing alone is ⢴ (⠴ alone is WAS);
+  - . starting a word (after a space, the start or an opening mark,
+    with more than a space after) is ⢲: ./run ⢲⣌⠗⠥⠝ (⠲ there is DIS);
+  - , : . ! between digits are ⢂ ⢒ ⢲ ⢖: 5:15 ⢑⢒⢁⢑, 2,000 ⢃⢂⢚⢚⢚, 0.02.
+  The liblouis table follows these but for a few marks before a quote
+  in code ("/" ⠶⣌⠶, ["x" ⣦⠶). The closed lists also hold the -or form of each -our
 ending (watercolor, as watercolour).
 
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),

@@ -138,36 +138,14 @@ include unicode.dis
 include spaces.uti
 '''
 
-EXTRA = r'''
-# Dot 8 where a mark could be misread (as in janet-braille's
-# ueb-g2-g3m): a straight double quote that neither opens nor closes a
-# quote (" " would read as WERE, \"x as GG); ” standing alone (WAS);
-# . starting a word (./x, as DIS); punctuation between digits (5:15).
-match ^|%_ " %_|$ 23568
-match %[a#.$] " %[a#.$] 23568
-match ^|%_ " \x0029 23568
-match ^|%_ " \x005d 23568
-match ^|%_ " \x007d 23568
-match ^|%_ " \x0022 23568
-match ^|%_ " ” 23568
-match ^|%_ " ’ 23568
-match ^|%_ " \x0027 23568
-match ^|%_ " \x002c 23568
-match ^|%_ " \x003b 23568
-match ^|%_ " \x003a 23568
-match ^|%_ ” %_|$ 3568
-match %# , %# 28
-match %# : %# 258
-match %# \x002e %# 2568
-match %# ! %# 2358
-match ^|!%[a#] \x002e %[a#.$] 2568
-'''
+# The dot-8 rules for marks that could be misread come with G3M's
+# characters (en-g3m.ctb).
+
 
 with open(out, 'w', encoding='utf-8', newline='\r\n') as f:
     f.write(HEADER.format(authors='\n'.join(authors)))
     f.write('\n# ---- G3M: corrections, capitals and characters (from en-g3m.ctb)\n\n')
     f.write('\n'.join(g3m_chars) + '\n')
-    f.write(EXTRA)
     f.write('\n# ---- UEB: character definitions for what G3M leaves out (from en-ueb-chardefs.uti)\n\n')
     f.write('\n'.join(ueb_defs) + '\n')
     f.write('\n# ---- UEB grade 1: grade 1 indicator, emphasis (from en-ueb-g1.ctb)\n')

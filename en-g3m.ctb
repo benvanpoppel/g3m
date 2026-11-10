@@ -145,6 +145,35 @@ punctuation ! 235
 match - ! %a 2358
 match %_ ! %_ 2358
 punctuation " 2356
+# Dot 8 where a mark could be misread (§2): a straight double quote
+# that neither opens nor closes a quote (" " would read as WERE, \"x as
+# GG); ” standing alone (WAS); . starting a word (./x, as DIS);
+# punctuation between digits (5:15). In a match pattern . is any
+# character, so it is written \x002e; ! and ? can't follow " there.
+match ^|%_ " %_|$ 23568
+match %[a#] " %[.] 2356
+match \x002d " %[a#] 2356
+match %[a#]%[.] " %_|$ 2356
+match \x002d " %_|$ 2356
+match %[.] " %_|$ 23568
+match %[a#.$] " %[a#.$] 23568
+match %[$] " %_|$ 23568
+match [(\x005b{] " %_|$ 23568
+match ^|%_ " \x0029 23568
+match ^|%_ " \x005d 23568
+match ^|%_ " \x007d 23568
+match ^|%_ " \x0022 23568
+match ^|%_ " ” 23568
+match ^|%_ " ’ 23568
+match ^|%_ " \x002c 23568
+match ^|%_ " \x003b 23568
+match ^|%_ " \x003a 23568
+match ^|%_ ” %_|$ 3568
+match %# , %# 28
+match %# : %# 258
+match %# \x002e %# 2568
+match %# ! %# 2358
+match ^|%_|[(\x005b{"'“‘/] \x002e %[a#.$] 2568
 sign # 345678
 sign $ 14578
 sign % 4678

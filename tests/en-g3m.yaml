@@ -150,6 +150,14 @@ tests:
   - ['multitude', '⠍⠇⠞⠞⠙']
   - ['multitudinous', '⠍⠇⠞⠞⠙⠔⠳⠎']
 
+  # closes a quote, ” alone, . starting a word, punctuation between digits
+  - ['(f " ")', '⢆⠰⠋⠀⢶⠀⢶⡰']
+  - ['(var p "")', '⢆⠧⠜⠀⠰⠏⠀⢶⢶⡰']
+  - ['see ./run', '⠎⠑⠑⠀⢲⣌⠗⠥⠝']
+  - ['at 5:15 or 2,000', '⠁⠞⠀⢑⢒⢁⢑⠀⠪⠀⢃⢂⢚⢚⢚']
+  - ['x ” y', '⠰⠭⠀⢴⠀⠰⠽']
+  - ['He said "Hello." and "yes"!', '⡈⠦⠎⠙⠀⠶⡓⠑⠿⠕⠲⠶⠀⠯⠀⠶⠽⠱⠶⠖']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
