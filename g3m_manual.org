@@ -846,6 +846,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠍⠛    | manag/e       |                                                                                                        |                                                                                                                        |
 | ⠍⠅    | mak/e         |                                                                                                        |                                                                                                                        |
 | ⠍⠇    | material      | I.                                                                                                     |                                                                                                                        |
+| ⠍⠇⠞⠞⠙ | multitud/e    |                                                                                                        |                                                                                                                        |
 | ⠍⠍    | member        |                                                                                                        |                                                                                                                        |
 | ⠍⠍⠗   | memory        | W.                                                                                                     | Also 'memorial' ⠍⠍⠗⠠⠇, 'memories' ⠍⠍⠗⠎                                                                               |
 | ⠍⠕    | moreover      | W.                                                                                                     |                                                                                                                        |
@@ -1418,6 +1419,7 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 + [[#multi-cell][Mov/e]]
 + [[#multi-cell][Much]]
 + [[#prefixes][Multi]]
++ [[#multi-cell][Multitud/e]]
 + [[#multi-cell][Must]]
 + [[#non-compoundable][My]]
 + [[#multi-cell][Myself]]
