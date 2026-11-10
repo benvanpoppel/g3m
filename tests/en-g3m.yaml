@@ -139,6 +139,15 @@ tests:
   - ['initialisation', '⠔⠰⠠⠇⠵⠠⠼']
   - ['interstitial', '⠐⠔⠌⠰⠠⠇']
 
+  # ITUD/E, a silent-e sign
+  - ['attitude', '⠁⠾⠊⠞⠙']
+  - ['attitudes', '⠁⠾⠊⠞⠙⠎']
+  - ['latitudinal', '⠇⠁⠞⠊⠞⠙⠔⠇']
+
+  # ATER in a compound, in either spelling
+  - ['watercolour', '⠺⠠⠻⠉⠕⠇⠳⠗']
+  - ['watercolor', '⠺⠠⠻⠉⠕⠇⠪']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
@@ -627,7 +636,7 @@ tests:
   - ['Beyond these signs of his activity, however, which I merely shared with all the readers of the daily press, I knew little of my former friend and companion.', '⡆⠽⠀⠘⠮⠎⠛⠎⠀⠷⠐⠦⠈⠁⠧⠰⠽⠂⠀⠈⠬⠐⠑⠂⠀⠱⠀⡊⠀⠍⠻⠑⠸⠀⠘⠩⠫⠀⠾⠸⠁⠮⠗⠙⠻⠎⠀⠷⠮⠙⠁⠊⠸⠀⠏⠗⠮⠂⠀⡊⠀⠸⠅⠇⠇⠀⠷⠸⠜⠋⠪⠍⠻⠀⠋⠗⠀⠯⠉⠍⠏⠁⠝⠼⠲']
   - ['His rooms were brilliantly lit, and, even as I looked up, I saw his tall, spare figure pass twice in a dark silhouette against the blind.', '⡐⠦⠗⠍⠎⠶⠃⠗⠊⠿⠠⠝⠞⠸⠀⠇⠊⠞⠂⠀⠯⠂⠀⠸⠢⠵⠀⡊⠀⠇⠅⠫⠀⠈⠥⠂⠀⡊⠀⠎⠁⠺⠀⠐⠦⠞⠁⠿⠂⠀⠎⠏⠜⠑⠀⠋⠛⠗⠀⠏⠁⠮⠀⠞⠺⠊⠉⠑⠀⠔⠁⠀⠙⠜⠅⠀⠎⠊⠇⠓⠳⠑⠾⠑⠀⠁⠛⠌⠀⠮⠃⠇⠲']
   - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠂⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
-  - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠥⠙⠑⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
+  - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠙⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
   - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠀⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
   - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']
   - ['It seldom was; but he was glad, I think, to see me.', '⡭⠀⠎⠑⠇⠙⠕⠍⠀⠺⠁⠎⠆⠀⠃⠀⠈⠦⠴⠛⠇⠁⠙⠂⠀⡊⠀⠹⠅⠂⠀⠖⠎⠑⠑⠀⠜⠲']

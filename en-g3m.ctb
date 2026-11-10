@@ -1416,6 +1416,7 @@ partword st 34
 endnum st 34
 word still 9-34-19
 match %a%a stitut [aAeEiI] 34-2345-e
+match %a itud [eEiI] 24-2345-145-e
 always stood 34-145
 always stop 34-1234
 match - stopp [aAeEiI] 34-1234

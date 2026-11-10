@@ -3395,6 +3395,12 @@ janet-braille the lists are tables/g3m/endings.janet; the liblouis
 table keeps its open patterns, so the two differ only on compounds
 outside the word list (watercolor).
 
+Also v0.92: ITUD/E is ⠊⠞⠙ (24-2345-145), a silent-e sign not at the
+start of a word: attitude ⠁⠾⠊⠞⠙, attitudes ⠁⠾⠊⠞⠙⠎, latitudinal
+⠇⠁⠞⠊⠞⠙⠔⠇, gratitude ⠛⠗⠁⠞⠊⠞⠙. MULTI takes the I of multitude first
+(⠍⠇⠞⠞⠥⠙⠑). The closed lists also hold the -or form of each -our
+ending (watercolor, as watercolour).
+
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
 and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 

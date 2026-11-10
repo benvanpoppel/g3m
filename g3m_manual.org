@@ -273,6 +273,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠋⠇⠰⠎  | FULNESS   | NI.                                                                                                                                                               |
 | ⠋⠮    | FESS      | after three or more letters                                                                                                                                       |
 | ⠓⠙    | HOOD      | NI.                                                                                                                                                               |
+| ⠊⠞⠙   | ITUD/E    | NI.                                                                                                                                                               |
 | ⠊⠳    | IOUS      | NI.; C~; at the end of a word or before -ly, -ness                                                                                                                |
 | ⠊⠨    | IALIT     | NI.; before ies, y                                                                                                                                                |
 | ⠊⠰⠎   | INESS     | NI.                                                                                                                                                               |
@@ -1363,7 +1364,8 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 + [[#infixes-suffixes][-is/e, -iz/e]]
 + [[#compoundable][Issu/e]]
 + [[#ordinary-single-cell][It(s)]]
-+ [[#infixes-suffixes][-it- (itar-, ities, ition, itiv/e, itor, itur-, iture, ity)]]
++ [[#infixes-suffixes][-it- (itar-, itial, ities, ition, itiv/e, itor, itur-, iture, ity)]]
++ [[#infixes-suffixes][-itud/e]]
 + [[#compoundable][Join]]
 + [[#multi-cell][Judg/e]]
 + [[#ordinary-single-cell][Just (justice, justif/y)]]
