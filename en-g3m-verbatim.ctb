@@ -1,0 +1,172 @@
+# liblouis: English G3M verbatim layer, 8-dot, computer braille
+#
+# Copyright (c) 2026 by Ben van Poppel <benvanpoppel@gmail.com>
+#
+#  This file is part of liblouis.
+#
+#  liblouis is free software: you can redistribute it and/or modify it
+#  under the terms of the GNU Lesser General Public License as
+#  published by the Free Software Foundation, either version 2.1 of the
+#  License, or (at your option) any later version.
+#
+#  liblouis is distributed in the hope that it will be useful, but
+#  WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+#  Lesser General Public License for more details.
+#
+#  You should have received a copy of the GNU Lesser General Public
+#  License along with liblouis. If not, see
+#  <http://www.gnu.org/licenses/>.
+
+# G3M's verbatim layer: every character as G3M (en-g3m.ctb) writes it
+# on its own, with no contractions and no indicators, for typing and
+# reading source code, web addresses and the like. One cell for each
+# character, but for the backtick and a few non-ASCII signs: letters
+# a-z as in grade 1, capitals with dot 7, digits a-j with dot 8,
+# punctuation and symbols as in G3M. ? is plain ⠦ only after a letter or
+# digit and takes dot 8 elsewhere, since ⠦ is also “.
+#
+# Generated from janet-braille's tables/g3m-verbatim.janet by
+# tables/g3m/make-verbatim-ctb.janet; change that, not this.
+
+#-name: English G3M verbatim layer, 8-dot
+#-index-name: English, computer braille, G3M verbatim layer, 8-dot
+#-display-name: English 8-dot G3M verbatim braille
+
+#+language: en
+#+type: computer
+#+contraction: no
+#+dots: 8
+#+system: g3m
+#+direction: both
+
+include unicode.dis
+include spaces.uti
+# Letters; capitals are the letter with dot 7
+lowercase a 1
+lowercase b 12
+lowercase c 14
+lowercase d 145
+lowercase e 15
+lowercase f 124
+lowercase g 1245
+lowercase h 125
+lowercase i 24
+lowercase j 245
+lowercase k 13
+lowercase l 123
+lowercase m 134
+lowercase n 1345
+lowercase o 135
+lowercase p 1234
+lowercase q 12345
+lowercase r 1235
+lowercase s 234
+lowercase t 2345
+lowercase u 136
+lowercase v 1236
+lowercase w 2456
+lowercase x 1346
+lowercase y 13456
+lowercase z 1356
+uppercase A 17
+uppercase B 127
+uppercase C 147
+uppercase D 1457
+uppercase E 157
+uppercase F 1247
+uppercase G 12457
+uppercase H 1257
+uppercase I 247
+uppercase J 2457
+uppercase K 137
+uppercase L 1237
+uppercase M 1347
+uppercase N 13457
+uppercase O 1357
+uppercase P 12347
+uppercase Q 123457
+uppercase R 12357
+uppercase S 2347
+uppercase T 23457
+uppercase U 1367
+uppercase V 12367
+uppercase W 24567
+uppercase X 13467
+uppercase Y 134567
+uppercase Z 13567
+
+# Digits: a-j with dot 8, no number sign
+digit 0 2458
+digit 1 18
+digit 2 128
+digit 3 148
+digit 4 1458
+digit 5 158
+digit 6 1248
+digit 7 12458
+digit 8 1258
+digit 9 248
+
+# Punctuation and symbols
+punctuation ? 236
+match - ? %[a#] 2368
+match ^|!%[a#] ? - 2368
+nofor always ? 2368
+punctuation ! 235
+punctuation " 2356
+sign # 345678
+sign $ 14578
+sign % 4678
+sign & 1234678
+punctuation ' 3
+punctuation ( 238
+punctuation ) 567
+sign * 3578
+math + 23578
+punctuation , 2
+punctuation - 36
+punctuation . 256
+punctuation / 3478
+punctuation : 25
+punctuation ; 23
+math < 358
+punctuation > 267
+math = 235678
+sign @ 178
+punctuation [ 23678
+punctuation ] 35678
+punctuation { 123478
+punctuation } 145678
+sign \\ 1678
+sign | 4568
+punctuation _ 3678
+sign ^ 38
+sign ` 4-8
+sign ~ 67
+sign ¢ 2578
+sign © 1478
+sign € 1578
+sign ® 123578
+sign ™ 234578
+sign ¥ 1345678
+sign ° 24578
+sign £ 12378
+sign § 23478
+noback always ← 358-36
+sign → 36-6-267
+noback always ⇐ 358-3678
+sign ⇒ 3678-6-267
+punctuation ” 356
+punctuation ‘ 378
+punctuation ’ 678
+noback always — 36-36
+punctuation – 6-36
+sign • 2348-1567
+sign ◦ 2348-1567
+math ½ 18-348-128
+math ¼ 18-348-1458
+math ¾ 148-348-1458
+# “ is ⠦ too: ⠦ starting a word reads back as “, since ? there is 2368
+noback always “ 236
+nofor begword “ 236
