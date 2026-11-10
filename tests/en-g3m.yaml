@@ -130,6 +130,10 @@ tests:
   - ['AmEnd', '⡁⠍⡢⠙']
   - ['Enough', '⡢']
 
+  # the escaped full stop and exclamation mark: the plain sign plus dot 8
+  - ['Wow . no', '⡺⠕⠺⠀⢲⠀⠈⠝']
+  - ['Wow ! no', '⡺⠕⠺⠀⢖⠀⠈⠝']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

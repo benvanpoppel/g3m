@@ -3381,6 +3381,10 @@ word is written out. The liblouis table's EN rule wrote it out after
 any letter, dropped that letter (AmEn ⡁⡑⠝) and put dot 7 on what
 followed (AmEn. ⡁⡑⠝⡲); fixed.
 
+Also v0.92: a full stop with a space on both sides is escaped like
+any other mark, the plain sign plus dot 8: ⢲ (2568). Both tables had
+2567 (⡲), which is a capital ARE.
+
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),
 and £ ⣇, § ⣎ and the four arrows are added (§2), from the manual.
 

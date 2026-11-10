@@ -212,7 +212,7 @@ punctuation - 36
 hyphen - 36
 punctuation . 256
 match - . %a 2568
-match %_ . %_ 2567
+match %_ . %_ 2568
 punctuation / 3478
 match %a / %a 5-2
 
