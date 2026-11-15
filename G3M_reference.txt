@@ -107,6 +107,25 @@ Numerals are letters a–j with dot 8 added — no numeric indicator,
 no terminator. a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=8, i=9, j=0.
   1 ⢁   2 ⢃   3 ⢉   4 ⢙   5 ⢑   6 ⢋   7 ⢛   8 ⢓   9 ⢊   0 ⢚
 
+1.4 Emphasis (4568)
+---------------------
+One indicator, ⢸ (4568), for italic, underline and bold alike.
+- An emphasised word has ⢸ before it: the ⢸⠉⠁⠞ is here.
+- A run of four or more emphasised words has ⢸⢸ before the first and
+  ⢸ after the last emphasised character: after punctuation that is
+  emphasised too, before punctuation that isn't:
+      ⢸⢸⠐⠕⠀⠞⠺⠕⠀⠹⠗⠑⠑⠀⠋⠳⠗⢸⠂  (one two three four, with the comma plain)
+      ⢸⢸⠐⠕⠀⠞⠺⠕⠀⠹⠗⠑⠑⠀⠋⠳⠗⠂⢸  (the comma emphasised)
+- Emphasis that stops inside a word has ⢸ where it stops:
+  outstanding with OUT emphasised ⢸⠳⢸⠌⠯⠬.
+- No sign spans a change of emphasis, and words don't sequence across
+  one: and ⢸the dog ⠯⠀⢸⠮⠀⠙⠕⠛ (plain ⠯⠮⠙⠕⠛); a sign that stands only
+  where it joins (IS between words) is written out instead: the ⢸cat
+  is here ⠮⠀⢸⠉⠁⠞⠀⠊⠎⠀⠐⠓.
+The vertical bar, which was ⢸, is now ⣸ (45678). In liblouis the
+indicators are as above, but en-g3m.ctb still sequences across a change
+of emphasis (joinword can't see it).
+
 ================================================================
 2. PUNCTUATION AND SYMBOLS
 ================================================================

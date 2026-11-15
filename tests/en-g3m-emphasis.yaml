@@ -1,0 +1,24 @@
+# liblouis tests for en-g3m.ctb: emphasis (§1.4). One indicator, 4568,
+# for italic, underline and bold alike. Not here: a change of emphasis
+# stopping sequencing (janet-braille does it; liblouis's joinword can't
+# see emphasis).
+
+display: unicode.dis
+table: {language: en, grade: 3, dots: 8, system: g3m, __assert-match: en-g3m.ctb}
+flags: {testmode: forward}
+tests:
+  - - one two three four, five
+    - ⢸⢸⠐⠕⠀⠞⠺⠕⠀⠹⠗⠑⠑⠀⠋⠳⠗⢸⠂⠀⠋⠧
+    - typeform: {italic: '++++++++++++++++++      '}
+  - - one two three four, five
+    - ⢸⢸⠐⠕⠀⠞⠺⠕⠀⠹⠗⠑⠑⠀⠋⠳⠗⠂⢸⠀⠋⠧
+    - typeform: {italic: '+++++++++++++++++++     '}
+  - - very good indeed
+    - ⢸⠧⠀⠛⠙⠀⢸⠔⠙
+    - typeform: {underline: '++++      ++++++'}
+  - - outstanding work
+    - ⢸⠳⢸⠌⠯⠬⠀⠐⠺
+    - typeform: {bold: '+++             '}
+  - - bold words here
+    - ⢸⠃⠕⠇⠙⠀⠘⠺⠎⠀⠐⠓
+    - typeform: {bold: '++++           '}

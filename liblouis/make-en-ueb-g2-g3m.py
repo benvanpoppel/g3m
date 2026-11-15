@@ -28,7 +28,9 @@ def between(lines, start, end):
 G3M_ONLY = [r"^match %a '[a-z]", r"^match \^\|!%a [a-z] '%a", r"^word i'm", r"^endword '",
             r"^match %a ’s", r"^swapdd (lowprefix|lowprefixcaps|nojoinbeforelowprefix|arebeis)\b",
             r"^letsign", r"^noletsign", r"^sign \\xf00[2-9]", r"^sign \\x[fF]00[A-Ea-e]",
-            r"^attribute marker"]
+            r"^attribute marker",
+            # G3M's emphasis indicator: this table keeps UEB's
+            r"^(emphclass|emphletter|begemphword|endemphword|lenemphphrase|begemphphrase|endemphphrase) "]
 g3m_chars = [l for l in between(g3m, r'^noback correct \$l\["’"\]', r'^# A cluster')
              + between(g3m, r'^# Capitals with dot 7', r'^# CONTRACTIVE RULES')
              if not any(re.match(p, l) for p in G3M_ONLY)]

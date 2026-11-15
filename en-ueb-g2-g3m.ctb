@@ -70,6 +70,10 @@ swapdd capsg 3,4,45,456,5,46 37,47,457,4567,57,467
 capsnocont
 capsletter 6a
 
+# Emphasis (§1.4): one indicator for italic, underline and bold alike.
+# Before each emphasised word; for four words or more, two before the
+# first and one after the last; one where emphasis stops in a word.
+
 # Letter sign
 
 # Single printing characters:

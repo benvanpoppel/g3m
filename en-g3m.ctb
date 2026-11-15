@@ -134,6 +134,31 @@ swapdd capsg 3,4,45,456,5,46 37,47,457,4567,57,467
 capsnocont
 capsletter 6a
 
+# Emphasis (§1.4): one indicator for italic, underline and bold alike.
+# Before each emphasised word; for four words or more, two before the
+# first and one after the last; one where emphasis stops in a word.
+emphclass italic
+emphclass underline
+emphclass bold
+emphletter italic 4568
+begemphword italic 4568
+endemphword italic 4568
+lenemphphrase italic 4
+begemphphrase italic 4568-4568
+endemphphrase italic after 4568
+emphletter underline 4568
+begemphword underline 4568
+endemphword underline 4568
+lenemphphrase underline 4
+begemphphrase underline 4568-4568
+endemphphrase underline after 4568
+emphletter bold 4568
+begemphword bold 4568
+endemphword bold 4568
+lenemphphrase bold 4
+begemphphrase bold 4568-4568
+endemphphrase bold after 4568
+
 # Letter sign
 letsign 56
 noletsign aA
