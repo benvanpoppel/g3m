@@ -120,7 +120,7 @@ Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
 | >         | Greater than, right angle bracket | ⡢    | [3]   |
 | =         | Equals                            | ⣶    |       |
 | \         | Backslash                         | ⣡    |       |
-| \vert     | Vertical Bar                      | ⢸    |       |
+| \vert     | Vertical Bar                      | ⣸    |       |
 | _         | Underscore                        | ⣤    |       |
 | `         | Grave/Backquote                   | ⢈    |       |
 | ~         | Tilde                             | ⡠    |       |

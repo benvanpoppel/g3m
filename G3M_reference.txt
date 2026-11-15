@@ -137,7 +137,7 @@ are specifically assigned in G3M:
   ^  caret            ⢄
   `  backtick         ⢈
   ~  tilde            ⡠
-  |  vertical bar     ⢸
+  |  vertical bar     ⣸
   \  backslash        ⣡
   {  open brace       ⣏
   }  close brace      ⣹
@@ -3416,7 +3416,10 @@ places:
     with more than a space after) is ⢲: ./run ⢲⣌⠗⠥⠝ (⠲ there is DIS);
   - , : . ! between digits are ⢂ ⢒ ⢲ ⢖: 5:15 ⢑⢒⢁⢑, 2,000 ⢃⢂⢚⢚⢚, 0.02.
   The liblouis table follows these but for a few marks before a quote
-  in code ("/" ⠶⣌⠶, ["x" ⣦⠶). The closed lists also hold the -or form of each -our
+  in code ("/" ⠶⣌⠶, ["x" ⣦⠶).
+
+Also v0.92: the vertical bar is ⣸ (45678); it was ⢸ (4568), which is
+hard to read on its own. ⢸ is now the emphasis indicator (§1.4). The closed lists also hold the -or form of each -our
 ending (watercolor, as watercolour).
 
 Also v0.92: ° is ⣚ (the reference had it as ⢎⡱, which is the bullet),

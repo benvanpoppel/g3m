@@ -71,7 +71,7 @@ tests:
   - ['(when (and (<= s k) (< k (+ s width)))', '⢆⠱⠢⠀⢆⠯⠀⢆⢔⣶⠀⠰⠎⠀⠰⠅⡰⠀⢆⢔⠀⠰⠅⠀⢆⣖⠀⠰⠎⠀⠺⠊⠙⠹⡰⡰⡰']
   - ['(set found true))))', '⢆⠎⠑⠞⠀⠋⠨⠙⠀⠞⠗⠥⠑⡰⡰⡰⡰']
   - ['(when (< (buf :line) (dec (line-count buf)))', '⢆⠱⠢⠀⢆⢔⠀⢆⠃⠥⠋⠀⢒⠇⠔⠑⡰⠀⢆⠙⠑⠉⠀⢆⠇⠔⠑⠤⠉⠨⠞⠀⠃⠥⠋⡰⡰⡰']
-  - ['(defn buffer-completer [_] (map |($ :name) (editor :buffers)))', '⢆⠙⠑⠋⠝⠀⠃⠥⠖⠻⠤⠉⠕⠍⠏⠇⠑⠞⠻⠀⣦⣤⣴⠀⢆⠍⠁⠏⠀⢸⢆⣙⠀⢒⠐⠝⡰⠀⢆⠫⠊⠞⠕⠗⠀⢒⠃⠥⠖⠻⠎⡰⡰⡰']
+  - ['(defn buffer-completer [_] (map |($ :name) (editor :buffers)))', '⢆⠙⠑⠋⠝⠀⠃⠥⠖⠻⠤⠉⠕⠍⠏⠇⠑⠞⠻⠀⣦⣤⣴⠀⢆⠍⠁⠏⠀⣸⢆⣙⠀⢒⠐⠝⡰⠀⢆⠫⠊⠞⠕⠗⠀⢒⠃⠥⠖⠻⠎⡰⡰⡰']
   - ['# Incremental search', '⣼⠀⡔⠉⠗⠑⠰⠞⠁⠇⠀⠎⠑⠜⠡']
   - ['#   d145   cell with dots 1-4-5      _      a plain space', '⣼⠀⠀⠀⠙⢁⢙⢑⠀⠀⠀⠉⠑⠇⠇⠀⠾⠀⠙⠕⠞⠎⠀⢁⠤⢙⠤⢑⠀⠀⠀⠀⠀⠀⣤⠀⠀⠀⠀⠀⠀⠁⠀⠏⠇⠁⠔⠀⠎⠏⠁⠉⠑']
   - ['(var v (key-binding ed ev))', '⢆⠧⠜⠀⠰⠧⠀⢆⠅⠑⠽⠤⠃⠔⠙⠬⠀⠫⠀⠑⠧⡰⡰']
