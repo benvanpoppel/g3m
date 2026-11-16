@@ -37,6 +37,8 @@
 #    en or em dash is spaced from it
 #  - 'll is 3-123456 (LL), not 3-123-123; AL (123) follows ATUR/E as it
 #    follows URE: natural 1345-6-1235-123
+#  - SO LONG AS sequences with a following IT (and THE, AND ...) as the
+#    other phrases ending in AS do
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1736,7 +1738,8 @@ word such\sas 234-16-1356-139
 word as\ssoon\sas 39-1356-234-1345-1356-139
 word as\swell 39-1356-2456-123
 word as\swell\sas 39-1356-2456-123-1356-139
-word so\slong\sas 234-123-1245-1356
+# sequences as the other phrases ending in AS do (such as, as long as)
+word so\slong\sas 234-123-1245-1356-139
 word that\sit 9-2345-1346-139
 word which\sit 9-156-1346-139
 # AS keeps its space before AN and a consonant: 1356-2 joined to a word

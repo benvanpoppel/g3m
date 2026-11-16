@@ -1042,6 +1042,8 @@ The following multi-word phrases may be contracted as follows.
 | ⠵⠺⠇  | as well    |                                   |
 | ⠵⠺⠇⠵ | as well as |                                   |
 
+Phrases ending in AS sequence with the word that follows as AS itself does: ⠎⠇⠛⠵⠭ (so long as it), ⠵⠇⠛⠵⠮ (as long as the), ⠎⠡⠵⠭ (such as it).
+
 *** Notes
 Abrove phrases beginning or ending with 'as' will sequence with the preceding or following word, as the case may be, according to the rules for sequencing the word 'as'.
 

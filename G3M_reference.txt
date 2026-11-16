@@ -37,7 +37,8 @@ New in v0.93: corrections from reading a long text (the Inform 7
 manual) in G3M. ! and ? are plain only at the end of a word, and
 marks stacked there are all plain (§2); an ellipsis is ⠄⠄⠄ (§2); ARE
 written as its sign straight after a dash is spaced from it (§2); 'll
-is ⠄⠿ (§2); and AL follows ATUR/E (natural ⠝⠠⠗⠇).
+is ⠄⠿ (§2); AL follows ATUR/E (natural ⠝⠠⠗⠇); and SO LONG AS
+sequences like the other phrases ending in AS.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3544,6 +3545,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - The AL sign follows ATUR/E as it follows URE (-ural, §4.5):
     natural ⠝⠠⠗⠇ (it was ⠝⠠⠗⠁⠇), naturally ⠝⠠⠗⠇⠸, naturalise ⠝⠠⠗⠇⠵.
     AL's usual endings apply, so naturalist is still ⠝⠠⠗⠁⠇⠊⠌.
+  - SO LONG AS sequences with the word that follows, as the other
+    phrases ending in AS do: so long as it ⠎⠇⠛⠵⠭, so long as the
+    ⠎⠇⠛⠵⠮. It was the only one that didn't (⠎⠇⠛⠵⠀⠭).
   Open: an alternative for ARE, not adopted yet: keep it joined to the
   dash but written out, ⠜⠑ (345-15), except where it sequences with
   the following word. The spacing above is what both tables do for
