@@ -46,6 +46,9 @@
 #    quantity word joins the next word as OF does elsewhere; IATE before
 #    -ly (immediately); RESTROOM has no RE prefix; VARIATION is
 #    4-1236-6-3456; AVOID is 1-1236-145; -MATIC is 134-2345-14
+#  - HASN'T and WASN'T keep the space before them; FORE isn't in forest,
+#    foreign, forensic, forever; a free-standing left double quote is
+#    6-236; ARE after a dash stays joined (written out unless it sequences)
 #  - a short form drops the a or i of -able, -ably, -ability, -abilities
 #    (or -ible ...): dependable, definable, achievability; generated rules
 #  - CONSIST is 25-234-34; ENTIRE contracts in entirely; IS before TO contracts and
@@ -404,6 +407,8 @@ sign ⇐ 358-3678
 sign ⇒ 3678-6-267
 
 punctuation “ 236
+# standing free, “ is 6-236: 236 alone would read as a word
+noback match ^|%_ “ %_|$ 6-236
 punctuation ” 356
 punctuation ‘ 378
 punctuation ’ 678
@@ -879,6 +884,21 @@ always further 456-123456
 # FORE alone or starting a word
 word fore 45-123456
 begword fore 45-123456
+# not in forest, foreign, forensic, forever (forestall, forestay are FORE)
+word forest 124-246-15-34
+begword forest 124-246-15-34
+word foreign 124-246-15-24-1245-1345
+begword foreign 124-246-15-24-1245-1345
+word forensic 124-246-26-234-24-14
+begword forensic 124-246-26-234-24-14
+word forever 124-246-5-15
+begword forever 124-246-5-15
+word forestall 45-123456-34-1-123456
+begword forestall 45-123456-34-1-123456
+word forestay 45-123456-34-1-13456
+begword forestay 45-123456-34-1-13456
+word forestage 45-123456-34-245
+begword forestage 45-123456-34-245
 
 #G
 match - gam [aAeEiI] 1245-134-e
@@ -1829,7 +1849,7 @@ match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[
 #Are
 match %a%_ are\s %a 49-256-149
 # 'Are' unconditionally joins word in the list:
-# After a dash: marked, so pass 3 spaces it from the dash (below)
+# After a dash: the same (see ARE after a dash, below)
 match –%_|— are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 9-256
 match ^|!%a are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 256
 #Be
@@ -1912,8 +1932,12 @@ match ^|!%a acrossa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-14-1235
 match ^|!%a acrossi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-14-1235
 match (^|!%a)([eE][nN]|[iI][nN]|[iI][nN][tT][eE][rR]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN][dD][eE][rR])? acta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
 match (^|!%a)([eE][nN]|[iI][nN]|[iI][nN][tT][eE][rR]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN][dD][eE][rR])? acti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
+match [dD][eE] acta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
+match [dD][eE] acti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
 match ^|!%a aftera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
 match ^|!%a afteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
+match [hH][eE][rR][eE] aftera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
+match [hH][eE][rR][eE] afteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
 match ^|!%a againa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-1245
 match ^|!%a againi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-1245
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? agreea [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-2356
@@ -2032,6 +2056,8 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? clari [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-14
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? cleara [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-14
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? cleari [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-14
+match [nN][uU] cleara [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-123-15-345
+match [nN][uU] cleari [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-123-15-345
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? closa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-146
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? closi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-146
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? conceiva [bB]([lL][eEyY]|[iI][lL][iI][tT]) 25-14-1236
@@ -2172,6 +2198,12 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? generali [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-1245
 match ^|!%a geta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
 match ^|!%a geti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match [bB][eE]|[fF][oO][rR] geta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match [bB][eE]|[fF][oO][rR] geti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match ^|!%a getta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match ^|!%a getti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match [bB][eE]|[fF][oO][rR] getta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
+match [bB][eE]|[fF][oO][rR] getti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-2345
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? giva [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-1236
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN]|[uU][nN][dD][eE][rR])? givi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-1236
 match ^|!%a goesa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1245-234
@@ -2682,6 +2714,11 @@ noback pass3 @357-235[@49%arebeis@149] @0%arebeis@0
 
 # Two-cell sequencing words spaced from following low prefix:
 noback pass3 [@129]%lowprefix @0
+# HASN'T and WASN'T don't sequence: the word before keeps its space
+noback pass3 [@129]@236-3 @0
+noback pass3 [@129]@356-3 @0
+noback pass3 [@139]@236-3 @0
+noback pass3 [@139]@356-3 @0
 
 noback pass3 @139-0-39 ?
 noback pass3 [@139-9]@1 ?
@@ -2702,17 +2739,10 @@ noback pass3 [@e-1]@45 ?
 noback pass3 [@e-2]@45 ?
 
 
-# ARE written as its sign, 256 (also the full stop), straight after an
-# en or em dash is spaced from it (x – are, —are you). Its word marker
-# (dot 9), before or after it, tells it from a full stop.
-noback pass3 @6-36[@9]@256 @0-9
-noback pass3 @6-36[@9]@2567 @0-9
-noback pass3 @6-36[@256]@9 @0-256
-noback pass3 @6-36[@2567]@9 @0-2567
-noback pass3 @36-36[@9]@256 @0-9
-noback pass3 @36-36[@9]@2567 @0-9
-noback pass3 @36-36[@256]@9 @0-256
-noback pass3 @36-36[@2567]@9 @0-2567
+# ARE straight after an en or em dash stays joined to it: as its sign,
+# 256 (also the full stop), only where it sequences with the next word
+# (—are you), and otherwise written out, 345-15 (x – are.). janet-braille
+# has the older form, spaced from the dash, as its setting dash-are=spaced.
 
 # Clean up virtual dots:
 noback pass4 %marker ?

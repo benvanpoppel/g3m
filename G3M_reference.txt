@@ -43,7 +43,9 @@ is ⠦⠄; WHEREAS is ⠐⠱⠵; -eness after a silent E is ⠑⠰⠎; and ⠘�
 FORE, FURTHER taking ⠸⠿; and nine more from the same reading (IT no
 longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
 -MATIC), and four more (short forms drop -able's a or i, IS before TO, CONSIST,
-ENTIRELY).
+ENTIRELY), and five more (GET(T) -able after FOR, HASN'T/WASN'T keep
+the space before, FORE not in forest &c., free-standing “, ARE joined
+after a dash).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3609,10 +3611,22 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     word before: is to be ⠒⠖⠆ (was ⠊⠎⠖⠆).
   - CONSIST is ⠒⠎⠌ (25-234-34): consistent ⠒⠎⠌⠢⠞, inconsistent.
   - ENTIRE contracts in entirely: ⠐⠢⠸ (was ⠢⠞⠊⠗⠑⠸).
-  Open: an alternative for ARE, not adopted yet: keep it joined to the
-  dash but written out, ⠜⠑ (345-15), except where it sequences with
-  the following word. The spacing above is what both tables do for
-  now.
+  - GET(T) drops -able's a after FOR too: unforgettable ⠬⠋⠪⠛⠞⠘,
+    forgettable, gettable ⠛⠞⠘ (GET is still plain to see).
+  - HASN'T and WASN'T don't sequence on either side: HE and the other
+    words that join the next keep their space before them (he hasn't
+    ⠈⠦⠀⠦⠄, she wasn't ⠈⠩⠀⠴⠄; he hasn't was ⠈⠦⠦⠄).
+  - FORE isn't in forest, foreign, forensic or forever (or words
+    built on them: forestry, foreigner): forest ⠋⠪⠑⠌. It is in
+    forestall, forestay and forestage, which are FORE + stall ...
+  - A free-standing “ (spaces, or a line's start or end, on both
+    sides) is ⠠⠦ (6-236): he said “ and left ⠈⠦⠎⠙⠀⠠⠦⠀⠯⠸⠧.
+  - ARE after a dash: the alternative is adopted. ARE stays joined to
+    the dash, as ⠲ where it sequences with the next word (x – are you
+    ⠰⠭⠠⠤⠲⠽, —are they ⠤⠤⠲⠈⠣), otherwise written out (x – are.
+    ⠰⠭⠠⠤⠜⠑⠲). This replaces the spacing above. janet-braille keeps
+    the spaced form as a setting, dash-are=spaced; en-g3m.ctb has the
+    joined form only.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

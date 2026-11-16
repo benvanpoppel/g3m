@@ -101,6 +101,8 @@ The fullstop, question mark, exclamation mark, comma, colon, semicolon apostroph
 
 The invariant ascii quotation mark always appears as ⠶, wirrespective of its position. The customary English Braille quotation marks refer, to the open and closing Unicode curly double quotation marks. Where matching single quotation marks appear in print, the Braille signs are fully dropped (⣄⣠).
 
+A left double quotation mark standing free, with spaces on both sides, is ⠠⠦, since ⠦ alone would read as a word: ⠈⠦⠎⠙⠀⠠⠦⠀⠯⠸⠧ (he said “ and left).
+
 The question mark and the exclamation mark are plain only at the end of a word: straight after a letter or digit, or after closing brackets, braces, parentheses or quotation marks, or other end-of-word punctuation, that follow one, and with no letter or digit next. Marks stacked at the end of a word (? ! . , ; : …) are all plain. Anywhere else the question mark and exclamation mark carry dot 8.
 Examples: ⠘⠺⠖ (word!), ⠶⠽⠱⠶⠖ ("yes"!), ⠘⠺⠦⠖ (word?!), but ⢆⢖⡰ ((!)), ⢉⢖⢙ (3!4), ⠁⠀⢦⠀⠰⠃ (a ? b).
 
@@ -141,7 +143,7 @@ Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
 | ™         | Trademark                         | ⣞    |       |
 | ¥         | Yen                               | ⣽    |       |
 
-The en-dash is ⠠⠤, and is written unspaced: where print spaces it between two words, the spaces go (a – b ⠁⠠⠤⠰⠃). The em-dash is ⠤⠤, and keeps any spaces around it (a—b ⠁⠤⠤⠰⠃, a — b ⠁⠀⠤⠤⠀⠰⠃). ARE written as its sign ⠲, which is also the full stop, straight after either dash is spaced from it: ⠎⠠⠤⠀⠲⠻⠦ (so – are we?), ⠰⠭⠤⠤⠀⠲⠽ (x—are you). Where ARE is not contracted it stays joined (x–are ⠰⠭⠠⠤⠜⠑).
+The en-dash is ⠠⠤, and is written unspaced: where print spaces it between two words, the spaces go (a – b ⠁⠠⠤⠰⠃). The em-dash is ⠤⠤, and keeps any spaces around it (a—b ⠁⠤⠤⠰⠃, a — b ⠁⠀⠤⠤⠀⠰⠃). ARE straight after either dash stays joined to it. Since its sign ⠲ is also the full stop, it is written as the sign only where it sequences with the next word: ⠎⠠⠤⠲⠻⠦ (so – are we?), ⠰⠭⠤⠤⠲⠽ (x—are you). Otherwise it is written out: ⠰⠭⠠⠤⠜⠑⠲ (x – are.).
 
 A small number of multi-cell iconic signs are provided, as follows:
 | Character | Name               | G3M         | Notes                        |
@@ -198,7 +200,7 @@ Example: ⠗⠉⠧, ⠗⠉⠧⠫, ⠗⠉⠧⠎, ⠗⠉⠧⠬.
 
 Where such a stem is followed by -able, -eable or -ible (or related forms ending in -bility/bilities), the vowel(s) before the -b are also dropped: ⠗⠉⠧⠘ = receiv(e)able, ⠁⠡⠧⠘⠞ = 'achiev(e)ability'.
 
-The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible).
+The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible), and after FOR, ⠬⠋⠪⠛⠞⠘ (unforgettable), GET being still plain to see.
 
 Lists of signs throughout this reference notate contractions that follow this rule as follows: receiv/e, clos/e, -iz/e.
 
@@ -646,7 +648,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠘⠽   | year        |                                                                                                                     |                                                                |
 | ⠘⠵   | singl/e     |                                                                                                                     |                                                                |
 | ⠘⠵⠜⠰ | singularit- | before ies, y                                                                                                       | e.g. singularity ⠘⠵⠜⠰⠽                                         |
-| ⠘⠿   | fore        | W. or I.                                                                                                            |                                                                |
+| ⠘⠿   | fore        | W. or I.                                                                                                            | not in forest, foreign, forensic or forever (forestall, forestay: FORE) |
 | ⠸⠿   | further     |                                                                                                                     |                                                                |
 | ⠘⠷   | offic/e     |                                                                                                                     |                                                                |
 | ⠘⠡   | search      |                                                                                                                     |                                                                |
@@ -1025,8 +1027,8 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠔⠟⠧   | inquisitiv/e  |                                                                                                        |                                                                                                                        |
 | ⠔⠟⠰⠼  | inquisition   |                                                                                                        |                                                                                                                        |
 | ⠔⠖    | into          | W.                                                                                                     | only where a word follows; otherwise ⠔⠞⠕                                                                              |
-| ⠦⠄    | hasn't        | W.                                                                                                     |                                                                                                                        |
-| ⠴⠄    | wasn't        | W.                                                                                                     |                                                                                                                        |
+| ⠦⠄    | hasn't        | W.                                                                                                     | does not sequence: he hasn't ⠈⠦⠀⠦⠄                                                                                     |
+| ⠴⠄    | wasn't        | W.                                                                                                     | does not sequence: he hasn't ⠈⠦⠀⠦⠄                                                                                     |
 | ⠌⠙    | stood         |                                                                                                        |                                                                                                                        |
 | ⠌⠋    | stuff         |                                                                                                        |                                                                                                                        |
 | ⠌⠏    | stop(p)       | before a, e, i                                                                                         |                                                                                                                        |
