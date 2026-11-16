@@ -45,7 +45,7 @@ longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
 -MATIC), and four more (short forms drop -able's a or i, IS before TO, CONSIST,
 ENTIRELY), and five more (GET(T) -able after FOR, HASN'T/WASN'T keep
 the space before, FORE not in forest &c., free-standing “, ARE joined
-after a dash).
+after a dash), and . . . as an ellipsis.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3627,6 +3627,8 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠰⠭⠠⠤⠜⠑⠲). This replaces the spacing above. janet-braille keeps
     the spaced form as a setting, dash-are=spaced; en-g3m.ctb has the
     joined form only.
+  - Exactly three full stops spaced apart (. . .) are an ellipsis too,
+    ⠄⠄⠄: wait . . . then ⠺⠞⠀⠄⠄⠄⠀⠈⠮. Not in a longer run (. . . .).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

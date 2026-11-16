@@ -32,7 +32,8 @@
 #  - ! as ?, and both plain only ending a word, after a letter or digit
 #    or after closing brackets, quotes or other end-of-word marks (? ! .
 #    , ; : …) that follow one; elsewhere dot 8 (! alone, (?), 3!4)
-#  - three full stops, or the ellipsis character, are 3-3-3
+#  - three full stops, or the ellipsis character, are 3-3-3; so are
+#    exactly three spaced apart (. . .)
 #  - ARE written as its sign (256, also the full stop) straight after an
 #    en or em dash is spaced from it
 #  - 'll is 3-123456 (LL), not 3-123-123; AL (123) follows ATUR/E as it
@@ -416,6 +417,8 @@ match %a ’s !%a|$ 3-234
 # Three full stops, or the ellipsis character, are 3-3-3
 always ... 3-3-3
 punctuation … 3-3-3
+# ... and so are exactly three spaced apart (. . .), but not a longer run
+noback match ^|![\s.]|(^|![.])%_ \x002e\s\x002e\s\x002e $|![\s.]|%_($|![.]) 3-3-3
 punctuation — 36-36
 match %_+ — %_+ 36-36
 punctuation – 6-36

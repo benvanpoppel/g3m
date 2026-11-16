@@ -218,6 +218,9 @@ tests:
   # GET(T) after FOR drops -able's a too
   - ['Gettable, forgettable, unforgettable.', '⡛⠞⠘⠂⠀⠋⠪⠛⠞⠘⠂⠀⠬⠋⠪⠛⠞⠘⠲']
 
+  # Exactly three spaced full stops are an ellipsis; a longer run is not
+  - ['Wait . . . then go. One. . . two . . . . three', '⡺⠞⠀⠄⠄⠄⠀⠈⠮⠛⠲⠀⡐⠕⠄⠄⠄⠀⠞⠺⠕⠀⢲⠀⢲⠀⢲⠀⢲⠀⠹⠗⠑⠑']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

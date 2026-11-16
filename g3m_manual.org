@@ -106,7 +106,7 @@ A left double quotation mark standing free, with spaces on both sides, is ⠠⠦
 The question mark and the exclamation mark are plain only at the end of a word: straight after a letter or digit, or after closing brackets, braces, parentheses or quotation marks, or other end-of-word punctuation, that follow one, and with no letter or digit next. Marks stacked at the end of a word (? ! . , ; : …) are all plain. Anywhere else the question mark and exclamation mark carry dot 8.
 Examples: ⠘⠺⠖ (word!), ⠶⠽⠱⠶⠖ ("yes"!), ⠘⠺⠦⠖ (word?!), but ⢆⢖⡰ ((!)), ⢉⢖⢙ (3!4), ⠁⠀⢦⠀⠰⠃ (a ? b).
 
-An ellipsis, written as three full stops or as the ellipsis character, is ⠄⠄⠄.
+An ellipsis, written as three full stops or as the ellipsis character, is ⠄⠄⠄. So are exactly three full stops spaced apart (wait . . . then ⠺⠞⠀⠄⠄⠄⠀⠈⠮); a longer spaced run is left as it is.
 
 Many of above signs have a contracted meaning when not in their customary position. Where their meaning as punctuation is intended in other positions, they may optionally carry dot 8 to distinguish them.
 Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
