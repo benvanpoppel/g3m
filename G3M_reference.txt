@@ -37,8 +37,9 @@ New in v0.93: corrections from reading a long text (the Inform 7
 manual) in G3M. ! and ? are plain only at the end of a word, and
 marks stacked there are all plain (§2); an ellipsis is ⠄⠄⠄ (§2); ARE
 written as its sign straight after a dash is spaced from it (§2); 'll
-is ⠄⠿ (§2); AL follows ATUR/E (natural ⠝⠠⠗⠇); and SO LONG AS
-sequences like the other phrases ending in AS.
+is ⠄⠿ (§2); AL follows ATUR/E (natural ⠝⠠⠗⠇); SO LONG AS sequences like the
+other phrases ending in AS; SUB contracts before a hyphen; and
+HASN'T is ⠦⠄.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3548,6 +3549,13 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - SO LONG AS sequences with the word that follows, as the other
     phrases ending in AS do: so long as it ⠎⠇⠛⠵⠭, so long as the
     ⠎⠇⠛⠵⠮. It was the only one that didn't (⠎⠇⠛⠵⠀⠭).
+  - SUB (NF.) contracts before a hyphen and a word, though the hyphen
+    ends the word: sub-heading ⠎⠃⠤⠓⠂⠙⠬ (was ⠎⠥⠃⠤...). On its own
+    (sub, sub-) it stays spelt out.
+  - HASN'T is ⠦⠄ (236-3), a word sign like WASN'T ⠴⠄ that doesn't
+    sequence: it hasn't been ⠭⠀⠦⠄⠀⠸⠆. It was spelt out. A word that
+    joins the next word itself still joins it (he hasn't ⠈⠦⠦⠄, as he
+    wasn't ⠈⠦⠴⠄).
   Open: an alternative for ARE, not adopted yet: keep it joined to the
   dash but written out, ⠜⠑ (345-15), except where it sequences with
   the following word. The spacing above is what both tables do for

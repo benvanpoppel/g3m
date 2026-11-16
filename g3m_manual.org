@@ -238,7 +238,7 @@ The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ (and, ⠷ of, 
 | ⠍⠎  | MIS     | I.                                                                                                                           |
 | ⠕⠄  | O'      | I. (O'Brien)                                                                                                                 |
 | ⠟   | PRO     | before a consonant and a letter; I. or after com-, dis-, im-, re-, un-                                                       |
-| ⠎⠃  | SUB     | NF.                                                                                                                          |
+| ⠎⠃  | SUB     | NF., but before a hyphen and a word (sub-heading ⠎⠃⠤⠓⠂⠙⠬)                                                                    |
 | ⠭   | EX      | before two or more letters; I. or after in-, sub-, un-                                                                       |
 | ⠳   | OUT     | I.                                                                                                                           |
 | ⠪   | RE      | before three or more letters; I. or after dis-, in-, mis-, un-                                                               |
@@ -1017,6 +1017,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠔⠟⠧   | inquisitiv/e  |                                                                                                        |                                                                                                                        |
 | ⠔⠟⠰⠼  | inquisition   |                                                                                                        |                                                                                                                        |
 | ⠔⠖    | into          | W.                                                                                                     | only where a word follows; otherwise ⠔⠞⠕                                                                              |
+| ⠦⠄    | hasn't        | W.                                                                                                     |                                                                                                                        |
 | ⠴⠄    | wasn't        | W.                                                                                                     |                                                                                                                        |
 | ⠌⠙    | stood         |                                                                                                        |                                                                                                                        |
 | ⠌⠋    | stuff         |                                                                                                        |                                                                                                                        |

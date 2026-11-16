@@ -182,6 +182,12 @@ tests:
   # SO LONG AS sequences like the other phrases ending in AS
   - ['So long as it lasts, and so long as the sun shines.', '⡎⠇⠛⠵⠭⠀⠇⠌⠎⠂⠀⠯⠎⠇⠛⠵⠮⠎⠥⠝⠀⠩⠔⠱⠲']
 
+  # SUB contracts before a hyphen and a word
+  - ['Each sub-heading has a sub-section.', '⡡⠀⠎⠃⠤⠓⠂⠙⠬⠦⠁⠀⠎⠃⠤⠎⠉⠞⠼⠲']
+
+  # HASN'T is 236-3, a word sign that doesn't sequence, like WASN'T
+  - ['He hasn''t, and it hasn''t been; hasn''t it?', '⡈⠦⠦⠄⠂⠀⠯⠭⠀⠦⠄⠀⠸⠆⠆⠀⠦⠄⠀⠭⠦']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

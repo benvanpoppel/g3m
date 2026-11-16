@@ -39,6 +39,8 @@
 #    follows URE: natural 1345-6-1235-123
 #  - SO LONG AS sequences with a following IT (and THE, AND ...) as the
 #    other phrases ending in AS do
+#  - SUB contracts before a hyphen (sub-heading 234-12-36-...); HASN'T
+#    is 236-3, a word sign that doesn't sequence, like WASN'T
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1503,6 +1505,8 @@ always strong 456-34
 always struct 34-1235-14-2345
 always stuff 34-124
 begmidword sub 234-12
+# and before a hyphen (sub-heading), though that ends a word
+match ^|!%a sub \x002d%a 234-12
 always subject 126-245
 word such 234-16
 always sudden 234-145-26
@@ -1634,6 +1638,8 @@ always walk 2456-123-13
 always want 4-2456
 after consonant match %a ward - 2456
 match ^|%_ was %_|$ 9-356-19
+# HASN'T, like WASN'T: a word sign of its own, not sequencing
+word hasn't 236-3
 word wasn't 356-3
 always watch 2456-16
 word we 9-12456-19
