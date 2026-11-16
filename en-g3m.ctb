@@ -35,6 +35,8 @@
 #  - three full stops, or the ellipsis character, are 3-3-3
 #  - ARE written as its sign (256, also the full stop) straight after an
 #    en or em dash is spaced from it
+#  - 'll is 3-123456 (LL), not 3-123-123; AL (123) follows ATUR/E as it
+#    follows URE: natural 1345-6-1235-123
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -240,7 +242,7 @@ match %a 'w !%a|$ 3-2456
 match %a 'x !%a|$ 3-1346
 match %a 'y !%a|$ 3-13456
 match %a 'z !%a|$ 3-1356
-match %a 'll !%a|$ 3-123-123
+match %a 'll !%a|$ 3-123456
 match ^|!%a b '%a 12
 match ^|!%a c '%a 14
 match ^|!%a d '%a 145
@@ -463,7 +465,7 @@ word agst 56-1-1245-234-2345
 always agree 4-2356
 always agreed 4-2356-1246
 match %a alit [yY]|[iI][eE][sS](!%a|$) 46
-match [bBcCdDgGmMnNpPtTvVxX] al ([iI][sSzZ][aAeEiI]|[iI][sS][mM]|[lL][yY]|[sS])?(!%a|$) 123
+match [bBcCdDgGmMnNpPtTvVxX]|[aA][tT][uU][rR] al ([iI][sSzZ][aAeEiI]|[iI][sS][mM]|[lL][yY]|[sS])?(!%a|$) 123
 joinword all 456-1-129
 word all 456-1
 sufword allow 456-346

@@ -97,7 +97,7 @@ Two words or more entirely in uppercase, optionally containig punctuation, may b
 How to represent accented Latin letters, or characters from other literary scripts, is unhandled. To transition to running text using another Braille system, the transition can be indicated by any appropriate means (including none). For isolated characters, in non-English words or proper names for example, can likewise be written with whatever specificity is warranted. The method favoured by this author is to write the word or proper name uncontracted in the Braille system of the target language.
 
 ** Literary Punctuation
-The fullstop, question mark, exclamation mark, comma, colon, semicolon apostrophe and hyphen all appear as in grade 2.
+The fullstop, question mark, exclamation mark, comma, colon, semicolon apostrophe and hyphen all appear as in grade 2. The suffixes 'll and 've, joined by an apostrophe, are ⠄⠿ and ⠄⠧ (we'll ⠻⠄⠿, you've ⠽⠄⠧).
 
 The invariant ascii quotation mark always appears as ⠶, wirrespective of its position. The customary English Braille quotation marks refer, to the open and closing Unicode curly double quotation marks. Where matching single quotation marks appear in print, the Braille signs are fully dropped (⣄⣠).
 
@@ -359,7 +359,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠠⠇    | IAL       | NI.; C~                                                                                                                                                           |
 | ⠠⠍    | IUM       | NI.                                                                                                                                                               |
 | ⠠⠝    | IAN       | NI.; C~                                                                                                                                                           |
-| ⠠⠗    | ATUR/E    | NI.                                                                                                                                                               |
+| ⠠⠗    | ATUR/E    | NI.; followed by the AL sign as URAL is (natural ⠝⠠⠗⠇)                                                                                                            |
 | ⠠⠧    | ATIV/E    | NI.                                                                                                                                                               |
 | ⠠⠾    | IATE      | F.                                                                                                                                                                |
 | ⠠⠱    | ATES      | F.                                                                                                                                                                |
