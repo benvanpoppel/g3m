@@ -3,9 +3,9 @@ GRADE 3 MODERN (G3M) BRAILLE
 A Working Reference
 ================================================================
 
-STATUS OF THIS DOCUMENT (v0.92)
+STATUS OF THIS DOCUMENT (v0.93)
 --------------------------------
-This is the ninety-second draft of the G3M reference. It folds in the
+This is the ninety-third draft of the G3M reference. It folds in the
 two-cell word-sign table, single-cell word signs, multi-cell
 abbreviated words, and the newest sequencing/negation rules
 (§3.8-3.11). Several genuine internal conflicts turned up while
@@ -32,6 +32,12 @@ New in v0.92: three open items settled. -ure after d is confirmed
 (§4.3); IA is spelt out in a capital phrase where ⠄ or the phrase's
 close would follow it (§1.2); and any cluster of consonants standing
 alone takes the letter sign (§6.1e). §10 (v0.92 entry).
+
+New in v0.93: corrections from reading a long text (the Inform 7
+manual) in G3M. ! and ? are plain only at the end of a word, and
+marks stacked there are all plain (§2); an ellipsis is ⠄⠄⠄ (§2); ARE
+written as its sign straight after a dash is spaced from it (§2).
+§10 (v0.93 entry).
 
 Confirmed since v0.1:
   - The cell ⠨ deliberately introduces THREE series of infixes,
@@ -229,6 +235,26 @@ The dot-6 escape (v0.92; it was the letter sign, ⠰, before):
     escape too: → ⠤⠠⡢, ⇒ ⣤⠠⡢.
   - Conversely a capital EN ending a word is written out, E then N:
     AmEn ⡁⠍⡑⠝ (AmEnd ⡁⠍⡢⠙).
+
+! and ? (v0.93): plain (⠖ ⠦) only at the end of a word: straight
+after a letter or digit, or after closing brackets, braces,
+parentheses or quotation marks, or other end-of-word marks, that
+follow one; and with no letter or digit next. Marks stacked at the end
+of a word (? ! . , ; : …) are all plain. Anywhere else, ! and ? carry
+dot 8 (⢖ ⢦):
+  - plain: word! ⠘⠺⠖, word)! ⠘⠺⡰⠖, "yes"! ⠶⠽⠱⠶⠖, word?! ⠘⠺⠦⠖,
+    (again!)? ⢆⠁⠛⠖⡰⠦;
+  - dot 8: ! alone ⢖⠀⠁⠕, (!) ⢆⢖⡰, 3!4 ⢉⢖⢙, a!b ⠁⢖⠰⠃, a ? b ⠁⠀⢦⠀⠰⠃,
+    word )! ⠘⠺⠀⡰⢖ (the bracket is spaced from the word).
+
+Ellipsis (v0.93): three full stops, or the ellipsis character …, are
+⠄⠄⠄ (3-3-3): Wait... then … end ⡺⠞⠄⠄⠄⠀⠈⠮⠀⠄⠄⠄⠀⠢⠙.
+
+Dashes (v0.93): the en dash is ⠠⠤ and the em dash ⠤⠤, as in the
+manual's Other Printing Characters. ARE written as its sign, ⠲, also
+the full stop, straight after either is spaced from it: so – are we?
+⠎⠠⠤⠀⠲⠻⠦, x—are you ⠰⠭⠤⠤⠀⠲⠽. Where ARE isn't contracted it stays
+joined: x–are ⠰⠭⠠⠤⠜⠑, x – area ⠰⠭⠠⠤⠜⠑⠁.
 
 Implementation note on the hyphen: the table defines it twice, as
 `punctuation - 36` and `hyphen - 36`, and both lines are needed.
@@ -3497,6 +3523,25 @@ text ("be a dog" gives ⠆ then a space), although the designer's
 statement of the rule names the whole trio (ARE, BE, IS). Left as
 is pending a decision.
 
+Done in v0.93, from reading the Inform 7 manual in G3M (§2):
+  - ! now follows the same rule as ?, and both are plain only ending a
+    word, with closing brackets, braces, parentheses, quotation marks
+    or other end-of-word marks allowed between. Before, ? was plain
+    alone and in (?), and ! was plain after a space before a word and
+    after another mark (word?! gave ⠦⢖). Marks stacked at the end of a
+    word are all plain.
+  - An ellipsis is ⠄⠄⠄, for three full stops (they were ⠲⠲⠲) and for
+    the character … (which liblouis dropped, and janet-braille wrote as
+    an escape).
+  - ARE as ⠲ straight after a dash read as a full stop (x – are
+    ⠰⠭⠠⠤⠲); it is now spaced from the dash. In the liblouis table:
+    pass-3 rules on ARE's word marker, and a marked form of ARE before
+    a pronoun after a dash; in janet-braille, a hook.
+  Open: an alternative for ARE, not adopted yet: keep it joined to the
+  dash but written out, ⠜⠑ (345-15), except where it sequences with
+  the following word. The spacing above is what both tables do for
+  now.
+
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
 ================================================================
@@ -3506,5 +3551,5 @@ APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
   u ⠥   v ⠧   w ⠺   x ⠭   y ⠽   z ⠵
 
 ================================================================
-END OF DOCUMENT (v0.92 draft — pending confirmations in Section 10)
+END OF DOCUMENT (v0.93 draft — pending confirmations in Section 10)
 ================================================================

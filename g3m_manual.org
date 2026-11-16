@@ -101,6 +101,11 @@ The fullstop, question mark, exclamation mark, comma, colon, semicolon apostroph
 
 The invariant ascii quotation mark always appears as ⠶, wirrespective of its position. The customary English Braille quotation marks refer, to the open and closing Unicode curly double quotation marks. Where matching single quotation marks appear in print, the Braille signs are fully dropped (⣄⣠).
 
+The question mark and the exclamation mark are plain only at the end of a word: straight after a letter or digit, or after closing brackets, braces, parentheses or quotation marks, or other end-of-word punctuation, that follow one, and with no letter or digit next. Marks stacked at the end of a word (? ! . , ; : …) are all plain. Anywhere else the question mark and exclamation mark carry dot 8.
+Examples: ⠘⠺⠖ (word!), ⠶⠽⠱⠶⠖ ("yes"!), ⠘⠺⠦⠖ (word?!), but ⢆⢖⡰ ((!)), ⢉⢖⢙ (3!4), ⠁⠀⢦⠀⠰⠃ (a ? b).
+
+An ellipsis, written as three full stops or as the ellipsis character, is ⠄⠄⠄.
+
 Many of above signs have a contracted meaning when not in their customary position. Where their meaning as punctuation is intended in other positions, they may optionally carry dot 8 to distinguish them.
 Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
 
@@ -136,7 +141,7 @@ Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
 | ™         | Trademark                         | ⣞    |       |
 | ¥         | Yen                               | ⣽    |       |
 
-The en-dash is ⠠⠤, and is written unspaced: where print spaces it between two words, the spaces go (a – b ⠁⠠⠤⠰⠃). The em-dash is ⠤⠤, and keeps any spaces around it (a—b ⠁⠤⠤⠰⠃, a — b ⠁⠀⠤⠤⠀⠰⠃).
+The en-dash is ⠠⠤, and is written unspaced: where print spaces it between two words, the spaces go (a – b ⠁⠠⠤⠰⠃). The em-dash is ⠤⠤, and keeps any spaces around it (a—b ⠁⠤⠤⠰⠃, a — b ⠁⠀⠤⠤⠀⠰⠃). ARE written as its sign ⠲, which is also the full stop, straight after either dash is spaced from it: ⠎⠠⠤⠀⠲⠻⠦ (so – are we?), ⠰⠭⠤⠤⠀⠲⠽ (x—are you). Where ARE is not contracted it stays joined (x–are ⠰⠭⠠⠤⠜⠑).
 
 A small number of multi-cell iconic signs are provided, as follows:
 | Character | Name               | G3M         | Notes                        |

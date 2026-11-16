@@ -78,8 +78,14 @@ capsletter 6a
 
 # Single printing characters:
 punctuation ! 235
-match - ! %a 2358
-match %_ ! %_ 2358
+# ! and ? are plain only ending a word: after a letter or digit, or after
+# closing brackets, quotes or other end-of-word marks that follow one
+# (word! word)! "yes"! word?! word.!), with no letter or digit next.
+# Elsewhere they take dot 8 (! alone, (!), 3!4, a!b, !word, word )!).
+# ] can't go in a set, so a second rule allows it among the marks.
+match %[a#][)}"'”’?!,;:….]* ! !%[a#]|$ 235
+match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ! !%[a#]|$ 235
+match - ! - 2358
 punctuation " 2356
 # Dot 8 where a mark could be misread (§2): a straight double quote
 # that neither opens nor closes a quote (" " would read as WERE, \"x as
@@ -108,7 +114,6 @@ match ^|%_ ” %_|$ 3568
 match %# , %# 28
 match %# : %# 258
 match %# \x002e %# 2568
-match %# ! %# 2358
 match ^|%_|[(\x005b{"'“‘/] \x002e %[a#.$] 2568
 sign # 345678
 sign $ 14578
@@ -147,8 +152,10 @@ match ^|!%[a#] > - 6-267
 math = 235678
 math > 267
 punctuation ? 236
-match - ? %a 2368
-match %_ ? - 2368
+# ? as ! (above)
+match %[a#][)}"'”’?!,;:….]* ? !%[a#]|$ 236
+match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ? !%[a#]|$ 236
+match - ? - 2368
 sign @ 178
 
 # Latin letters
@@ -237,6 +244,9 @@ punctuation “ 236
 punctuation ” 356
 punctuation ‘ 378
 punctuation ’ 678
+# Three full stops, or the ellipsis character, are 3-3-3
+always ... 3-3-3
+punctuation … 3-3-3
 punctuation — 36-36
 match %_+ — %_+ 36-36
 punctuation – 6-36
@@ -480,7 +490,6 @@ punctuation \x2011 36 ‑
 punctuation \x2015 5-6-36 ―
 sign \x2020 4-6-1456 †   dagger
 sign \x2021 4-6-12456 ‡   double dagger
-punctuation \x2026 256-256-256 …   ellipsis
 space \x202f 0   narrow no-break space
 sign \x2032 2356 ′   prime (derivative)
 sign \x2033 2356-2356 ″   double prime (second derivative)

@@ -158,6 +158,21 @@ tests:
   - ['x ” y', '⠰⠭⠀⢴⠀⠰⠽']
   - ['He said "Hello." and "yes"!', '⡈⠦⠎⠙⠀⠶⡓⠑⠿⠕⠲⠶⠀⠯⠀⠶⠽⠱⠶⠖']
 
+  # ! and ? are plain only ending a word, or after closing brackets or quotes that follow one; elsewhere dot 8
+  - ['Stop! Who goes there?', '⡌⠏⠖⠀⡈⠱⠛⠎⠀⠐⠮⠦']
+  - ['It was (really!) a ? and a ! alone.', '⡭⠀⠴⠀⢆⠗⠇⠸⠖⡰⠀⠁⠀⢦⠀⠯⠁⠀⢖⠀⠁⠕⠲']
+  - ['The sign (!) and 3!4, then a!b.', '⡮⠎⠛⠀⢆⢖⡰⠀⠯⠀⢉⢖⢙⠂⠀⠈⠮⠁⢖⠰⠃⠲']
+
+  # Three full stops, or the ellipsis character, are 3-3-3
+  - ['Really?! Wait... then … end.', '⡗⠇⠸⠦⠖⠀⡺⠞⠄⠄⠄⠀⠈⠮⠀⠄⠄⠄⠀⠢⠙⠲']
+
+  # Marks stacked at the end of a word are all plain
+  - ['Really?! You did?', '⡗⠇⠸⠦⠖⠀⡽⠀⠙⠙⠦']
+  - ['What (again!)? Yes!.. No.', '⡫⠀⢆⠁⠛⠖⡰⠦⠀⡽⠱⠖⠲⠲⠀⡈⠝⠲']
+
+  # ARE written as its sign (⠲, also the full stop) straight after a dash is spaced from it
+  - ['They – are they? —are you sure? x–are and x – area', '⡈⠣⠠⠤⠀⠲⠈⠣⠦⠀⠤⠤⠀⠲⠽⠀⠎⠗⠦⠀⠰⠭⠠⠤⠜⠑⠀⠯⠰⠭⠠⠤⠜⠑⠁']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

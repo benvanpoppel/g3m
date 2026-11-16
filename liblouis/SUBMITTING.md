@@ -2,6 +2,11 @@
 
 Everything here is ready to go when G3M is. Nothing has been sent.
 
+**Out of date:** the patch predates the November 2026 changes to the
+table (emphasis, and the v0.93 corrections to ! ? the ellipsis and ARE
+after a dash). Make it again from `../en-g3m.ctb` and `../tests/` before
+sending; the tests are now 630.
+
 ## What's in this folder
 
 - `0001-Add-English-Grade-3-Modern-G3M-8-dot-table.patch`: the change to

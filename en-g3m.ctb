@@ -29,6 +29,12 @@
 #    digit takes the dot-6 escape, as do the arrows ending in it
 #  - capitals keep the escape (O, Q, X), the lower prefix (Became) and
 #    the sequencing rules (For became, the Are, and This)
+#  - ! as ?, and both plain only ending a word, after a letter or digit
+#    or after closing brackets, quotes or other end-of-word marks (? ! .
+#    , ; : …) that follow one; elsewhere dot 8 (! alone, (?), 3!4)
+#  - three full stops, or the ellipsis character, are 3-3-3
+#  - ARE written as its sign (256, also the full stop) straight after an
+#    en or em dash is spaced from it
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -167,8 +173,14 @@ noletsignafter '’
 
 # Single printing characters:
 punctuation ! 235
-match - ! %a 2358
-match %_ ! %_ 2358
+# ! and ? are plain only ending a word: after a letter or digit, or after
+# closing brackets, quotes or other end-of-word marks that follow one
+# (word! word)! "yes"! word?! word.!), with no letter or digit next.
+# Elsewhere they take dot 8 (! alone, (!), 3!4, a!b, !word, word )!).
+# ] can't go in a set, so a second rule allows it among the marks.
+match %[a#][)}"'”’?!,;:….]* ! !%[a#]|$ 235
+match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ! !%[a#]|$ 235
+match - ! - 2358
 punctuation " 2356
 # Dot 8 where a mark could be misread (§2): a straight double quote
 # that neither opens nor closes a quote (" " would read as WERE, \"x as
@@ -197,7 +209,6 @@ match ^|%_ ” %_|$ 3568
 match %# , %# 28
 match %# : %# 258
 match %# \x002e %# 2568
-match %# ! %# 2358
 match ^|%_|[(\x005b{"'“‘/] \x002e %[a#.$] 2568
 sign # 345678
 sign $ 14578
@@ -286,8 +297,10 @@ match ^|!%[a#] > - 6-267
 math = 235678
 math > 267
 punctuation ? 236
-match - ? %a 2368
-match %_ ? - 2368
+# ? as ! (above)
+match %[a#][)}"'”’?!,;:….]* ? !%[a#]|$ 236
+match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ? !%[a#]|$ 236
+match - ? - 2368
 sign @ 178
 
 # Latin letters
@@ -377,6 +390,9 @@ punctuation ” 356
 punctuation ‘ 378
 punctuation ’ 678
 match %a ’s !%a|$ 3-234
+# Three full stops, or the ellipsis character, are 3-3-3
+always ... 3-3-3
+punctuation … 3-3-3
 punctuation — 36-36
 match %_+ — %_+ 36-36
 punctuation – 6-36
@@ -1765,6 +1781,8 @@ match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[
 #Are
 match %a%_ are\s %a 49-256-149
 # 'Are' unconditionally joins word in the list:
+# After a dash: marked, so pass 3 spaces it from the dash (below)
+match –%_|— are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 9-256
 match ^|!%a are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 256
 #Be
 match %a%_ be\s %a 49-23-149
@@ -1851,6 +1869,18 @@ noback pass3 @e-156 @234
 noback pass3 [@e-1]@45 ?
 noback pass3 [@e-2]@45 ?
 
+
+# ARE written as its sign, 256 (also the full stop), straight after an
+# en or em dash is spaced from it (x – are, —are you). Its word marker
+# (dot 9), before or after it, tells it from a full stop.
+noback pass3 @6-36[@9]@256 @0-9
+noback pass3 @6-36[@9]@2567 @0-9
+noback pass3 @6-36[@256]@9 @0-256
+noback pass3 @6-36[@2567]@9 @0-2567
+noback pass3 @36-36[@9]@256 @0-9
+noback pass3 @36-36[@9]@2567 @0-9
+noback pass3 @36-36[@256]@9 @0-256
+noback pass3 @36-36[@2567]@9 @0-2567
 
 # Clean up virtual dots:
 noback pass4 %marker ?
