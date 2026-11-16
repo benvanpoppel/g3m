@@ -184,6 +184,8 @@ Additionally, a number of contractions are constrained to one or more of the fol
 + Before or after a vowel; and/or
 + Before or after a consonant.
 
+Before -ete and -etic, STH not starting a word is written S then TH, not ST then H: ⠁⠑⠎⠹⠑⠞⠉ (aesthetic), ⠁⠑⠎⠹⠑⠞⠑ (aesthete).
+
 ** Sequencing
 Certain whole-word contractions may sequence with others, which is to say that they may written unspaced from an adjacent word if no punctuation intervenes. The relevant sections set out which contractions may sequence and under what other circumstances. A complete list of sequencing rules is found in the appendix, [[#sequencing-summary][Summary of Sequencing Rules]]. These rules are not lifted wholesale from G3 but are substantially based on them.
 
@@ -241,7 +243,7 @@ The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ (and, ⠷ of, 
 | ⠎⠃  | SUB     | NF., but before a hyphen and a word (sub-heading ⠎⠃⠤⠓⠂⠙⠬)                                                                    |
 | ⠭   | EX      | before two or more letters; I. or after in-, sub-, un-                                                                       |
 | ⠳   | OUT     | I.                                                                                                                           |
-| ⠪   | RE      | before three or more letters; I. or after dis-, in-, mis-, un-                                                               |
+| ⠪   | RE      | before three or more letters; I. or after dis-, in-, mis-, un-; not in restroom (⠗⠑⠌⠗⠍) |
 | ⠆   | BE      | I. before the stems in its list (becalm, bedevil, befriend, behead, bemoan, bespoke ...), and in belie(d, s); also after un- |
 | ⠒   | CON     | before c, d, f, g, j, n, r, s, t or v and two more letters; I. or after de-, dis-, in-, mis-, re-, un-                       |
 | ⠲   | DIS     | I.                                                                                                                           |
@@ -300,7 +302,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠞⠗⠉⠞  | TRACT     |                                                                                                                                                                   |
 | ⠥⠝⠸   | UNLY      | F.                                                                                                                                                                |
 | ⠥⠨    | UALIT     | NI.; before ies, y                                                                                                                                                |
-| ⠧     | IV/E      | after s, t                                                                                                                                                        |
+| ⠧     | IV/E      | after s, t; not in oliv- (olive ⠕⠇⠊⠧⠑) |
 | ⠧⠞⠼   | VOLUTION  | after de, e, re                                                                                                                                                   |
 | ⠧⠧    | VOLV/E    | after de, e, in, re                                                                                                                                               |
 | ⠵     | IS/E      | NI.; C~                                                                                                                                                           |
@@ -361,8 +363,9 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠠⠝    | IAN       | NI.; C~                                                                                                                                                           |
 | ⠠⠗    | ATUR/E    | NI.; followed by the AL sign as URAL is (natural ⠝⠠⠗⠇)                                                                                                            |
 | ⠠⠧    | ATIV/E    | NI.                                                                                                                                                               |
-| ⠠⠾    | IATE      | F.                                                                                                                                                                |
+| ⠠⠾    | IATE      | F.; or before -ly (immediately ⠊⠷⠫⠠⠾⠸)                                                                                                                            |
 | ⠠⠱    | ATES      | F.                                                                                                                                                                |
+| ⠍⠞⠉   | MATIC     | NI. (automatically ⠡⠞⠕⠍⠞⠉⠇⠸)                                                                                                                                      |
 | ⠠⠫    | ATED      | NI.                                                                                                                                                               |
 | ⠠⠻    | ATER      | NI.                                                                                                                                                               |
 | ⠠⠪    | ATOR      | NI.                                                                                                                                                               |
@@ -444,7 +447,7 @@ These may freely join the following word, with exceptions marked in the table be
 |------+------+-------------------------------------------------------------------------------------------------------------|
 | ⠯    | and  | and so ⠯⠎                                                                                                   |
 | ⠿    | for  | for me ⠿⠜                                                                                                   |
-| ⠷    | of   | of all ⠷⠸⠁; also sequences with the these preceding word: couple, each, enough, few, much, one and out: one of ⠐⠕⠷ |
+| ⠷    | of   | of all ⠷⠸⠁; also sequences with the these preceding word: couple, each, enough, few, much, one and out: one of ⠐⠕⠷; and then sequences with the following word as it does elsewhere: one of them ⠐⠕⠷⠣ |
 | ⠮    | the  | the dog ⠮⠙⠕⠛; may sequence with a lower prefix (the became ⠮⠆⠸⠤), but not with are, be or is (the are ⠮⠀⠜⠑) |
 | ⠾    | with | with him ⠾⠘⠦                                                                                                |
 | ⠂    | an   | an apple ⠂⠁⠯⠇⠑; written out (⠁⠝) where no word follows                                                      |
@@ -603,7 +606,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠈⠚   | join        |                                                                                                                     |                                                                |
 | ⠈⠗   | rang/e      |                                                                                                                     |                                                                |
 | ⠈⠞   | tak/e       |                                                                                                                     |                                                                |
-| ⠈⠧   | vary        | I.                                                                                                                  | Also 'variant' ⠈⠧⠝⠞, 'variety' ⠈⠧⠰, 'varies' ⠈⠧⠎, 'varied' ⠈⠧⠫ |
+| ⠈⠧   | vary        | I.                                                                                                                  | Also 'variant' ⠈⠧⠝⠞, 'variety' ⠈⠧⠰, 'varies' ⠈⠧⠎, 'varied' ⠈⠧⠫, 'variation' ⠈⠧⠠⠼ |
 | ⠈⠭   | exact       |                                                                                                                     |                                                                |
 | ⠈⠿   | forc/e      |                                                                                                                     |                                                                |
 | ⠈⠷   | offer       |                                                                                                                     |                                                                |
@@ -753,6 +756,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠁⠟⠼   | acquisition   |                                                                                                        |                                                                                                                        |
 | ⠁⠞⠛   | altogether    | W.                                                                                                     |                                                                                                                        |
 | ⠁⠧⠘   | Available     |                                                                                                        | Also 'availability' ⠁⠧⠘⠞, 'availabilities' ⠁⠧⠘⠞⠎                                                                     |
+| ⠁⠧⠙   | avoid         |                                                                                                        |                                                                                                                      |
 | ⠁⠯⠞   | appoint       |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠧   | approv/e      |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠭   | approximat/e  |                                                                                                        |                                                                                                                        |

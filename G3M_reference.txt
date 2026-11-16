@@ -40,7 +40,9 @@ written as its sign straight after a dash is spaced from it (§2); 'll
 is ⠄⠿ (§2); AL follows ATUR/E (natural ⠝⠠⠗⠇); SO LONG AS sequences like the
 other phrases ending in AS; SUB contracts before a hyphen; HASN'T
 is ⠦⠄; WHEREAS is ⠐⠱⠵; -eness after a silent E is ⠑⠰⠎; and ⠘⠿ is
-FORE, FURTHER taking ⠸⠿.
+FORE, FURTHER taking ⠸⠿; and nine more from the same reading (IT no
+longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
+-MATIC).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3568,6 +3570,25 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     isn't the prefix. FURTHER moves to ⠸⠿ (456-123456), which was
     FURTHEST; FURTHEST has no sign now (⠋⠿⠹⠑⠌) and leaves the list of
     two-cell signs that sequence.
+  - IT (⠰) no longer contracts before -ial, reversing v0.92: ⠔⠰⠠⠇ was
+    confusing to read. initial ⠔⠊⠞⠠⠇, initialise ⠔⠊⠞⠠⠇⠵,
+    interstitial ⠐⠔⠌⠊⠞⠠⠇.
+  - STH not starting a word, before -ete or -etic, is S then TH
+    (⠎⠹), not ST then H: aesthetic ⠁⠑⠎⠹⠑⠞⠉, aesthete ⠁⠑⠎⠹⠑⠞⠑,
+    anaesthetic.
+  - OLIV- keeps its I, with no IV/E sign: olive ⠕⠇⠊⠧⠑ (was ⠕⠇⠧),
+    Oliver ⡕⠇⠊⠧⠻.
+  - OF, where it sequences with the word before (one of, out of, all
+    of ...), sequences with the word after as it does elsewhere: one of
+    them ⠐⠕⠷⠣ (was ⠐⠕⠷⠀⠣); it had joined only the special signs.
+  - IATE (⠠⠾) is used before -ly as well as finally: immediately
+    ⠊⠷⠫⠠⠾⠸ (it spelt -iate- out). -iates is ATES (⠠⠱): immediates.
+  - RESTROOM is REST then ROOM, without the RE prefix: ⠗⠑⠌⠗⠍.
+  - VARIATION is ⠈⠧⠠⠼ (4-1236-6-3456).
+  - AVOID is ⠁⠧⠙ (1-1236-145), and so in avoided, avoidance,
+    unavoidable.
+  - -MATIC not starting a word is ⠍⠞⠉ (134-2345-14): automatically
+    ⠡⠞⠕⠍⠞⠉⠇⠸, dramatic, mathematics.
   Open: an alternative for ARE, not adopted yet: keep it joined to the
   dash but written out, ⠜⠑ (345-15), except where it sequences with
   the following word. The spacing above is what both tables do for

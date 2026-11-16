@@ -41,6 +41,11 @@
 #    other phrases ending in AS do
 #  - SUB contracts before a hyphen (sub-heading 234-12-36-...); HASN'T
 #    is 236-3, a word sign that doesn't sequence, like WASN'T
+#  - IT (56) no longer contracts before -ial (initial 35-24-2345-6-123);
+#    -sthete/-sthetic is 234-1456 for STH; OLIV- keeps its I; OF after a
+#    quantity word joins the next word as OF does elsewhere; IATE before
+#    -ly (immediately); RESTROOM has no RE prefix; VARIATION is
+#    4-1236-6-3456; AVOID is 1-1236-145; -MATIC is 134-2345-14
 #  - WHEREAS is 5-156-1356 and sequences as AS does; where as is spaced;
 #    -eness is 15-56-234 (completeness); FORE alone or starting a word is
 #    45-123456, FURTHER 456-123456, and FURTHEST has no sign
@@ -903,6 +908,17 @@ always govern 5-2356
 always gram 1245-1235-134
 match - gramm [aAeEiI] 1245-1235-134
 always grammatic 1245-1235-134-2345-14
+# -MATIC not starting a word (automatically)
+midendword matic 134-2345-14
+# STH not starting a word before -ete, -etic is S then TH (aesthetic)
+match %a sth [eE][tT]([eE]|[iI][cC]) 234-1456
+# OLIV- keeps its I (olive): no IV/E sign
+begword oliv 135-123-24-1236
+# REST then ROOM, not the RE prefix
+word restroom 1235-15-34-1235-134
+begword restroom 1235-15-34-1235-134
+always variation 4-1236-6-3456
+always avoid 1-1236-145
 midendword graph 46-125
 always great 1245-1235-2345
 always group 1245-1234
@@ -960,6 +976,7 @@ after consonant midendword ial 6-123
 match %a ialit [yY]|[iI][eE][sS] 24-46
 after consonant midendword ian 6-1345
 endword iate 6-23456
+match %a iate [lL][yY](!%a|$) 6-23456
 match %a%a[bBdDfFgGlLmMpPtTxX] ic [aA][lL]|[aA][tT][eEiI]|[iI][tT][iIyY]|[lL][yY]|[sS]|!%a|$ 14
 always idea 45-24
 word identical 24-145-2345-14-123
@@ -1022,7 +1039,7 @@ word it 39-1346-139
 word its 39-1346-234
 word itself 39-1346-124
 contraction x
-match %a it [aA]([rR]|[tT][eEiI])|[iI]([aA][lL]|[eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
+match %a it [aA]([rR]|[tT][eEiI])|[iI]([eE][sS](!%a|$)|[oO][nN]|[vV][eEiI])|[oO][rR]|[uU][rR][aAeEiI]|[yY] 56
 always citizen 14-24-2345-24-1356-26
 midendword ium 6-134
 match [sStT] iv [eEiI] 1236-e
@@ -1770,6 +1787,8 @@ match ^|!%a whereas\s [aA][nN]?(!%a|$) 39-5-156-1356
 match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
 
 # Quantity words and 'out' sequence with following 'of':
+# ... and joins the word after, as OF does elsewhere
+match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof\s %a 12356-139
 match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
 
 # Sticky words before 'this' and 'which:

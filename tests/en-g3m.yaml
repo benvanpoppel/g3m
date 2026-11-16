@@ -134,10 +134,10 @@ tests:
   - ['Wow . no', '⡺⠕⠺⠀⢲⠀⠈⠝']
   - ['Wow ! no', '⡺⠕⠺⠀⢖⠀⠈⠝']
 
-  # IT before -ial
-  - ['initial', '⠔⠰⠠⠇']
-  - ['initialisation', '⠔⠰⠠⠇⠵⠠⠼']
-  - ['interstitial', '⠐⠔⠌⠰⠠⠇']
+  # IT not before -ial (v0.93; v0.92 had ⠔⠰⠠⠇, confusing to read)
+  - ['initial', '⠔⠊⠞⠠⠇']
+  - ['initialisation', '⠔⠊⠞⠠⠇⠵⠠⠼']
+  - ['interstitial', '⠐⠔⠌⠊⠞⠠⠇']
 
   # ITUD/E, a silent-e sign
   - ['attitude', '⠁⠾⠊⠞⠙']
@@ -193,6 +193,12 @@ tests:
 
   # -eness is 15-56-234; FORE is 45-123456 alone or starting a word, FURTHER 456-123456, FURTHEST spelt out
   - ['Its completeness and closeness, forecast further, and the furthest forest.', '⡭⠎⠀⠉⠍⠏⠇⠑⠞⠑⠰⠎⠀⠯⠸⠩⠰⠎⠂⠀⠘⠿⠉⠁⠌⠀⠸⠿⠂⠀⠯⠮⠋⠿⠹⠑⠌⠀⠘⠿⠌⠲']
+
+  # IT no longer before -ial; STH before -ete/-etic is S TH; OLIV- keeps its I; OF after a quantity word joins the next word; IATE before -ly
+  - ['The initial aesthetic, an olive tree, and one of them immediately.', '⡮⠔⠊⠞⠠⠇⠀⠁⠑⠎⠹⠑⠞⠉⠂⠀⠂⠕⠇⠊⠧⠑⠀⠞⠗⠑⠑⠂⠀⠯⠐⠕⠷⠣⠀⠊⠷⠫⠠⠾⠸⠲']
+
+  # AVOID 1-1236-145; RESTROOM without RE; -MATIC 134-2345-14; VARIATION 4-1236-6-3456
+  - ['Avoid the restroom; automatically a variation.', '⡁⠧⠙⠀⠮⠗⠑⠌⠗⠍⠆⠀⠡⠞⠕⠍⠞⠉⠇⠸⠀⠁⠀⠈⠧⠠⠼⠲']
 
   # The 400 most common English words
   - ['the', '⠮']
@@ -605,14 +611,14 @@ tests:
   - ['“Do you not want to know who has taken it?” cried his wife impatiently.', '⠦⡙⠀⠽⠀⠝⠀⠈⠺⠖⠅⠀⠈⠱⠦⠞⠅⠢⠀⠭⠦⠴⠀⠉⠗⠊⠫⠀⠐⠦⠺⠊⠋⠑⠀⠊⠍⠏⠁⠞⠊⠢⠞⠸⠲']
   - ['“_You_ want to tell me, and I have no objection to hearing it.”', '⠦⣤⡽⣤⠀⠈⠺⠖⠞⠇⠀⠜⠂⠀⠯⡊⠀⠓⠀⠈⠝⠘⠚⠼⠖⠘⠓⠬⠀⠭⠲⠴']
   - ['“Why, my dear, you must know, Mrs.', '⠦⡐⠫⠂⠀⠸⠜⠙⠂⠗⠂⠀⠽⠀⠍⠌⠀⠅⠂⠀⠰⡍⠗⠎⠲']
-  - ['Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”', '⡍⠪⠗⠊⠎⠀⠊⠷⠫⠊⠁⠞⠑⠸⠆⠀⠞⠀⠈⠦⠒⠖⠈⠞⠀⠏⠕⠮⠑⠮⠼⠀⠆⠋⠀⡍⠊⠡⠁⠑⠇⠍⠁⠎⠂⠀⠯⠐⠎⠷⠐⠦⠎⠻⠧⠝⠞⠎⠲⠖⠆⠔⠮⠓⠳⠵⠀⠼⠮⠢⠙⠀⠷⠝⠭⠀⠺⠅⠲⠴']
+  - ['Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”', '⡍⠪⠗⠊⠎⠀⠊⠷⠫⠠⠾⠸⠆⠀⠞⠀⠈⠦⠒⠖⠈⠞⠀⠏⠕⠮⠑⠮⠼⠀⠆⠋⠀⡍⠊⠡⠁⠑⠇⠍⠁⠎⠂⠀⠯⠐⠎⠷⠐⠦⠎⠻⠧⠝⠞⠎⠲⠖⠆⠔⠮⠓⠳⠵⠀⠼⠮⠢⠙⠀⠷⠝⠭⠀⠺⠅⠲⠴']
   - ['A single man of large fortune; four or five thousand a year.', '⡁⠀⠘⠵⠀⠍⠁⠝⠀⠷⠸⠚⠀⠐⠿⠆⠀⠋⠳⠗⠀⠪⠀⠋⠧⠀⠹⠳⠎⠯⠀⠁⠀⠘⠽⠲']
   - ['What a fine thing for our girls!”', '⡫⠀⠁⠀⠋⠔⠑⠀⠹⠬⠀⠿⠸⠳⠛⠊⠗⠇⠎⠖⠴']
   - ['Bennet,” replied his wife, “how can you be so tiresome!', '⡃⠢⠝⠑⠞⠂⠴⠀⠪⠏⠸⠫⠀⠐⠦⠺⠊⠋⠑⠂⠀⠦⠈⠬⠉⠀⠽⠆⠎⠀⠞⠊⠗⠑⠎⠕⠍⠑⠖']
-  - ['You must know that I am thinking of his marrying one of them.”', '⡽⠀⠍⠌⠀⠅⠀⠞⠀⡊⠂⠹⠅⠬⠀⠷⠐⠦⠍⠜⠗⠽⠬⠀⠐⠕⠷⠀⠣⠲⠴']
+  - ['You must know that I am thinking of his marrying one of them.”', '⡽⠀⠍⠌⠀⠅⠀⠞⠀⡊⠂⠹⠅⠬⠀⠷⠐⠦⠍⠜⠗⠽⠬⠀⠐⠕⠷⠣⠲⠴']
   - ['“Is that his design in settling here?”', '⠦⡒⠞⠀⠐⠦⠙⠎⠛⠀⠔⠀⠎⠑⠾⠇⠬⠀⠐⠓⠦⠴']
   - ['Nonsense, how can you talk so!', '⡝⠕⠝⠎⠢⠎⠑⠂⠀⠈⠬⠉⠀⠽⠀⠞⠇⠅⠀⠎⠖']
-  - ['But it is very likely that he _may_ fall in love with one of them, and therefore you must visit him as soon as he comes.”', '⡃⠀⠭⠒⠧⠀⠇⠸⠀⠞⠀⠈⠦⠀⣤⠈⠍⣤⠀⠋⠁⠿⠀⠔⠀⠸⠇⠀⠾⠐⠕⠷⠀⠣⠂⠀⠯⠹⠋⠀⠽⠀⠍⠌⠀⠧⠊⠎⠊⠞⠀⠘⠦⠵⠎⠝⠵⠀⠈⠦⠉⠍⠱⠲⠴']
+  - ['But it is very likely that he _may_ fall in love with one of them, and therefore you must visit him as soon as he comes.”', '⡃⠀⠭⠒⠧⠀⠇⠸⠀⠞⠀⠈⠦⠀⣤⠈⠍⣤⠀⠋⠁⠿⠀⠔⠀⠸⠇⠀⠾⠐⠕⠷⠣⠂⠀⠯⠹⠋⠀⠽⠀⠍⠌⠀⠧⠊⠎⠊⠞⠀⠘⠦⠵⠎⠝⠵⠀⠈⠦⠉⠍⠱⠲⠴']
   - ['You and the girls may go, or you may send them by themselves, which perhaps will be still better, for as you are as handsome as any of them, Mr.', '⡽⠀⠯⠮⠛⠊⠗⠇⠎⠀⠈⠍⠛⠂⠀⠪⠀⠽⠀⠈⠍⠎⠢⠙⠀⠣⠀⠼⠀⠣⠧⠎⠂⠀⠱⠀⠏⠻⠓⠀⠺⠆⠌⠀⠈⠃⠂⠀⠿⠵⠀⠽⠲⠵⠀⠓⠯⠎⠕⠍⠑⠀⠵⠀⠈⠯⠷⠣⠂⠀⠰⡍⠗⠲']
   - ['Bingley may like you the best of the party.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠍⠇⠀⠽⠮⠃⠌⠀⠷⠮⠐⠏⠽⠲⠴']
   - ['I certainly _have_ had my share of beauty, but I do not pretend to be anything extraordinary now.', '⡊⠀⠐⠉⠸⠀⣤⠓⣤⠀⠸⠓⠸⠜⠘⠩⠀⠷⠃⠂⠥⠰⠂⠀⠃⠀⡊⠀⠙⠝⠀⠼⠞⠢⠙⠖⠆⠸⠯⠭⠞⠗⠁⠘⠪⠀⠬⠲']
@@ -621,7 +627,7 @@ tests:
   - ['“But, my dear, you must indeed go and see Mr.', '⠦⡃⠂⠀⠸⠜⠙⠂⠗⠂⠀⠽⠀⠍⠌⠀⠔⠙⠀⠛⠀⠯⠎⠑⠑⠀⠰⡍⠗⠲']
   - ['Bingley when he comes into the neighbourhood.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠫⠈⠦⠉⠍⠱⠀⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠙⠲⠴']
   - ['“It is more than I engage for, I assure you.”', '⠦⡭⠒⠍⠀⠈⠹⡊⠀⠢⠛⠚⠀⠿⠂⠀⡊⠀⠁⠮⠗⠀⠽⠲⠴']
-  - ['Only think what an establishment it would be for one of them.', '⡸⠕⠹⠅⠀⠫⠀⠂⠑⠌⠁⠃⠇⠩⠰⠞⠀⠭⠺⠙⠆⠿⠐⠕⠷⠀⠣⠲']
+  - ['Only think what an establishment it would be for one of them.', '⡸⠕⠹⠅⠀⠫⠀⠂⠑⠌⠁⠃⠇⠩⠰⠞⠀⠭⠺⠙⠆⠿⠐⠕⠷⠣⠲']
   - ['Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know, they visit no newcomers.', '⡎⠊⠗⠀⡺⠊⠿⠊⠁⠍⠀⠯⡇⠁⠙⠽⠀⡇⠥⠉⠁⠎⠲⠙⠞⠍⠫⠖⠛⠂⠀⠍⠻⠑⠸⠀⠕⠀⠞⠀⠁⠉⠉⠨⠞⠂⠀⠿⠔⠐⠛⠂⠀⠽⠀⠅⠂⠀⠈⠣⠧⠊⠎⠊⠞⠀⠈⠝⠝⠺⠉⠍⠻⠎⠲']
   - ['Indeed you must go, for it will be impossible for _us_ to visit him if you do not.”', '⡔⠙⠀⠽⠀⠍⠌⠀⠛⠂⠀⠿⠭⠺⠆⠊⠍⠏⠎⠘⠀⠿⠀⣤⠥⣤⠀⠖⠧⠊⠎⠊⠞⠀⠘⠦⠈⠊⠽⠀⠙⠝⠲⠴']
   - ['“You are over-scrupulous, surely.', '⠦⡽⠲⠐⠧⠤⠎⠉⠗⠥⠏⠥⠇⠳⠎⠂⠀⠎⠿⠑⠸⠲']
@@ -651,7 +657,7 @@ tests:
   - ['She has two nieces of her own.', '⡈⠩⠦⠞⠺⠕⠀⠝⠊⠑⠉⠱⠀⠷⠸⠦⠕⠺⠝⠲']
   - ['She is a selfish, hypocritical woman, and I have no opinion of her.”', '⡈⠩⠒⠁⠀⠎⠑⠇⠋⠊⠩⠂⠀⠓⠽⠏⠕⠉⠗⠊⠞⠉⠇⠀⠺⠍⠝⠂⠀⠯⡊⠀⠓⠀⠈⠝⠕⠏⠔⠼⠀⠷⠸⠦⠲⠴']
   - ['Bennet; “and I am glad to find that you do not depend on her serving you.”', '⡃⠢⠝⠑⠞⠆⠀⠦⠯⡊⠂⠛⠇⠁⠙⠖⠐⠖⠀⠞⠀⠽⠀⠙⠝⠀⠙⠏⠀⠕⠀⠸⠦⠎⠻⠧⠬⠀⠽⠲⠴']
-  - ['Bennet deigned not to make any reply, but, unable to contain herself, began scolding one of her daughters.', '⡃⠢⠝⠑⠞⠀⠙⠑⠊⠛⠝⠫⠀⠝⠖⠍⠅⠀⠈⠯⠪⠏⠸⠂⠀⠃⠂⠀⠬⠁⠘⠖⠒⠞⠁⠔⠀⠓⠻⠋⠂⠀⠘⠛⠎⠉⠕⠇⠙⠬⠀⠐⠕⠷⠀⠸⠦⠙⠡⠣⠞⠻⠎⠲']
+  - ['Bennet deigned not to make any reply, but, unable to contain herself, began scolding one of her daughters.', '⡃⠢⠝⠑⠞⠀⠙⠑⠊⠛⠝⠫⠀⠝⠖⠍⠅⠀⠈⠯⠪⠏⠸⠂⠀⠃⠂⠀⠬⠁⠘⠖⠒⠞⠁⠔⠀⠓⠻⠋⠂⠀⠘⠛⠎⠉⠕⠇⠙⠬⠀⠐⠕⠷⠸⠦⠙⠡⠣⠞⠻⠎⠲']
   - ['“Don''t keep coughing so, Kitty, for Heaven''s sake!', '⠦⡙⠄⠀⠅⠏⠀⠉⠳⠣⠬⠀⠎⠂⠀⡅⠊⠾⠽⠂⠀⠿⡓⠂⠧⠢⠄⠎⠀⠎⠁⠅⠑⠖']
   - ['Have a little compassion on my nerves.', '⡓⠀⠁⠀⠇⠇⠀⠉⠍⠏⠁⠮⠼⠀⠕⠀⠸⠜⠝⠻⠧⠱⠲']
   - ['“Kitty has no discretion in her coughs,” said her father; “she times them ill.”', '⠦⡅⠊⠾⠽⠦⠈⠝⠀⠲⠉⠗⠑⠞⠼⠀⠔⠸⠦⠉⠳⠣⠎⠂⠴⠀⠎⠙⠀⠸⠦⠐⠋⠆⠀⠦⠈⠩⠐⠞⠎⠀⠣⠀⠊⠿⠲⠴']
@@ -675,7 +681,7 @@ tests:
   - ['He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position.', '⡈⠦⠺⠁⠎⠂⠀⡊⠀⠈⠞⠀⠭⠂⠀⠮⠘⠍⠏⠻⠋⠉⠞⠀⠗⠝⠬⠀⠯⠕⠃⠎⠻⠧⠬⠀⠍⠁⠡⠔⠑⠀⠞⠮⠸⠺⠦⠎⠑⠢⠂⠀⠃⠀⠵⠁⠀⠸⠇⠻⠀⠈⠦⠺⠙⠀⠓⠀⠏⠇⠉⠫⠀⠓⠍⠋⠀⠔⠁⠀⠋⠁⠇⠎⠑⠀⠏⠕⠎⠰⠼⠲']
   - ['He never spoke of the softer passions, save with a gibe and a sneer.', '⡈⠦⠝⠐⠑⠀⠣⠅⠀⠷⠮⠎⠷⠞⠻⠀⠏⠁⠮⠼⠎⠂⠀⠎⠁⠧⠑⠀⠾⠁⠀⠛⠊⠃⠑⠀⠯⠁⠀⠎⠝⠑⠻⠲']
   - ['They were admirable things for the observer--excellent for drawing the veil from men''s motives and actions.', '⡈⠣⠶⠁⠙⠍⠊⠗⠁⠘⠀⠹⠬⠎⠀⠿⠮⠕⠃⠎⠻⠧⠻⠤⠤⠭⠉⠑⠿⠢⠞⠀⠿⠙⠗⠁⠺⠬⠀⠮⠧⠑⠊⠇⠀⠋⠀⠍⠢⠄⠎⠀⠍⠕⠞⠧⠎⠀⠯⠈⠁⠼⠎⠲']
-  - ['Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.', '⡛⠗⠊⠞⠀⠔⠁⠀⠎⠢⠎⠰⠧⠀⠔⠌⠗⠥⠰⠞⠂⠀⠪⠀⠁⠀⠉⠗⠁⠉⠅⠀⠔⠐⠕⠷⠀⠐⠦⠕⠺⠝⠀⠓⠣⠤⠏⠕⠺⠻⠀⠇⠢⠎⠱⠂⠀⠺⠙⠝⠆⠍⠀⠲⠞⠿⠃⠬⠀⠈⠹⠁⠀⠸⠌⠀⠑⠍⠕⠞⠼⠀⠔⠁⠀⠝⠠⠗⠀⠎⠡⠵⠀⠐⠦⠲']
+  - ['Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.', '⡛⠗⠊⠞⠀⠔⠁⠀⠎⠢⠎⠰⠧⠀⠔⠌⠗⠥⠰⠞⠂⠀⠪⠀⠁⠀⠉⠗⠁⠉⠅⠀⠔⠐⠕⠷⠐⠦⠕⠺⠝⠀⠓⠣⠤⠏⠕⠺⠻⠀⠇⠢⠎⠱⠂⠀⠺⠙⠝⠆⠍⠀⠲⠞⠿⠃⠬⠀⠈⠹⠁⠀⠸⠌⠀⠑⠍⠕⠞⠼⠀⠔⠁⠀⠝⠠⠗⠀⠎⠡⠵⠀⠐⠦⠲']
   - ['And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.', '⡯⠈⠽⠐⠮⠴⠃⠀⠐⠕⠀⠺⠍⠝⠖⠘⠦⠂⠀⠯⠞⠀⠺⠍⠝⠴⠮⠇⠾⠀⡊⠗⠢⠑⠀⡁⠙⠇⠻⠂⠀⠷⠙⠥⠃⠊⠳⠀⠯⠐⠟⠁⠘⠀⠍⠍⠗⠲']
   - ['I had seen little of Holmes lately.', '⡊⠀⠸⠓⠎⠑⠢⠀⠇⠇⠀⠷⡓⠕⠇⠍⠱⠀⠇⠾⠸⠲']
   - ['My marriage had drifted us away from each other.', '⡸⠜⠍⠜⠗⠊⠁⠛⠑⠀⠸⠓⠙⠗⠊⠋⠞⠫⠀⠥⠀⠸⠻⠀⠋⠀⠡⠀⠘⠕⠲']
@@ -683,7 +689,7 @@ tests:
   - ['His rooms were brilliantly lit, and, even as I looked up, I saw his tall, spare figure pass twice in a dark silhouette against the blind.', '⡐⠦⠗⠍⠎⠶⠃⠗⠊⠿⠠⠝⠞⠸⠀⠇⠊⠞⠂⠀⠯⠂⠀⠸⠢⠵⠀⡊⠀⠇⠅⠫⠀⠈⠥⠂⠀⡊⠀⠎⠁⠺⠀⠐⠦⠞⠁⠿⠂⠀⠎⠏⠜⠑⠀⠋⠛⠗⠀⠏⠁⠮⠀⠞⠺⠊⠉⠑⠀⠔⠁⠀⠙⠜⠅⠀⠎⠊⠇⠓⠳⠑⠾⠑⠀⠁⠛⠌⠀⠮⠃⠇⠲']
   - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠂⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
   - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠙⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
-  - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠀⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
+  - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
   - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']
   - ['It seldom was; but he was glad, I think, to see me.', '⡭⠀⠎⠑⠇⠙⠕⠍⠀⠺⠁⠎⠆⠀⠃⠀⠈⠦⠴⠛⠇⠁⠙⠂⠀⡊⠀⠹⠅⠂⠀⠖⠎⠑⠑⠀⠜⠲']
   - ['Then he stood before the fire and looked me over in his singular introspective fashion.', '⡈⠮⠈⠦⠌⠙⠀⠆⠋⠀⠮⠋⠊⠗⠑⠀⠯⠇⠅⠫⠀⠜⠀⠐⠧⠀⠔⠐⠦⠎⠔⠛⠥⠇⠜⠀⠔⠞⠗⠕⠣⠉⠞⠧⠀⠋⠁⠩⠼⠲']
