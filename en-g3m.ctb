@@ -41,6 +41,9 @@
 #    other phrases ending in AS do
 #  - SUB contracts before a hyphen (sub-heading 234-12-36-...); HASN'T
 #    is 236-3, a word sign that doesn't sequence, like WASN'T
+#  - WHEREAS is 5-156-1356 and sequences as AS does; where as is spaced;
+#    -eness is 15-56-234 (completeness); FORE alone or starting a word is
+#    45-123456, FURTHER 456-123456, and FURTHEST has no sign
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -862,9 +865,11 @@ endword fully 124-123-456
 midendword fulness 124-123-56-234
 endword fuls 124-123-234
 always function 124-1345
-always further 45-123456
-joinword furthest 456-123456-129
-word furthest 456-123456
+# FURTHER took FURTHEST's sign (45-123456 is FORE now); FURTHEST has none
+always further 456-123456
+# FORE alone or starting a word
+word fore 45-123456
+begword fore 45-123456
 
 #G
 match - gam [aAeEiI] 1245-134-e
@@ -1181,6 +1186,8 @@ match ^|!%a necessit [aA][tT]|[iI][eE][sS]|[yY] 1345-15-14-56
 always need 1345-145
 word needn't 1345-145-3
 midendword ness 56-234
+# E then NESS (completeness), where EN took the E N
+midendword eness 15-56-234
 midendword iness 24-56-234
 always new 1345-2456
 sufword next 1345-1346
@@ -1660,9 +1667,12 @@ word whatever 1246-5-15
 word whatsoever 1246-234-5-15
 joinword when 4-1246-129
 word when 4-1246
+# WHEREAS sequences as AS does (word as 39-1356-139, and its rules
+# before AN further down); where as is two words, spaced (above)
+word whereas 39-5-156-1356-139
 joinword where 5-156-129
 sufword where 5-156
-match ^|!%a where\s ([aA][bB][oO][uU][tT]|[aA][fF][tT][eE][rR]|[iI][nN]|[uU][nN][dD][eE][rR]|[uU][pP][oO][nN])(!%a|$) 5-156-0
+match ^|!%a where\s ([aA][bB][oO][uU][tT]|[aA][fF][tT][eE][rR]|[aA][sS]|[iI][nN]|[uU][nN][dD][eE][rR]|[uU][pP][oO][nN])(!%a|$) 5-156-0
 joinword whether 45-1246-129
 word whether 45-1246
 word which 9-156-19
@@ -1754,6 +1764,9 @@ word which\sit 9-156-1346-139
 match ^|!%a as\s [aA][nN]%_[hH]([oO][uU][rR]|[oO][nN][eE][sS][tT]|[oO][nN][oO][uU]?[rR]|[eE][iI][rR]|[eE][rR][bB]) 39-1356
 match ^|!%a as\s [aA][nN]%_[bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] 1356-0
 match ^|!%a as\s [aA][nN]?(!%a|$) 39-1356
+match ^|!%a whereas\s [aA][nN]%_[hH]([oO][uU][rR]|[oO][nN][eE][sS][tT]|[oO][nN][oO][uU]?[rR]|[eE][iI][rR]|[eE][rR][bB]) 39-5-156-1356
+match ^|!%a whereas\s [aA][nN]%_[bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] 5-156-1356-0
+match ^|!%a whereas\s [aA][nN]?(!%a|$) 39-5-156-1356
 match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
 
 # Quantity words and 'out' sequence with following 'of':

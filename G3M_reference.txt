@@ -38,8 +38,9 @@ manual) in G3M. ! and ? are plain only at the end of a word, and
 marks stacked there are all plain (§2); an ellipsis is ⠄⠄⠄ (§2); ARE
 written as its sign straight after a dash is spaced from it (§2); 'll
 is ⠄⠿ (§2); AL follows ATUR/E (natural ⠝⠠⠗⠇); SO LONG AS sequences like the
-other phrases ending in AS; SUB contracts before a hyphen; and
-HASN'T is ⠦⠄.
+other phrases ending in AS; SUB contracts before a hyphen; HASN'T
+is ⠦⠄; WHEREAS is ⠐⠱⠵; -eness after a silent E is ⠑⠰⠎; and ⠘⠿ is
+FORE, FURTHER taking ⠸⠿.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1351,7 +1352,7 @@ Confirmed list of two-cell signs that DO sequence (as implemented):
   about, all, along, also, among, another, any, anybody, anyone,
   anything, around, been, began, begun, being, brought, came,
   comes, coming, despite, doing, done, during, else, entire, even,
-  everybody, everything, furthest, gave, going, gone, had, having,
+  everybody, everything, gave, going, gone, had, having,
   he, her, here, him, his, how, however, if, inside, instead,
   into, knew, knowing, least, liking, many, may, might, most, my,
   no, none, nothing, often, once, only, other, our, outside,
@@ -3556,6 +3557,17 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     sequence: it hasn't been ⠭⠀⠦⠄⠀⠸⠆. It was spelt out. A word that
     joins the next word itself still joins it (he hasn't ⠈⠦⠦⠄, as he
     wasn't ⠈⠦⠴⠄).
+  - WHEREAS is ⠐⠱⠵ (5-156-1356) and sequences as AS does, keeping its
+    space before AN and a consonant: whereas it ⠐⠱⠵⠭. It was WHERE then
+    A S, ⠐⠱⠁⠎. WHERE AS is two words, spaced: ⠐⠱⠀⠵ (WHERE joined AS).
+  - After a word's silent E, -NESS is E then NESS, ⠑⠰⠎: completeness
+    ⠉⠍⠏⠇⠑⠞⠑⠰⠎, rudeness ⠗⠥⠙⠑⠰⠎. EN had taken the E N (⠢⠑⠮).
+  - ⠘⠿ (45-123456), alone or starting a word, is FORE: forecast
+    ⠘⠿⠉⠁⠌, forehead, foremost; also forest ⠘⠿⠌, foreign ⠘⠿⠊⠛⠝,
+    forensic and forever ⠘⠿⠧⠻ (it was FOR + EVER, ⠋⠪⠐⠑), where FORE
+    isn't the prefix. FURTHER moves to ⠸⠿ (456-123456), which was
+    FURTHEST; FURTHEST has no sign now (⠋⠿⠹⠑⠌) and leaves the list of
+    two-cell signs that sequence.
   Open: an alternative for ARE, not adopted yet: keep it joined to the
   dash but written out, ⠜⠑ (345-15), except where it sequences with
   the following word. The spacing above is what both tables do for

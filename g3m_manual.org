@@ -351,7 +351,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠰     | TY        | F.                                                                                                                                                                |
 | ⠰⠛    | ONG       | NI.                                                                                                                                                               |
 | ⠰⠇    | UAL       | NI.                                                                                                                                                               |
-| ⠰⠎    | NESS      | NI.                                                                                                                                                               |
+| ⠰⠎    | NESS      | NI.; after a silent e, E then NESS (completeness ⠉⠍⠏⠇⠑⠞⠑⠰⠎)                                                                                                       |
 | ⠰⠞    | MENT      | NI.                                                                                                                                                               |
 | ⠰⠾    | UATE      | F.                                                                                                                                                                |
 | ⠠     | IA        | F.                                                                                                                                                                |
@@ -554,7 +554,6 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠸⠽   | your       | I.                            |                                                                                                        |
 | ⠸⠵   | several    | W.                            | Also 'severally' ⠸⠵⠸                                                                                   |
 | ⠸⠯   | anything   | W.                            |                                                                                                        |
-| ⠸⠿   | furthest   | W.                            |                                                                                                        |
 | ⠸⠮   | their      | I.                            |                                                                                                        |
 | ⠸⠾   | wrote      | W.                            |                                                                                                        |
 | ⠸⠹   | though     | W.                            |                                                                                                        |
@@ -577,6 +576,7 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠐⠮   | there      | I.                            | Also 'thereupon' ⠐⠮⠘⠥                                                                                  |
 | ⠐⠹   | through    | I.                            |                                                                                                        |
 | ⠐⠱   | where      | I.                            |                                                                                                        |
+| ⠐⠱⠵ | whereas    | W.                            | Sequences as AS does; 'where as' is spaced, ⠐⠱⠀⠵                                                       |
 | ⠐⠫   | why        | W.                            |                                                                                                        |
 | ⠐⠻   | went       | W.                            |                                                                                                        |
 | ⠐⠲   | during     | W.                            |                                                                                                        |
@@ -641,7 +641,8 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠘⠽   | year        |                                                                                                                     |                                                                |
 | ⠘⠵   | singl/e     |                                                                                                                     |                                                                |
 | ⠘⠵⠜⠰ | singularit- | before ies, y                                                                                                       | e.g. singularity ⠘⠵⠜⠰⠽                                         |
-| ⠘⠿   | further     |                                                                                                                     |                                                                |
+| ⠘⠿   | fore        | W. or I.                                                                                                            |                                                                |
+| ⠸⠿   | further     |                                                                                                                     |                                                                |
 | ⠘⠷   | offic/e     |                                                                                                                     |                                                                |
 | ⠘⠡   | search      |                                                                                                                     |                                                                |
 | ⠘⠣   | speak       |                                                                                                                     |                                                                |
