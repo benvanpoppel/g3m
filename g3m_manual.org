@@ -198,6 +198,8 @@ Example: ⠗⠉⠧, ⠗⠉⠧⠫, ⠗⠉⠧⠎, ⠗⠉⠧⠬.
 
 Where such a stem is followed by -able, -eable or -ible (or related forms ending in -bility/bilities), the vowel(s) before the -b are also dropped: ⠗⠉⠧⠘ = receiv(e)able, ⠁⠡⠧⠘⠞ = 'achiev(e)ability'.
 
+The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible).
+
 Lists of signs throughout this reference notate contractions that follow this rule as follows: receiv/e, clos/e, -iz/e.
 
 ** The I/Y Rule
@@ -756,7 +758,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠁⠟⠼   | acquisition   |                                                                                                        |                                                                                                                        |
 | ⠁⠞⠛   | altogether    | W.                                                                                                     |                                                                                                                        |
 | ⠁⠧⠘   | Available     |                                                                                                        | Also 'availability' ⠁⠧⠘⠞, 'availabilities' ⠁⠧⠘⠞⠎                                                                     |
-| ⠁⠧⠙   | avoid         |                                                                                                        | Also 'avoidable' ⠁⠧⠙⠘, the A of -able dropped                                                                        |
+| ⠁⠧⠙   | avoid         |                                                                                                        |                                                                                                                      |
 | ⠁⠯⠞   | appoint       |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠧   | approv/e      |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠭   | approximat/e  |                                                                                                        |                                                                                                                        |

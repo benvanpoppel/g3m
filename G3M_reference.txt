@@ -42,7 +42,8 @@ other phrases ending in AS; SUB contracts before a hyphen; HASN'T
 is ⠦⠄; WHEREAS is ⠐⠱⠵; -eness after a silent E is ⠑⠰⠎; and ⠘⠿ is
 FORE, FURTHER taking ⠸⠿; and nine more from the same reading (IT no
 longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
--MATIC), and four more (AVOID -able, IS before TO, CONSIST, ENTIRELY).
+-MATIC), and four more (short forms drop -able's a or i, IS before TO, CONSIST,
+ENTIRELY).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3589,8 +3590,21 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     unavoidable.
   - -MATIC not starting a word is ⠍⠞⠉ (134-2345-14): automatically
     ⠡⠞⠕⠍⠞⠉⠇⠸, dramatic, mathematics.
-  - AVOID drops the A of -able, as REASON does: avoidable ⠁⠧⠙⠘,
-    unavoidably ⠬⠁⠧⠙⠃⠸ (avoidability ⠁⠧⠙⠘⠞ already did).
+  - Generally: a short form (a compoundable two-cell word sign or a
+    multi-cell abbreviation) followed by -able, -ably, -ability or
+    -abilities, or the same with i, drops that a or i, as silent-e stems
+    already did (receivable ⠗⠉⠧⠘): dependable ⠙⠏⠘, dependably ⠙⠏⠃⠸,
+    definable ⠙⠋⠘, achievability ⠁⠡⠧⠘⠞, avoidable ⠁⠧⠙⠘, readable
+    ⠗⠙⠘, forcible ⠈⠿⠘. 122 words in the word list change. Not where the
+    stem is an exception spelt out (READ before d, j ...) or placed after
+    particular letters (nuclear, hereafter), and a stem that may start
+    anywhere must start the word or follow a common prefix (un-, in-,
+    dis-, re- ...), so that RANG/E isn't found in frangible.
+    In janet-braille these are rules generated from the list of short
+    forms (able-rules); en-g3m.ctb has the same rules, generated from
+    them by tables/g3m/make-able-ctb.janet. Written alike, -able and
+    -ible can't be told apart when reading back a word the word list
+    doesn't have (lovable, lovible).
   - IS before TO contracts and joins it, even where IS doesn't join the
     word before: is to be ⠒⠖⠆ (was ⠊⠎⠖⠆).
   - CONSIST is ⠒⠎⠌ (25-234-34): consistent ⠒⠎⠌⠢⠞, inconsistent.
