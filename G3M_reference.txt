@@ -42,7 +42,7 @@ other phrases ending in AS; SUB contracts before a hyphen; HASN'T
 is ⠦⠄; WHEREAS is ⠐⠱⠵; -eness after a silent E is ⠑⠰⠎; and ⠘⠿ is
 FORE, FURTHER taking ⠸⠿; and nine more from the same reading (IT no
 longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
--MATIC).
+-MATIC), and four more (AVOID -able, IS before TO, CONSIST, ENTIRELY).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3589,6 +3589,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     unavoidable.
   - -MATIC not starting a word is ⠍⠞⠉ (134-2345-14): automatically
     ⠡⠞⠕⠍⠞⠉⠇⠸, dramatic, mathematics.
+  - AVOID drops the A of -able, as REASON does: avoidable ⠁⠧⠙⠘,
+    unavoidably ⠬⠁⠧⠙⠃⠸ (avoidability ⠁⠧⠙⠘⠞ already did).
+  - IS before TO contracts and joins it, even where IS doesn't join the
+    word before: is to be ⠒⠖⠆ (was ⠊⠎⠖⠆).
+  - CONSIST is ⠒⠎⠌ (25-234-34): consistent ⠒⠎⠌⠢⠞, inconsistent.
+  - ENTIRE contracts in entirely: ⠐⠢⠸ (was ⠢⠞⠊⠗⠑⠸).
   Open: an alternative for ARE, not adopted yet: keep it joined to the
   dash but written out, ⠜⠑ (345-15), except where it sequences with
   the following word. The spacing above is what both tables do for

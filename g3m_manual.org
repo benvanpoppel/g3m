@@ -465,7 +465,7 @@ These may usually sequence with the following and the preceding word. Most may s
 | Sign | Word | Between two words     | With the following word only           |
 |------+------+-----------------------+----------------------------------------|
 | ⠆    | be   | it may be good ⠭⠈⠍⠆⠛⠙ | the: be the one ⠆⠮⠐⠕                   |
-| ⠒    | is   | he is good ⠈⠦⠒⠛⠙      | a pronoun, a, an or the: is it so ⠒⠭⠀⠎ |
+| ⠒    | is   | he is good ⠈⠦⠒⠛⠙      | a pronoun, a, an or the: is it so ⠒⠭⠀⠎; or to, even where it does not join the word before: is to be ⠒⠖⠆ |
 | ⠲    | are  | we are here ⠻⠲⠐⠓      | a pronoun, a, an or the: are you ⠲⠽    |
 | ⠖    | to   | go to bed ⠛⠖⠃⠫        | any word: to go ⠖⠛                     |
 | ⠶    | were | we were here ⠻⠶⠐⠓     | no: were you ⠶⠀⠽                       |
@@ -583,7 +583,7 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠐⠫   | why        | W.                            |                                                                                                        |
 | ⠐⠻   | went       | W.                            |                                                                                                        |
 | ⠐⠲   | during     | W.                            |                                                                                                        |
-| ⠐⠢   | entire     | W.; or before ness, ties, ty  |                                                                                                        |
+| ⠐⠢   | entire     | W.; or before ly, ness, ties, ty|                                                                                                        |
 | ⠐⠦   | his        | W.                            |                                                                                                        |
 | ⠐⠬   | until      | W.                            |                                                                                                        |
 | ⠐⠤   | come       | W.                            |                                                                                                        |
@@ -756,7 +756,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠁⠟⠼   | acquisition   |                                                                                                        |                                                                                                                        |
 | ⠁⠞⠛   | altogether    | W.                                                                                                     |                                                                                                                        |
 | ⠁⠧⠘   | Available     |                                                                                                        | Also 'availability' ⠁⠧⠘⠞, 'availabilities' ⠁⠧⠘⠞⠎                                                                     |
-| ⠁⠧⠙   | avoid         |                                                                                                        |                                                                                                                      |
+| ⠁⠧⠙   | avoid         |                                                                                                        | Also 'avoidable' ⠁⠧⠙⠘, the A of -able dropped                                                                        |
 | ⠁⠯⠞   | appoint       |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠧   | approv/e      |                                                                                                        |                                                                                                                        |
 | ⠁⠯⠭   | approximat/e  |                                                                                                        |                                                                                                                        |
@@ -774,6 +774,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠃⠹    | both          | W.                                                                                                     |                                                                                                                        |
 | ⠃⠌    | best          | at the start of a word or after un-; at the end of a word or before -ed, -er, -ers, -ies, -ing, -s, -y |                                                                                                                        |
 | ⠉⠉⠌   | circumstanc/e |                                                                                                        |                                                                                                                        |
+| ⠒⠎⠌   | consist       |                                                                                                        | Also 'consistent' ⠒⠎⠌⠢⠞, 'inconsistent' ⠔⠒⠎⠌⠢⠞                                                                       |
 | ⠉⠙    | could         | W.                                                                                                     | could not ⠉⠙⠝, could it ⠉⠙⠭, it could ⠭⠉⠙; also 'couldn't' ⠉⠙⠄                                                       |
 | ⠉⠍⠱   | comes         | F.                                                                                                     |                                                                                                                        |
 | ⠉⠍⠬   | coming        | F.                                                                                                     |                                                                                                                        |

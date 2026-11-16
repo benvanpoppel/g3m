@@ -46,6 +46,9 @@
 #    quantity word joins the next word as OF does elsewhere; IATE before
 #    -ly (immediately); RESTROOM has no RE prefix; VARIATION is
 #    4-1236-6-3456; AVOID is 1-1236-145; -MATIC is 134-2345-14
+#  - AVOID drops the A of -able (avoidable 1-1236-145-12); CONSIST is
+#    25-234-34; ENTIRE contracts in entirely; IS before TO contracts and
+#    joins it
 #  - WHEREAS is 5-156-1356 and sequences as AS does; where as is spaced;
 #    -eness is 15-56-234 (completeness); FORE alone or starting a word is
 #    45-123456, FURTHER 456-123456, and FURTHEST has no sign
@@ -777,7 +780,7 @@ word enqy 56-15-1345-12345-13456
 match (^|!%a)([rR][eE]|[uU][nN])? enter - 45-26
 joinword entire 5-26-129
 word entire 5-26
-match - entire [tT]([yY]|[iI][eE][sS])|[nN][eE][sS][sS] 5-26
+match - entire [tT]([yY]|[iI][eE][sS])|[nN][eE][sS][sS]|[lL][yY] 5-26
 always environment 26-1236-2345
 word envt 56-15-1345-1236-2345
 always environmental 26-1236-2345-123
@@ -919,6 +922,9 @@ word restroom 1235-15-34-1235-134
 begword restroom 1235-15-34-1235-134
 always variation 4-1236-6-3456
 always avoid 1-1236-145
+# the A of -able dropped, as after REASON (avoidable)
+match - avoida [bB][iI]?[lL]%a 1-1236-145
+always consist 25-234-34
 midendword graph 46-125
 always great 1245-1235-2345
 always group 1245-1234
@@ -1833,6 +1839,8 @@ match %a%_ be\s %a 49-23-149
 match %a%_ has\s %a 49-236-149
 #Is
 match %a%_ is\s %a 49-25-149
+# IS before TO contracts and joins it, even where IS doesn't join the word before
+match ^|!%a is\s [tT][oO](!%a|$) 25
 match ^|!%a is\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 25
 word isn't 25-3
 #To

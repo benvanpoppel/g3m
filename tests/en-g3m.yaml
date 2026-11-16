@@ -200,6 +200,9 @@ tests:
   # AVOID 1-1236-145; RESTROOM without RE; -MATIC 134-2345-14; VARIATION 4-1236-6-3456
   - ['Avoid the restroom; automatically a variation.', '⡁⠧⠙⠀⠮⠗⠑⠌⠗⠍⠆⠀⠡⠞⠕⠍⠞⠉⠇⠸⠀⠁⠀⠈⠧⠠⠼⠲']
 
+  # AVOID drops the A of -able; ENTIRE in entirely; CONSIST 25-234-34; IS before TO contracts and joins it
+  - ['It was unavoidable, entirely consistent; what is to be is to be.', '⡭⠴⠬⠁⠧⠙⠘⠂⠀⠐⠢⠸⠀⠒⠎⠌⠢⠞⠆⠀⠫⠒⠖⠆⠒⠖⠃⠑⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
