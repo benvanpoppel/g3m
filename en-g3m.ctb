@@ -65,6 +65,7 @@
 #    following OF, as the quantity words do
 #  - straight double quotes around a single mark or symbol ("[") are both
 #    plain 2356; the mark keeps its own form
+#  - -iance is I then ANC/E (alliance), and VARI then ANC/E in variance
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1018,6 +1019,8 @@ after consonant match %a iag e[dr]|ing 6-1245
 after consonant midendword ial 6-123
 match %a ialit [yY]|[iI][eE][sS] 24-46
 after consonant midendword ian 6-1345
+# -iance is I then ANC/E, not IAN (alliance 1-123456-24-46-15)
+after consonant match %a ianc [eE] 24-46
 endword iate 6-23456
 match %a iate [lL][yY](!%a|$) 6-23456
 match %a%a[bBdDfFgGlLmMpPtTxX] ic [aA][lL]|[aA][tT][eEiI]|[iI][tT][iIyY]|[lL][yY]|[sS]|!%a|$ 14
@@ -1689,7 +1692,9 @@ always usual 456-136
 
 #V
 match - valu [aAeEiI] 1236-123-e
-match - varia [bBdDnN] 4-1236
+match - varia [bBdD]|[nN](![cC]|$) 4-1236
+# -iance: VARI then ANC/E (variance 4-1236-46-15)
+match - vari [aA][nN][cC][eE] 4-1236
 match - varie [tT] 4-1236
 prfword varied 4-1236-1246
 word varies 4-1236-234

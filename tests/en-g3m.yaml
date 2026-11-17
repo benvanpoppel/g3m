@@ -245,6 +245,9 @@ tests:
   # A straight double quote pair around one mark or symbol is plain on both sides; the mark takes its own form
   - ['Type "[" or "," or "!" then """ and "&".', '⡞⠏⠀⠶⣦⠶⠀⠪⠀⠶⠂⠶⠀⠪⠀⠶⢖⠶⠀⠈⠮⠀⠶⢶⠶⠀⠯⠀⠶⣯⠶⠲']
 
+  # -iance is I then ANC/E, not IAN; in variance VARI then ANC/E
+  - ['An alliance, two appliances, his fiancee, the variance.', '⡂⠁⠿⠊⠨⠑⠂⠀⠞⠺⠕⠀⠁⠯⠇⠊⠨⠱⠂⠀⠐⠦⠋⠊⠨⠑⠑⠂⠀⠮⠈⠧⠨⠑⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

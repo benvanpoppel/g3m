@@ -48,7 +48,8 @@ the space before, FORE not in forest &c., free-standing “, ARE joined
 after a dash), and . . . as an ellipsis, and five more (PROVISION,
 IAG not before -es, FACTO written out, IS unspaced from punctuation
 before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
-sequencing with OF, and plain quotes around a single mark.
+sequencing with OF, plain quotes around a single mark, and -iance as
+I then ANC/E.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3657,6 +3658,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     plain, ⠶; the mark inside takes its own form, escaped if it would
     be anyway: "[" ⠶⣦⠶, "," ⠶⠂⠶, "!" ⠶⢖⠶, """ ⠶⢶⠶. Dot 8 had been
     added to one quote or both, haphazardly (⠶⣦⢶, ⢶⠂⠶).
+  - -iance is I then ANC/E, not IAN then c, e: alliance ⠁⠿⠊⠨⠑ (was
+    ⠁⠿⠠⠝⠉⠑), appliances ⠁⠯⠇⠊⠨⠱, fiancee ⠋⠊⠨⠑⠑. In variance VARI(A)'s
+    ⠈⠧ takes the I: ⠈⠧⠨⠑ (was ⠈⠧⠝⠉⠑). -iancy is unchanged.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

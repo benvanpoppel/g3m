@@ -368,7 +368,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠠⠛    | IAG       | NI.; C~; before ed, er, ing; not -es (marriages ⠍⠜⠗⠊⠁⠛⠱)                                                                                                                                |
 | ⠠⠇    | IAL       | NI.; C~                                                                                                                                                           |
 | ⠠⠍    | IUM       | NI.                                                                                                                                                               |
-| ⠠⠝    | IAN       | NI.; C~                                                                                                                                                           |
+| ⠠⠝    | IAN       | NI.; C~; not in -iance, which is I then ANC/E (alliance ⠁⠿⠊⠨⠑)                                                                                                                                  |
 | ⠠⠗    | ATUR/E    | NI.; followed by the AL sign as URAL is (natural ⠝⠠⠗⠇)                                                                                                            |
 | ⠠⠧    | ATIV/E    | NI.                                                                                                                                                               |
 | ⠠⠾    | IATE      | F.; or before -ly (immediately ⠊⠷⠫⠠⠾⠸)                                                                                                                            |
@@ -614,7 +614,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠈⠚   | join        |                                                                                                                     |                                                                |
 | ⠈⠗   | rang/e      |                                                                                                                     |                                                                |
 | ⠈⠞   | tak/e       |                                                                                                                     |                                                                |
-| ⠈⠧   | vary        | I.                                                                                                                  | Also 'variant' ⠈⠧⠝⠞, 'variety' ⠈⠧⠰, 'varies' ⠈⠧⠎, 'varied' ⠈⠧⠫, 'variation' ⠈⠧⠠⠼ |
+| ⠈⠧   | vary        | I.                                                                                                                  | Also 'variance' ⠈⠧⠨⠑, 'variant' ⠈⠧⠝⠞, 'variety' ⠈⠧⠰, 'varies' ⠈⠧⠎, 'varied' ⠈⠧⠫, 'variation' ⠈⠧⠠⠼ |
 | ⠈⠭   | exact       |                                                                                                                     |                                                                |
 | ⠈⠿   | forc/e      |                                                                                                                     |                                                                |
 | ⠈⠷   | offer       |                                                                                                                     |                                                                |
