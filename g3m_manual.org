@@ -453,7 +453,7 @@ These may freely join the following word, with exceptions marked in the table be
 |------+------+-------------------------------------------------------------------------------------------------------------|
 | ⠯    | and  | and so ⠯⠎                                                                                                   |
 | ⠿    | for  | for me ⠿⠜                                                                                                   |
-| ⠷    | of   | of all ⠷⠸⠁; also sequences with the these preceding word: couple, each, enough, few, much, one and out: one of ⠐⠕⠷; and then sequences with the following word as it does elsewhere: one of them ⠐⠕⠷⠣ |
+| ⠷    | of   | of all ⠷⠸⠁; also sequences with the these preceding word: couple, each, enough, few, less, more, much, one and out: one of ⠐⠕⠷; and then sequences with the following word as it does elsewhere: one of them ⠐⠕⠷⠣ |
 | ⠮    | the  | the dog ⠮⠙⠕⠛; may sequence with a lower prefix (the became ⠮⠆⠸⠤), but not with are, be or is (the are ⠮⠀⠜⠑) |
 | ⠾    | with | with him ⠾⠘⠦                                                                                                |
 | ⠂    | an   | an apple ⠂⠁⠯⠇⠑; written out (⠁⠝) where no word follows                                                      |
@@ -630,6 +630,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠈⠼   | practis/e   |                                                                                                                     |                                                                |
 | ⠈⠼⠉  | practica-   | before l or -bl-/-bil-                                                                                              | e.g. practical ⠈⠼⠉⠇; also 'practicality' ⠈⠼⠉⠨⠽                 |
 | ⠈⠼⠉  | practice    |                                                                                                                     |                                                                |
+| ⠈⠼⠰⠼⠻ | practitioner |                                                                                                                     | 4-3456-56-3456-12456; practitioners ⠈⠼⠰⠼⠻⠎ |
 | ⠘⠁   | appear      |                                                                                                                     |                                                                |
 | ⠘⠃   | bear        |                                                                                                                     |                                                                |
 | ⠘⠉   | clar-       | before ifi, ify, iti, ity                                                                                           | e.g. clarify ⠘⠉⠋                                               |
@@ -1079,7 +1080,7 @@ AND, FOR, OF and WITH keep the space before a word that begins with the lower pr
 
 THE works the other way round. It does join a word with a lower prefix, ⠮⠆⠸⠤ (the became), but it is never joined to the words ARE, BE or IS, which are written out after it with a space on each side: ⠮⠀⠜⠑ (the are).
 
-OF also joins the word before it when that word is COUPLE, EACH, ENOUGH, FEW, MUCH, ONE or OUT: ⠐⠕⠷ (one of), ⠡⠷ (each of), ⠳⠷ (out of).
+OF also joins the word before it when that word is COUPLE, EACH, ENOUGH, FEW, LESS, MORE, MUCH, ONE or OUT: ⠐⠕⠷ (one of), ⠡⠷ (each of), ⠳⠷ (out of), ⠍⠷⠣ (more of them), ⠐⠇⠷⠭ (less of it).
 
 *** An and at
 AN (⠂) and AT (⠄) always join the following word: ⠂⠁⠯⠇⠑ (an apple), ⠄⠓⠍ (at home). Where no word follows them they are written out in letters.

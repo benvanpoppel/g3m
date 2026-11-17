@@ -61,6 +61,8 @@
 #    (marriages); FACTO (de facto) is written out; IS, contracted or not,
 #    is unspaced from punctuation before it (it, is); -plicable, -plicably,
 #    -plicability, -plicabilities drop the I and the A before B
+#  - PRACTITIONER is 4-3456-56-3456-12456; MORE and LESS sequence with a
+#    following OF, as the quantity words do
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1361,6 +1363,7 @@ after vowel midword pp 12346
 match - practicalit [iI][eE][sS]|[yY] 4-3456-14-46
 match - practica [lL]|[bB][iI]?[lL]%a 4-3456-14
 always practice 4-3456-14
+always practitioner 4-3456-56-3456-12456
 match - practis [aAeEiI] 4-3456-e
 match - pren [dDgGnNtT] 1234-1235-26
 match (^|!%a)([cC][oO][mM]|[dDrR][eE]|[iI][mM]|[mM][iI][sS]|[uU][nN])? pre %a%a%a 3456
@@ -1826,8 +1829,8 @@ match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
 
 # Quantity words and 'out' sequence with following 'of':
 # ... and joins the word after, as OF does elsewhere
-match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof\s %a 12356-139
-match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
+match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof\s %a 12356-139
+match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
 
 # Sticky words before 'this' and 'which:
 noback pass4 [@139-0-9]@1456 ?

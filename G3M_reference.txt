@@ -47,7 +47,8 @@ ENTIRELY), and five more (GET(T) -able after FOR, HASN'T/WASN'T keep
 the space before, FORE not in forest &c., free-standing “, ARE joined
 after a dash), and . . . as an ellipsis, and five more (PROVISION,
 IAG not before -es, FACTO written out, IS unspaced from punctuation
-before it, -plicable &c. dropping I).
+before it, -plicable &c. dropping I), PRACTITIONER, and MORE and LESS
+sequencing with OF.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3648,6 +3649,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     forms (§6.3), the A before B goes too: applicable ⠁⠯⠇⠉⠘,
     inexplicably ⠔⠭⠏⠇⠉⠃⠸, applicability ⠁⠯⠇⠉⠘⠞ (application
     ⠁⠯⠇⠉⠠⠼ already dropped its I).
+  - PRACTITIONER is ⠈⠼⠰⠼⠻ (4-3456-56-3456-12456); it was ⠏⠗⠁⠉⠞⠰⠼⠻.
+  - MORE and LESS join the quantity words that sequence with a
+    following OF, which then joins the next word as usual: more of
+    them ⠍⠷⠣, less of it ⠐⠇⠷⠭ (they were ⠍⠀⠷⠣, ⠐⠇⠀⠷⠭).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
