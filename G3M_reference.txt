@@ -47,8 +47,8 @@ ENTIRELY), and five more (GET(T) -able after FOR, HASN'T/WASN'T keep
 the space before, FORE not in forest &c., free-standing “, ARE joined
 after a dash), and . . . as an ellipsis, and five more (PROVISION,
 IAG not before -es, FACTO written out, IS unspaced from punctuation
-before it, -plicable &c. dropping I), PRACTITIONER, and MORE and LESS
-sequencing with OF.
+before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
+sequencing with OF, and plain quotes around a single mark.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3653,6 +3653,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - MORE and LESS join the quantity words that sequence with a
     following OF, which then joins the next word as usual: more of
     them ⠍⠷⠣, less of it ⠐⠇⠷⠭ (they were ⠍⠀⠷⠣, ⠐⠇⠀⠷⠭).
+  - Straight double quotes around a single mark or symbol are both
+    plain, ⠶; the mark inside takes its own form, escaped if it would
+    be anyway: "[" ⠶⣦⠶, "," ⠶⠂⠶, "!" ⠶⢖⠶, """ ⠶⢶⠶. Dot 8 had been
+    added to one quote or both, haphazardly (⠶⣦⢶, ⢶⠂⠶).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

@@ -101,6 +101,8 @@ The fullstop, question mark, exclamation mark, comma, colon, semicolon apostroph
 
 The invariant ascii quotation mark always appears as ⠶, wirrespective of its position. The customary English Braille quotation marks refer, to the open and closing Unicode curly double quotation marks. Where matching single quotation marks appear in print, the Braille signs are fully dropped (⣄⣠).
 
+A pair of straight double quotation marks around a single mark or symbol is plain on both sides, ⠶, and the mark inside takes whatever form it would anyway: ⠶⣦⠶ ("["), ⠶⠂⠶ (","), ⠶⢖⠶ ("!"), ⠶⢶⠶ (""").
+
 A left double quotation mark standing free, with spaces on both sides, is ⠠⠦, since ⠦ alone would read as a word: ⠈⠦⠎⠙⠀⠠⠦⠀⠯⠸⠧ (he said “ and left).
 
 The question mark and the exclamation mark are plain only at the end of a word: straight after a letter or digit, or after closing brackets, braces, parentheses or quotation marks, or other end-of-word punctuation, that follow one, and with no letter or digit next. Marks stacked at the end of a word (? ! . , ; : …) are all plain. Anywhere else the question mark and exclamation mark carry dot 8.

@@ -63,6 +63,8 @@
 #    -plicability, -plicabilities drop the I and the A before B
 #  - PRACTITIONER is 4-3456-56-3456-12456; MORE and LESS sequence with a
 #    following OF, as the quantity words do
+#  - straight double quotes around a single mark or symbol ("[") are both
+#    plain 2356; the mark keeps its own form
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -215,6 +217,10 @@ punctuation " 2356
 # GG); ” standing alone (WAS); . starting a word (./x, as DIS);
 # punctuation between digits (5:15). In a match pattern . is any
 # character, so it is written \x002e; ! and ? can't follow " there.
+# A straight double quote pair around one mark or symbol ("[" ",") is
+# plain on both sides; the mark inside takes its own form
+match ^|!%[a#] " !%[a#_]\x0022(!%[a#]|$) 2356
+match (^|!%[a#])\x0022!%[a#_] " !%[a#]|$ 2356
 match ^|%_ " %_|$ 23568
 match %[a#] " %[.] 2356
 match \x002d " %[a#] 2356

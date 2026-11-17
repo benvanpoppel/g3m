@@ -92,6 +92,10 @@ punctuation " 2356
 # GG); ” standing alone (WAS); . starting a word (./x, as DIS);
 # punctuation between digits (5:15). In a match pattern . is any
 # character, so it is written \x002e; ! and ? can't follow " there.
+# A straight double quote pair around one mark or symbol ("[" ",") is
+# plain on both sides; the mark inside takes its own form
+match ^|!%[a#] " !%[a#_]\x0022(!%[a#]|$) 2356
+match (^|!%[a#])\x0022!%[a#_] " !%[a#]|$ 2356
 match ^|%_ " %_|$ 23568
 match %[a#] " %[.] 2356
 match \x002d " %[a#] 2356
@@ -247,6 +251,8 @@ punctuation ’ 678
 # Three full stops, or the ellipsis character, are 3-3-3
 always ... 3-3-3
 punctuation … 3-3-3
+# ... and so are exactly three spaced apart (. . .), but not a longer run
+noback match ^|![\s.]|(^|![.])%_ \x002e\s\x002e\s\x002e $|![\s.]|%_($|![.]) 3-3-3
 punctuation — 36-36
 match %_+ — %_+ 36-36
 punctuation – 6-36
