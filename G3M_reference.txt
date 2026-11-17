@@ -45,7 +45,9 @@ longer before -ial, STH, OLIV-, OF, IATE, RESTROOM, VARIATION, AVOID,
 -MATIC), and four more (short forms drop -able's a or i, IS before TO, CONSIST,
 ENTIRELY), and five more (GET(T) -able after FOR, HASN'T/WASN'T keep
 the space before, FORE not in forest &c., free-standing “, ARE joined
-after a dash), and . . . as an ellipsis.
+after a dash), and . . . as an ellipsis, and five more (PROVISION,
+IAG not before -es, FACTO written out, IS unspaced from punctuation
+before it, -plicable &c. dropping I).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -427,11 +429,12 @@ rightwards either, with these exceptions:
     word sign; HAS and WERE do not.)
 
 Otherwise IS is spelled out i-s and spaced; ARE, BE, HAS, WAS and
-WERE stay contracted and stand as separate words:
+WERE stay contracted and stand as separate words. After punctuation,
+IS, contracted or not, keeps no space before it (v0.93):
 
   "is happy"                    ⠊⠎⠀⠓⠁⠯⠽
   "is a dog"                    ⠒⠁⠀⠙⠕⠛
-  "yes, is tent"                ⠽⠱⠂⠀⠊⠎⠀⠞⠢⠞
+  "yes, is tent"                ⠽⠱⠂⠊⠎⠀⠞⠢⠞
   "are happy"                   ⠲⠀⠓⠁⠯⠽
   "be happy"                    ⠆⠀⠓⠁⠯⠽
   "was happy"                   ⠴⠀⠓⠁⠯⠽
@@ -3629,6 +3632,22 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     joined form only.
   - Exactly three full stops spaced apart (. . .) are an ellipsis too,
     ⠄⠄⠄: wait . . . then ⠺⠞⠀⠄⠄⠄⠀⠈⠮. Not in a longer run (. . . .).
+  - PROVISION is ⠟⠧⠨⠼ (12345-1236-46-3456), PRO then -VISION (it was
+    ⠏⠗⠕⠧⠨⠼): provisions ⠟⠧⠨⠼⠎, provisional ⠟⠧⠨⠼⠇.
+  - IAG (⠠⠛) is not used before -es: ⠠⠛⠱ was no sign. -iages is
+    written as -iage is, then ES: marriages ⠍⠜⠗⠊⠁⠛⠱ (marriaged and
+    marriaging keep IAG).
+  - FACTO, as in de facto or ipso facto, is written out: ⠙⠑⠀⠋⠁⠉⠞⠕
+    (it was ⠈⠖⠕, FACT then o). factor, factory keep FACT.
+  - IS, contracted or not, is unspaced from punctuation before it
+    (, ; : . ! ? … ) ] } and closing quotes): it, is ⠭⠂⠊⠎; this, is it
+    ⠹⠂⠒⠭; “yes” is ⠦⠽⠱⠴⠊⠎; yes. Is it? ⠽⠱⠲⡒⠭⠦. This replaces the
+    spaced "yes, is tent" of §3.
+  - -plication, -plicable, -plicably, -plicability and -plicabilities
+    are written without the first (or only) I; and, as with short
+    forms (§6.3), the A before B goes too: applicable ⠁⠯⠇⠉⠘,
+    inexplicably ⠔⠭⠏⠇⠉⠃⠸, applicability ⠁⠯⠇⠉⠘⠞ (application
+    ⠁⠯⠇⠉⠠⠼ already dropped its I).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

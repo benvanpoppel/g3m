@@ -57,6 +57,10 @@
 #  - WHEREAS is 5-156-1356 and sequences as AS does; where as is spaced;
 #    -eness is 15-56-234 (completeness); FORE alone or starting a word is
 #    45-123456, FURTHER 456-123456, and FURTHEST has no sign
+#  - PROVISION is 12345-1236-46-3456; IAG (6-1245) not before -es
+#    (marriages); FACTO (de facto) is written out; IS, contracted or not,
+#    is unspaced from punctuation before it (it, is); -plicable, -plicably,
+#    -plicability, -plicabilities drop the I and the A before B
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -828,6 +832,8 @@ always exist 5-1346
 always expect 1346-1234-14-2345
 contraction f
 match - fac [eE]|[iI]([aA][lL]|[nN][gG]) 4-124-e
+# FACTO (de facto, ipso facto) is written out
+word facto 124-1-14-2345-135
 sufword fact 4-235
 midword fact 4-235
 always familiar 124-134-456-345
@@ -999,7 +1005,8 @@ always human 125-134-1345
 #I
 word i 24
 endword ia 6
-after consonant match %a iag e[drs]|ing 6-1245
+# not before -es: 6-1245-156 (marriages) is no sign
+after consonant match %a iag e[dr]|ing 6-1245
 after consonant midendword ial 6-123
 match %a ialit [yY]|[iI][eE][sS] 24-46
 after consonant midendword ian 6-1345
@@ -1327,6 +1334,9 @@ always outsider 4-1256-12456
 always over 5-1236
 
 #P
+# -plicable, -plicably, -plicability, -plicabilities drop the I, and the A
+# before B as short forms do (applicable 1-12346-123-14-45)
+match [pP] lica [bB]([lL][eEyY]|[iI][lL][iI][tT]) 123-14
 match ([cC][oO]|[iI])[mM] pact - 1234-14-2345
 prfword paid 1234-145
 always part 5-1234
@@ -1373,7 +1383,7 @@ word prost 1234-1235-135-34
 match - provid [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-145-e
 match - prov [aA][bB][iIlL]|[eE]|[iI][nN][gG] 1234-1236-e
 before consonant match (^|!%a)(([Cc]o|[Ii])m|[Dd]is|[Rr]e|[Uu]n)? pro %a%a 12345
-always provision 1234-1235-135-1236-46-3456
+always provision 12345-1236-46-3456
 match - purpos [eE]?[aA][bB]|[eEiI] 456-1234-e
 word put 9-1234-19
 endword put 1234
@@ -1865,6 +1875,22 @@ match %a%_ is\s %a 49-25-149
 match ^|!%a is\s [tT][oO](!%a|$) 25
 match ^|!%a is\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 25
 word isn't 25-3
+# IS, contracted or not, is unspaced from punctuation before it (it, is
+# 24-2-24-234): the space goes, as a deleted virtual dot. One rule per mark:
+noback match \x002c \s [iI][sS](!%a|$) f
+noback match \x003b \s [iI][sS](!%a|$) f
+noback match \x003a \s [iI][sS](!%a|$) f
+noback match [.] \s [iI][sS](!%a|$) f
+noback match [!] \s [iI][sS](!%a|$) f
+noback match [?] \s [iI][sS](!%a|$) f
+noback match … \s [iI][sS](!%a|$) f
+noback match \x0029 \s [iI][sS](!%a|$) f
+noback match \x005d \s [iI][sS](!%a|$) f
+noback match \x007d \s [iI][sS](!%a|$) f
+noback match ” \s [iI][sS](!%a|$) f
+noback match ’ \s [iI][sS](!%a|$) f
+noback match \x0022 \s [iI][sS](!%a|$) f
+noback match \x0027 \s [iI][sS](!%a|$) f
 #To
 match %a%_ to\s %a 49-235-149
 #Was
