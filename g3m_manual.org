@@ -717,7 +717,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠐⠗   | right       |                                                                                                                     |                                                                |
 | ⠐⠞   | tim/e       |                                                                                                                     |                                                                |
 | ⠐⠥   | under       |                                                                                                                     |                                                                |
-| ⠐⠧   | over        |                                                                                                                     |                                                                |
+| ⠐⠧   | over        | not in overt, covert, introvert, extrovert, controvert, controversy                                                 | e.g. overt ⠕⠧⠻⠞, controversy ⠒⠞⠗⠕⠧⠻⠎⠽                       |
 | ⠐⠭   | exist       |                                                                                                                     |                                                                |
 | ⠐⠽   | young       |                                                                                                                     |                                                                |
 | ⠐⠵   | ask         | at the start of a word or after over-, un-, under-                                                                  |                                                                |

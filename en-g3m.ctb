@@ -78,6 +78,7 @@
 #  - RE contracts after IR- as after IN- (irrespective 24-1235-246-...), and
 #    CON after IR-RE- and UN-RE- (irreconcilable, unreconstructed)
 #  - REIGN is written out, without RE (reignite keeps it)
+#  - no OVER in overt, covert, introvert, extrovert, controvert, controversy
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1356,6 +1357,10 @@ word outside\sso 4-1256-0-234-19
 word outside\swe 4-1256-0-12456-19
 always outsider 4-1256-12456
 always over 5-1236
+# not in overt, covert, or -vert/-vers- after intro, extro, contro
+# (introvert, controversy): there O, V, then ER
+match (^|!%a)[cC]? over [tT]([lL][yY]|[nN][eE][sS][sS]([eE][sS])?|[sS])?(!%a|$) 135-1236-12456
+match ([iI][nN]|[eE][xX]|[cC][oO][nN])[tT][rR] over [tTsS] 135-1236-12456
 
 #P
 # -plicable, -plicably, -plicability, -plicabilities drop the I, and the A
