@@ -79,6 +79,7 @@
 #    CON after IR-RE- and UN-RE- (irreconcilable, unreconstructed)
 #  - REIGN is written out, without RE (reignite keeps it)
 #  - no OVER in overt, covert, introvert, extrovert, controvert, controversy
+#  - no LIFE before R inside a word (proliferate 12345-123-24-124-12456-...)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1150,6 +1151,8 @@ prfword letting 123-2345-346
 always letter 123-1235
 always level 123-1236-123
 always life 123-124
+# not LIFE before R inside a word (proliferate, fossiliferous): L I F ER
+match %a lifer - 123-24-124-12456
 match (^|!%a)([dD][iI][sS]|[uU][nN])? like (!%a|$) 9-123-19
 contraction l
 match (^|!%a)([uU][nN])? like [lL]([iI]([hH][oO][oO][dD][sS]?|[nN][eE][sS][sS])|[yY]) 123

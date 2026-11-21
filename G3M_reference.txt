@@ -51,8 +51,8 @@ before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
 I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, DESPISE
 and PREMISE spelled, phrases ending in AS sequencing with A and AN,
--able after STOPP, GRAMM and CONTROLL, RE after IR-, REIGN spelled, and
-no OVER in overt, covert and the -vert words.
+-able after STOPP, GRAMM and CONTROLL, RE after IR-, REIGN spelled,
+no OVER in overt, covert and the -vert words, and no LIFE in proliferate.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3700,6 +3700,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     after intro, extro and contro, which aren't OVER: overt ⠕⠧⠻⠞,
     covert ⠉⠕⠧⠻⠞, introvert ⠔⠞⠗⠕⠧⠻⠞, controversy ⠒⠞⠗⠕⠧⠻⠎⠽ (were
     ⠐⠧⠞ &c.). Over- compounds keep it: overtake ⠐⠧⠈⠞, overturn.
+  - LIFE (⠇⠋) is not used before R inside a word, where it isn't the
+    word life: proliferate ⠟⠇⠊⠋⠻⠾ (was ⠟⠇⠋⠗⠾), proliferation
+    ⠟⠇⠊⠋⠻⠠⠼, fossiliferous ⠋⠕⠮⠊⠇⠊⠋⠻⠳⠎. Lifer keeps it: ⠇⠋⠗.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
