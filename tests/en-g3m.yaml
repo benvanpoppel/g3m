@@ -251,6 +251,9 @@ tests:
   # KNOWLEDG/E contracts everywhere: acknowledgment as acknowledgement
   - ['Acknowledgments and acknowledgements to the knowledgeable.', '⡁⠉⠐⠅⠰⠞⠎⠀⠯⠁⠉⠐⠅⠰⠞⠎⠖⠮⠐⠅⠘⠲']
 
+  # A contracted stem drops the EA of -eably, as it drops the A of -ably
+  - ['Knowledgeably, noticeably and receivably.', '⡐⠅⠃⠸⠂⠀⠝⠞⠉⠃⠸⠀⠯⠗⠉⠧⠃⠸⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

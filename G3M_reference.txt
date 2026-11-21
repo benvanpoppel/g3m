@@ -49,7 +49,7 @@ after a dash), and . . . as an ellipsis, and five more (PROVISION,
 IAG not before -es, FACTO written out, IS unspaced from punctuation
 before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
-I then ANC/E, and KNOWLEDG/E everywhere.
+I then ANC/E, KNOWLEDG/E everywhere, and -eably after a stem.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3664,6 +3664,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - KNOWLEDG/E (⠐⠅) contracts everywhere, not only before a, e or i:
     acknowledgment ⠁⠉⠐⠅⠰⠞ (was written out), the same as
     acknowledgement.
+  - A contracted stem drops the EA of -eably, as it already dropped
+    the A of -ably and the vowels of -eable: knowledgeably ⠐⠅⠃⠸ (was
+    ⠐⠅⠂⠃⠸), noticeably ⠝⠞⠉⠃⠸, manageably ⠍⠛⠃⠸.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

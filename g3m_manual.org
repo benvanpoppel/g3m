@@ -200,7 +200,7 @@ A large number of infix and suffix signs are provided that form families based o
 Many contractions stand for a whole word or suffix which may be followed by either another suffix or the letter E. Example: achiev/e, receiv/e, clos/e, organis/e. If such a contraction is followed by an E that is written verbatim is does not get consumed by a following -ed or -er, that E is dropped.\\
 Example: ⠗⠉⠧, ⠗⠉⠧⠫, ⠗⠉⠧⠎, ⠗⠉⠧⠬.
 
-Where such a stem is followed by -able, -eable or -ible (or related forms ending in -bility/bilities), the vowel(s) before the -b are also dropped: ⠗⠉⠧⠘ = receiv(e)able, ⠁⠡⠧⠘⠞ = 'achiev(e)ability'.
+Where such a stem is followed by -able, -eable or -ible (or related forms ending in -bility/bilities), the vowel(s) before the -b are also dropped: ⠗⠉⠧⠘ = receiv(e)able, ⠁⠡⠧⠘⠞ = 'achiev(e)ability'. So too before -ably and -eably: ⠗⠉⠧⠃⠸ (receivably), ⠐⠅⠃⠸ (knowledgeably), ⠝⠞⠉⠃⠸ (noticeably).
 
 The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible), and after FOR, ⠬⠋⠪⠛⠞⠘ (unforgettable), GET being still plain to see.
 

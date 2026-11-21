@@ -67,6 +67,8 @@
 #    plain 2356; the mark keeps its own form
 #  - -iance is I then ANC/E (alliance), and VARI then ANC/E in variance
 #  - KNOWLEDG/E contracts everywhere, not only before a, e, i (acknowledgment)
+#  - a contracted stem drops the EA of -eably, as it drops the A of -ably
+#    (knowledgeably 5-13-12-456, noticeably)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -2782,6 +2784,8 @@ noback pass3 @e-15 ?
 noback pass3 @e-156 @234
 noback pass3 [@e-1]@45 ?
 noback pass3 [@e-2]@45 ?
+# ... and EA before -bly, as A is (knowledgeably 5-13-12-456)
+noback pass3 [@e-2]@12-456 ?
 
 
 # ARE straight after an en or em dash stays joined to it: as its sign,
