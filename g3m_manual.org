@@ -1058,7 +1058,7 @@ The following multi-word phrases may be contracted as follows.
 | ⠵⠺⠇  | as well    |                                   |
 | ⠵⠺⠇⠵ | as well as |                                   |
 
-Phrases ending in AS sequence with the word that follows as AS itself does: ⠎⠇⠛⠵⠭ (so long as it), ⠵⠇⠛⠵⠮ (as long as the), ⠎⠡⠵⠭ (such as it).
+Phrases ending in AS sequence with the word that follows as AS itself does, A and AN included: ⠎⠇⠛⠵⠭ (so long as it), ⠵⠇⠛⠵⠮ (as long as the), ⠎⠡⠵⠭ (such as it), ⠵⠺⠇⠵⠁ (as well as a), ⠎⠡⠵⠁⠝ (such as an).
 
 *** Notes
 Abrove phrases beginning or ending with 'as' will sequence with the preceding or following word, as the case may be, according to the rules for sequencing the word 'as'.
@@ -1119,7 +1119,7 @@ With no word before them, at the start of a passage or after punctuation:
 
 IS is never written as ⠒ on its own. Where it joins nothing it is written out: ⠊⠎⠀⠓⠁⠯⠽ (is happy), ⠞⠀⠊⠎ (that is). Likewise, after THE or INTO the words ARE, BE and IS are written out and spaced.
 
-After punctuation (, ; : . ! ? … ) ] } or a closing quotation mark), IS, contracted or not, keeps no space before it: ⠭⠂⠊⠎ (it, is), ⠹⠂⠒⠭ (this, is it), ⠦⠽⠱⠴⠊⠎ (“yes” is).
+After punctuation (, ; : . ! ? … ) ] } or a closing quotation mark), IS, contracted or not, keeps its space, IS NOT included: ⠭⠂⠀⠊⠎ (it, is), ⠭⠂⠀⠒⠝ (it, is not), ⠦⠽⠱⠴⠀⠊⠎ (“yes” is).
 
 *** Two-cell word signs
 The two-cell word signs listed as [[#non-compoundable][non-compoundable]] join the following word: ⠈⠦⠐⠻ (he went), ⠈⠣⠎⠙ (they said), ⠈⠊⠎ (if so), ⠸⠶⠈⠥ (gave up). INTO (⠔⠖) joins the same way, except before ARE, BE and IS: ⠔⠖⠮ (into the).
