@@ -248,6 +248,9 @@ tests:
   # -iance is I then ANC/E, not IAN; in variance VARI then ANC/E
   - ['An alliance, two appliances, his fiancee, the variance.', '⡂⠁⠿⠊⠨⠑⠂⠀⠞⠺⠕⠀⠁⠯⠇⠊⠨⠱⠂⠀⠐⠦⠋⠊⠨⠑⠑⠂⠀⠮⠈⠧⠨⠑⠲']
 
+  # KNOWLEDG/E contracts everywhere: acknowledgment as acknowledgement
+  - ['Acknowledgments and acknowledgements to the knowledgeable.', '⡁⠉⠐⠅⠰⠞⠎⠀⠯⠁⠉⠐⠅⠰⠞⠎⠖⠮⠐⠅⠘⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

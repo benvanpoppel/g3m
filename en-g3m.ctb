@@ -66,6 +66,7 @@
 #  - straight double quotes around a single mark or symbol ("[") are both
 #    plain 2356; the mark keeps its own form
 #  - -iance is I then ANC/E (alliance), and VARI then ANC/E in variance
+#  - KNOWLEDG/E contracts everywhere, not only before a, e, i (acknowledgment)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -1114,7 +1115,8 @@ joinword knowing 4-13-129
 word knowing 4-13
 midendword knowing 4-13
 word knowingly 4-13-456
-match - knowledg [aAeEiI] 5-13-e
+# KNOWLEDG/E contracts everywhere (acknowledgment)
+match - knowledg - 5-13-e
 prfword known 13-1345
 word knows 13-234
 

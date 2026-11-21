@@ -707,7 +707,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠐⠛   | general     |                                                                                                                     |                                                                |
 | ⠐⠊   | important   |                                                                                                                     |                                                                |
 | ⠐⠊⠨  | importanc-  | before e                                                                                                            | e.g. importance ⠐⠊⠨⠑                                           |
-| ⠐⠅   | knowledg/e  |                                                                                                                     |                                                                |
+| ⠐⠅   | knowledg/e  | anywhere                                                                                                            | e.g. acknowledgment ⠁⠉⠐⠅⠰⠞, as acknowledgement               |
 | ⠐⠇   | less        |                                                                                                                     |                                                                |
 | ⠐⠍   | mother      |                                                                                                                     |                                                                |
 | ⠐⠝   | nam/e       |                                                                                                                     |                                                                |
