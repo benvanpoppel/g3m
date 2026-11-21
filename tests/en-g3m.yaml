@@ -254,6 +254,9 @@ tests:
   # A contracted stem drops the EA of -eably, as it drops the A of -ably
   - ['Knowledgeably, noticeably and receivably.', '⡐⠅⠃⠸⠂⠀⠝⠞⠉⠃⠸⠀⠯⠗⠉⠧⠃⠸⠲']
 
+  # DESPISE is spelled: its I is written out before -ise (§4.1b)
+  - ['They despise it and despised him.', '⡈⠣⠙⠱⠏⠊⠵⠀⠭⠯⠙⠱⠏⠊⠎⠫⠀⠘⠦⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

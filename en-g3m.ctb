@@ -67,6 +67,7 @@
 #    plain 2356; the mark keeps its own form
 #  - -iance is I then ANC/E (alliance), and VARI then ANC/E in variance
 #  - KNOWLEDG/E contracts everywhere, not only before a, e, i (acknowledgment)
+#  - despise is spelled, its I written out before -ise (§4.1b)
 #  - a contracted stem drops the EA of -eably, as it drops the A of -ably
 #    (knowledgeably 5-13-12-456, noticeably)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -1387,6 +1388,8 @@ always prett 1234-1235-15-23456
 always prevent 5-3456
 match ^|!%a priz [eEiI] =
 match (^|!%a|%a) pri [sS][aAeEiI] 1234-1235-24
+# despise: its -ise is part of the word, so PI is written out (§4.1b)
+match [dD][eE][sS] pi [sS][aAeEiI] =
 always prior 1234-1235-1235
 match - proba [bB][iIlL]%a 12345
 sufword proceed 456-1246

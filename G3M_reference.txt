@@ -49,7 +49,8 @@ after a dash), and . . . as an ellipsis, and five more (PROVISION,
 IAG not before -es, FACTO written out, IS unspaced from punctuation
 before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
-I then ANC/E, KNOWLEDG/E everywhere, and -eably after a stem.
+I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, and DESPISE
+spelled.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -738,6 +739,7 @@ too (I am. ⡊⠂⠲).
       promi → promise, compromise (longer stem, not just "mi", so it
               doesn't also swallow premise/demise)
       mi   → premise, demise
+      pi   → despise (after DES only; v0.93)
       wi   → wise and the whole -wise compound family (otherwise,
              likewise, clockwise, crosswise, streetwise, etc.)
       ri   → rise, arise, cerise
@@ -3667,6 +3669,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - A contracted stem drops the EA of -eably, as it already dropped
     the A of -ably and the vowels of -eable: knowledgeably ⠐⠅⠃⠸ (was
     ⠐⠅⠂⠃⠸), noticeably ⠝⠞⠉⠃⠸, manageably ⠍⠛⠃⠸.
+  - DESPISE joins the -ise exception catalogue (§4.1b): its I is
+    written out, despise ⠙⠱⠏⠊⠵, despised ⠙⠱⠏⠊⠎⠫ (was ⠙⠱⠏⠵, read as
+    desp + -ise).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
