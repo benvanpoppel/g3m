@@ -50,7 +50,8 @@ IAG not before -es, FACTO written out, IS spaced from punctuation
 before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
 I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, DESPISE
-and PREMISE spelled, and phrases ending in AS sequencing with A and AN.
+and PREMISE spelled, phrases ending in AS sequencing with A and AN,
+and -able after STOPP, GRAMM and CONTROLL.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3681,6 +3682,11 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     just as AS does, joining A and AN as well as THE &c.: as well as a
     ⠵⠺⠇⠵⠁, such as an ⠎⠡⠵⠁⠝ (were spaced), and like AS keep the space
     before AN and a consonant.
+  - A short form's doubled-consonant form (STOPP, GRAMM, CONTROLL, as
+    GETT already did) drops -able's A too: unstoppable ⠬⠌⠏⠘ (was
+    ⠬⠌⠏⠁⠘), programmable ⠟⠛⠗⠍⠘, reprogrammable ⠪⠟⠛⠗⠍⠘, controllably
+    ⠐⠒⠃⠸. PRO- (and RE-PRO-, UN-PRO-) joins the prefixes that may come
+    before a short form here.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

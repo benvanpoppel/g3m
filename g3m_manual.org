@@ -202,7 +202,7 @@ Example: ⠗⠉⠧, ⠗⠉⠧⠫, ⠗⠉⠧⠎, ⠗⠉⠧⠬.
 
 Where such a stem is followed by -able, -eable or -ible (or related forms ending in -bility/bilities), the vowel(s) before the -b are also dropped: ⠗⠉⠧⠘ = receiv(e)able, ⠁⠡⠧⠘⠞ = 'achiev(e)ability'. So too before -ably and -eably: ⠗⠉⠧⠃⠸ (receivably), ⠐⠅⠃⠸ (knowledgeably), ⠝⠞⠉⠃⠸ (noticeably).
 
-The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible), and after FOR, ⠬⠋⠪⠛⠞⠘ (unforgettable), GET being still plain to see.
+The same goes for any short form, whether a compoundable two-cell word sign or a multi-cell abbreviation: followed by -able, -ably, -ability or -abilities, or the same with i (-ible, -ibly, -ibility, -ibilities), it drops that a or i: ⠙⠏⠘ (dependable), ⠙⠏⠃⠸ (dependably), ⠙⠋⠘ (definable), ⠗⠙⠘ (readable), ⠘⠒⠘ (considerable), ⠈⠿⠘ (forcible), and after FOR, ⠬⠋⠪⠛⠞⠘ (unforgettable), GET being still plain to see. A short form's doubled-consonant form does the same: ⠬⠌⠏⠘ (unstoppable), ⠟⠛⠗⠍⠘ (programmable), ⠐⠒⠃⠸ (controllably).
 
 In the same way, -plication, -plicable, -plicably, -plicability and -plicabilities are written without their first (or only) I, and the A before B goes too: ⠁⠯⠇⠉⠠⠼ (application), ⠁⠯⠇⠉⠘ (applicable), ⠔⠭⠏⠇⠉⠃⠸ (inexplicably), ⠁⠯⠇⠉⠘⠞ (applicability).
 
