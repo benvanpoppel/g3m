@@ -75,6 +75,8 @@
 #  - STOPP, GRAMM and CONTROLL (the doubled forms) drop -able's A as their
 #    short forms do (unstoppable, programmable, controllably); PRO-,
 #    RE-PRO- and UN-PRO- may come before a short form there
+#  - RE contracts after IR- as after IN- (irrespective 24-1235-246-...), and
+#    CON after IR-RE- and UN-RE- (irreconcilable, unreconstructed)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
 #    can't combine with capsnocont and dot-7 capitals
 
@@ -714,7 +716,7 @@ endword come 14-134
 always newcomer 1345-2456-14-134-12456
 prfword comes 14-134-156
 prfword coming 14-134-346
-match (^|!%a)([dDrR][eE]|[dDmM][iI][sS]|[iIuU][nN])? con [cCdDfFgGjJnNrRsStTvV]%a%a 259
+match (^|!%a)([dDrR][eE]|[dDmM][iI][sS]|[iIuU][nN]|[iI][rR][rR][eE]|[uU][nN][rR][eE])? con [cCdDfFgGjJnNrRsStTvV]%a%a 259
 match - conceiv [aAeEiI] 25-14-1236-e
 word concv 56-14-135-1345-14-1236
 word concvs 56-14-135-1345-14-1236-234
@@ -1493,7 +1495,8 @@ always response 45-1235-1356
 match - responsiv [eEiI] 45-1235-234-1236-e
 match - responsi [bB][iI]?[lL] 45-1235-234
 match - rest [sS]|[iI]([nN][gG]|[vV]|[tT][uU][tT])|!%a|$ 1235-15-34
-match (^|!%a)([dDmM][iI][sS]|[iIuU][nN])? re %a%a%a 246
+# RE after DIS-, MIS-, IN-, UN- and IR- (irrespective)
+match (^|!%a)([dDmM][iI][sS]|[iIuU][nN]|[iI][rR])? re %a%a%a 246
 begword rever 246-1236-12456
 always revision 246-1236-46-3456
 match (^|!%a|%a) ri [sS][aAeEiI] 1235-24

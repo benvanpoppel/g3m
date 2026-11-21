@@ -251,7 +251,7 @@ The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ (and, ⠷ of, 
 | ⠎⠃  | SUB     | NF., but before a hyphen and a word (sub-heading ⠎⠃⠤⠓⠂⠙⠬)                                                                    |
 | ⠭   | EX      | before two or more letters; I. or after in-, sub-, un-                                                                       |
 | ⠳   | OUT     | I.                                                                                                                           |
-| ⠪   | RE      | before three or more letters; I. or after dis-, in-, mis-, un-; not in restroom (⠗⠑⠌⠗⠍) |
+| ⠪   | RE      | before three or more letters; I. or after dis-, in-, ir-, mis-, un- (irrespective ⠊⠗⠪⠣⠉⠞⠧); not in restroom (⠗⠑⠌⠗⠍) |
 | ⠆   | BE      | I. before the stems in its list (becalm, bedevil, befriend, behead, bemoan, bespoke ...), and in belie(d, s); also after un- |
 | ⠒   | CON     | before c, d, f, g, j, n, r, s, t or v and two more letters; I. or after de-, dis-, in-, mis-, re-, un-                       |
 | ⠲   | DIS     | I.                                                                                                                           |

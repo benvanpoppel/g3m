@@ -51,7 +51,7 @@ before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
 I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, DESPISE
 and PREMISE spelled, phrases ending in AS sequencing with A and AN,
-and -able after STOPP, GRAMM and CONTROLL.
+-able after STOPP, GRAMM and CONTROLL, and RE after IR-.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3687,6 +3687,11 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠬⠌⠏⠁⠘), programmable ⠟⠛⠗⠍⠘, reprogrammable ⠪⠟⠛⠗⠍⠘, controllably
     ⠐⠒⠃⠸. PRO- (and RE-PRO-, UN-PRO-) joins the prefixes that may come
     before a short form here.
+  - RE (⠪) contracts after IR- as after IN-, so the rest of the word
+    contracts as it does without IR-: irrespective ⠊⠗⠪⠣⠉⠞⠧ (was
+    ⠊⠗⠗⠱⠏⠑⠉⠞⠧), irregular ⠊⠗⠪⠛⠥⠇⠜, irreversible ⠊⠗⠪⠧⠻⠎⠊⠘. CON
+    contracts after IR-RE- and UN-RE- as after RE-: irreconcilable
+    ⠊⠗⠪⠒⠉⠊⠇⠁⠘, unreconstructed ⠬⠪⠒⠌⠗⠉⠞⠫.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
