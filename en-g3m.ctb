@@ -67,7 +67,7 @@
 #    plain 2356; the mark keeps its own form
 #  - -iance is I then ANC/E (alliance), and VARI then ANC/E in variance
 #  - KNOWLEDG/E contracts everywhere, not only before a, e, i (acknowledgment)
-#  - despise is spelled, its I written out before -ise (§4.1b)
+#  - despise and premise are spelled, their I written out before -ise (§4.1b)
 #  - a contracted stem drops the EA of -eably, as it drops the A of -ably
 #    (knowledgeably 5-13-12-456, noticeably)
 #  - not done here: the capital phrase indicator (§1.2), which liblouis
@@ -1212,7 +1212,7 @@ word miss 134-24-2346
 before vowely begword miss 134-24-2346
 match ^|!%a mist ([iI]([lL][yY]|[nN][eE][sS][sS])|[sSyY]|[rR][eE][sS][sS]|[eE][rR])?(!%a|$) 134-24-34
 match ^|!%a miser ([aA][bB][lL][eE]|[iI][eE][sS]|[sSyY])? 134-24-234-12456
-match ([cC][oO][mM])?[pP][rR][oO]|[dD][eE]|[sS][uU][rR] mi [sS][aAeEiI] =
+match ([cC][oO][mM])?[pP][rR][oO]|[pP][rR][eE]|[dD][eE]|[sS][uU][rR] mi [sS][aAeEiI] =
 after vowel midendword mm 12356
 always monsoon =
 always month 134-1456

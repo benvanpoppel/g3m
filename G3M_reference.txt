@@ -50,7 +50,7 @@ IAG not before -es, FACTO written out, IS unspaced from punctuation
 before it, -plicable &c. dropping I), PRACTITIONER, MORE and LESS
 sequencing with OF, plain quotes around a single mark, -iance as
 I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, and DESPISE
-spelled.
+and PREMISE spelled.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3672,6 +3672,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - DESPISE joins the -ise exception catalogue (§4.1b): its I is
     written out, despise ⠙⠱⠏⠊⠵, despised ⠙⠱⠏⠊⠎⠫ (was ⠙⠱⠏⠵, read as
     desp + -ise).
+  - PREMISE is spelled too, as this section always intended (mi): the
+    PRE sign had kept the MI rule from firing. premise ⠼⠍⠊⠵, premises
+    ⠼⠍⠊⠎⠱ (was ⠼⠍⠵).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
