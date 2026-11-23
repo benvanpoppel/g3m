@@ -10,8 +10,11 @@
 #    [dlst] ure missed "Sure")
 #  - friend contracts except before ed or ing
 #  - cess after pro contracts ([PP]r[eo] was meant to be [Pp]r[eo])
-#  - ’ between letters is the apostrophe; elsewhere it is the closing
-#    single quote (correct used $a, any character, for $l, a letter)
+#  - ’ is the apostrophe (3) before a letter or digit, after a space, and
+#    after s or in unless it closes an open quote; elsewhere it is the
+#    closing single quote (correct used $a, any character, for $l, a letter)
+#  - letters straight after a digit have no contractions and no letter
+#    sign (4chan, 15th, 3m); before a digit they contract (fish2)
 #  - no letter sign on a letter joined to a word by an apostrophe
 #  - "I am" alone is 24-2
 #  - -ural is -ure then -al, 1235-123 (§4.3, §4.5)
@@ -133,7 +136,35 @@
 include unicode.dis
 include spaces.uti
 
-noback correct $l["’"]$l "'"
+# Whatever print uses as an apostrophe is 3; ’ is the closing single
+# quote 678 only where it closes a quote (§2). Before a letter or digit,
+# or after a space, it is an apostrophe (it’s, ’tis, ’90s). At a word's
+# end it closes, even with no ‘ on this line, unless it follows s or in
+# (dogs’, goin’): those close only a ‘ that is open (#1 counts them)
+# with no other ’ in the next three words to close it.
+attribute ess sS
+attribute eye iI
+attribute enn nN
+noback correct ["‘"] *#1+
+noback correct ["’"]$l "'"
+noback correct ["’"]$d "'"
+noback correct `["’"] "'"
+noback correct $s["’"] "'"
+noback correct #1>0%ess["’"]$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%ess["’"]$s$l1-30"’"~ "'"
+noback correct #1>0%ess["’"]$s$l1-30$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%ess["’"]$s$l1-30$s$l1-30"’"~ "'"
+noback correct #1>0%ess["’"]$s$l1-30$s$l1-30$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%ess["’"]$s$l1-30$s$l1-30$s$l1-30"’"~ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30"’"~ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30$s$l1-30"’"~ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30$s$l1-30$s$l1-30"’"!$ld_ "'"
+noback correct #1>0%eye%enn["’"]$s$l1-30$s$l1-30$s$l1-30"’"~ "'"
+noback correct #1>0["’"] *#1-
+noback correct #1=0%ess["’"] "'"
+noback correct #1=0%eye%enn["’"] "'"
 noback correct "ﬀ" "ff"
 noback correct "ﬃ" "ffi"
 noback correct "ﬄ" "ffl"
@@ -148,6 +179,9 @@ noback correct "ĳ" "ij"
 # character without taking it.
 attribute cons bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ
 attribute lcons bcdfghjklmnpqrstvwxz
+# No contractions, and no letter sign, in letters straight after a digit
+# (4chan 1458-14-125-1-1345, 15th, 3m). Before a digit they stay (fish2).
+noback context _$d[$l1-30] *
 noback context _2$l"'"[%cons%lcons1-30]!$l_ *
 noback context _2$l"'"[%cons%lcons1-30]~ *
 noback context `[%cons%lcons1-30]!$l_ @56*
@@ -215,6 +249,7 @@ letsign 56
 noletsign aA
 noletsign iI
 noletsignafter '’
+noletsignbefore 0123456789
 
 # Single printing characters:
 punctuation ! 235

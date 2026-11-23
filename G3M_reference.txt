@@ -129,6 +129,11 @@ Numerals are letters a–j with dot 8 added — no numeric indicator,
 no terminator. a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=8, i=9, j=0.
   1 ⢁   2 ⢃   3 ⢉   4 ⢙   5 ⢑   6 ⢋   7 ⢛   8 ⢓   9 ⢊   0 ⢚
 
+Letters straight after a digit are written out, with no contractions
+and no letter sign: 4chan ⢙⠉⠓⠁⠝, 15th ⢁⢑⠞⠓, 2nd ⢃⠝⠙, 3m ⢉⠍, 3more
+⢉⠍⠕⠗⠑, 4x4 ⢙⠭⢙. Before a digit they contract as usual: fish2 ⠋⠊⠩⢃,
+and after it the letters are written out again: fish2more ⠋⠊⠩⢃⠍⠕⠗⠑.
+
 1.4 Emphasis (4568)
 ---------------------
 One indicator, ⢸ (4568), for italic, underline and bold alike.
@@ -207,9 +212,21 @@ for the same input.
 The single curly quotes are the double curly quotes dropped one row
 of the cell: ⠦ (236) becomes ⣄ (378) and ⠴ (356) becomes ⣠ (678).
 The pairing is deliberate; the two sizes read as one shape at two
-heights. A curly apostrophe between two letters (it’s) is first
-normalised to the plain apostrophe ⠄, so ⣠ only ever appears as a
-closing single quote.
+heights.
+
+⠄ is the apostrophe, whatever print character is used for it: shortened
+negatives, possessives, 'tis and 'twas. ⣠ only ever appears as a closing
+single quote. Print uses ’ for both, so:
+  - before a letter or digit, or after a space, ’ is the apostrophe:
+    it’s ⠭⠄⠎, ’tis ⠄⠞⠊⠎, the ’90s ⠮⠀⠄⢊⢚⠎;
+  - at the end of a word it is the closing quote, even with no ‘ on the
+    same line, since a quotation can run across lines: wonder?’ ⠺⠕⠝⠙⠻⠦⣠;
+  - except after s or in (dogs’ bones ⠙⠕⠛⠎⠄⠀⠃⠐⠕⠎, goin’), where it is
+    the apostrophe unless a ‘ is open and no later ’ could close it:
+    ‘dogs’ ⣄⠙⠕⠛⠎⣠, ‘the dogs’ bones’ ⣄⠮⠙⠕⠛⠎⠄⠀⠃⠐⠕⠎⣠.
+This is a judgement from the print and can be wrong: a quotation opened
+on an earlier line and ending in s’ or in’ is written ⠄. The liblouis
+table looks for that later ’ only in the next three words.
 
 Anything not listed is left to the transcriber's discretion. The
 punctuation set above covers essentially all ASCII punctuation, so
@@ -3703,6 +3720,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - LIFE (⠇⠋) is not used before R inside a word, where it isn't the
     word life: proliferate ⠟⠇⠊⠋⠻⠾ (was ⠟⠇⠋⠗⠾), proliferation
     ⠟⠇⠊⠋⠻⠠⠼, fossiliferous ⠋⠕⠮⠊⠇⠊⠋⠻⠳⠎. Lifer keeps it: ⠇⠋⠗.
+  - Letters straight after a digit are written out, with no contractions
+    and no letter sign (§1.3): 4chan ⢙⠉⠓⠁⠝ (was ⢙⠰⠡⠁⠝), 15th ⢁⢑⠞⠓ (was
+    ⢁⢑⠹), 3more ⢉⠍⠕⠗⠑, so that 3m ⢉⠍ and 3more differ.
+  - ⠄ is the apostrophe whatever print uses for it, and ⣠ only closes
+    a quote (§2): dogs’ bones ⠙⠕⠛⠎⠄⠀⠃⠐⠕⠎ (was ⠙⠕⠛⠎⣠⠀⠃⠐⠕⠎), ’tis ⠄⠞⠊⠎
+    (was ⣠⠞⠊⠎), the ’90s ⠮⠀⠄⢊⢚⠎.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
