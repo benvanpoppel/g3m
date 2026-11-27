@@ -294,6 +294,9 @@ tests:
   # No LIFE before R inside a word (proliferate); lifer keeps it
   - ['Weapons proliferate; nonproliferation, fossiliferous rock, a lifer for life.', '⡺⠂⠏⠕⠝⠎⠀⠟⠇⠊⠋⠻⠾⠆⠀⠝⠕⠝⠏⠗⠕⠇⠊⠋⠻⠠⠼⠂⠀⠋⠕⠮⠊⠇⠊⠋⠻⠳⠎⠀⠗⠕⠉⠅⠂⠀⠁⠀⠇⠋⠗⠀⠿⠇⠋⠲']
 
+  # WHOMEVER is WH M EVER, like whom and whomsoever; whoever keeps its O
+  - ['Ask whomever you like, or whoever comes.', '⡐⠵⠀⠱⠍⠐⠑⠀⠽⠀⠇⠂⠀⠪⠀⠱⠕⠐⠑⠀⠉⠍⠱⠲']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
