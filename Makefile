@@ -13,7 +13,7 @@
 DOT_HOME ?= $(HOME)/.dot.d
 DEST = $(DOT_HOME)/tables
 TABLES = en-g3m.ctb en-g3m-verbatim.ctb en-ueb-g2-g3m.ctb
-LIBLOUIS ?= ../liblouis
+LIBLOUIS ?= $(abspath ../liblouis)
 
 install:
 	mkdir -p $(DEST)
