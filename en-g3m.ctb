@@ -620,6 +620,13 @@ match (^|!%a)([oO][vV][eE][rR]|[uU][nN]([dD][eE][rR])?)? ask - 5-1356
 match - assiz [eE] 1-2346-24-1356
 joinword at 3
 after consonant midendword ate 23456
+# The dot-6 family is -ATE and an ending (§4.8), so not where the A
+# belongs to OA (floating, boater, coated) - no word has -ATE after O -
+# nor in EAT (eating, eater): there the letters, then the usual ending.
+midendword oated 135-1-2345-1246
+midendword oater 135-1-2345-12456
+midendword oating 135-1-2345-346
+begword eat 15-1-2345
 midendword ated 6-1246
 midendword ater 6-12456
 endword ates 6-156
