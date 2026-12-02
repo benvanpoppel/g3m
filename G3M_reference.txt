@@ -52,7 +52,10 @@ sequencing with OF, plain quotes around a single mark, -iance as
 I then ANC/E, KNOWLEDG/E everywhere, -eably after a stem, DESPISE
 and PREMISE spelled, phrases ending in AS sequencing with A and AN,
 -able after STOPP, GRAMM and CONTROLL, RE after IR-, REIGN spelled,
-no OVER in overt, covert and the -vert words, and no LIFE in proliferate.
+no OVER in overt, covert and the -vert words, no LIFE in proliferate,
+no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
+DURE alone written out (§6.1e), and braille in the print quoted
+between full cells, ⣿ (§2).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -289,6 +292,13 @@ manual's Other Printing Characters. ARE written as its sign, ⠲, also
 the full stop, straight after either is spaced from it: so – are we?
 ⠎⠠⠤⠀⠲⠻⠦, x—are you ⠰⠭⠤⠤⠀⠲⠽. Where ARE isn't contracted it stays
 joined: x–are ⠰⠭⠠⠤⠜⠑, x – area ⠰⠭⠠⠤⠜⠑⠁.
+
+Braille quoted in print (v0.93): braille characters are written as
+themselves, each run of them between full cells, ⣿ (dots 1-8), which
+G3M uses for nothing else: see ⠞⠁⠃ here ⠎⠑⠑⠀⣿⠞⠁⠃⣿⠀⠐⠓, x⠁y
+⠰⠭⣿⠁⣿⠰⠽. The blank cell ⠀ is part of a run. Reading back, what lies
+between two full cells is taken as it stands, so a ⣿ inside quoted
+braille can't be told from the end of the quote.
 
 Implementation note on the hyphen: the table defines it twice, as
 `punctuation - 36` and `hyphen - 36`, and both lines are needed.
@@ -1316,12 +1326,21 @@ same purpose (§10, v0.88).
 Any cluster of two or more consonants standing alone (no a, e, i,
 o, u or y) takes the letter sign and is written letter for letter,
 since it could otherwise be read as a contraction: gh ⠰⠛⠓ (not
-THEM), bg ⠰⠃⠛ (not BEGIN), Mr. ⠰⡍⠗⠲, hmm ⠰⠓⠍⠍, nth ⠰⠝⠞⠓.
-Standing alone allows punctuation and 's: Mr's ⠰⡍⠗⠄⠎, bb's
-⠰⠃⠃⠄⠎; but a cluster joined to a word by an apostrophe is part of
+THEM), bg ⠰⠃⠛ (not BEGIN), hmm ⠰⠓⠍⠍, nth ⠰⠝⠞⠓, Lt ⠰⡇⠞ (not
+LET). Standing alone allows punctuation and 's: bb's ⠰⠃⠃⠄⠎,
+Lt's ⠰⡇⠞⠄⠎; but a cluster joined to a word by an apostrophe is part of
 it (they'll ⠈⠣⠄⠇⠇). A word in capitals is uncontracted anyway and
 takes none (TV ⡞⡧). (The liblouis table does this with six context
 rules on a class of consonants, so any cluster is covered.)
+
+The titles Mr, Mrs, Ms, Mx, St and Rt take no letter sign, since
+without it they read as no sign: Mr. Smith ⡍⠗⠲⠀⡎⠍⠊⠹, Mrs ⡍⠗⠎, Mr's
+⡍⠗⠄⠎, St Paul ⡎⠞⠀⡏⠁⠥⠇. Nor does Dr, too frequent to carry one: Dr
+⡙⠗, Dr's ⡙⠗⠄⠎. DURE as a word of its own is written out instead
+(§6.4). The other titles that are clusters keep it, because they
+spell a contraction: Fr ⠰⡋⠗ (FRIEND), Sr ⠰⡎⠗ (SURE), Lt ⠰⡇⠞ (LET),
+Cpl ⠰⡉⠏⠇ (COUPLE), and Jr, Snr, Jnr, Sgt and Pvt, which read as runs
+of signs.
 
 6.1b SOME-/EVERY- + ONE/WHERE
 ------------------------------------
@@ -1462,6 +1481,8 @@ result would read as another word:
   broom ⠃⠗⠕⠕⠍
   pointe ⠏⠕⠊⠝⠞⠑   (with POINT it would read POINT + e; pointed
                   still contracts, ⠏⠞⠫)
+  dure ⠙⠥⠗⠑      (as a word of its own; ⡙⠗ is Dr, §6.1e. Endure
+                  keeps -ure, ⠢⠙⠗)
 Compounds and inflections follow: bridegroom, grooming, pointes.
 
 6.3 The stem rule
@@ -3726,6 +3747,15 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - ⠄ is the apostrophe whatever print uses for it, and ⣠ only closes
     a quote (§2): dogs’ bones ⠙⠕⠛⠎⠄⠀⠃⠐⠕⠎ (was ⠙⠕⠛⠎⣠⠀⠃⠐⠕⠎), ’tis ⠄⠞⠊⠎
     (was ⣠⠞⠊⠎), the ’90s ⠮⠀⠄⢊⢚⠎.
+  - The titles Mr, Mrs, Ms, Mx, St and Rt take no letter sign, as
+    nothing else reads ⡍⠗ and so on (§6.1e): Mrs ⡍⠗⠎ (was ⠰⡍⠗⠎),
+    Mr. ⡍⠗⠲, St ⡎⠞. Dr, too frequent for one, takes none either: Dr
+    ⡙⠗ (was ⠰⡙⠗), and DURE as a word of its own is written out,
+    ⠙⠥⠗⠑ (§6.4). Fr, Sr, Lt, Cpl, Jr, Snr, Jnr, Sgt and Pvt keep it:
+    ⡋⠗ is FRIEND, ⡎⠗ SURE, ⡇⠞ LET, ⡉⠏⠇ COUPLE.
+  - Braille characters in the print are written as themselves, each
+    run between full cells (§2): see ⠞⠁⠃ here ⠎⠑⠑⠀⣿⠞⠁⠃⣿⠀⠐⠓ (was
+    liblouis's escape, ⠄⣡⠭⢃⢓⢁⠑⠄ and so on, for each character).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

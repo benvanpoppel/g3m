@@ -20,8 +20,11 @@
 #  - -ural is -ure then -al, 1235-123 (§4.3, §4.5)
 #  - -ologies is 46-1245-234; groom, broom and pointe are written out;
 #    -ure after l only in failure; sgh alone takes the letter sign
-#  - consonant clusters standing alone take the letter sign (Mr, gh),
-#    by context rules on a consonant class
+#  - consonant clusters standing alone take the letter sign (gh, Lt),
+#    by context rules on a consonant class, but not the titles Mr, Mrs,
+#    Ms, Mx, St, Rt and Dr; dure alone is written out
+#  - braille characters are written as themselves, each run between
+#    full cells (12345678)
 #  - letter strings taking the letter sign are word rules, not
 #    contraction ones, so all-capital TV and AG stay as they are
 #  - 'll joined by an apostrophe takes no letter sign (they'll)
@@ -184,11 +187,310 @@ attribute lcons bcdfghjklmnpqrstvwxz
 noback context _$d[$l1-30] *
 noback context _2$l"'"[%cons%lcons1-30]!$l_ *
 noback context _2$l"'"[%cons%lcons1-30]~ *
+# Titles that read as no sign take no letter sign (§6.1e): Mr, Mrs,
+# Ms, Mx, St, Rt, and Dr (DURE alone is written out), and the same in
+# lower case. Fr, Sr, Lt and the like keep it (FRIEND, SURE, LET).
+# These come first, so they win. In capitals (MR) the cluster rules
+# below already give none.
+attribute td dD
+attribute tm mM
+attribute tr rR
+attribute ts sS
+noback context `[%tm"r"]!$l_ *
+noback context `[%tm"r"]~ *
+noback context _!$ld[%tm"r"]!$l_ *
+noback context _!$ld[%tm"r"]~ *
+noback context `[%tm"rs"]!$l_ *
+noback context `[%tm"rs"]~ *
+noback context _!$ld[%tm"rs"]!$l_ *
+noback context _!$ld[%tm"rs"]~ *
+noback context `[%tm"s"]!$l_ *
+noback context `[%tm"s"]~ *
+noback context _!$ld[%tm"s"]!$l_ *
+noback context _!$ld[%tm"s"]~ *
+noback context `[%tm"x"]!$l_ *
+noback context `[%tm"x"]~ *
+noback context _!$ld[%tm"x"]!$l_ *
+noback context _!$ld[%tm"x"]~ *
+noback context `[%ts"t"]!$l_ *
+noback context `[%ts"t"]~ *
+noback context _!$ld[%ts"t"]!$l_ *
+noback context _!$ld[%ts"t"]~ *
+noback context `[%tr"t"]!$l_ *
+noback context `[%tr"t"]~ *
+noback context _!$ld[%tr"t"]!$l_ *
+noback context _!$ld[%tr"t"]~ *
+noback context `[%td"r"]!$l_ *
+noback context `[%td"r"]~ *
+noback context _!$ld[%td"r"]!$l_ *
+noback context _!$ld[%td"r"]~ *
 noback context `[%cons%lcons1-30]!$l_ @56*
 noback context `[%cons%lcons1-30]~ @56*
 noback context _!$ld[%cons%lcons1-30]!$l_ @56*
 noback context _!$ld[%cons%lcons1-30]~ @56*
 
+
+# Braille characters in the print are written as themselves, each run
+# between full cells: the cells \x281e\x2801\x2803 in a sentence are
+# 12345678-2345-1-12-12345678 (§2).
+attribute brl \x2800\x2801\x2802\x2803\x2804\x2805\x2806\x2807\x2808\x2809\x280a\x280b\x280c\x280d\x280e\x280f\x2810\x2811\x2812\x2813\x2814\x2815\x2816\x2817\x2818\x2819\x281a\x281b\x281c\x281d\x281e\x281f\x2820\x2821\x2822\x2823\x2824\x2825\x2826\x2827\x2828\x2829\x282a\x282b\x282c\x282d\x282e\x282f\x2830\x2831\x2832\x2833\x2834\x2835\x2836\x2837\x2838\x2839\x283a\x283b\x283c\x283d\x283e\x283f\x2840\x2841\x2842\x2843\x2844\x2845\x2846\x2847\x2848\x2849\x284a\x284b\x284c\x284d\x284e\x284f\x2850\x2851\x2852\x2853\x2854\x2855\x2856\x2857\x2858\x2859\x285a\x285b\x285c\x285d\x285e\x285f\x2860\x2861\x2862\x2863\x2864\x2865\x2866\x2867\x2868\x2869\x286a\x286b\x286c\x286d\x286e\x286f\x2870\x2871\x2872\x2873\x2874\x2875\x2876\x2877\x2878\x2879\x287a\x287b\x287c\x287d\x287e\x287f\x2880\x2881\x2882\x2883\x2884\x2885\x2886\x2887\x2888\x2889\x288a\x288b\x288c\x288d\x288e\x288f\x2890\x2891\x2892\x2893\x2894\x2895\x2896\x2897\x2898\x2899\x289a\x289b\x289c\x289d\x289e\x289f\x28a0\x28a1\x28a2\x28a3\x28a4\x28a5\x28a6\x28a7\x28a8\x28a9\x28aa\x28ab\x28ac\x28ad\x28ae\x28af\x28b0\x28b1\x28b2\x28b3\x28b4\x28b5\x28b6\x28b7\x28b8\x28b9\x28ba\x28bb\x28bc\x28bd\x28be\x28bf\x28c0\x28c1\x28c2\x28c3\x28c4\x28c5\x28c6\x28c7\x28c8\x28c9\x28ca\x28cb\x28cc\x28cd\x28ce\x28cf\x28d0\x28d1\x28d2\x28d3\x28d4\x28d5\x28d6\x28d7\x28d8\x28d9\x28da\x28db\x28dc\x28dd\x28de\x28df\x28e0\x28e1\x28e2\x28e3\x28e4\x28e5\x28e6\x28e7\x28e8\x28e9\x28ea\x28eb\x28ec\x28ed\x28ee\x28ef\x28f0\x28f1\x28f2\x28f3\x28f4\x28f5\x28f6\x28f7\x28f8\x28f9\x28fa\x28fb\x28fc\x28fd\x28fe\x28ff
+noback context [%brl1-250] @12345678*@12345678
+noback sign \x2800 0
+noback sign \x2801 1
+noback sign \x2802 2
+noback sign \x2803 12
+noback sign \x2804 3
+noback sign \x2805 13
+noback sign \x2806 23
+noback sign \x2807 123
+noback sign \x2808 4
+noback sign \x2809 14
+noback sign \x280a 24
+noback sign \x280b 124
+noback sign \x280c 34
+noback sign \x280d 134
+noback sign \x280e 234
+noback sign \x280f 1234
+noback sign \x2810 5
+noback sign \x2811 15
+noback sign \x2812 25
+noback sign \x2813 125
+noback sign \x2814 35
+noback sign \x2815 135
+noback sign \x2816 235
+noback sign \x2817 1235
+noback sign \x2818 45
+noback sign \x2819 145
+noback sign \x281a 245
+noback sign \x281b 1245
+noback sign \x281c 345
+noback sign \x281d 1345
+noback sign \x281e 2345
+noback sign \x281f 12345
+noback sign \x2820 6
+noback sign \x2821 16
+noback sign \x2822 26
+noback sign \x2823 126
+noback sign \x2824 36
+noback sign \x2825 136
+noback sign \x2826 236
+noback sign \x2827 1236
+noback sign \x2828 46
+noback sign \x2829 146
+noback sign \x282a 246
+noback sign \x282b 1246
+noback sign \x282c 346
+noback sign \x282d 1346
+noback sign \x282e 2346
+noback sign \x282f 12346
+noback sign \x2830 56
+noback sign \x2831 156
+noback sign \x2832 256
+noback sign \x2833 1256
+noback sign \x2834 356
+noback sign \x2835 1356
+noback sign \x2836 2356
+noback sign \x2837 12356
+noback sign \x2838 456
+noback sign \x2839 1456
+noback sign \x283a 2456
+noback sign \x283b 12456
+noback sign \x283c 3456
+noback sign \x283d 13456
+noback sign \x283e 23456
+noback sign \x283f 123456
+noback sign \x2840 7
+noback sign \x2841 17
+noback sign \x2842 27
+noback sign \x2843 127
+noback sign \x2844 37
+noback sign \x2845 137
+noback sign \x2846 237
+noback sign \x2847 1237
+noback sign \x2848 47
+noback sign \x2849 147
+noback sign \x284a 247
+noback sign \x284b 1247
+noback sign \x284c 347
+noback sign \x284d 1347
+noback sign \x284e 2347
+noback sign \x284f 12347
+noback sign \x2850 57
+noback sign \x2851 157
+noback sign \x2852 257
+noback sign \x2853 1257
+noback sign \x2854 357
+noback sign \x2855 1357
+noback sign \x2856 2357
+noback sign \x2857 12357
+noback sign \x2858 457
+noback sign \x2859 1457
+noback sign \x285a 2457
+noback sign \x285b 12457
+noback sign \x285c 3457
+noback sign \x285d 13457
+noback sign \x285e 23457
+noback sign \x285f 123457
+noback sign \x2860 67
+noback sign \x2861 167
+noback sign \x2862 267
+noback sign \x2863 1267
+noback sign \x2864 367
+noback sign \x2865 1367
+noback sign \x2866 2367
+noback sign \x2867 12367
+noback sign \x2868 467
+noback sign \x2869 1467
+noback sign \x286a 2467
+noback sign \x286b 12467
+noback sign \x286c 3467
+noback sign \x286d 13467
+noback sign \x286e 23467
+noback sign \x286f 123467
+noback sign \x2870 567
+noback sign \x2871 1567
+noback sign \x2872 2567
+noback sign \x2873 12567
+noback sign \x2874 3567
+noback sign \x2875 13567
+noback sign \x2876 23567
+noback sign \x2877 123567
+noback sign \x2878 4567
+noback sign \x2879 14567
+noback sign \x287a 24567
+noback sign \x287b 124567
+noback sign \x287c 34567
+noback sign \x287d 134567
+noback sign \x287e 234567
+noback sign \x287f 1234567
+noback sign \x2880 8
+noback sign \x2881 18
+noback sign \x2882 28
+noback sign \x2883 128
+noback sign \x2884 38
+noback sign \x2885 138
+noback sign \x2886 238
+noback sign \x2887 1238
+noback sign \x2888 48
+noback sign \x2889 148
+noback sign \x288a 248
+noback sign \x288b 1248
+noback sign \x288c 348
+noback sign \x288d 1348
+noback sign \x288e 2348
+noback sign \x288f 12348
+noback sign \x2890 58
+noback sign \x2891 158
+noback sign \x2892 258
+noback sign \x2893 1258
+noback sign \x2894 358
+noback sign \x2895 1358
+noback sign \x2896 2358
+noback sign \x2897 12358
+noback sign \x2898 458
+noback sign \x2899 1458
+noback sign \x289a 2458
+noback sign \x289b 12458
+noback sign \x289c 3458
+noback sign \x289d 13458
+noback sign \x289e 23458
+noback sign \x289f 123458
+noback sign \x28a0 68
+noback sign \x28a1 168
+noback sign \x28a2 268
+noback sign \x28a3 1268
+noback sign \x28a4 368
+noback sign \x28a5 1368
+noback sign \x28a6 2368
+noback sign \x28a7 12368
+noback sign \x28a8 468
+noback sign \x28a9 1468
+noback sign \x28aa 2468
+noback sign \x28ab 12468
+noback sign \x28ac 3468
+noback sign \x28ad 13468
+noback sign \x28ae 23468
+noback sign \x28af 123468
+noback sign \x28b0 568
+noback sign \x28b1 1568
+noback sign \x28b2 2568
+noback sign \x28b3 12568
+noback sign \x28b4 3568
+noback sign \x28b5 13568
+noback sign \x28b6 23568
+noback sign \x28b7 123568
+noback sign \x28b8 4568
+noback sign \x28b9 14568
+noback sign \x28ba 24568
+noback sign \x28bb 124568
+noback sign \x28bc 34568
+noback sign \x28bd 134568
+noback sign \x28be 234568
+noback sign \x28bf 1234568
+noback sign \x28c0 78
+noback sign \x28c1 178
+noback sign \x28c2 278
+noback sign \x28c3 1278
+noback sign \x28c4 378
+noback sign \x28c5 1378
+noback sign \x28c6 2378
+noback sign \x28c7 12378
+noback sign \x28c8 478
+noback sign \x28c9 1478
+noback sign \x28ca 2478
+noback sign \x28cb 12478
+noback sign \x28cc 3478
+noback sign \x28cd 13478
+noback sign \x28ce 23478
+noback sign \x28cf 123478
+noback sign \x28d0 578
+noback sign \x28d1 1578
+noback sign \x28d2 2578
+noback sign \x28d3 12578
+noback sign \x28d4 3578
+noback sign \x28d5 13578
+noback sign \x28d6 23578
+noback sign \x28d7 123578
+noback sign \x28d8 4578
+noback sign \x28d9 14578
+noback sign \x28da 24578
+noback sign \x28db 124578
+noback sign \x28dc 34578
+noback sign \x28dd 134578
+noback sign \x28de 234578
+noback sign \x28df 1234578
+noback sign \x28e0 678
+noback sign \x28e1 1678
+noback sign \x28e2 2678
+noback sign \x28e3 12678
+noback sign \x28e4 3678
+noback sign \x28e5 13678
+noback sign \x28e6 23678
+noback sign \x28e7 123678
+noback sign \x28e8 4678
+noback sign \x28e9 14678
+noback sign \x28ea 24678
+noback sign \x28eb 124678
+noback sign \x28ec 34678
+noback sign \x28ed 134678
+noback sign \x28ee 234678
+noback sign \x28ef 1234678
+noback sign \x28f0 5678
+noback sign \x28f1 15678
+noback sign \x28f2 25678
+noback sign \x28f3 125678
+noback sign \x28f4 35678
+noback sign \x28f5 135678
+noback sign \x28f6 235678
+noback sign \x28f7 1235678
+noback sign \x28f8 45678
+noback sign \x28f9 145678
+noback sign \x28fa 245678
+noback sign \x28fb 1245678
+noback sign \x28fc 345678
+noback sign \x28fd 1345678
+noback sign \x28fe 2345678
+noback sign \x28ff 12345678
 
 # Virtual dots removed in higher passes:
 sign \xf001 6a caps
@@ -904,6 +1206,8 @@ contraction f
 match - fac [eE]|[iI]([aA][lL]|[nN][gG]) 4-124-e
 # FACTO (de facto, ipso facto) is written out
 word facto 124-1-14-2345-135
+# DURE standing alone is written out, so that ⡙⠗ is only Dr (§6.1e)
+word dure 145-136-1235-15
 sufword fact 4-235
 midword fact 4-235
 always familiar 124-134-456-345
