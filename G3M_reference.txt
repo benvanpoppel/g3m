@@ -55,7 +55,8 @@ and PREMISE spelled, phrases ending in AS sequencing with A and AN,
 no OVER in overt, covert and the -vert words, no LIFE in proliferate,
 no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
-between full cells, ⣿ (§2).
+between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
+signs with dot 3 (§3.9).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3756,6 +3757,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - Braille characters in the print are written as themselves, each
     run between full cells (§2): see ⠞⠁⠃ here ⠎⠑⠑⠀⣿⠞⠁⠃⣿⠀⠐⠓ (was
     liblouis's escape, ⠄⣡⠭⢃⢓⢁⠑⠄ and so on, for each character).
+  - HAVEN'T, HADN'T and SHAN'T are HAVE, HAD and SHALL with dot 3, as
+    §3.9 says: haven't ⠓⠄, hadn't ⠸⠓⠄, shan't ⠩⠄ (were spelt out,
+    ⠓⠁⠧⠢⠄⠞ and so on). Like the others they don't join: I haven't been
+    ⡊⠀⠓⠄⠀⠸⠆.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
