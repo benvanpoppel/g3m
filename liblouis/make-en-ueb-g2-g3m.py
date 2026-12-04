@@ -3,7 +3,7 @@
 en-ueb-g2.ctb) with G3M's 8-dot characters (from en-g3m.ctb): dot-7
 capitals, dot-8 digits, G3M's punctuation and symbols, and dot 8 on any
 mark that could be misread. The liblouis twin of janet-braille's
-tables/ueb-g2-g3m.janet.
+braille/tables/ueb-g2-g3m.janet.
 
 usage: make-en-ueb-g2-g3m.py LIBLOUIS-TABLES-DIR EN-G3M.CTB OUT.ctb
 """
