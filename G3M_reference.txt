@@ -56,7 +56,7 @@ no OVER in overt, covert and the -vert words, no LIFE in proliferate,
 no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
-signs with dot 3 (§3.9).
+signs with dot 3 (§3.9), and DEVIC/E ⠙⠧⠉.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1631,6 +1631,7 @@ pattern (DEFINITE from DEFINE) get their own separate entry.
   determine ⠙⠞⠍  develop ⠙⠧⠏
   define ⠙⠋           detail ⠙⠞⠇
   depend ⠙⠏          dependent ⠙⠏⠞
+  device ⠙⠧⠉ (DEVIC/E, as VOIC/E ⠧⠉)
   enquire ⠢⠟         environment ⠢⠧⠞
   environmental ⠢⠧⠞⠇  inquisitive ⠔⠟⠧
   requisite ⠗⠟⠞
@@ -3761,6 +3762,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     §3.9 says: haven't ⠓⠄, hadn't ⠸⠓⠄, shan't ⠩⠄ (were spelt out,
     ⠓⠁⠧⠢⠄⠞ and so on). Like the others they don't join: I haven't been
     ⡊⠀⠓⠄⠀⠸⠆.
+  - New sign: DEVIC/E is ⠙⠧⠉, with the silent-E flag as VOIC/E ⠧⠉ has
+    it: device ⠙⠧⠉, devices ⠙⠧⠉⠎, deviceless ⠙⠧⠉⠐⠇. Devoice, which
+    isn't DEVIC/E, is ⠙⠑⠧⠉.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

@@ -328,6 +328,12 @@ tests:
   - ['shan''t', '⠩⠄']
   - ['it shan''t', '⠭⠩⠄']
 
+  # DEVIC/E (new sign)
+  - ['device', '⠙⠧⠉']
+  - ['Devices', '⡙⠧⠉⠎']
+  - ['deviceless', '⠙⠧⠉⠐⠇']
+  - ['devoice', '⠙⠑⠧⠉']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

@@ -1104,6 +1104,7 @@ word despite 5-245
 always detail 145-2345-123
 match - determin [aAeEiI] 145-2345-134-e
 always develop 145-1236-1234
+match - devic [eE] 145-1236-14-e
 word did 145-145
 word didn't 145-145-3
 always different 4-256
