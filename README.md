@@ -12,6 +12,7 @@ This repository has G3M as tables for [liblouis](https://liblouis.io):
 | `en-g3m.ctb` | G3M itself, for translating print into G3M |
 | `en-g3m-verbatim.ctb` | G3M's verbatim, computer-braille layer |
 | `en-ueb-g2-g3m.ctb` | UEB grade 2's contractions, written the 8-dot G3M way |
+| `en-g3m-chars.uti` | The characters all three share: small letters, digits, punctuation and symbols |
 
 A G3M table for reading it back into print is in
 [janet-braille](https://github.com/benvanpoppel/janet-braille-pre-alpha),
@@ -20,8 +21,9 @@ environment, uses for typing in G3M.
 
 ## Using the tables
 
-Copy them into liblouis's own tables folder, or, for Dot alone, into
-`~/.dot.d/tables`. Then name them as you would any liblouis table:
+Copy all four files into liblouis's own tables folder, or, for Dot alone, into
+`~/.dot.d/tables`; the tables include `en-g3m-chars.uti`, so it must go
+with them. Then name them as you would any liblouis table:
 
 ```
 lou_translate en-g3m.ctb < some.txt

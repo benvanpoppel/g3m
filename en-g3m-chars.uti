@@ -1,0 +1,117 @@
+# liblouis: English Grade 3 Modern (G3M), 8-dot: the characters its tables share
+#
+# Copyright (c) 2026 by Ben van Poppel <benvanpoppel@gmail.com>#
+#  This file is part of liblouis.
+#
+#  liblouis is free software: you can redistribute it and/or modify it
+#  under the terms of the GNU Lesser General Public License as
+#  published by the Free Software Foundation, either version 2.1 of the
+#  License, or (at your option) any later version.
+#
+#  liblouis is distributed in the hope that it will be useful, but
+#  WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+#  Lesser General Public License for more details.
+#
+#  You should have received a copy of the GNU Lesser General Public
+#  License along with liblouis. If not, see
+#  <http://www.gnu.org/licenses/>.
+# Small letters, digits, punctuation and symbols, as G3M writes each on
+# its own, for en-g3m.ctb, en-g3m-verbatim.ctb and en-ueb-g2-g3m.ctb to
+# include. Not capitals: each table has its own way with those.
+#
+# Generated from janet-braille's braille/tables/g3m-verbatim.janet by
+# braille/tables/g3m/make-verbatim-ctb.janet; change that, not this.
+# Letters
+lowercase a 1
+lowercase b 12
+lowercase c 14
+lowercase d 145
+lowercase e 15
+lowercase f 124
+lowercase g 1245
+lowercase h 125
+lowercase i 24
+lowercase j 245
+lowercase k 13
+lowercase l 123
+lowercase m 134
+lowercase n 1345
+lowercase o 135
+lowercase p 1234
+lowercase q 12345
+lowercase r 1235
+lowercase s 234
+lowercase t 2345
+lowercase u 136
+lowercase v 1236
+lowercase w 2456
+lowercase x 1346
+lowercase y 13456
+lowercase z 1356
+
+# Digits: a-j with dot 8, no number sign
+digit 0 2458
+digit 1 18
+digit 2 128
+digit 3 148
+digit 4 1458
+digit 5 158
+digit 6 1248
+digit 7 12458
+digit 8 1258
+digit 9 248
+
+# Punctuation and symbols
+punctuation ? 236
+punctuation ! 235
+punctuation " 2356
+sign # 345678
+sign $ 14578
+sign % 4678
+sign & 1234678
+punctuation ' 3
+punctuation ( 238
+punctuation ) 567
+sign * 3578
+math + 23578
+punctuation , 2
+punctuation - 36
+punctuation . 256
+punctuation / 3478
+punctuation : 25
+punctuation ; 23
+math < 358
+punctuation > 267
+math = 235678
+sign @ 178
+punctuation [ 23678
+punctuation ] 35678
+punctuation { 123478
+punctuation } 145678
+sign \\ 1678
+sign | 45678
+punctuation _ 3678
+sign ^ 38
+sign ` 48
+sign ~ 67
+sign ¢ 2578
+sign © 1478
+sign € 1578
+sign ® 123578
+sign ™ 234578
+sign ¥ 1345678
+sign ° 24578
+sign £ 12378
+sign § 23478
+sign → 36-6-267
+sign ⇒ 3678-6-267
+punctuation ” 356
+punctuation ‘ 378
+punctuation ’ 678
+punctuation – 6-36
+sign • 2348-1567
+sign ◦ 2348-1567
+math ½ 18-348-128
+math ¼ 18-348-1458
+math ¾ 148-348-1458
