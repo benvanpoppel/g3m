@@ -144,7 +144,7 @@ include spaces.uti
 # characters (en-g3m.ctb).
 
 
-with open(out, 'w', encoding='utf-8', newline='\r\n') as f:
+with open(out, 'w', encoding='utf-8', newline='\n') as f:
     f.write(HEADER.format(authors='\n'.join(authors)))
     f.write('\n# ---- G3M: corrections, capitals and characters (from en-g3m.ctb)\n\n')
     f.write('\n'.join(g3m_chars) + '\n')

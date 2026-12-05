@@ -18,9 +18,9 @@ sending; the tests are now 630.
     `extra/generate-display-names/display-names`
 - `make-submission-table.py`: makes the copy of the table that goes in
   the patch from the working `../en-g3m.ctb`. The two differ only in
-  liblouis conventions: Unix line ends instead of CRLF, and no
-  `include unicode.dis` (no other liblouis table includes a display
-  table; the application chooses one). Translation is the same.
+  a liblouis convention: no `include unicode.dis` (no other liblouis
+  table includes a display table; the application chooses one).
+  Translation is the same.
 - The tests are `../tests/en-g3m.yaml`. They're generated from
   janet-braille's G3M test data by `tools/make-liblouis-yaml.py` there.
 

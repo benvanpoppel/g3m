@@ -26,8 +26,8 @@
 # punctuation and symbols as in G3M. ? is plain ⠦ only after a letter or
 # digit and takes dot 8 elsewhere, since ⠦ is also “.
 #
-# Generated from janet-braille's tables/g3m-verbatim.janet by
-# tables/g3m/make-verbatim-ctb.janet; change that, not this.
+# Generated from janet-braille's braille/tables/g3m-verbatim.janet by
+# braille/tables/g3m/make-verbatim-ctb.janet; change that, not this.
 
 #-name: English G3M verbatim layer, 8-dot
 #-index-name: English, computer braille, G3M verbatim layer, 8-dot
