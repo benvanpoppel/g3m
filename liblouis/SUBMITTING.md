@@ -2,20 +2,24 @@
 
 Everything here is ready to go when G3M is. Nothing has been sent.
 
-**Out of date:** the patch predates the November 2026 changes to the
-table (emphasis, and the v0.93 corrections to ! ? the ellipsis and ARE
-after a dash). Make it again from `../en-g3m.ctb` and `../tests/` before
-sending; the tests are now 630.
+The patch was made again on 5 December 2026, from the table and tests
+as they then were. Make it again (below) if either has changed since.
 
 ## What's in this folder
 
 - `0001-Add-English-Grade-3-Modern-G3M-8-dot-table.patch`: the change to
   liblouis itself, made against liblouis master (3.39.0, commit
-  011cfb3). It adds:
+  c70ec3c2). It adds:
   - `tables/en-g3m.ctb`
-  - `tests/braille-specs/en-g3m.yaml` (569 tests)
-  - the table and the tests in the Makefiles, and an entry in
-    `extra/generate-display-names/display-names`
+  - `tables/en-g3m-chars.uti`, the characters it includes (made so as
+    to share them with G3M's other tables)
+  - `tests/braille-specs/en-g3m.yaml` (772 tests)
+  - the table, its include and the tests in the Makefiles, the table in
+    the fuzzing workflow's list (`make check` puts it there), and an
+    entry in `extra/generate-display-names/display-names`
+
+  Its author is Ben van Poppel at the GitHub no-reply address; change it
+  if liblouis should see another.
 - `make-submission-table.py`: makes the copy of the table that goes in
   the patch from the working `../en-g3m.ctb`. The two differ only in
   a liblouis convention: no `include unicode.dis` (no other liblouis
@@ -29,10 +33,10 @@ sending; the tests are now 630.
 With liblouis 3.39.0 built from source:
 
 - `lou_checktable`: no errors.
-- `en-g3m.yaml`: 569 tests pass. The metadata query in it finds this
+- `en-g3m.yaml`: 772 tests pass. The metadata query in it finds this
   table (`__assert-match`), not the existing `en-g3.ctb`.
 - liblouis's whole test suite (`make check`) with the table added: all
-  214 tests pass.
+  214 tests pass (5 December 2026).
 - The table gives the same braille under 3.39.0 as under 3.29.0 on all
   the test text (20,000 words, 3,700 lines of prose).
 
@@ -65,10 +69,12 @@ it's worth a look.
 1. Regenerate the tests if the table or the test data have changed:
    `python3 tools/make-liblouis-yaml.py PATH/en-g3m.ctb PATH/tests/en-g3m.yaml`
    (in janet-braille).
-2. Regenerate the patch against current liblouis: fork liblouis, then
-   run `make-submission-table.py` into `tables/en-g3m.ctb`, copy the
-   YAML into `tests/braille-specs/`, and apply the Makefile and
-   display-names lines from the patch (or `git am` it and resolve).
+2. Regenerate the patch against current liblouis: on a branch of it,
+   run `make-submission-table.py` into `tables/en-g3m.ctb`, copy
+   `../en-g3m-chars.uti` into `tables/` and the YAML into
+   `tests/braille-specs/`, and apply the Makefile, display-names and
+   fuzzing lines from the patch (or `git am` it and resolve). Branch
+   `g3m-submission` in ~/src/liblouis is this as of 5 December 2026.
 3. `make check` in liblouis.
 4. Open the pull request (draft text below). liblouis asks for the
    code's documentation to go to https://github.com/liblouis/braille-specs
@@ -88,7 +94,9 @@ it's worth a look.
 >
 > - `tables/en-g3m.ctb`: forward translation
 >   (`language:en grade:3 dots:8 system:g3m`)
-> - `tests/braille-specs/en-g3m.yaml`: 569 tests: the reference's worked
+> - `tables/en-g3m-chars.uti`: G3M's small letters, digits, punctuation
+>   and symbols, which en-g3m.ctb includes
+> - `tests/braille-specs/en-g3m.yaml`: 772 tests: the reference's worked
 >   examples, corrections, the letter sign, the 400 commonest English
 >   words and 100 sentences of prose
 >
@@ -112,7 +120,8 @@ it's worth a look.
   Generated from janet-braille's `braille/tables/g3m-verbatim.janet` by
   `braille/tables/g3m/make-verbatim-ctb.janet` there; tests in
   `tests/en-g3m-verbatim.yaml` (`tools/make-liblouis-verbatim-yaml.py`).
-- `en-g3m-chars.uti`: the characters all three tables include (small
+- `en-g3m-chars.uti` (in the patch, since en-g3m.ctb needs it): the
+  characters all three tables include (small
   letters, digits, punctuation and symbols), written with
   `en-g3m-verbatim.ctb` by the same generator. Capitals aren't in it:
   en-g3m.ctb and en-ueb-g2-g3m.ctb write them as the small letter with a
