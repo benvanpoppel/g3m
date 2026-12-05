@@ -38,3 +38,9 @@ make test    # LIBLOUIS=/path/to/liblouis's source; ../liblouis to start with
 The tables, like liblouis itself, are free software under the GNU Lesser
 General Public License, version 2.1 or (at your option) any later version,
 with no warranty. See `COPYING.LESSER` for the full text.
+
+The manual (`g3m_manual.md`) and the working reference
+(`G3M_reference.txt`) are under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0): anyone
+may share and adapt them, crediting the author and sharing what they make on the
+same terms. See `CC-BY-SA-4.0.txt` for the full text.

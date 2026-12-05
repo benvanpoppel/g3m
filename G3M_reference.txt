@@ -3,6 +3,10 @@ GRADE 3 MODERN (G3M) BRAILLE
 A Working Reference
 ================================================================
 
+Copyright (c) 2026 Ben van Poppel. Licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0): see
+CC-BY-SA-4.0.txt, or https://creativecommons.org/licenses/by-sa/4.0/.
+
 STATUS OF THIS DOCUMENT (v0.93)
 --------------------------------
 This is the ninety-third draft of the G3M reference. It folds in the

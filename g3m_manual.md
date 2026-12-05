@@ -4,6 +4,8 @@ Complete Reference
 
 Ben van Poppel <benvanpoppel@gmail.com>
 
+This manual is licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0): see `CC-BY-SA-4.0.txt`, or <https://creativecommons.org/licenses/by-sa/4.0/>.
+
 ## Introduction
 
 G3M is eight-dot, highly contracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille. 
