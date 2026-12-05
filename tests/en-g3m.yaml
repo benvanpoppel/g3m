@@ -213,7 +213,7 @@ tests:
   - ['So long as it lasts, and so long as the sun shines.', '⡎⠇⠛⠵⠭⠀⠇⠌⠎⠂⠀⠯⠎⠇⠛⠵⠮⠎⠥⠝⠀⠩⠔⠱⠲']
 
   # SUB contracts before a hyphen and a word
-  - ['Each sub-heading has a sub-section.', '⡡⠀⠎⠃⠤⠓⠂⠙⠬⠦⠁⠀⠎⠃⠤⠎⠉⠞⠼⠲']
+  - ['Each sub-heading has a sub-section.', '⡡⠀⠎⠃⠤⠓⠙⠬⠦⠁⠀⠎⠃⠤⠎⠉⠞⠼⠲']
 
   # HASN'T is 236-3, a word sign that doesn't sequence, like WASN'T
   - ['He hasn''t, and it hasn''t been; hasn''t it?', '⡈⠦⠀⠦⠄⠂⠀⠯⠭⠀⠦⠄⠀⠸⠆⠆⠀⠦⠄⠀⠭⠦']
@@ -240,7 +240,7 @@ tests:
   - ['He hasn''t; she wasn''t.', '⡈⠦⠀⠦⠄⠆⠀⠈⠩⠀⠴⠄⠲']
 
   # FORE isn't in forest, foreign, forensic, forever; it is in forestall
-  - ['The forest, foreign, forensic, forever; forestall, forehead.', '⡮⠋⠪⠑⠌⠂⠀⠋⠪⠑⠊⠛⠝⠂⠀⠋⠪⠢⠎⠊⠉⠂⠀⠋⠪⠐⠑⠆⠀⠘⠿⠌⠁⠿⠂⠀⠘⠿⠓⠂⠙⠲']
+  - ['The forest, foreign, forensic, forever; forestall, forehead.', '⡮⠋⠪⠑⠌⠂⠀⠋⠪⠑⠊⠛⠝⠂⠀⠋⠪⠢⠎⠊⠉⠂⠀⠋⠪⠐⠑⠆⠀⠘⠿⠌⠁⠿⠂⠀⠘⠿⠓⠙⠲']
 
   # A free-standing “ is 6-236
   - ['He said “ and left.', '⡈⠦⠎⠙⠀⠠⠦⠀⠯⠸⠧⠲']
@@ -333,6 +333,24 @@ tests:
   - ['Devices', '⡙⠧⠉⠎']
   - ['deviceless', '⠙⠧⠉⠐⠇']
   - ['devoice', '⠙⠑⠧⠉']
+
+  # HEAD (new sign, in place of HOOD)
+  - ['head', '⠓⠙']
+  - ['Heads', '⡓⠙⠎']
+  - ['ahead', '⠁⠓⠙']
+  - ['headache', '⠓⠙⠁⠡⠑']
+  - ['headlong', '⠓⠙⠇⠛']
+  - ['forehead', '⠘⠿⠓⠙']
+  - ['shithead', '⠩⠊⠞⠓⠙']
+  - ['hothead', '⠓⠕⠞⠓⠙']
+  - ['hogshead', '⠓⠕⠛⠎⠓⠙']
+  - ['towhead', '⠞⠕⠺⠓⠙']
+  - ['bighead', '⠃⠊⠛⠓⠙']
+  - ['pigheaded', '⠏⠊⠛⠓⠙⠫']
+  - ['godhead', '⠛⠕⠙⠓⠙']
+  - ['childhood', '⠸⠡⠓⠕⠕⠙']
+  - ['likelihood', '⠇⠸⠓⠕⠕⠙']
+  - ['neighbourhood', '⠝⠑⠊⠣⠃⠳⠗⠓⠕⠕⠙']
 
   # The 400 most common English words
   - ['the', '⠮']
@@ -759,7 +777,7 @@ tests:
   - ['When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.”', '⡈⠫⠁⠀⠺⠍⠝⠦⠋⠧⠀⠛⠗⠕⠺⠝⠤⠈⠥⠙⠡⠣⠞⠻⠎⠂⠀⠈⠩⠐⠳⠖⠛⠧⠀⠐⠧⠀⠹⠅⠬⠀⠷⠸⠦⠕⠺⠝⠀⠃⠂⠥⠰⠲⠴']
   - ['“In such cases, a woman has not often much beauty to think of.”', '⠦⡔⠀⠎⠡⠀⠉⠁⠎⠱⠂⠀⠁⠀⠺⠍⠝⠦⠝⠀⠐⠷⠍⠡⠀⠃⠂⠥⠰⠖⠹⠅⠀⠷⠲⠴']
   - ['“But, my dear, you must indeed go and see Mr.', '⠦⡃⠂⠀⠸⠜⠙⠂⠗⠂⠀⠽⠀⠍⠌⠀⠔⠙⠀⠛⠀⠯⠎⠑⠑⠀⡍⠗⠲']
-  - ['Bingley when he comes into the neighbourhood.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠫⠈⠦⠉⠍⠱⠀⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠙⠲⠴']
+  - ['Bingley when he comes into the neighbourhood.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠫⠈⠦⠉⠍⠱⠀⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠕⠕⠙⠲⠴']
   - ['“It is more than I engage for, I assure you.”', '⠦⡭⠒⠍⠀⠈⠹⡊⠀⠢⠛⠚⠀⠿⠂⠀⡊⠀⠁⠮⠗⠀⠽⠲⠴']
   - ['Only think what an establishment it would be for one of them.', '⡸⠕⠹⠅⠀⠫⠀⠂⠑⠌⠁⠃⠇⠩⠰⠞⠀⠭⠺⠙⠆⠿⠐⠕⠷⠣⠲']
   - ['Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know, they visit no newcomers.', '⡎⠊⠗⠀⡺⠊⠿⠊⠁⠍⠀⠯⡇⠁⠙⠽⠀⡇⠥⠉⠁⠎⠲⠙⠞⠍⠫⠖⠛⠂⠀⠍⠻⠑⠸⠀⠕⠀⠞⠀⠁⠉⠉⠨⠞⠂⠀⠿⠔⠐⠛⠂⠀⠽⠀⠅⠂⠀⠈⠣⠧⠊⠎⠊⠞⠀⠈⠝⠝⠺⠉⠍⠻⠎⠲']
@@ -774,7 +792,7 @@ tests:
   - ['I have a high respect for your nerves.', '⡊⠀⠓⠀⠁⠀⠓⠣⠀⠪⠣⠉⠞⠀⠿⠸⠽⠝⠻⠧⠱⠲']
   - ['I have heard you mention them with consideration these last twenty years at least.”', '⡊⠀⠓⠀⠘⠓⠙⠀⠽⠀⠍⠢⠞⠼⠀⠣⠀⠾⠘⠒⠠⠼⠀⠘⠮⠇⠌⠀⠞⠺⠢⠰⠀⠘⠽⠎⠀⠄⠘⠇⠲⠴']
   - ['“Ah, you do not know what I suffer.”', '⠦⡁⠓⠂⠀⠽⠀⠙⠝⠀⠅⠀⠫⠀⡊⠀⠎⠥⠋⠋⠻⠲⠴']
-  - ['“But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.”', '⠦⡃⠀⡊⠀⠓⠏⠀⠽⠀⠺⠀⠛⠞⠀⠐⠧⠀⠭⠂⠀⠯⠇⠧⠖⠎⠑⠑⠀⠸⠍⠐⠽⠀⠍⠢⠀⠷⠋⠳⠗⠀⠹⠳⠎⠯⠀⠁⠀⠘⠽⠀⠐⠤⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠙⠲⠴']
+  - ['“But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.”', '⠦⡃⠀⡊⠀⠓⠏⠀⠽⠀⠺⠀⠛⠞⠀⠐⠧⠀⠭⠂⠀⠯⠇⠧⠖⠎⠑⠑⠀⠸⠍⠐⠽⠀⠍⠢⠀⠷⠋⠳⠗⠀⠹⠳⠎⠯⠀⠁⠀⠘⠽⠀⠐⠤⠔⠖⠮⠝⠑⠊⠣⠃⠳⠗⠓⠕⠕⠙⠲⠴']
   - ['“It will be no use to us, if twenty such should come, since you will not visit them.”', '⠦⡭⠺⠆⠈⠝⠥⠵⠖⠥⠂⠀⠈⠊⠞⠺⠢⠰⠀⠎⠡⠀⠩⠙⠀⠐⠤⠂⠀⠘⠎⠽⠀⠺⠝⠀⠧⠊⠎⠊⠞⠀⠣⠲⠴']
   - ['“Depend upon it, my dear, that when there are twenty, I will visit them all.”', '⠦⡙⠏⠀⠘⠥⠭⠂⠀⠸⠜⠙⠂⠗⠂⠀⠞⠀⠈⠫⠐⠮⠲⠞⠺⠢⠰⠂⠀⡊⠀⠺⠀⠧⠊⠎⠊⠞⠀⠣⠀⠸⠁⠲⠴']
   - ['_Her_ mind was less difficult to develop.', '⣤⡸⠦⣤⠀⠐⠜⠴⠐⠇⠀⠘⠙⠖⠙⠧⠏⠲']
@@ -821,7 +839,7 @@ tests:
   - ['My marriage had drifted us away from each other.', '⡸⠜⠍⠜⠗⠊⠁⠛⠑⠀⠸⠓⠙⠗⠊⠋⠞⠫⠀⠥⠀⠸⠻⠀⠋⠀⠡⠀⠘⠕⠲']
   - ['Beyond these signs of his activity, however, which I merely shared with all the readers of the daily press, I knew little of my former friend and companion.', '⡆⠽⠀⠘⠮⠎⠛⠎⠀⠷⠐⠦⠈⠁⠧⠰⠽⠂⠀⠈⠬⠐⠑⠂⠀⠱⠀⡊⠀⠍⠻⠑⠸⠀⠘⠩⠫⠀⠾⠸⠁⠮⠗⠙⠻⠎⠀⠷⠮⠙⠁⠊⠸⠀⠏⠗⠮⠂⠀⡊⠀⠸⠅⠇⠇⠀⠷⠸⠜⠋⠪⠍⠻⠀⠋⠗⠀⠯⠉⠍⠏⠁⠝⠼⠲']
   - ['His rooms were brilliantly lit, and, even as I looked up, I saw his tall, spare figure pass twice in a dark silhouette against the blind.', '⡐⠦⠗⠍⠎⠶⠃⠗⠊⠿⠠⠝⠞⠸⠀⠇⠊⠞⠂⠀⠯⠂⠀⠸⠢⠵⠀⡊⠀⠇⠅⠫⠀⠈⠥⠂⠀⡊⠀⠎⠁⠺⠀⠐⠦⠞⠁⠿⠂⠀⠎⠏⠜⠑⠀⠋⠛⠗⠀⠏⠁⠮⠀⠞⠺⠊⠉⠑⠀⠔⠁⠀⠙⠜⠅⠀⠎⠊⠇⠓⠳⠑⠾⠑⠀⠁⠛⠌⠀⠮⠃⠇⠲']
-  - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠂⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
+  - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
   - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠙⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
   - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
   - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']

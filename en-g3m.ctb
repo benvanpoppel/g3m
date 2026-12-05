@@ -1369,8 +1369,14 @@ joinword his 5-236-129
 word his 5-236
 always hold 125-123-145
 match - hom [aAeEiI] 125-134-e
-midendword hood 125-145
-midendword thood 2345-125-145
+always head 125-145
+# TH, SH, WH, GH and IGH give way to HEAD after them: hothead,
+# hogshead, towhead, bighead
+midendword thead 2345-125-145
+midendword shead 234-125-145
+midendword whead 2456-125-145
+midendword ghead 1245-125-145
+midendword ighead 24-1245-125-145
 match - hop [eE]|[iI][nN][gG] 125-1234-e
 always hour 125-1235
 joinword how 4-346-129
@@ -1521,7 +1527,7 @@ always deliver 145-15-123-24-1236-12456
 after vowely midendword ll 123456
 sufword long 123-1245
 sufword belong 239-123-1245
-word headlong 125-2-145-123-1245
+word headlong 125-145-123-1245
 always length 123-1245-1456
 word longth 123-56-1245-1456 Thank you Spike Milligan!
 always look 123-13
@@ -1532,7 +1538,7 @@ begword glov =
 match - slov [eE][nN]|[aA][kK] =
 endword ly 456
 endword lied 456-1246
-midendword lihood 456-125-145
+midendword lihood 456-125-135-135-145
 midendword liness 456-56-234
 midendword lying 456-346
 

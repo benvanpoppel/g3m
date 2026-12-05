@@ -56,7 +56,8 @@ no OVER in overt, covert and the -vert words, no LIFE in proliferate,
 no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
-signs with dot 3 (§3.9), and DEVIC/E ⠙⠧⠉.
+signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, and HEAD ⠓⠙ in place of
+-HOOD (§4.14).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1115,10 +1116,21 @@ matching plural noun form (assembly → assemblies).
   ⠸    -ly. Normally word-final only, but may also appear mid-word
   directly before -hood or -ness (likelihood, cleanliness).
 
-4.14 -hood / -ship
+4.14 HEAD / -ship
 ----------------------
-  ⠓⠙    -hood  (h+d)
+  ⠓⠙    head   (h+d), anywhere in a word: head ⠓⠙, ahead ⠁⠓⠙,
+        headache ⠓⠙⠁⠡⠑, forehead ⠘⠿⠓⠙, headlong ⠓⠙⠇⠛
   ⠩⠏    -ship  (sh+p)
+
+TH, SH, WH, GH and IGH give way to HEAD after them, as in compounds
+the H belongs to HEAD: hothead ⠓⠕⠞⠓⠙, shithead ⠩⠊⠞⠓⠙, hogshead
+⠓⠕⠛⠎⠓⠙, towhead ⠞⠕⠺⠓⠙, bighead ⠃⠊⠛⠓⠙.
+
+⠓⠙ was -hood until v0.93. HEAD is the commoner by far (in the
+20,000 commonest words, 22 HEAD words to 7 -hood), and can stand
+anywhere, where -hood was never initial. -hood is now written out:
+childhood ⠸⠡⠓⠕⠕⠙, neighbourhood ⠝⠑⠊⠣⠃⠳⠗⠓⠕⠕⠙, and -lihood keeps
+its LI: likelihood ⠇⠸⠓⠕⠕⠙.
 
 4.14a Medial "a" dropped before -nt / -ncy (previously undocumented)
 -------------------------------------------------------------------------
@@ -3767,6 +3779,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     isn't DEVIC/E, is ⠙⠑⠧⠉.
   - Reading braille, a slash typed as ⣌ between letters is taken as the
     ⠐⠂ written there (§2): ⠯⣌⠪ reads and/or, as ⠯⠐⠂⠪ does.
+  - New sign: HEAD is ⠓⠙, anywhere in a word, in place of -HOOD
+    (§4.14): head ⠓⠙, ahead ⠁⠓⠙, forehead ⠘⠿⠓⠙, headlong ⠓⠙⠇⠛ (was
+    ⠓⠂⠙⠇⠛). TH, SH, WH, GH and IGH give way to it (hothead ⠓⠕⠞⠓⠙,
+    bighead ⠃⠊⠛⠓⠙); the THOOD sign ⠞⠓⠙ is gone with HOOD. -hood is
+    written out (childhood ⠸⠡⠓⠕⠕⠙), and -lihood keeps its LI
+    (likelihood ⠇⠸⠓⠕⠕⠙, was ⠇⠸⠓⠙).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
