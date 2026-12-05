@@ -1230,6 +1230,9 @@ prefix a dot-6 cell.
     a vowel or at a word's end it is spelt out or left to EA: beauty
     ⠃⠂⠥⠰, plateau ⠏⠇⠾⠁⠥.
 
+CH gives way in turn where ⠡ would read as AU: starting a word before
+a consonant but L or R it is written out, ⠉⠓ (chthonian ⠉⠓⠹⠕⠝⠠⠝).
+
 Translating the whole word list with AU allowed anywhere showed that
 between consonants it makes no word read as another; the few clashes
 were all at a word's start (auk/check, aunt/chant, aurist/christ),
@@ -3814,6 +3817,8 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠁⠥⠋: ⠡⠎, ⠡⠋ are CHOOS/E and CHIEF). Reading back, a word that
     is two common words of four letters or more counts as known, so
     WATCH + list ⠺⠡⠇⠊⠌ reads watchlist, not waulist.
+  - CH is written out, ⠉⠓, starting a word before a consonant but L or
+    R, where ⠡ would read as AU: chthonian ⠉⠓⠹⠕⠝⠠⠝, chthonic (§4.17).
   - CHARG/E ⠡⠛ is dropped: charge is ⠡⠜⠛⠑, so auger ⠡⠛⠻ no longer
     reads as charger.
   - NAM/E isn't used before ENT, where the letters aren't NAME:

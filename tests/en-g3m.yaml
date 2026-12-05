@@ -410,6 +410,11 @@ tests:
   - ['auf', '⠁⠥⠋']
   - ['watchlist', '⠺⠡⠇⠊⠌']
 
+  # CH written out starting a word before a consonant but L or R
+  - ['chthonian', '⠉⠓⠹⠕⠝⠠⠝']
+  - ['Chthonia', '⡉⠓⠹⠕⠝⠠']
+  - ['chlorine', '⠡⠇⠪⠔⠑']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

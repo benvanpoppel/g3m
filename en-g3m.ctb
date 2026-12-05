@@ -1047,6 +1047,9 @@ match - cert [iI][fF][iIyY] 5-14
 always certain 5-14
 match [aA][cC]|[cC][oO][nN]|[iI][nN][tT][eE][rR]|[pP][rR][eEoO]|[rR][eE] cess - 14-2346
 
+# written out starting a word before a consonant but L or R, where ⠡
+# would read as AU (chthonian, chthonic)
+match ^|!%a ch [bBcCdDfFgGhHjJkKmMnNpPqQsStTvVwWxXzZ] 14-125
 partword ch 16
 match - chang [aA][bB]|[eE]|[iI][nN][gG] 4-16-e
 always character 5-16

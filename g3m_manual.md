@@ -239,7 +239,7 @@ The following signs have different or additional meanings to grade 2:
 | Sign | Letters | Context                 | Notes                                                                                                     |
 |------|---------|-------------------------|-----------------------------------------------------------------------------------------------------------|
 | ⠟    | QU      | ~V                      |                                                                                                           |
-| ⠡    | AU      | I. before a consonant but k, l, n, r or ss, with more letters after it (auction, austere; aunt, aura, aus spelt out); M. between consonants, but not before k (pause, caution, restaurant) |                                                                                                           |
+| ⠡    | AU      | I. before a consonant but k, l, n, r or ss, with more letters after it (auction, austere; aunt, aura, aus spelt out). CH, in turn, is written out starting a word before a consonant but l or r (chthonian ⠉⠓⠹⠕⠝⠠⠝); M. between consonants, but not before k (pause, caution, restaurant) |                                                                                                           |
 | ⠪    | OR      | NI.                     | This sign replaces the grade 2 meaning.                                                                   |
 | ⠼    | ION     | NI.                     |                                                                                                           |
 | ⠬    | UN      | NF.                     | This sign displaces its meaning as -ing- in medial position, except in the final groups -ings and -ingly. |
