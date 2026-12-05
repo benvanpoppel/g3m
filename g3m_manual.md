@@ -624,8 +624,9 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠈⠪    | origin       |                                                                                                                     |                                                                                                   |
 | ⠈⠺    | want         |                                                                                                                     |                                                                                                   |
 | ⠈⠒    | concern      |                                                                                                                     |                                                                                                   |
-| ⠈⠲    | different    |                                                                                                                     |                                                                                                   |
+| ⠈⠲    | differ       |                                                                                                                     |                                                                                                   |
 | ⠈⠲⠉   | differenc/e  |                                                                                                                     |                                                                                                   |
+| ⠈⠲⠞   | different    |                                                                                                                     |                                                                                                   |
 | ⠈⠢    | happen       |                                                                                                                     |                                                                                                   |
 | ⠈⠖    | fact         | M.; or I.                                                                                                           | not in facto (de facto ⠙⠑⠀⠋⠁⠉⠞⠕), which is written out                                            |
 | ⠈⠶    | agree        |                                                                                                                     | Also 'agreed' ⠈⠶⠫                                                                                 |
@@ -1289,7 +1290,7 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 - [Determin/e](#multi-cell-abbreviations)
 - [Develop](#multi-cell-abbreviations)
 - [Did(n't)](#multi-cell-abbreviations)
-- [Different (differenc/e)](#compoundable-words)
+- [Differ (differenc/e, different)](#compoundable-words)
 - [Difficult](#compoundable-words)
 - [Direct](#compoundable-words)
 - [Dis-](#prefixes)

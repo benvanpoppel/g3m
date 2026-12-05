@@ -1107,7 +1107,10 @@ always develop 145-1236-1234
 match - devic [eE] 145-1236-14-e
 word did 145-145
 word didn't 145-145-3
-always different 4-256
+# DIFFER, and its longer forms by a cue letter: DIFFERENC/E with C,
+# DIFFERENT with T
+always differ 4-256
+always different 4-256-2345
 match - differenc [eE] 4-256-14-e
 always difficult 45-145
 always direct 45-256
@@ -1689,6 +1692,9 @@ word on 9-135-19
 joinword once 4-135-129
 word once 4-135
 always one 5-135
+# not in COMMON + -er, -est
+always commoner 14-134-134-135-1345-12456
+always commonest 14-134-134-135-1345-15-34
 match [aA][nN][eE][mM][oO]|[hH][eE][rR][mM][iI][oO]|[lL][iI][rR][oO]|[pP][eE][rR][sS][eE][pP][hH][oO]|[vV][iI][oO][lL][oO] n [eE] =
 match [lL][iI]|[cC][oO][lL] onel - =
 match %a onen [cCtT] 135-1345-26

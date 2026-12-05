@@ -56,8 +56,8 @@ no OVER in overt, covert and the -vert words, no LIFE in proliferate,
 no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
-signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, and HEAD ⠓⠙ in place of
--HOOD (§4.14).
+signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
+(§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1579,7 +1579,8 @@ assigned in that column).
   (organic extends organ: ⠸⠪⠉)
   around ⠈⠂  |  another ⠘⠂  |  along ⠸⠂
   concern ⠈⠒  |  consider ⠘⠒  |  control ⠐⠒  |  continue ⠸⠒
-  different ⠈⠲  |  direct ⠘⠲  |  during ⠐⠲  |  down ⠸⠲
+  differ ⠈⠲  |  direct ⠘⠲  |  during ⠐⠲  |  down ⠸⠲
+  (difference and different extend differ: ⠈⠲⠉, ⠈⠲⠞)
   happen ⠈⠢  |  enter ⠘⠢  |  entire ⠐⠢  |  even ⠸⠢
   face ⠈⠖  |  fear ⠘⠖  |  find ⠐⠖  |  found ⠸⠖
   agree ⠈⠶  |  begun ⠘⠶  |  govern ⠐⠶  |  gave ⠸⠶
@@ -3785,6 +3786,15 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     bighead ⠃⠊⠛⠓⠙); the THOOD sign ⠞⠓⠙ is gone with HOOD. -hood is
     written out (childhood ⠸⠡⠓⠕⠕⠙), and -lihood keeps its LI
     (likelihood ⠇⠸⠓⠕⠕⠙, was ⠇⠸⠓⠙).
+  - New sign: DIFFER is ⠈⠲, as in traditional grade 3, and its longer
+    forms add a cue letter: DIFFERENC/E ⠈⠲⠉ (as before), DIFFERENT
+    ⠈⠲⠞ (was ⠈⠲). differ ⠈⠲, differed ⠈⠲⠫, differing ⠈⠲⠬ (were
+    spelt out), differently ⠈⠲⠞⠸, indifferent ⠔⠈⠲⠞. Building
+    DIFFERENT from DIFFER with ⠢⠞ would have cost two cells on a
+    common word; the cue letter costs one.
+  - ONE isn't used in COMMON + -er or -est, where its O-N belongs to
+    COMMON: commoner ⠉⠍⠍⠕⠝⠻, commonest ⠉⠍⠍⠕⠝⠑⠌ (were ⠉⠍⠍⠐⠕⠗,
+    ⠉⠍⠍⠐⠕⠌).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
