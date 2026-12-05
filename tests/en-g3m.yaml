@@ -352,6 +352,17 @@ tests:
   - ['likelihood', '⠇⠸⠓⠕⠕⠙']
   - ['neighbourhood', '⠝⠑⠊⠣⠃⠳⠗⠓⠕⠕⠙']
 
+  # lists are written out
+  - ['watersports', '⠺⠠⠻⠎⠏⠪⠞⠎']
+  - ['watertown', '⠺⠠⠻⠞⠕⠺⠝']
+  - ['citysearch', '⠉⠰⠽⠘⠡']
+  - ['lesbianas', '⠇⠑⠎⠃⠠⠝⠁⠎']
+  - ['doesnt', '⠙⠕⠑⠎⠝⠞']
+  - ['lesbo', '⠇⠑⠎⠃⠕']
+  - ['mateo', '⠍⠁⠞⠑⠕']
+  - ['resp', '⠗⠑⠎⠏']
+  - ['francesco', '⠋⠗⠁⠝⠉⠑⠎⠉⠕']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

@@ -1180,6 +1180,14 @@ endword es 156
 always esh 15-146
 match [dDgGtT][rR] ess - 2346
 match %a es [bBdDfFgGjJmMnNpPrRvVwW] 156
+# Words the broad ES, ATE and ANC rules would contract, written out as
+# janet-braille writes them: its closed lists of endings leave them out.
+word lesbianas 123-15-234-12-6-1345-1-234
+word doesnt 145-135-15-234-1345-2345
+word lesbo 123-15-234-12-135
+word mateo 134-1-2345-15-135
+word resp 1235-15-234-1234
+word francesco 124-1235-1-1345-14-15-234-14-135
 always ess 15-2346
 endword est 15-34
 joinword even 456-26-129
