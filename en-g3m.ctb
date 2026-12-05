@@ -4,6 +4,22 @@
 # Copyright (C) 1995-2004 by The BRLTTY Team.
 # Copyright (C) 2004 ViewPlus Technologies, Inc., www.viewplustech.com
 # Copyright (C) 2004 Computers to Help People, Inc., www.chpi.org
+#
+#  This file is part of liblouis.
+#
+#  liblouis is free software: you can redistribute it and/or modify it
+#  under the terms of the GNU Lesser General Public License as
+#  published by the Free Software Foundation, either version 2.1 of the
+#  License, or (at your option) any later version.
+#
+#  liblouis is distributed in the hope that it will be useful, but
+#  WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+#  Lesser General Public License for more details.
+#
+#  You should have received a copy of the GNU Lesser General Public
+#  License along with liblouis. If not, see
+#  <http://www.gnu.org/licenses/>.
 
 #  Corrections (November 2026, alongside the janet-braille G3M table):
 #  - match contexts take either case (they were case-sensitive, so
