@@ -1142,7 +1142,9 @@ respectively — rather than spelling the "a" out:
           word boundary, or before "ial" or "ly": constant, instant,
           distant, grant, important(ly) — though IMPORTANT itself is
           also a Section 8 grid word (⠐⠊), which naturally takes
-          priority over this rule for that specific word.
+          priority over this rule for that specific word. Also
+          throughout SUBSTANT-, whatever follows: substantive ⠎⠃⠌⠝⠞⠧,
+          substantiate ⠎⠃⠌⠝⠞⠠⠾.
   ⠝⠉  =  "anc" after a consonant, before "y", or before "i" + "al"
           or "es": vacancy, fancy, nancy, infancy, pregnancy,
           vacancies.
@@ -3792,9 +3794,16 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     spelt out), differently ⠈⠲⠞⠸, indifferent ⠔⠈⠲⠞. Building
     DIFFERENT from DIFFER with ⠢⠞ would have cost two cells on a
     common word; the cue letter costs one.
-  - ONE isn't used in COMMON + -er or -est, where its O-N belongs to
-    COMMON: commoner ⠉⠍⠍⠕⠝⠻, commonest ⠉⠍⠍⠕⠝⠑⠌ (were ⠉⠍⠍⠐⠕⠗,
-    ⠉⠍⠍⠐⠕⠌).
+  - ONE, as in grade 2, isn't used inside a word before R or D, its E
+    being wanted for ER or ED: toner ⠞⠕⠝⠻, loner ⠇⠕⠝⠻, toned ⠞⠕⠝⠫,
+    and the stems in -on before -er, crooner ⠉⠗⠕⠕⠝⠻, prisoner
+    ⠏⠗⠊⠎⠕⠝⠻, londoner, summoner. Starting a word it stays (oner ⠐⠕⠗),
+    and honest keeps it, ⠓⠐⠕⠌, by grade 2's convention. Nor is it used
+    in COMMON + -er or -est: commoner ⠉⠍⠍⠕⠝⠻, commonest ⠉⠍⠍⠕⠝⠑⠌. All
+    305 such words in the word list take ONE where grade 2 does.
+  - ANT drops its A throughout SUBSTANT-: substantive ⠎⠃⠌⠝⠞⠧,
+    substantively ⠎⠃⠌⠝⠞⠧⠸, substantiate ⠎⠃⠌⠝⠞⠠⠾ (the A was spelt
+    out); substantial was already ⠎⠃⠌⠝⠞⠠⠇.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

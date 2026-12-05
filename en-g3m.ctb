@@ -889,6 +889,8 @@ joinword another 45-2-129
 word another 45-2
 always answer 4-12456
 after consonant match - ant s?(!%a|$)|ial|ly 1345-2345
+# in SUBSTANT-, whatever follows: substantive, substantiate
+match [sS][uU][bB][sS][tT] ant - 1345-2345
 joinword any 4-12346-129
 word any 4-12346
 joinword anybody 45-12346-129
@@ -1692,7 +1694,11 @@ word on 9-135-19
 joinword once 4-135-129
 word once 4-135
 always one 5-135
-# not in COMMON + -er, -est
+# As in grade 2, not inside a word where its E is wanted for ER or ED
+# after it (toner, toned, crooner, prisoner)
+midendword oner 135-1345-12456
+midendword oned 135-1345-1246
+# nor in COMMON + -er, -est
 always commoner 14-134-134-135-1345-12456
 always commonest 14-134-134-135-1345-15-34
 match [aA][nN][eE][mM][oO]|[hH][eE][rR][mM][iI][oO]|[lL][iI][rR][oO]|[pP][eE][rR][sS][eE][pP][hH][oO]|[vV][iI][oO][lL][oO] n [eE] =

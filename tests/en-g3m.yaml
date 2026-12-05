@@ -376,6 +376,21 @@ tests:
   - ['commonest', '⠉⠍⠍⠕⠝⠑⠌']
   - ['uncommonest', '⠬⠉⠍⠍⠕⠝⠑⠌']
 
+  # ED's); honest keeps it
+  - ['toner', '⠞⠕⠝⠻']
+  - ['loner', '⠇⠕⠝⠻']
+  - ['toned', '⠞⠕⠝⠫']
+  - ['crooner', '⠉⠗⠕⠕⠝⠻']
+  - ['prisoner', '⠏⠗⠊⠎⠕⠝⠻']
+  - ['honest', '⠓⠐⠕⠌']
+  - ['tone', '⠞⠐⠕']
+  - ['oner', '⠐⠕⠗']
+
+  # ANT without its A throughout SUBSTANT-
+  - ['substantive', '⠎⠃⠌⠝⠞⠧']
+  - ['substantiate', '⠎⠃⠌⠝⠞⠠⠾']
+  - ['substantial', '⠎⠃⠌⠝⠞⠠⠇']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
