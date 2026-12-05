@@ -6,7 +6,7 @@ Ben van Poppel <benvanpoppel@gmail.com>
 
 ## Introduction
 
-G3M is eight-dot, highly contracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille.
+G3M is eight-dot, highly contracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille. 
 
 ### Format and Conventions
 
@@ -15,12 +15,12 @@ This reference exists in two forms:
 - A native Braille version, UTF-8 using Braille Unicode throughout; and
 - A print version with Braille examples in Unicode.
 
-Both formats are definitive. Unless and until the Liblouis translation table for G3M becomes merged with the Liblouis project itself, the table found on the G3M Project Github repository should attempt to comply with this reference. Once/if merged with Liblouis, then the bundled table should comply with this reference and the table hosted on the G3M Project repository should be viewed as experimental and unverified.
+Both formats strive to be definitive. To the extent of any inconsistency, the translation table should be held to be the more up-to-date. If G3M is ever merged with the wider Liblouis project, then the table bundled with that repository should aim to comply with this reference, while the table hosted on the G3M repository should be considered experimental.
 
 There are no print or Braille typographic conventions that have a meaning peculiar to this document, except that in the Braille version, the following conventions are adopted:
 
 - The full eight-dot cell ⣿ is used as a guide to the dots in the following cell, where this would be ambiguous if the cell were flanked with spaces.
-- A new heading is introduced with two dot 25 signs ⣿⠒⠒ + a space plus the section number terminated with a full stop.
+- A new heading is introduced with two dot 25 signs ⣿⠒⠒ followed by a space, followed then by the section number terminated with a full stop.
 
 Whereas the master list of signs in the appendix [Alphabetical Index with Derived Forms](#alphabetical-index-with-derived-forms) is in alphabetical order, lists in each section of this reference are in decade-oriented Braille order, as follows:
 
@@ -239,7 +239,7 @@ The following signs have different or additional meanings to grade 2:
 | Sign | Letters | Context                 | Notes                                                                                                     |
 |------|---------|-------------------------|-----------------------------------------------------------------------------------------------------------|
 | ⠟    | QU      | ~V                      |                                                                                                           |
-| ⠡    | AU      | I. before b, c, d, g, t |                                                                                                           |
+| ⠡    | AU      | I. before a consonant but k, l, n, r or ss, with more letters after it (auction, austere; aunt, aura, aus spelt out); M. between consonants, but not before k (pause, caution, restaurant) |                                                                                                           |
 | ⠪    | OR      | NI.                     | This sign replaces the grade 2 meaning.                                                                   |
 | ⠼    | ION     | NI.                     |                                                                                                           |
 | ⠬    | UN      | NF.                     | This sign displaces its meaning as -ing- in medial position, except in the final groups -ings and -ingly. |
@@ -712,7 +712,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠐⠅    | knowledg/e   | anywhere                                                                                                            | e.g. acknowledgment ⠁⠉⠐⠅⠰⠞, as acknowledgement                                                    |
 | ⠐⠇    | less         |                                                                                                                     |                                                                                                   |
 | ⠐⠍    | mother       |                                                                                                                     |                                                                                                   |
-| ⠐⠝    | nam/e        |                                                                                                                     |                                                                                                   |
+| ⠐⠝    | nam/e        | not before -ent, where the letters aren't NAME: orna-ment ⠕⠗⠝⠁⠰⠞, tourna-ment |                                                                                                   |
 | ⠐⠕    | one          | Not inside a word before R or D, as in grade 2: toner ⠞⠕⠝⠻, toned ⠞⠕⠝⠫, prisoner ⠏⠗⠊⠎⠕⠝⠻ (honest keeps it, ⠓⠐⠕⠌); nor in commoner, commonest |                                                                                                   |
 | ⠐⠏    | part         |                                                                                                                     |                                                                                                   |
 | ⠐⠟    | question     |                                                                                                                     |                                                                                                   |
@@ -973,7 +973,6 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠽⠗⠋   | yourself      | W.                                                                                                     | Also 'yourselves' ⠽⠗⠧⠱                                                                                             |
 | ⠡⠉    | choice        |                                                                                                        |                                                                                                                    |
 | ⠡⠋    | chief         |                                                                                                        |                                                                                                                    |
-| ⠡⠛    | charg/e       |                                                                                                        |                                                                                                                    |
 | ⠡⠅    | check         |                                                                                                        |                                                                                                                    |
 | ⠡⠎    | choos/e       |                                                                                                        |                                                                                                                    |
 | ⠡⠎⠢   | chosen        |                                                                                                        |                                                                                                                    |

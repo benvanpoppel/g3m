@@ -947,7 +947,13 @@ match %a ativ [eEiI] 6-1236-e
 midendword ator 6-246
 match - attribut [aAeEiIoO] 1-23456-1235-12-2345-e
 match %a atur [aA][lL]|[eE]|[iI][nN][gG] 6-1235-e
-match ^|!%a au [bBcCdDgGtT] 16
+# AU, where it can't be taken for CH: starting a word before a
+# consonant but K, L, N, R or SS (auk, aunt, aussie: check, chant),
+# and more letters after it (aus, auf: choose, chief); inside a word
+# between consonants, but not before K
+match ^|!%a au [sS][sS] 1-136
+match ^|!%a au [bBcCdDfFgGhHjJmMpPqQsStTvVwWxXzZ]%a 16
+match [bBcCdDfFgGhHjJkKlLmMnNpPqQrRsStTvVwWxXzZ] au [bBcCdDfFgGhHjJlLmMnNpPqQrRsStTvVwWxXzZ] 16
 word aug =
 after consonant midendword augh 16-126
 after consonant midword aund 16-1345-145
@@ -1044,7 +1050,6 @@ match [aA][cC]|[cC][oO][nN]|[iI][nN][tT][eE][rR]|[pP][rR][eEoO]|[rR][eE] cess - 
 partword ch 16
 match - chang [aA][bB]|[eE]|[iI][nN][gG] 4-16-e
 always character 5-16
-match - charg [aA][bB]|[eE]|[iI][nN][gG] 16-1245-e
 match - chasti [sS][aAeEiI] 16-1-34-24
 always check 16-13
 match (^|!%a|%a) chi [sS][aAeEiI] 16-24
@@ -1624,6 +1629,8 @@ word myselves 134-13456-1236-234
 word myvs 56-134-13456-1236-234
 
 #N
+# not before ENT, where the letters aren't NAME: orna-ment, tourna-ment
+always nament 1345-1-56-2345
 match - nam [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-1345-e
 always vietnam = vietnamese
 match %a enam [eEiI] 15-5-1345-e
@@ -2510,8 +2517,6 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? changi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-16
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? charactera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-16
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? characteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-16
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? charga [bB]([lL][eEyY]|[iI][lL][iI][tT]) 16-1245
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? chargi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 16-1245
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? checka [bB]([lL][eEyY]|[iI][lL][iI][tT]) 16-13
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? checki [bB]([lL][eEyY]|[iI][lL][iI][tT]) 16-13
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? chiefa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 16-124
@@ -2582,8 +2587,8 @@ match ^|!%a dida [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-145
 match ^|!%a didi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenca [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-14
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenci [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-14
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-2345
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-2345
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? difficulta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? difficulti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? directa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-256
@@ -2834,8 +2839,6 @@ match ^|!%a musta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 134-34
 match ^|!%a musti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 134-34
 match ^|!%a myselfa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 134-13456-124
 match ^|!%a myselfi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 134-13456-124
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? nama [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-1345
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? nami [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-1345
 match ^|!%a neara [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1345-1235
 match ^|!%a neari [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1345-1235
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? necessarya [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1345-15-14
@@ -2870,8 +2873,8 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? offeri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-12356
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? offica [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-12356
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? offici [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-12356
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? onea [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-135
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? onei [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-135
+match ^|!%a onea [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-135
+match ^|!%a onei [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-135
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? ordera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-246
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? orderi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-246
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? ordinaria [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-246

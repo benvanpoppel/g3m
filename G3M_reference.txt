@@ -1215,25 +1215,27 @@ prefix a dot-6 cell.
   sanitary, solitary, unitary. Not valid word-initially, but no
   real English word begins with "itar" either.
 
-4.17 AU reusing CH's cell (word-initial only)
+4.17 AU reusing CH's cell
 --------------------------------------------------
-  ⠡  (the same cell used for CH, §8's change/search/character/
-  child row and choose/choice/chose/chosen) is ALSO used for
-  word-initial AU, but only when immediately followed by one of
-  B, C, D, G, N or T: aunt, Auburn, author, autobiography, etc.
+  ⠡  (the cell for CH) is also AU where it can't be taken for CH:
 
-This is a genuine dual-use with no positional tell distinguishing
-it from CH — both produce the identical shape (⠡ + next letter) in
-the same word-initial environment. It is deliberately restricted
-to word-initial position only (not extended to post-consonant
-environments like daughter/haunt/naughty/Laura) and L is excluded
-from the trigger set specifically so that CHL- words (chlorine,
-chlorophyll) stay unambiguous. This is a narrower, higher-risk
-convention than most of the reused cells elsewhere in G3M, since
-disambiguating it on back-translation requires recognising real
-English letter sequences rather than relying on structural cues
-(spacing, sign length, word position) the way other reused cells
-do — kept deliberately small in scope for that reason.
+  - starting a word, before a consonant but K, L, N, R or SS, with
+    more letters after it: auction ⠡⠉⠞⠼, author ⠡⠹⠪, austere
+    ⠡⠌⠻⠑, auxiliary; but auk ⠁⠥⠅, aunt ⠁⠬⠞, aura ⠁⠥⠗⠁, Aussie
+    ⡁⠥⠮⠊⠑, aus ⠁⠥⠎, auf ⠁⠥⠋ (CHK-, CHN- would be check and chant,
+    CHL- and CHR- begin words, AUSS- read as EACH THE, and ⠡⠎, ⠡⠋
+    are CHOOS/E and CHIEF);
+  - inside a word between consonants, but not before K: pause ⠏⠡⠵,
+    fault ⠋⠡⠇⠞, caution ⠉⠡⠞⠼, restaurant ⠪⠌⠡⠗⠝⠞, baulk ⠃⠡⠇⠅. After
+    a vowel or at a word's end it is spelt out or left to EA: beauty
+    ⠃⠂⠥⠰, plateau ⠏⠇⠾⠁⠥.
+
+Translating the whole word list with AU allowed anywhere showed that
+between consonants it makes no word read as another; the few clashes
+were all at a word's start (auk/check, aunt/chant, aurist/christ),
+which the exceptions above avoid, and auger/charger, which went with
+CHARG/E (v0.93). Until v0.93 AU was word-initial only, before B, C, D,
+G or T.
 
 ================================================================
 5. PREFIXES
@@ -1636,7 +1638,7 @@ pattern (DEFINITE from DEFINE) get their own separate entry.
   break ⠃⠗⠅        brief ⠃⠋
   broken ⠃⠗⠅⠢     kept ⠅⠏⠞
   slept ⠎⠇⠏⠞
-  cannot ⠉⠝†          charge ⠡⠛
+  cannot ⠉⠝†          charge ⠡⠜⠛⠑
   chief ⠡⠋             choose ⠡⠎
   chose ⠡⠵            chosen ⠡⠎⠢
   choice ⠡⠉           check ⠡⠅
@@ -3804,6 +3806,18 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - ANT drops its A throughout SUBSTANT-: substantive ⠎⠃⠌⠝⠞⠧,
     substantively ⠎⠃⠌⠝⠞⠧⠸, substantiate ⠎⠃⠌⠝⠞⠠⠾ (the A was spelt
     out); substantial was already ⠎⠃⠌⠝⠞⠠⠇.
+  - AU is ⠡ before a consonant starting a word (but K, L, N, R or SS)
+    and between consonants inside one (but not before K), where it was
+    word-initial before B, C, D, G or T only (§4.17): pause ⠏⠡⠵,
+    caution ⠉⠡⠞⠼, restaurant ⠪⠌⠡⠗⠝⠞, austere ⠡⠌⠻⠑. Starting a
+    word it needs more letters after the consonant (aus ⠁⠥⠎, auf
+    ⠁⠥⠋: ⠡⠎, ⠡⠋ are CHOOS/E and CHIEF). Reading back, a word that
+    is two common words of four letters or more counts as known, so
+    WATCH + list ⠺⠡⠇⠊⠌ reads watchlist, not waulist.
+  - CHARG/E ⠡⠛ is dropped: charge is ⠡⠜⠛⠑, so auger ⠡⠛⠻ no longer
+    reads as charger.
+  - NAM/E isn't used before ENT, where the letters aren't NAME:
+    ornament ⠕⠗⠝⠁⠰⠞ (was ⠕⠗⠐⠝⠢⠞), tournament ⠞⠳⠗⠝⠁⠰⠞.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
