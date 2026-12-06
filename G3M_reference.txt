@@ -62,8 +62,10 @@ DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
 signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
 (§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞, THAT ITS ⠞⠭⠎, no NEED in
-needle, ISSU/E only starting a word, and AS sequencing with a
-personal or demonstrative pronoun.
+needle, ISSU/E only starting a word, AS sequencing with a personal or
+demonstrative pronoun, PRESS in suppress and oppress, SINGULAR ⠘⠵⠜,
+-BLED in trembled, -se before -ful and -ly, -sure before -ly and
+-ment, and ANT after any consonant.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1144,9 +1146,11 @@ When "ant" or "anc" appears immediately after a consonant, the "a"
 is dropped and the remaining consonants spelled plainly — NT or NC
 respectively — rather than spelling the "a" out:
 
-  ⠝⠞  =  "ant" after a consonant, before an optional "s" then a
-          word boundary, or before "ial" or "ly": constant, instant,
-          distant, grant, important(ly) — though IMPORTANT itself is
+  ⠝⠞  =  "ant" after a consonant, wherever it falls in the word
+          (v0.93; it was only before an optional "s" then a word
+          boundary, or before "ial" or "ly"): constant, instant,
+          distant, grant, romantic, advantage, plantation,
+          important(ly) — though IMPORTANT itself is
           also a Section 8 grid word (⠐⠊), which naturally takes
           priority over this rule for that specific word. Also
           throughout SUBSTANT-, whatever follows: substantive ⠎⠃⠌⠝⠞⠧,
@@ -3842,6 +3846,21 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     they ⠵⠈⠣, as them ⠵⠣, as that ⠵⠞, as those ⠵⠘⠹, such as we ⠎⠡⠵⠻.
     The pronoun goes on joining what it joins: as he said ⠵⠈⠦⠎⠙.
     Possessives don't: as his ⠵⠀⠐⠦.
+  - PRESS is used in suppress and oppress, the E dropped as in press:
+    suppress ⠎⠥⠏⠏⠗⠮ (was ⠎⠥⠯⠗⠑⠮), oppression ⠕⠏⠏⠗⠮⠼. PP gives way
+    to it.
+  - SINGULAR is SINGLE's sign and AR, as singularity already was:
+    singular ⠘⠵⠜ (was ⠎⠔⠛⠥⠇⠜), singularly ⠘⠵⠜⠸.
+  - -BLED is ⠘⠫ in trembled too (was ⠞⠗⠑⠍⠃⠇⠫): REM is written out
+    before B, but the B is left to what follows (tremble ⠞⠗⠑⠍⠘).
+  - -se after a vowel is ⠵ before -ful and -ly, not only at a word's
+    end (§4.1a): useful ⠥⠵⠋⠇, precisely ⠼⠉⠊⠵⠸, wisely ⠺⠊⠵⠸.
+  - -SURE is ⠎⠗ before -ly and -ment too: surely ⠎⠗⠸ (was ⠎⠿⠑⠸),
+    measurement ⠍⠂⠎⠗⠰⠞, leisurely ⠇⠑⠊⠎⠗⠸.
+  - ANT after a consonant drops its A wherever it falls in the word,
+    not only at the end or before -ial and -ly (§4.14a): romantic
+    ⠗⠕⠍⠝⠞⠉, advantage ⠁⠙⠧⠝⠞⠚, plantation ⠏⠇⠝⠞⠠⠼. Word-initial ANT
+    keeps its A (antique ⠁⠝⠞⠊⠟⠑).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

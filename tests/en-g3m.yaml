@@ -444,6 +444,34 @@ tests:
   - ['as his', '⠵⠀⠐⠦']
   - ['as Item', '⠵⠀⡊⠞⠑⠍']
 
+  # PRESS in suppress and oppress, the E dropped as in press
+  - ['suppress', '⠎⠥⠏⠏⠗⠮']
+  - ['oppression', '⠕⠏⠏⠗⠮⠼']
+  - ['support', '⠎⠥⠯⠪⠞']
+
+  # SINGULAR as SINGLE and AR
+  - ['singular', '⠘⠵⠜']
+  - ['singularly', '⠘⠵⠜⠸']
+
+  # -BLED in trembled; remember (its own sign) unchanged
+  - ['trembled', '⠞⠗⠑⠍⠘⠫']
+  - ['tremble', '⠞⠗⠑⠍⠘']
+  - ['remember', '⠪⠍⠍']
+
+  # -se after a vowel before -ful and -ly
+  - ['useful', '⠥⠵⠋⠇']
+  - ['precisely', '⠼⠉⠊⠵⠸']
+  - ['proselyte', '⠟⠎⠑⠇⠽⠞⠑']
+
+  # -SURE before -ly and -ment
+  - ['surely', '⠎⠗⠸']
+  - ['measurement', '⠍⠂⠎⠗⠰⠞']
+
+  # ANT after any consonant
+  - ['romantic', '⠗⠕⠍⠝⠞⠉']
+  - ['advantage', '⠁⠙⠧⠝⠞⠚']
+  - ['antique', '⠁⠝⠞⠊⠟⠑']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
@@ -874,7 +902,7 @@ tests:
   - ['Only think what an establishment it would be for one of them.', '⡸⠕⠹⠅⠀⠫⠀⠂⠑⠌⠁⠃⠇⠩⠰⠞⠀⠭⠺⠙⠆⠿⠐⠕⠷⠣⠲']
   - ['Sir William and Lady Lucas are determined to go, merely on that account, for in general, you know, they visit no newcomers.', '⡎⠊⠗⠀⡺⠊⠿⠊⠁⠍⠀⠯⡇⠁⠙⠽⠀⡇⠥⠉⠁⠎⠲⠙⠞⠍⠫⠖⠛⠂⠀⠍⠻⠑⠸⠀⠕⠀⠞⠀⠁⠉⠉⠨⠞⠂⠀⠿⠔⠐⠛⠂⠀⠽⠀⠅⠂⠀⠈⠣⠧⠊⠎⠊⠞⠀⠈⠝⠝⠺⠉⠍⠻⠎⠲']
   - ['Indeed you must go, for it will be impossible for _us_ to visit him if you do not.”', '⡔⠙⠀⠽⠀⠍⠌⠀⠛⠂⠀⠿⠭⠺⠆⠊⠍⠏⠎⠘⠀⠿⠀⣤⠥⣤⠀⠖⠧⠊⠎⠊⠞⠀⠘⠦⠈⠊⠽⠀⠙⠝⠲⠴']
-  - ['“You are over-scrupulous, surely.', '⠦⡽⠲⠐⠧⠤⠎⠉⠗⠥⠏⠥⠇⠳⠎⠂⠀⠎⠿⠑⠸⠲']
+  - ['“You are over-scrupulous, surely.', '⠦⡽⠲⠐⠧⠤⠎⠉⠗⠥⠏⠥⠇⠳⠎⠂⠀⠎⠗⠸⠲']
   - ['“I desire you will do no such thing.', '⠦⡊⠀⠙⠑⠎⠊⠗⠑⠀⠽⠀⠺⠀⠙⠀⠈⠝⠎⠡⠀⠹⠬⠲']
   - ['Lizzy is not a bit better than the others; and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia.', '⡇⠊⠵⠵⠽⠒⠝⠀⠁⠀⠃⠊⠞⠀⠈⠃⠀⠈⠹⠮⠘⠕⠎⠆⠀⠯⡊⠂⠎⠗⠀⠈⠩⠒⠝⠀⠓⠇⠋⠀⠎⠀⠓⠯⠎⠕⠍⠑⠀⠵⠀⡚⠁⠝⠑⠂⠀⠝⠪⠀⠓⠇⠋⠀⠎⠀⠛⠙⠤⠓⠥⠍⠳⠗⠫⠀⠵⠀⡇⠽⠙⠠⠲']
   - ['But you are always giving _her_ the preference.”', '⡃⠀⠽⠲⠁⠇⠺⠀⠛⠧⠬⠀⣤⠸⠦⣤⠀⠮⠼⠋⠻⠰⠑⠲⠴']
@@ -936,7 +964,7 @@ tests:
   - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
   - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']
   - ['It seldom was; but he was glad, I think, to see me.', '⡭⠀⠎⠑⠇⠙⠕⠍⠀⠺⠁⠎⠆⠀⠃⠀⠈⠦⠴⠛⠇⠁⠙⠂⠀⡊⠀⠹⠅⠂⠀⠖⠎⠑⠑⠀⠜⠲']
-  - ['Then he stood before the fire and looked me over in his singular introspective fashion.', '⡈⠮⠈⠦⠌⠙⠀⠆⠋⠀⠮⠋⠊⠗⠑⠀⠯⠇⠅⠫⠀⠜⠀⠐⠧⠀⠔⠐⠦⠎⠔⠛⠥⠇⠜⠀⠔⠞⠗⠕⠣⠉⠞⠧⠀⠋⠁⠩⠼⠲']
+  - ['Then he stood before the fire and looked me over in his singular introspective fashion.', '⡈⠮⠈⠦⠌⠙⠀⠆⠋⠀⠮⠋⠊⠗⠑⠀⠯⠇⠅⠫⠀⠜⠀⠐⠧⠀⠔⠐⠦⠘⠵⠜⠀⠔⠞⠗⠕⠣⠉⠞⠧⠀⠋⠁⠩⠼⠲']
   - ['"Wedlock suits you," he remarked.', '⠶⡺⠫⠇⠕⠉⠅⠀⠎⠥⠊⠞⠎⠀⠽⠂⠶⠀⠈⠦⠪⠍⠜⠅⠫⠲']
   - ['"I think, Watson, that you have put on seven and a half pounds since I saw you."', '⠶⡊⠀⠹⠅⠂⠀⡺⠁⠞⠎⠕⠝⠂⠀⠞⠀⠽⠀⠓⠀⠏⠀⠕⠀⠎⠸⠢⠀⠯⠁⠀⠓⠇⠋⠀⠏⠨⠙⠎⠀⠘⠎⡊⠀⠎⠁⠺⠀⠽⠲⠶']
   - ['"Indeed, I should have thought a little more.', '⠶⡔⠙⠂⠀⡊⠀⠩⠙⠀⠓⠀⠹⠐⠳⠀⠁⠀⠇⠇⠀⠍⠲']

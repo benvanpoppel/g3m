@@ -855,7 +855,8 @@ match %a anc [eE]|[iI][nN][gG] 46
 joinword another 45-2-129
 word another 45-2
 always answer 4-12456
-after consonant match - ant s?(!%a|$)|ial|ly 1345-2345
+# ANT after a consonant wherever it falls in the word (romantic, advantage)
+after consonant match - ant - 1345-2345
 # in SUBSTANT-, whatever follows: substantive, substantiate
 match [sS][uU][bB][sS][tT] ant - 1345-2345
 joinword any 4-12346-129
@@ -1751,6 +1752,8 @@ word appt 56-1-1234-1234-2345
 word appts 56-1-1234-1234-2345-234
 match - possi [bB][iI]?[lL]%a 1234-234
 after vowel midword pp 12346
+# not where its second P starts PRESS (suppress, oppress): P then PRESS
+always ppress 1234-1234-1235-2346
 match - practicalit [iI][eE][sS]|[yY] 4-3456-14-46
 match - practica [lL]|[bB][iI]?[lL]%a 4-3456-14
 always practice 4-3456-14
@@ -1851,7 +1854,9 @@ always referral 1235-124-123
 always regard 1235-1245
 match ^|!%a rein [sS]?(!%a|$) 1235-15-35
 match - rein [bBfFhHkKlLmMpPrRwWzZ] 1235-15-35
-always remb =
+# REM is written out before B (remember), the B left to what follows
+# (trembled 2345-1235-15-134-45-1246)
+match - rem [bB] 1235-15-134
 always remeny 1235-15-134-26-13456
 always remm =
 before consonant begmidword ren 1235-26
@@ -1890,6 +1895,8 @@ match - satisfi [aAeEiI] 234-2345-234-124-e
 match %a%a scrib [aAeEiI] 234-14-1235-12-e
 always script 234-14-1235-1234-2345
 after vowel endword se 1356
+# and before -ful and -ly (useful, precisely)
+match [aAeEiIoOuU] se ([fF][uU][lL]([lL][yY]|[nN][eE][sS][sS]|[sS])?|[lL][yY])(!%a|$) 1356
 endword zz =
 endword z 6-1356
 always search 45-16
@@ -1924,6 +1931,8 @@ joinword since 45-234-129
 word since 45-234
 match - singl [aAeEiI] 45-1356-e
 match - singularit [yY]|[iI][eE][sS] 45-1356-345-56
+# SINGULAR as SINGLE's sign and AR
+always singular 45-1356-345
 match (^|!%a)([cC][aA][pP]|[rR][eE]|[oO][vV][eE][rR]|[sS][uU][pP][eE][rR]|[uU][nN][dD][eE][rR])? siz [aAeEiI] 234-1356-e
 always sleep 234-123-1234
 always slept 234-123-1234-2345
@@ -2074,6 +2083,8 @@ always firearm 124-24-1235-15-345-134
 match [dDsStT] ure [sS]?(!%a|$) 1235
 match [dDsStT] ural [iI][sSzZ][aAeEiI]|[iI][sS][mMtT]|[lL][yY]|[sS]?(!%a|$) 1235-123
 match [dDsStT] ures !%a|$ 1235-234
+# -SURE also before -ly and -ment (surely, measurement)
+match [sS] ure ([lL][yY]|[mM][eE][nN][tT][sS]?)(!%a|$) 1235
 word us 9-136-19
 contraction u
 always usual 456-136
