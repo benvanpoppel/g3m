@@ -2200,8 +2200,9 @@ sufword your 456-13456
 word your\sso 456-13456-0-234-19
 word yourself 13456-1235-124
 word yrf 56-13456-1235-124
-word yourselves 13456-1235-1236-156
-word yrves 56-13456-1235-1236-15-234
+# ends in V S like the other -selves
+word yourselves 13456-1235-1236-234
+word yrvs 56-13456-1235-1236-234
 
 #Sequencing
 

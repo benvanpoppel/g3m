@@ -65,8 +65,8 @@ signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
 needle, ISSU/E only starting a word, AS sequencing with a personal or
 demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
--ment, ANT after any consonant, and I AM only joining the word after
-it.
+-ment, ANT after any consonant, I AM only joining the word after
+it, and YOURSELVES ending in V S.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3868,6 +3868,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - I AM is used only where it joins the word after it; at a line's
     end or before punctuation it is spelled out, ⡊⠀⠁⠍ (was ⡊⠂, which
     reads as "I,"). This reverses v0.91's I AM standing alone (§3.12).
+  - YOURSELVES ends in V S like the other -selves signs (ourselves
+    ⠳⠗⠧⠎, themselves ⠣⠧⠎): ⠽⠗⠧⠎ (was ⠽⠗⠧⠱). The letters yrvs now
+    take the letter sign in its place.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
