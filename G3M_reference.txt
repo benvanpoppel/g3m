@@ -65,7 +65,8 @@ signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
 needle, ISSU/E only starting a word, AS sequencing with a personal or
 demonstrative pronoun, PRESS in suppress and oppress, SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
--ment, and ANT after any consonant.
+-ment, ANT after any consonant, and I AM only joining the word after
+it.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -721,8 +722,11 @@ case they are written out in full.
 3.12 I AM
 -------------
   ⠊⠂  =  "I am"  (I am happy ⡊⠂⠓⠁⠯⠽)
-I AM joins the following word, and keeps its sign standing alone
-too (I am. ⡊⠂⠲).
+I AM joins the following word, and is used only there (v0.93).
+Anywhere else, at the end of a line (or of a display line) or before
+punctuation, I am is spelled out as two words, since ⠊⠂ there would
+read as "I,": so I am ⠎⠀⡊⠀⠁⠍, I am. ⡊⠀⠁⠍⠲, I am, he said
+⡊⠀⠁⠍⠂⠀⠈⠦⠎⠙.
 
 ================================================================
 4. SUFFIX AND INFIX CONTRACTIONS
@@ -3861,6 +3865,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     not only at the end or before -ial and -ly (§4.14a): romantic
     ⠗⠕⠍⠝⠞⠉, advantage ⠁⠙⠧⠝⠞⠚, plantation ⠏⠇⠝⠞⠠⠼. Word-initial ANT
     keeps its A (antique ⠁⠝⠞⠊⠟⠑).
+  - I AM is used only where it joins the word after it; at a line's
+    end or before punctuation it is spelled out, ⡊⠀⠁⠍ (was ⡊⠂, which
+    reads as "I,"). This reverses v0.91's I AM standing alone (§3.12).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

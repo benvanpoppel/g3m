@@ -2208,8 +2208,9 @@ word yrves 56-13456-1235-1236-15-234
 #Sequencing
 
 # 'Am' contracts and joins both sides, as long as one word is 'I':
+# I AM only where it joins the word after it; at a line's end, or
+# before punctuation, it is spelled out: 24-2 would read as "I,"
 joinword i\sam 24-2
-word i\sam 24-2
 match %a \sam\si !%a|$ 2-24
 
 # Fixed sequenced expressions:
