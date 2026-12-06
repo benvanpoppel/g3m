@@ -415,6 +415,22 @@ tests:
   - ['Chthonia', '⡉⠓⠹⠕⠝⠠']
   - ['chlorine', '⠡⠇⠪⠔⠑']
 
+  # THAT ITS joined, by analogy with THAT IT
+  - ['that its owner', '⠞⠭⠎⠀⠕⠺⠝⠻']
+  - ['and that its', '⠯⠞⠭⠎']
+
+  # No NEED in needle; needless keeps it
+  - ['needle', '⠝⠑⠫⠇⠑']
+  - ['needling', '⠝⠑⠫⠇⠬']
+  - ['needlework', '⠝⠑⠫⠇⠑⠐⠺']
+  - ['needless', '⠝⠙⠐⠇']
+
+  # ISSU/E only starting a word or after a prefix
+  - ['tissue', '⠞⠊⠮⠥⠑']
+  - ['tissues', '⠞⠊⠮⠥⠱']
+  - ['reissued', '⠪⠸⠊⠫']
+  - ['issuing', '⠸⠊⠬']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

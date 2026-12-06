@@ -1436,7 +1436,8 @@ after consonant midendword ion 3456
 match %a ione [eE][rR]|[tT][tT][eE] =
 after consonant match %a ious (ly|ness)?(!%a|$) 24-1256
 after consonant endword iou =
-match - issu [aAeEiI] 456-24-e
+# ISSU/E starting a word, or after a prefix (reissue): not in tissue
+match (^|!%a)([nN][oO][nN]|[oO][vV][eE][rR]|[rR][eE])? issu [aAeEiI] 456-24-e
 after consonant match %a is abi?l|ation|e|ing 1356-e
 midendword ision 46-3456
 midendword isive 46-1236
@@ -1614,6 +1615,9 @@ always necessary 1345-15-14
 word nec 56-1345-15-14
 match ^|!%a necessit [aA][tT]|[iI][eE][sS]|[yY] 1345-15-14-56
 always need 1345-145
+# not NEED in needle and its forms (needling, needlework): N E ED;
+# needless keeps it
+match - need [lL]([eE](![sS]|[sS](![sS]|$)|$)|[iI]) 1345-15-1246
 word needn't 1345-145-3
 midendword ness 56-234
 # E then NESS (completeness), where EN took the E N
@@ -2211,6 +2215,8 @@ word as\swell\sas 39-1356-2456-123-1356-139
 # sequences as the other phrases ending in AS do (such as, as long as)
 word so\slong\sas 234-123-1245-1356-139
 word that\sit 9-2345-1346-139
+# by analogy with THAT IT; like ITS, it doesn't join what follows
+word that\sits 9-2345-1346-234
 word which\sit 9-156-1346-139
 # AS keeps its space before AN and a consonant: 1356-2 joined to a word
 # would read as zea- (as an lot, zealot), and 1356-2 spaced as "as,"

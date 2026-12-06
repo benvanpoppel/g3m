@@ -61,7 +61,8 @@ no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
 signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
-(§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞.
+(§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞, THAT ITS ⠞⠭⠎, no NEED in
+needle, and ISSU/E only starting a word.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3827,6 +3828,13 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     reads as charger.
   - NAM/E isn't used before ENT, where the letters aren't NAME:
     ornament ⠕⠗⠝⠁⠰⠞ (was ⠕⠗⠐⠝⠢⠞), tournament ⠞⠳⠗⠝⠁⠰⠞.
+  - THAT ITS is ⠞⠭⠎, joined as THAT IT ⠞⠭ is (was ⠞⠀⠭⠎). Like ITS, it
+    doesn't join the word after it: that its owner ⠞⠭⠎⠀⠕⠺⠝⠻.
+  - NEED isn't used in needle and its forms: needle ⠝⠑⠫⠇⠑ (was
+    ⠝⠙⠇⠑), needling ⠝⠑⠫⠇⠬, needlework ⠝⠑⠫⠇⠑⠐⠺. Needless keeps it,
+    ⠝⠙⠐⠇.
+  - ISSU/E contracts only starting a word or after NON-, OVER- or RE-
+    (reissue ⠪⠸⠊): tissue ⠞⠊⠮⠥⠑ (was ⠞⠸⠊).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
