@@ -62,7 +62,8 @@ DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
 signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
 (§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞, THAT ITS ⠞⠭⠎, no NEED in
-needle, and ISSU/E only starting a word.
+needle, ISSU/E only starting a word, and AS sequencing with a
+personal or demonstrative pronoun.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3835,6 +3836,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠝⠙⠐⠇.
   - ISSU/E contracts only starting a word or after NON-, OVER- or RE-
     (reissue ⠪⠸⠊): tissue ⠞⠊⠮⠥⠑ (was ⠞⠸⠊).
+  - AS, and the phrases ending in it (such as, as long as, whereas),
+    sequence with a following personal or demonstrative pronoun, as
+    with IT, THIS, A, AN and THE: as he ⠵⠈⠦ (was ⠵⠀⠈⠦), as I ⠵⡊, as
+    they ⠵⠈⠣, as them ⠵⠣, as that ⠵⠞, as those ⠵⠘⠹, such as we ⠎⠡⠵⠻.
+    The pronoun goes on joining what it joins: as he said ⠵⠈⠦⠎⠙.
+    Possessives don't: as his ⠵⠀⠐⠦.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
