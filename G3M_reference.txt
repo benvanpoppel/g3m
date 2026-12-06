@@ -61,9 +61,9 @@ no letter sign in the titles Mr, Mrs, Ms, Mx, St, Rt and Dr, with
 DURE alone written out (§6.1e), and braille in the print quoted
 between full cells, ⣿ (§2), and HAVEN'T, HADN'T and SHAN'T as their
 signs with dot 3 (§3.9), DEVIC/E ⠙⠧⠉, HEAD ⠓⠙ in place of -HOOD
-(§4.14), and DIFFER ⠈⠲, with DIFFERENT ⠈⠲⠞, THAT ITS ⠞⠭⠎, no NEED in
+(§4.14), and DIFFER ⠈⠲ with regular derivations, THAT ITS ⠞⠭⠎, no NEED in
 needle, ISSU/E only starting a word, AS sequencing with a personal or
-demonstrative pronoun, PRESS in suppress and oppress, SINGULAR ⠘⠵⠜,
+demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
 -ment, ANT after any consonant, and I AM only joining the word after
 it.
@@ -1601,7 +1601,7 @@ assigned in that column).
   around ⠈⠂  |  another ⠘⠂  |  along ⠸⠂
   concern ⠈⠒  |  consider ⠘⠒  |  control ⠐⠒  |  continue ⠸⠒
   differ ⠈⠲  |  direct ⠘⠲  |  during ⠐⠲  |  down ⠸⠲
-  (difference and different extend differ: ⠈⠲⠉, ⠈⠲⠞)
+  (differ's derivations are regular: different ⠈⠲⠢⠞, difference ⠈⠲⠰⠑)
   happen ⠈⠢  |  enter ⠘⠢  |  entire ⠐⠢  |  even ⠸⠢
   face ⠈⠖  |  fear ⠘⠖  |  find ⠐⠖  |  found ⠸⠖
   agree ⠈⠶  |  begun ⠘⠶  |  govern ⠐⠶  |  gave ⠸⠶
@@ -3807,12 +3807,11 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     bighead ⠃⠊⠛⠓⠙); the THOOD sign ⠞⠓⠙ is gone with HOOD. -hood is
     written out (childhood ⠸⠡⠓⠕⠕⠙), and -lihood keeps its LI
     (likelihood ⠇⠸⠓⠕⠕⠙, was ⠇⠸⠓⠙).
-  - New sign: DIFFER is ⠈⠲, as in traditional grade 3, and its longer
-    forms add a cue letter: DIFFERENC/E ⠈⠲⠉ (as before), DIFFERENT
-    ⠈⠲⠞ (was ⠈⠲). differ ⠈⠲, differed ⠈⠲⠫, differing ⠈⠲⠬ (were
-    spelt out), differently ⠈⠲⠞⠸, indifferent ⠔⠈⠲⠞. Building
-    DIFFERENT from DIFFER with ⠢⠞ would have cost two cells on a
-    common word; the cue letter costs one.
+  - New sign: DIFFER is ⠈⠲, as in traditional grade 3, its derivations
+    regular: different ⠈⠲⠢⠞ (was ⠈⠲), difference ⠈⠲⠰⠑ (was ⠈⠲⠉),
+    differ ⠈⠲, differed ⠈⠲⠫, differing ⠈⠲⠬ (were spelt out),
+    differently ⠈⠲⠢⠞⠸, indifferent ⠔⠈⠲⠢⠞. (For a while DIFFERENT was
+    ⠈⠲⠞ and DIFFERENC/E ⠈⠲⠉, cue letters on DIFFER: dropped, as hybrids.)
   - ONE, as in grade 2, isn't used inside a word before R or D, its E
     being wanted for ER or ED: toner ⠞⠕⠝⠻, loner ⠇⠕⠝⠻, toned ⠞⠕⠝⠫,
     and the stems in -on before -er, crooner ⠉⠗⠕⠕⠝⠻, prisoner
@@ -3850,9 +3849,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     they ⠵⠈⠣, as them ⠵⠣, as that ⠵⠞, as those ⠵⠘⠹, such as we ⠎⠡⠵⠻.
     The pronoun goes on joining what it joins: as he said ⠵⠈⠦⠎⠙.
     Possessives don't: as his ⠵⠀⠐⠦.
-  - PRESS is used in suppress and oppress, the E dropped as in press:
-    suppress ⠎⠥⠏⠏⠗⠮ (was ⠎⠥⠯⠗⠑⠮), oppression ⠕⠏⠏⠗⠮⠼. PP gives way
-    to it.
+  - The E is dropped in suppress and oppress, as in press: -ESS ⠮
+    follows PR as it follows DR, GR and TR (§4.11), and PP keeps its
+    sign, as in appoint: suppress ⠎⠥⠯⠗⠮ (was ⠎⠥⠯⠗⠑⠮), oppression
+    ⠕⠯⠗⠮⠼.
   - SINGULAR is SINGLE's sign and AR, as singularity already was:
     singular ⠘⠵⠜ (was ⠎⠔⠛⠥⠇⠜), singularly ⠘⠵⠜⠸.
   - -BLED is ⠘⠫ in trembled too (was ⠞⠗⠑⠍⠃⠇⠫): REM is written out

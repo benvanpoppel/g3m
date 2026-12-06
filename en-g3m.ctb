@@ -1087,9 +1087,8 @@ word did 145-145
 word didn't 145-145-3
 # DIFFER, and its longer forms by a cue letter: DIFFERENC/E with C,
 # DIFFERENT with T
+# DIFFER, its derivations regular (different 4-256-26-2345)
 always differ 4-256
-always different 4-256-2345
-match - differenc [eE] 4-256-14-e
 always difficult 45-145
 always direct 45-256
 begword dis 2569
@@ -1159,7 +1158,8 @@ match - equit [aA][bB][iI]?[lL] 15-12345-2345
 partword er 12456
 endword es 156
 always esh 15-146
-match [dDgGtT][rR] ess - 2346
+# after PR too: suppress 234-136-12346-1235-2346, the E dropped as in press
+match [dDgGpPtT][rR] ess - 2346
 match %a es [bBdDfFgGjJmMnNpPrRvVwW] 156
 # Words the broad ES, ATE and ANC rules would contract, written out as
 # janet-braille writes them: its closed lists of endings leave them out.
@@ -1752,8 +1752,6 @@ word appt 56-1-1234-1234-2345
 word appts 56-1-1234-1234-2345-234
 match - possi [bB][iI]?[lL]%a 1234-234
 after vowel midword pp 12346
-# not where its second P starts PRESS (suppress, oppress): P then PRESS
-always ppress 1234-1234-1235-2346
 match - practicalit [iI][eE][sS]|[yY] 4-3456-14-46
 match - practica [lL]|[bB][iI]?[lL]%a 4-3456-14
 always practice 4-3456-14
@@ -2631,10 +2629,6 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? developi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-1236-1234
 match ^|!%a dida [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-145
 match ^|!%a didi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-145
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenca [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-14
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenci [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-14
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-2345
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? differenti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-256-2345
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? difficulta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? difficulti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? directa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 45-256
@@ -2795,8 +2789,8 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? interesti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-35
 match ^|!%a intoa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 35-235
 match ^|!%a intoi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 35-235
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? issua [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-24
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? issui [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-24
+match (^|!%a)([nN][oO][nN]|[oO][vV][eE][rR]|[rR][eE])? issua [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-24
+match (^|!%a)([nN][oO][nN]|[oO][vV][eE][rR]|[rR][eE])? issui [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-24
 match ^|!%a itsa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1346-234
 match ^|!%a itsi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1346-234
 match ^|!%a itselfa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1346-124
