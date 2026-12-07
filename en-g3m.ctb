@@ -1852,6 +1852,9 @@ always referral 1235-124-123
 always regard 1235-1245
 match ^|!%a rein [sS]?(!%a|$) 1235-15-35
 match - rein [bBfFhHkKlLmMpPrRwWzZ] 1235-15-35
+match - rein [dD][eE][eE][rR] 1235-15-35
+# REI that isn't the prefix RE: Reich, reiki, Reilly, Reims, reify
+match ^|!%a rei [cC][hH]|[kK][iI]|[lL][lL][yY]|[mM][sS](!%a|$)|[fF][yY] 1235-15-24
 # REM is written out before B (remember), the B left to what follows
 # (trembled 2345-1235-15-134-45-1246)
 match - rem [bB] 1235-15-134
