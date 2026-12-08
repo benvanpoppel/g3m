@@ -502,6 +502,9 @@ tests:
   - ['precise', '⠼⠉⠊⠵']
   - ['incisive', '⠔⠉⠨⠧']
 
+  # A word all of consonants takes the letter sign whole, CH and all
+  - ['chf', '⠰⠉⠓⠋']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
