@@ -310,7 +310,7 @@ tests:
   - ['An overt or covert controversy among introverts, overturned.', '⡂⠕⠧⠻⠞⠀⠪⠀⠉⠕⠧⠻⠞⠀⠒⠞⠗⠕⠧⠻⠎⠽⠀⠐⠁⠔⠞⠗⠕⠧⠻⠞⠎⠂⠀⠐⠧⠞⠿⠝⠫⠲']
 
   # No LIFE before R inside a word (proliferate); lifer keeps it
-  - ['Weapons proliferate; nonproliferation, fossiliferous rock, a lifer for life.', '⡺⠂⠏⠕⠝⠎⠀⠟⠇⠊⠋⠻⠾⠆⠀⠝⠕⠝⠏⠗⠕⠇⠊⠋⠻⠠⠼⠂⠀⠋⠕⠮⠊⠇⠊⠋⠻⠳⠎⠀⠗⠕⠉⠅⠂⠀⠁⠀⠇⠋⠗⠀⠿⠇⠋⠲']
+  - ['Weapons proliferate; nonproliferation, fossiliferous rock, a lifer for life.', '⡺⠂⠏⠕⠝⠎⠀⠟⠇⠊⠋⠻⠾⠆⠀⠝⠝⠏⠗⠕⠇⠊⠋⠻⠠⠼⠂⠀⠋⠕⠮⠊⠇⠊⠋⠻⠳⠎⠀⠗⠕⠉⠅⠂⠀⠁⠀⠇⠋⠗⠀⠿⠇⠋⠲']
 
   # WHOMEVER is WH M EVER, like whom and whomsoever; whoever keeps its O
   - ['Ask whomever you like, or whoever comes.', '⡐⠵⠀⠱⠍⠐⠑⠀⠽⠀⠇⠂⠀⠪⠀⠱⠕⠐⠑⠀⠉⠍⠱⠲']
@@ -488,6 +488,19 @@ tests:
   - ['backward', '⠘⠅⠺']
   - ['Edward', '⡫⠺⠜⠙']
   - ['Woodward', '⡺⠕⠕⠙⠺⠜⠙']
+
+  # NON- as a prefix, but not where non isn't one
+  - ['nonexistent', '⠝⠝⠐⠭⠢⠞']
+  - ['nonsense', '⠝⠝⠎⠢⠎⠑']
+  - ['nonagon', '⠝⠕⠝⠁⠛⠕⠝']
+  - ['nonetheless', '⠝⠐⠕⠹⠑⠐⠇']
+
+  # ISION and ISIVE after C: precision, incisive; precise unchanged
+  - ['precision', '⠼⠉⠨⠼']
+  - ['concision', '⠒⠉⠨⠼']
+  - ['recision', '⠪⠉⠨⠼']
+  - ['precise', '⠼⠉⠊⠵']
+  - ['incisive', '⠔⠉⠨⠧']
 
   # The 400 most common English words
   - ['the', '⠮']
@@ -906,7 +919,7 @@ tests:
   - ['Bennet,” replied his wife, “how can you be so tiresome!', '⡃⠢⠝⠑⠞⠂⠴⠀⠪⠏⠸⠫⠀⠐⠦⠺⠊⠋⠑⠂⠀⠦⠈⠬⠉⠀⠽⠆⠎⠀⠞⠊⠗⠑⠎⠕⠍⠑⠖']
   - ['You must know that I am thinking of his marrying one of them.”', '⡽⠀⠍⠌⠀⠅⠀⠞⠀⡊⠂⠹⠅⠬⠀⠷⠐⠦⠍⠜⠗⠽⠬⠀⠐⠕⠷⠣⠲⠴']
   - ['“Is that his design in settling here?”', '⠦⡒⠞⠀⠐⠦⠙⠎⠛⠀⠔⠀⠎⠑⠾⠇⠬⠀⠐⠓⠦⠴']
-  - ['Nonsense, how can you talk so!', '⡝⠕⠝⠎⠢⠎⠑⠂⠀⠈⠬⠉⠀⠽⠀⠞⠇⠅⠀⠎⠖']
+  - ['Nonsense, how can you talk so!', '⡝⠝⠎⠢⠎⠑⠂⠀⠈⠬⠉⠀⠽⠀⠞⠇⠅⠀⠎⠖']
   - ['But it is very likely that he _may_ fall in love with one of them, and therefore you must visit him as soon as he comes.”', '⡃⠀⠭⠒⠧⠀⠇⠸⠀⠞⠀⠈⠦⠀⣤⠈⠍⣤⠀⠋⠁⠿⠀⠔⠀⠸⠇⠀⠾⠐⠕⠷⠣⠂⠀⠯⠹⠋⠀⠽⠀⠍⠌⠀⠧⠊⠎⠊⠞⠀⠘⠦⠵⠎⠝⠵⠈⠦⠉⠍⠱⠲⠴']
   - ['You and the girls may go, or you may send them by themselves, which perhaps will be still better, for as you are as handsome as any of them, Mr.', '⡽⠀⠯⠮⠛⠊⠗⠇⠎⠀⠈⠍⠛⠂⠀⠪⠀⠽⠀⠈⠍⠎⠢⠙⠀⠣⠀⠼⠀⠣⠧⠎⠂⠀⠱⠀⠏⠻⠓⠀⠺⠆⠌⠀⠈⠃⠂⠀⠿⠵⠽⠲⠵⠀⠓⠯⠎⠕⠍⠑⠀⠵⠀⠈⠯⠷⠣⠂⠀⡍⠗⠲']
   - ['Bingley may like you the best of the party.”', '⡃⠔⠛⠇⠑⠽⠀⠈⠍⠇⠀⠽⠮⠃⠌⠀⠷⠮⠐⠏⠽⠲⠴']

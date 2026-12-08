@@ -66,7 +66,8 @@ needle, ISSU/E only starting a word, AS sequencing with a personal or
 demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
 -ment, ANT after any consonant, I AM only joining the word after
-it, YOURSELVES ending in V S, and -WARD as the suffix only.
+it, YOURSELVES ending in V S, -WARD as the suffix only, NON- as
+a prefix, and ISION and ISIVE after C (precision, incisive).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -1713,7 +1714,7 @@ pattern (DEFINITE from DEFINE) get their own separate entry.
   meet ⠍⠞
   move ⠍⠧ (trigger class [ghaei], also covers movie)  necessary ⠝⠑⠉
   need ⠝⠙            norm ⠝⠍
-  non ⠝⠝            note ⠝⠞
+  non ⠝⠝ (and NON-)  note ⠝⠞
   notice ⠝⠞⠉     near ⠝⠗
   next ⠝⠭           piece ⠏⠉
   proof ⠏⠋           people ⠏⠏⠇
@@ -3876,6 +3877,14 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     letter-signless sw), greensward ⠛⠗⠑⠢⠎⠺⠜⠙, nor in warden ⠺⠜⠙⠢,
     churchwarden ⠡⠿⠡⠺⠜⠙⠢, nor in the names whose -ward is a guardian:
     Edward ⡫⠺⠜⠙ (was ⡫⠺), Woodward ⡺⠕⠕⠙⠺⠜⠙, Durward ⡙⠿⠺⠜⠙.
+  - NON ⠝⠝ is a prefix too, not only a word: nonexistent ⠝⠝⠐⠭⠢⠞ (was
+    ⠝⠐⠕⠭⠊⠌⠢⠞, ONE then letters), nonsense ⠝⠝⠎⠢⠎⠑, nonstop ⠝⠝⠌⠏. Not
+    where non isn't the prefix: nonagon, nonary, nonce, nonchalant,
+    nones, nonet, nonesuch, nonetheless, nonillion keep their spelling.
+  - ISION ⠨⠼ and ISIVE ⠨⠧ are used after C too: precision ⠼⠉⠨⠼ (was
+    ⠼⠉⠊⠎⠼), concision ⠒⠉⠨⠼, recision ⠪⠉⠨⠼, incision, excision, incisive
+    ⠔⠉⠨⠧ (was ⠔⠉⠊⠎⠧). The §4.1b rule that takes CI's I before S
+    (precise ⠼⠉⠊⠵) gives way before -SION and -SIVE.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

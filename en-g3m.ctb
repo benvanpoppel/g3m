@@ -1031,7 +1031,9 @@ match - choos [aAeEiI] 16-234-e
 always chose 16-1356
 always chosen 16-234-26
 match - circumstanc [eEiI] 14-14-34-e
-match (^|!%a|%a) ci [sS][aAeEiI] 14-24
+# not before -SION or -SIVE, where ISION and ISIVE take the I (precision
+# 3456-14-46-3456, incisive 35-14-46-1236)
+match (^|!%a|%a) ci [sS]([aAeE]|[iI]![oOvV]) 14-24
 match - clar [iI][fFtT][iIyY] 45-14
 match (^|!%a)([uU][nN])? ver [iI][fF][iIyY] 1236
 always clear 45-14
@@ -1631,6 +1633,32 @@ joinword no 4-1345-129
 word no 4-1345
 word nobody 1345-12-145
 word non 1345-1345
+# NON- as a prefix too (nonexistent), but not in the words whose non isn't
+# the prefix (nonagon, nonet, nonchalant...)
+begword non 1345-1345
+word nona 1345-135-1345-1
+word nonage 1345-135-1345-245
+word nonagenarian 1345-135-1345-1-1245-26-345-6-1345
+word nonagenarians 1345-135-1345-1-1245-26-345-6-1345-234
+word nonages 1345-135-1345-245-234
+word nonagon 1345-135-1345-1-1245-135-1345
+word nonagons 1345-135-1345-1-1245-135-1345-234
+word nonaries 1345-135-1345-345-123456
+word nonary 1345-135-1345-345-13456
+word nonce 1345-135-1345-14-15
+word nonchalance 1345-135-1345-16-1-123-46-15
+word nonchalant 1345-135-1345-16-1-123-1345-2345
+word nonchalantly 1345-135-1345-16-1-123-1345-2345-456
+word nones 1345-5-135-234
+word nonesuch 1345-5-135-234-136-16
+word nonesuches 1345-5-135-234-136-16-156
+word nonet 1345-5-135-2345
+word nonetheless 1345-5-135-1456-15-5-123
+word nonets 1345-5-135-2345-234
+word nonillion 1345-135-1345-24-123456-3456
+word nonillions 1345-135-1345-24-123456-3456-234
+word nonillionth 1345-135-1345-24-123456-3456-1456
+word nonillionths 1345-135-1345-24-123456-3456-1456-234
 joinword none 45-1345-129
 word none 45-1345
 match - norm [aA][lLtT]|[sS]|!%a|$ 1345-134
