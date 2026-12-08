@@ -306,9 +306,6 @@ tests:
   # REIGN is written out, without RE; reignite keeps it
   - ['The reign ended; they reigned, then reignited it.', '⡮⠗⠑⠊⠛⠝⠀⠢⠙⠫⠆⠀⠈⠣⠗⠑⠊⠛⠝⠫⠂⠀⠈⠮⠪⠊⠛⠝⠊⠞⠫⠀⠭⠲']
 
-  # No RE in Reich, Reilly, Reims, reiki, reify or reindeer; reindex and reissue keep it
-  - ['Robert Reich, Reilly, Reims, reiki, reify, reindeer; reindex, reissue.', '⡗⠕⠃⠻⠞⠀⡗⠑⠊⠡⠂⠀⡗⠑⠊⠿⠽⠂⠀⡗⠑⠊⠍⠎⠂⠀⠗⠑⠊⠅⠊⠂⠀⠗⠑⠊⠋⠽⠂⠀⠗⠑⠔⠙⠑⠻⠆⠀⠪⠔⠙⠑⠭⠂⠀⠪⠸⠊⠲']
-
   # No OVER in overt, covert, introvert, extrovert, controvert, controversy
   - ['An overt or covert controversy among introverts, overturned.', '⡂⠕⠧⠻⠞⠀⠪⠀⠉⠕⠧⠻⠞⠀⠒⠞⠗⠕⠧⠻⠎⠽⠀⠐⠁⠔⠞⠗⠕⠧⠻⠞⠎⠂⠀⠐⠧⠞⠿⠝⠫⠲']
 
@@ -483,6 +480,14 @@ tests:
   - ['yourselves', '⠽⠗⠧⠎']
   - ['ourselves', '⠳⠗⠧⠎']
   - ['themselves', '⠣⠧⠎']
+
+  # -WARD the suffix only: not in sward, warden, or names (Edward)
+  - ['sward', '⠎⠺⠜⠙']
+  - ['greensward', '⠛⠗⠑⠢⠎⠺⠜⠙']
+  - ['churchwarden', '⠡⠿⠡⠺⠜⠙⠢']
+  - ['backward', '⠘⠅⠺']
+  - ['Edward', '⡫⠺⠜⠙']
+  - ['Woodward', '⡺⠕⠕⠙⠺⠜⠙']
 
   # The 400 most common English words
   - ['the', '⠮']

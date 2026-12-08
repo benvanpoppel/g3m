@@ -2113,6 +2113,14 @@ always wait 2456-2345
 always walk 2456-123-13
 always want 4-2456
 after consonant match %a ward - 2456
+# WARD is the suffix only: not in sward (greensward), where the W is the
+# stem's, nor in warden (churchwarden)
+always sward 234-2456-345-145
+always warden 2456-345-145-26
+# nor in the names whose -ward is a guardian
+always edward 1246-2456-345-145
+always woodward 2456-135-135-145-2456-345-145
+always durward 145-123456-2456-345-145
 match ^|%_ was %_|$ 9-356-19
 # HASN'T, like WASN'T: a word sign of its own, not sequencing
 word hasn't 236-3

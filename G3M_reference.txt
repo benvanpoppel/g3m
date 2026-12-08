@@ -66,7 +66,7 @@ needle, ISSU/E only starting a word, AS sequencing with a personal or
 demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
 -ment, ANT after any consonant, I AM only joining the word after
-it, and YOURSELVES ending in V S.
+it, YOURSELVES ending in V S, and -WARD as the suffix only.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3871,6 +3871,11 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - YOURSELVES ends in V S like the other -selves signs (ourselves
     ⠳⠗⠧⠎, themselves ⠣⠧⠎): ⠽⠗⠧⠎ (was ⠽⠗⠧⠱). The letters yrvs now
     take the letter sign in its place.
+  - -WARD (⠺) is the suffix only (backward, homeward, toward): not in
+    sward, where the W is the stem's, ⠎⠺⠜⠙ (was ⠎⠺, which reads as a
+    letter-signless sw), greensward ⠛⠗⠑⠢⠎⠺⠜⠙, nor in warden ⠺⠜⠙⠢,
+    churchwarden ⠡⠿⠡⠺⠜⠙⠢, nor in the names whose -ward is a guardian:
+    Edward ⡫⠺⠜⠙ (was ⡫⠺), Woodward ⡺⠕⠕⠙⠺⠜⠙, Durward ⡙⠿⠺⠜⠙.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
