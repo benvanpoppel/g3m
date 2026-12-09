@@ -1120,6 +1120,9 @@ joinword during 5-256-129
 word during 5-256
 
 #E
+# CREATE's longer forms: CRE, then the -AT- series (created 14-1235-15-6-1246,
+# creation 14-1235-15-6-1345); create itself keeps EA
+match - cre [aA][tT]([eE][dDsS]|[iI][nN][gG]|[iI][oO][nN]|[oO][rR]|[iI][vV]) 14-1235-15
 midword ea 2
 begword zeah 1356-15-1-125
 midword eand =

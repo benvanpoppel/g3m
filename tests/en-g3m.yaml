@@ -526,6 +526,13 @@ tests:
   - ['latest', '⠇⠾⠌']
   - ['gatekeeper', '⠛⠾⠅⠏⠻']
 
+  # CREATE's longer forms: CRE and the -AT- series; create keeps EA
+  - ['create', '⠉⠗⠂⠞⠑']
+  - ['created', '⠉⠗⠑⠠⠫']
+  - ['creation', '⠉⠗⠑⠠⠼']
+  - ['creativity', '⠉⠗⠑⠠⠧⠰⠽']
+  - ['creature', '⠉⠗⠂⠞⠗']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
@@ -1015,7 +1022,7 @@ tests:
   - ['His rooms were brilliantly lit, and, even as I looked up, I saw his tall, spare figure pass twice in a dark silhouette against the blind.', '⡐⠦⠗⠍⠎⠶⠃⠗⠊⠿⠠⠝⠞⠸⠀⠇⠊⠞⠂⠀⠯⠂⠀⠸⠢⠵⡊⠀⠇⠅⠫⠀⠈⠥⠂⠀⡊⠀⠎⠁⠺⠀⠐⠦⠞⠁⠿⠂⠀⠎⠏⠜⠑⠀⠋⠛⠗⠀⠏⠁⠮⠀⠞⠺⠊⠉⠑⠀⠔⠁⠀⠙⠜⠅⠀⠎⠊⠇⠓⠳⠑⠾⠑⠀⠁⠛⠌⠀⠮⠃⠇⠲']
   - ['He was pacing the room swiftly, eagerly, with his head sunk upon his chest and his hands clasped behind him.', '⡈⠦⠴⠏⠁⠉⠬⠀⠮⠗⠍⠀⠎⠺⠊⠋⠞⠸⠂⠀⠑⠁⠛⠻⠸⠂⠀⠾⠐⠦⠓⠙⠀⠎⠬⠅⠀⠘⠥⠐⠦⠡⠑⠌⠀⠯⠐⠦⠓⠯⠎⠀⠉⠇⠁⠎⠏⠫⠀⠆⠓⠀⠘⠦⠲']
   - ['To me, who knew his every mood and habit, his attitude and manner told their own story.', '⡖⠜⠂⠀⠈⠱⠸⠅⠐⠦⠑⠀⠍⠕⠕⠙⠀⠯⠓⠁⠃⠊⠞⠂⠀⠐⠦⠁⠾⠊⠞⠙⠀⠯⠍⠁⠝⠝⠻⠀⠞⠇⠙⠀⠸⠮⠕⠺⠝⠀⠌⠪⠽⠲']
-  - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠐⠦⠙⠗⠥⠛⠤⠉⠗⠂⠞⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
+  - ['He had risen out of his drug-created dreams and was hot upon the scent of some new problem.', '⡈⠦⠸⠓⠗⠊⠎⠢⠀⠳⠷⠐⠦⠙⠗⠥⠛⠤⠉⠗⠑⠠⠫⠀⠙⠗⠂⠍⠎⠀⠯⠴⠓⠕⠞⠀⠘⠥⠮⠎⠉⠢⠞⠀⠷⠐⠎⠝⠺⠀⠟⠘⠍⠲']
   - ['I rang the bell and was shown up to the chamber which had formerly been in part my own.', '⡊⠀⠗⠁⠝⠛⠀⠮⠃⠑⠿⠀⠯⠴⠩⠕⠺⠝⠀⠈⠥⠖⠮⠡⠁⠍⠃⠻⠀⠱⠀⠸⠓⠋⠪⠍⠻⠸⠀⠸⠆⠔⠐⠏⠀⠸⠜⠕⠺⠝⠲']
   - ['It seldom was; but he was glad, I think, to see me.', '⡭⠀⠎⠑⠇⠙⠕⠍⠀⠺⠁⠎⠆⠀⠃⠀⠈⠦⠴⠛⠇⠁⠙⠂⠀⡊⠀⠹⠅⠂⠀⠖⠎⠑⠑⠀⠜⠲']
   - ['Then he stood before the fire and looked me over in his singular introspective fashion.', '⡈⠮⠈⠦⠌⠙⠀⠆⠋⠀⠮⠋⠊⠗⠑⠀⠯⠇⠅⠫⠀⠜⠀⠐⠧⠀⠔⠐⠦⠘⠵⠜⠀⠔⠞⠗⠕⠣⠉⠞⠧⠀⠋⠁⠩⠼⠲']

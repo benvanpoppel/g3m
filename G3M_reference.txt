@@ -69,7 +69,8 @@ demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 it, YOURSELVES ending in V S, -WARD as the suffix only, NON- as
 a prefix, ISION and ISIVE after C (precision, incisive), and the
 joining signs and AND written out at a line's end (§3.3b), 
-evaluate ⠑⠧⠇⠾, and ATE only as a suffix or ending a stem.
+evaluate ⠑⠧⠇⠾, ATE only as a suffix or ending a stem, and CRE with
+the -AT- series (created ⠉⠗⠑⠠⠫).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3918,6 +3919,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     category ⠉⠁⠞⠑⠛⠪⠽, catechism, strategy, delicatessen, and the first
     ATE of concatenate ⠒⠉⠁⠞⠢⠾ (was ⠒⠉⠾⠝⠾). In the liblouis table this
     is an endword rule and a match rule on the same continuations.
+  - CREATE's longer forms are CRE then the -AT- series, a cell shorter:
+    created ⠉⠗⠑⠠⠫ (was ⠉⠗⠂⠞⠫), creating ⠉⠗⠑⠠⠬, creation ⠉⠗⠑⠠⠼,
+    creator ⠉⠗⠑⠠⠪, creative ⠉⠗⠑⠠⠧, creates ⠉⠗⠑⠠⠱, recreation,
+    procreation. Create itself keeps EA, ⠉⠗⠂⠞⠑, as does creature.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
