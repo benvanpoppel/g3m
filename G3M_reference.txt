@@ -68,8 +68,8 @@ demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -ment, ANT after any consonant, I AM only joining the word after
 it, YOURSELVES ending in V S, -WARD as the suffix only, NON- as
 a prefix, ISION and ISIVE after C (precision, incisive), and the
-joining signs and AND written out at a line's end (§3.3b), and
-evaluate ⠑⠧⠇⠾.
+joining signs and AND written out at a line's end (§3.3b), 
+evaluate ⠑⠧⠇⠾, and ATE only as a suffix or ending a stem.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3911,6 +3911,13 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - -VALUATE is VALU then ATE as after a consonant, the U being VALU's:
     evaluate ⠑⠧⠇⠾ (was ⠑⠧⠇⠁⠞⠑, all its other forms contracting),
     valuate ⠧⠇⠾, devaluate ⠙⠑⠧⠇⠾.
+  - ATE (⠾) is used at a word's end, or where it ends a stem before a
+    suffix or a second word (statement ⠌⠾⠰⠞, stately, latest ⠇⠾⠌,
+    statesman, gatekeeper, ratepayer, gateway), and not where its
+    letters run on into the word: latent ⠇⠁⠞⠢⠞ (was ⠇⠾⠝⠞), patent,
+    category ⠉⠁⠞⠑⠛⠪⠽, catechism, strategy, delicatessen, and the first
+    ATE of concatenate ⠒⠉⠁⠞⠢⠾ (was ⠒⠉⠾⠝⠾). In the liblouis table this
+    is an endword rule and a match rule on the same continuations.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

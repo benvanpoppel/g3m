@@ -891,7 +891,10 @@ contraction z
 match (^|!%a)([oO][vV][eE][rR]|[uU][nN]([dD][eE][rR])?)? ask - 5-1356
 match - assiz [eE] 1-2346-24-1356
 joinword at 3
-after consonant midendword ate 23456
+# ATE as a suffix, or ending a stem before a suffix or a second word
+# (statement, gatekeeper, statesman): not latent, concatenate, category
+after consonant endword ate 23456
+after consonant match %a ate ([bB][oO][aA][rR][dD][eE][rR][sS]|[bB][oO][aA][rR][dD][iI][nN][gG]|[cC][rR][aA][sS][hH][eE][rR][sS]|[cC][rR][aA][sS][hH][iI][nN][gG]|[lL][eE][sS][sS][nN][eE][sS][sS]|[sS][mM][aA][nN][lL][iI][kK][eE]|[sS][mM][aA][nN][sS][hH][iI][pP]|[bB][oO][aA][rR][dD][eE][dD]|[bB][oO][aA][rR][dD][eE][rR]|[cC][rR][aA][sS][hH][eE][dD]|[cC][rR][aA][sS][hH][eE][rR]|[cC][rR][aA][sS][hH][eE][sS]|[fF][uU][lL][nN][eE][sS][sS]|[kK][eE][eE][pP][eE][rR][sS]|[kK][eE][eE][pP][iI][nN][gG]|[mM][eE][nN][tT][iI][nN][gG]|[mM][oO][nN][gG][eE][rR][sS]|[sS][pP][eE][oO][pP][lL][eE]|[sS][pP][eE][rR][sS][oO][nN]|[bB][oO][aA][rR][dD][sS]|[cC][oO][mM][eE][rR][sS]|[hH][oO][uU][sS][eE][sS]|[kK][eE][eE][pP][eE][rR]|[lL][aA][yY][eE][rR][sS]|[mM][eE][nN][tT][eE][dD]|[mM][oO][nN][gG][eE][rR]|[nN][eE][sS][sS][eE][sS]|[pP][aA][yY][eE][rR][sS]|[sS][wW][oO][mM][aA][nN]|[sS][wW][oO][mM][eE][nN]|[bB][oO][aA][rR][dD]|[bB][oO][oO][kK][sS]|[cC][oO][mM][eE][rR]|[cC][rR][aA][fF][tT]|[cC][rR][aA][sS][hH]|[fF][oO][lL][dD][sS]|[fF][uU][lL][lL][yY]|[hH][oO][uU][sS][eE]|[lL][aA][yY][eE][rR]|[mM][eE][nN][tT][sS]|[pP][aA][rR][kK][sS]|[pP][aA][yY][eE][rR]|[pP][oO][sS][tT][sS]|[sS][hH][eE][aA][dD]|[sS][hH][iI][pP][sS]|[wW][aA][rR][eE][sS]|[aA][bB][lL][eE]|[bB][oO][oO][kK]|[fF][oO][lL][dD]|[fF][uU][lL][sS]|[hH][oO][oO][dD]|[lL][eE][sS][sS]|[mM][eE][nN][tT]|[nN][eE][sS][sS]|[pP][aA][rR][kK]|[pP][oO][sS][tT]|[sS][hH][iI][pP]|[sS][iI][dD][eE]|[sS][mM][aA][nN]|[sS][mM][eE][nN]|[wW][aA][rR][eE]|[wW][aA][yY][sS]|[wW][iI][dD][eE]|[fF][uU][lL]|[wW][aA][yY]|[lL][yY]|[sS][tT])(!%a|$) 23456
 # The dot-6 family is -ATE and an ending (§4.8), so not where the A
 # belongs to OA (floating, boater, coated) - no word has -ATE after O -
 # nor in EAT (eating, eater): there the letters, then the usual ending.
