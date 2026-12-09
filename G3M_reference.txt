@@ -68,7 +68,8 @@ demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -ment, ANT after any consonant, I AM only joining the word after
 it, YOURSELVES ending in V S, -WARD as the suffix only, NON- as
 a prefix, ISION and ISIVE after C (precision, incisive), and the
-joining signs and AND written out at a line's end (§3.3b).
+joining signs and AND written out at a line's end (§3.3b), and
+evaluate ⠑⠧⠇⠾.
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -3907,6 +3908,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     he has ⠈⠦⠓⠁⠎. Standing spaced, it keeps its sign (dog are
     ⠙⠕⠛⠀⠲), all but IS. AND is written out there like AT and TO: this
     and ⠹⠀⠁⠝⠙ (was ⠹⠀⠯) (§3.3b).
+  - -VALUATE is VALU then ATE as after a consonant, the U being VALU's:
+    evaluate ⠑⠧⠇⠾ (was ⠑⠧⠇⠁⠞⠑, all its other forms contracting),
+    valuate ⠧⠇⠾, devaluate ⠙⠑⠧⠇⠾.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

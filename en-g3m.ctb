@@ -2119,6 +2119,8 @@ contraction u
 always usual 456-136
 
 #V
+# VALU, then ATE as after a consonant: evaluate 15-1236-123-23456
+match - valuate !%a|$ 1236-123-23456
 match - valu [aAeEiI] 1236-123-e
 match - varia [bBdD]|[nN](![cC]|$) 4-1236
 # -iance: VARI then ANC/E (variance 4-1236-46-15)
