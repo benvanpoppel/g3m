@@ -67,7 +67,8 @@ demonstrative pronoun, -ESS after PR (suppress), SINGULAR ⠘⠵⠜,
 -BLED in trembled, -se before -ful and -ly, -sure before -ly and
 -ment, ANT after any consonant, I AM only joining the word after
 it, YOURSELVES ending in V S, -WARD as the suffix only, NON- as
-a prefix, and ISION and ISIVE after C (precision, incisive).
+a prefix, ISION and ISIVE after C (precision, incisive), and the
+joining signs and AND written out at a line's end (§3.3b).
 §10 (v0.93 entry).
 
 Confirmed since v0.1:
@@ -483,12 +484,27 @@ IS, contracted or not, keeps its space (v0.93): it, is not ⠭⠂⠀⠒⠝:
   "be happy"                    ⠆⠀⠓⠁⠯⠽
   "was happy"                   ⠴⠀⠓⠁⠯⠽
 
-Nothing to join on the right. IS spells out; the other six keep
-their contracted signs, glued to the word before:
+Nothing to join on the right: at the end of a line, or of a display
+line (Dot treats a display line's end as a line's end), with nothing
+but punctuation after it (v0.93):
+
+  - The sign's own joining doesn't join it to the word before.
+  - If another word's sequencing joins it on the left (the word before
+    joins the next word, as SHE and THEY do), it is joined but written
+    out, not contracted: glued to the line's end, its sign would read
+    as punctuation.
+  - If nothing joins it, it stands spaced and keeps its sign, all but
+    IS, which is always written out.
 
   "that is"                     ⠞⠀⠊⠎
   "she is"                      ⠈⠩⠊⠎
-  "she was"                     ⠈⠩⠴
+  "she was"                     ⠈⠩⠺⠁⠎
+  "they are"                    ⠈⠣⠜⠑
+  "dog are"                     ⠙⠕⠛⠀⠲
+  "it has"                      ⠭⠀⠦
+
+AND, AT and TO at a line's end are always written out: this and
+⠹⠀⠁⠝⠙, look at ⠇⠅⠀⠁⠞, want to ⠈⠺⠀⠞⠕.
 
 After THE or INTO (§3.3a), ARE, BE and IS are written out in full,
 with a space on each side:
@@ -3885,6 +3901,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠼⠉⠊⠎⠼), concision ⠒⠉⠨⠼, recision ⠪⠉⠨⠼, incision, excision, incisive
     ⠔⠉⠨⠧ (was ⠔⠉⠊⠎⠧). The §4.1b rule that takes CI's I before S
     (precise ⠼⠉⠊⠵) gives way before -SION and -SIVE.
+  - At a line's end (or a display line's), a joining sign that another
+    word's sequencing joins on the left is written out, not
+    contracted: they are ⠈⠣⠜⠑ (was ⠈⠣⠲), she was ⠈⠩⠺⠁⠎ (was ⠈⠩⠴),
+    he has ⠈⠦⠓⠁⠎. Standing spaced, it keeps its sign (dog are
+    ⠙⠕⠛⠀⠲), all but IS. AND is written out there like AT and TO: this
+    and ⠹⠀⠁⠝⠙ (was ⠹⠀⠯) (§3.3b).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

@@ -28,7 +28,7 @@ tests:
   - ['was happy', '⠴⠀⠓⠁⠯⠽']
   - ['that is', '⠞⠀⠊⠎']
   - ['she is', '⠈⠩⠊⠎']
-  - ['she was', '⠈⠩⠴']
+  - ['she was', '⠈⠩⠺⠁⠎']
   - ['I got the is ugly', '⡊⠀⠛⠕⠞⠀⠮⠀⠊⠎⠀⠥⠛⠸']
   - ['I got into is ugly', '⡊⠀⠛⠕⠞⠀⠔⠖⠀⠊⠎⠀⠥⠛⠸']
   - ['I got into disarray', '⡊⠀⠛⠕⠞⠀⠔⠖⠲⠜⠗⠁⠽']
@@ -322,7 +322,7 @@ tests:
   - ['see ⠞⠁⠃ here', '⠎⠑⠑⠀⣿⠞⠁⠃⣿⠀⠐⠓']
   - ['x⠁y', '⠰⠭⣿⠁⣿⠰⠽']
   - ['(⠁⠃)', '⢆⣿⠁⠃⣿⡰']
-  - ['the cells ⠀⠿⠀ and', '⠮⠉⠑⠿⠎⠀⣿⠀⠿⠀⣿⠀⠯']
+  - ['the cells ⠀⠿⠀ and', '⠮⠉⠑⠿⠎⠀⣿⠀⠿⠀⣿⠀⠁⠝⠙']
   - ['1⠃2', '⢁⣿⠃⣿⢃']
 
   # HAVEN'T, HADN'T and SHAN'T are their word's sign and dot 3 (§3.9)
@@ -505,10 +505,18 @@ tests:
   # A word all of consonants takes the letter sign whole, CH and all
   - ['chf', '⠰⠉⠓⠋']
 
+  # At a line's end: joined on the left, written out; spaced, its sign
+  - ['they are', '⠈⠣⠜⠑']
+  - ['he has', '⠈⠦⠓⠁⠎']
+  - ['dog are', '⠙⠕⠛⠀⠲']
+  - ['they are here', '⠈⠣⠲⠐⠓']
+  - ['this and', '⠹⠀⠁⠝⠙']
+  - ['cats and dogs', '⠉⠁⠞⠎⠀⠯⠙⠕⠛⠎']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
-  - ['and', '⠯']
+  - ['and', '⠁⠝⠙']
   - ['to', '⠞⠕']
   - ['a', '⠁']
   - ['in', '⠔']

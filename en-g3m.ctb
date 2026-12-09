@@ -3314,5 +3314,21 @@ noback pass3 [@e-2]@12-456 ?
 # Clean up virtual dots:
 noback pass4 %marker ?
 noback pass4 %lowprefix %lowprefix
+# At a line's end a low sign the word before joins onto is written out:
+# they are 4-126-345-15, he was 4-236-2456-1-234 (glued to the line's end
+# its sign would read as punctuation). Standing apart it keeps its sign.
+noback pass4 [@129-9-256-19]~ @345-15
+noback pass4 [@129-9-356-19]~ @2456-1-234
+noback pass4 [@129-2356]~ @2456-12456-15
+noback pass4 [@129-236]~ @125-1-234
+noback pass4 [@129-9-23-19]~ @12-15
+# AND there is written out, as AT and TO are (this and 9-1456-19-0-1-1345-145)
+noback pass4 [@39-12346]~ @1-1345-145
+noback pass4 [@39-12346]@256~ @1-1345-145
+noback pass4 [@39-12346]@2~ @1-1345-145
+noback pass4 [@39-12346]@23~ @1-1345-145
+noback pass4 [@39-12346]@25~ @1-1345-145
+noback pass4 [@39-12346]@235~ @1-1345-145
+noback pass4 [@39-12346]@236~ @1-1345-145
 noback pass4 @129 ?
 
