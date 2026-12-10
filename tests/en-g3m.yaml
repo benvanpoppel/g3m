@@ -533,6 +533,17 @@ tests:
   - ['creativity', '⠉⠗⠑⠠⠧⠰⠽']
   - ['creature', '⠉⠗⠂⠞⠗']
 
+  # ARE, BE, IS and WAS start a run with THERE, as with a pronoun; not WERE or HAS
+  - ['are there', '⠲⠐⠮']
+  - ['Are there any other command pairs', '⡲⠐⠮⠈⠯⠘⠕⠉⠍⠍⠯⠀⠏⠁⠊⠗⠎']
+  - ['is there', '⠒⠐⠮']
+  - ['was there?', '⠴⠐⠮⠦']
+  - ['be there', '⠆⠐⠮']
+  - ['were there', '⠶⠀⠐⠮']
+  - ['has there', '⠦⠀⠐⠮']
+  - ['is therefore', '⠊⠎⠀⠹⠋']
+  - ['be therein', '⠆⠀⠐⠮⠔']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

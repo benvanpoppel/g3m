@@ -3923,6 +3923,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     created ⠉⠗⠑⠠⠫ (was ⠉⠗⠂⠞⠫), creating ⠉⠗⠑⠠⠬, creation ⠉⠗⠑⠠⠼,
     creator ⠉⠗⠑⠠⠪, creative ⠉⠗⠑⠠⠧, creates ⠉⠗⠑⠠⠱, recreation,
     procreation. Create itself keeps EA, ⠉⠗⠂⠞⠑, as does creature.
+  - ARE, BE, IS and WAS start a run with THERE, as they do with a
+    pronoun (§3.3c): are there ⠲⠐⠮ (was ⠲⠀⠐⠮), is there ⠒⠐⠮ (was
+    ⠊⠎⠀⠐⠮), was there ⠴⠐⠮, be there ⠆⠐⠮, Are there any other ⡲⠐⠮⠈⠯⠘⠕.
+    Joined on the left, they joined THERE already (they are there
+    ⠈⠣⠲⠐⠮). WERE and HAS don't: were there ⠶⠀⠐⠮, has there ⠦⠀⠐⠮; nor
+    do the longer THERE- words: is therefore ⠊⠎⠀⠹⠋, be therein ⠆⠀⠐⠮⠔.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

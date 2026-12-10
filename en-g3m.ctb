@@ -2409,8 +2409,12 @@ match %a%_ are\s %a 49-256-149
 # After a dash: the same (see ARE after a dash, below)
 match –%_|— are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 9-256
 match ^|!%a are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 256
+# ARE, BE, IS and WAS start a run with THERE as with a pronoun (are
+# there 256-5-2346); not WERE or HAS
+match ^|!%a are\s [tT][hH][eE][rR][eE](!%a|$) 256
 #Be
 match %a%_ be\s %a 49-23-149
+match ^|!%a be\s [tT][hH][eE][rR][eE](!%a|$) 23
 #Has
 match %a%_ has\s %a 49-236-149
 #Is
@@ -2418,6 +2422,7 @@ match %a%_ is\s %a 49-25-149
 # IS before TO contracts and joins it, even where IS doesn't join the word before
 match ^|!%a is\s [tT][oO](!%a|$) 25
 match ^|!%a is\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 25
+match ^|!%a is\s [tT][hH][eE][rR][eE](!%a|$) 25
 word isn't 25-3
 # IS, contracted or not, keeps its space after punctuation (it, is not
 # 1346-2-0-25-1345, not joined as IS NOT would be). The space carries a
@@ -2442,6 +2447,7 @@ match %a%_ to\s %a 49-235-149
 #Was
 match %a%_ was\s %a 49-356-149
 match ^|!%a was\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 356
+match ^|!%a was\s [tT][hH][eE][rR][eE](!%a|$) 356
 #Were
 match %a%_ were\s %a 49-2356-149
 
