@@ -22,7 +22,7 @@
 # character, but for a few non-ASCII signs: letters
 # a-z as in grade 1, capitals with dot 7, digits a-j with dot 8,
 # punctuation and symbols as in G3M. ? is plain ⠦ only after a letter or
-# digit and takes dot 8 elsewhere, since ⠦ is also “.
+# digit and takes dot 8 elsewhere, as in G3M.
 #
 # Generated from janet-braille's braille/tables/g3m-verbatim.janet by
 # braille/tables/g3m/make-verbatim-ctb.janet; change that, not this.
@@ -77,6 +77,3 @@ nofor always ? 2368
 noback always ← 358-36
 noback always ⇐ 358-3678
 noback always — 36-36
-# “ is ⠦ too: ⠦ starting a word reads back as “, since ? there is 2368
-noback always “ 236
-nofor begword “ 236

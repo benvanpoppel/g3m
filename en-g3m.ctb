@@ -607,7 +607,6 @@ match ^|%_ " ’ 23568
 match ^|%_ " \x002c 23568
 match ^|%_ " \x003b 23568
 match ^|%_ " \x003a 23568
-match ^|%_ ” %_|$ 3568
 match %# , %# 28
 match %# : %# 258
 match %# \x002e %# 2568
@@ -743,9 +742,8 @@ sign _ 3678
 sign ← 358-36
 sign ⇐ 358-3678
 
-punctuation “ 236
-# standing free, “ is 6-236: 236 alone would read as a word
-noback match ^|%_ “ %_|$ 6-236
+# “ and ” (2378 and 5678) are in en-g3m-chars.uti: cells of their own,
+# which nothing else uses, as 236 and 356 are word signs
 match %a ’s !%a|$ 3-234
 # Three full stops, or the ellipsis character, are 3-3-3
 always ... 3-3-3
@@ -986,6 +984,9 @@ prfword blind 12-123
 word blindfold 12-123-124-4-135
 prfword blindness 12-123-56-234
 prfword blinds 12-123-234
+# BUILD and BUILT anywhere (building, rebuilt)
+always build 12-123-145
+always built 12-123-2345
 midendword blish 12-123-146
 prfword bodies 12-145-234
 word bodily 12-145-456
@@ -2591,6 +2592,8 @@ match ^|!%a betweena [bB]([lL][eEyY]|[iI][lL][iI][tT]) 23-2345
 match ^|!%a betweeni [bB]([lL][eEyY]|[iI][lL][iI][tT]) 23-2345
 match ^|!%a beyonda [bB]([lL][eEyY]|[iI][lL][iI][tT]) 23-13456
 match ^|!%a beyondi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 23-13456
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? builda [bB]([lL][eEyY]|[iI][lL][iI][tT]) 12-123-145
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? buildi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 12-123-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? booka [bB]([lL][eEyY]|[iI][lL][iI][tT]) 12-13
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? booki [bB]([lL][eEyY]|[iI][lL][iI][tT]) 12-13
 match ^|!%a botha [bB]([lL][eEyY]|[iI][lL][iI][tT]) 12-1456

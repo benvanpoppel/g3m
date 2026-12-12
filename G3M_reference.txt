@@ -216,8 +216,8 @@ are specifically assigned in G3M:
   ⇒  right dbl arrow  ⣤⠠⡢
   [  open bracket     ⣦
   ]  close bracket    ⣴
-  “  open dbl quote   ⠦
-  ”  close dbl quote  ⠴
+  “  open dbl quote   ⣆
+  ”  close dbl quote  ⣰
   ‘  open sgl quote   ⣄
   ’  close sgl quote  ⣠
   _  underscore       ⣤
@@ -227,10 +227,12 @@ codepoints (U+201C/201D/2018/2019) and are distinct characters from
 the ASCII straight quote/apostrophe above — not alternate glyphs
 for the same input.
 
-The single curly quotes are the double curly quotes dropped one row
-of the cell: ⠦ (236) becomes ⣄ (378) and ⠴ (356) becomes ⣠ (678).
-The pairing is deliberate; the two sizes read as one shape at two
-heights.
+The single curly quotes are the double curly quotes less one dot: ⣆
+(2378) less dot 2 is ⣄ (378), and ⣰ (5678) less dot 5 is ⣠ (678). The
+pairing is deliberate; the two read as one shape, the single quote the
+lighter. No other sign uses ⣆ or ⣰, so a quote is never read as a word
+sign, nor a word sign as a quote (v0.93; they were ⠦ and ⠴, the cells
+of HAS and WAS).
 
 ⠄ is the apostrophe, whatever print character is used for it: shortened
 negatives, possessives, 'tis and 'twas. ⣠ only ever appears as a closing
@@ -251,9 +253,10 @@ punctuation set above covers essentially all ASCII punctuation, so
 this section (or a subset of it) doubles as a workable basis for
 brailling/reading source code, not just literary running text.
 
-NOTE: three of these single-cell punctuation marks coincide exactly
-with new single-cell word-signs introduced in §3.2 below (⠦, ⠴,
-⠶). CONFIRMED: this is resolved by context (a word-sign sits
+NOTE: one of these single-cell punctuation marks, the straight double
+quote ⠶, coincides exactly with a single-cell word-sign introduced in
+§3.2 below (the curly double quotes did too, as ⠦ and ⠴, until v0.93
+gave them ⣆ and ⣰). CONFIRMED: this is resolved by context (a word-sign sits
 between ordinary word spaces; a quote mark sits directly against
 the quoted text). Where a punctuation mark must be forced to read
 literally in a position where it could otherwise be mistaken for
@@ -3929,6 +3932,16 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     Joined on the left, they joined THERE already (they are there
     ⠈⠣⠲⠐⠮). WERE and HAS don't: were there ⠶⠀⠐⠮, has there ⠦⠀⠐⠮; nor
     do the longer THERE- words: is therefore ⠊⠎⠀⠹⠋, be therein ⠆⠀⠐⠮⠔.
+  - The curly double quotes have cells of their own, which no other
+    sign uses: “ is ⣆ (2378) and ” is ⣰ (5678) (§2; they were ⠦ and ⠴,
+    the cells of HAS and WAS): “Why?” he asked ⣆⡐⠫⠦⣰⠀⠈⠦⠐⠵⠫. Standing
+    free they need nothing more: he said “ and left ⠈⠦⠎⠙⠀⣆⠀⠯⠸⠧ (was
+    ⠠⠦), x ” y ⠰⠭⠀⣰⠀⠰⠽ (was ⢴). The single quotes, ⣄ and ⣠, are the
+    double ones less a dot. UEB grade 2 with G3M's characters takes
+    them too.
+  - BUILD is ⠃⠇⠙ and BUILT ⠃⠇⠞, anywhere in a word: building ⠃⠇⠙⠬,
+    builder ⠃⠇⠙⠻, rebuilt ⠪⠃⠇⠞, bodybuilding ⠃⠕⠙⠽⠃⠇⠙⠬. Like the
+    other short forms, BUILD drops -able's a: buildable ⠃⠇⠙⠘.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
