@@ -104,7 +104,7 @@ tests:
   - ['Mrs Smith', '⡍⠗⠎⠀⡎⠍⠊⠹']
   - ['Ms Smith', '⡍⠎⠀⡎⠍⠊⠹']
   - ['Mx Smith', '⡍⠭⠀⡎⠍⠊⠹']
-  - ['St Paul', '⡎⠞⠀⡏⠡⠇']
+  - ['St Paul', '⠠⡎⠞⠀⡏⠡⠇']
   - ['Rt Hon', '⡗⠞⠀⡓⠕⠝']
   - ['Dr Smith', '⡙⠗⠀⡎⠍⠊⠹']
   - ['dure', '⠙⠥⠗⠑']
@@ -184,11 +184,11 @@ tests:
   - ['multitude', '⠍⠇⠞⠞⠙']
   - ['multitudinous', '⠍⠇⠞⠞⠙⠔⠳⠎']
 
-  # closes a quote, . starting a word, punctuation between digits
+  # closes a quote, . starting a word, punctuation between digits but . , :
   - ['(f " ")', '⢆⠰⠋⠀⢶⠀⢶⡰']
   - ['(var p "")', '⢆⠧⠜⠀⠰⠏⠀⢶⢶⡰']
   - ['see ./run', '⠎⠑⠑⠀⢲⣌⠗⠥⠝']
-  - ['at 5:15 or 2,000', '⠁⠞⠀⢑⢒⢁⢑⠀⠪⠀⢃⢂⢚⢚⢚']
+  - ['at 5:15 or 2,000', '⠁⠞⠀⢑⠒⢁⢑⠀⠪⠀⢃⠂⢚⢚⢚']
   - ['He said "Hello." and "yes"!', '⡈⠦⠎⠙⠀⠶⡓⠑⠿⠕⠲⠶⠀⠯⠀⠶⠽⠱⠶⠖']
 
   # ! and ? are plain only ending a word, or after closing brackets or quotes that follow one; elsewhere dot 8
@@ -323,7 +323,7 @@ tests:
   - ['see ⠞⠁⠃ here', '⠎⠑⠑⠀⣿⠞⠁⠃⣿⠀⠐⠓']
   - ['x⠁y', '⠰⠭⣿⠁⣿⠰⠽']
   - ['(⠁⠃)', '⢆⣿⠁⠃⣿⡰']
-  - ['the cells ⠀⠿⠀ and', '⠮⠉⠑⠿⠎⠀⣿⠀⠿⠀⣿⠀⠁⠝⠙']
+  - ['the cells ⠀⠿⠀ and', '⠮⠉⠑⠿⠎⠀⣿⠀⠿⠀⣿⠀⠯']
   - ['1⠃2', '⢁⣿⠃⣿⢃']
 
   # HAVEN'T, HADN'T and SHAN'T are their word's sign and dot 3 (§3.9)
@@ -446,7 +446,7 @@ tests:
   - ['As they', '⡵⠈⠣']
   - ['such as we', '⠎⠡⠵⠻']
   - ['as long as you', '⠵⠇⠛⠵⠽']
-  - ['as his', '⠵⠀⠐⠦']
+  - ['as his', '⠵⠐⠦']
   - ['as Item', '⠵⠀⡊⠞⠑⠍']
 
   # -ESS after PR: suppress and oppress drop the E as press does; PP stays
@@ -511,7 +511,6 @@ tests:
   - ['he has', '⠈⠦⠓⠁⠎']
   - ['dog are', '⠙⠕⠛⠀⠲']
   - ['they are here', '⠈⠣⠲⠐⠓']
-  - ['this and', '⠹⠀⠁⠝⠙']
   - ['cats and dogs', '⠉⠁⠞⠎⠀⠯⠙⠕⠛⠎']
 
   # -VALUATE: VALU then ATE
@@ -555,10 +554,78 @@ tests:
   - ['built-in', '⠃⠇⠞⠤⠔']
   - ['Build', '⡃⠇⠙']
 
+  # DECEIT ⠙⠉⠞ as a whole word; DECLAR/E ⠙⠉⠇
+  - ['deceit', '⠙⠉⠞']
+  - ['declare', '⠙⠉⠇']
+  - ['declared', '⠙⠉⠇⠫']
+  - ['declaration', '⠙⠉⠇⠠⠼']
+
+  # QUANTIF/Y is QUANTITY's sign and -IFY; "quantity from" stays spaced
+  - ['quantify', '⠈⠟⠋']
+  - ['quantification', '⠈⠟⠋⠉⠠⠼']
+
+  # ACT in deactivat/e, ahead of EA
+  - ['deactivate', '⠙⠑⠈⠁⠧⠾']
+  - ['deactivation', '⠙⠑⠈⠁⠧⠠⠼']
+
+  # AFTER in hereinafter; APPROXIMAT/E ⠁⠯⠭; copiable as copyable
+  - ['hereinafter', '⠐⠓⠔⠁⠋']
+  - ['approximate', '⠁⠯⠭']
+  - ['approximately', '⠁⠯⠭⠸']
+  - ['approximation', '⠁⠯⠭⠼']
+  - ['copiable', '⠉⠏⠘']
+
+  # The filled bullet shaded, the hollow one hollow
+  - ['• one ◦ two', '⢾⡷⠀⠐⠕⠀⢎⡱⠀⠞⠺⠕']
+
+  # IT and OR sequence with A and AN
+  - ['it a dog', '⠭⠁⠀⠙⠕⠛']
+  - ['or an apple', '⠪⠂⠁⠯⠇⠑']
+
+  # IN with YOU, WHICH and "that it" too
+  - ['in you', '⠔⠽']
+  - ['in which', '⠔⠱']
+  - ['in that it', '⠔⠞⠭']
+
+  # AS with the possessives that have signs of their own
+  - ['as his hat', '⠵⠐⠦⠓⠁⠞']
+  - ['as their hat', '⠵⠸⠮⠓⠁⠞']
+  - ['as whose hat', '⠵⠘⠱⠓⠁⠞']
+
+  # IT joined on the left still joins a modal after it
+  - ['will it do', '⠺⠭⠙']
+  - ['can it have', '⠉⠭⠓']
+  - ['That it will not do it.', '⡞⠭⠺⠝⠀⠙⠭⠲']
+  - ['dogs it will', '⠙⠕⠛⠎⠀⠭⠺']
+
+  # SO THAT, joining THE or IT; st and St take the escape
+  - ['so that the', '⠎⠞⠮']
+  - ['so that he', '⠎⠞⠀⠈⠦']
+  - ['St Kilda, Main St.', '⠠⡎⠞⠀⡅⠊⠇⠙⠁⠂⠀⡍⠁⠔⠀⠠⡎⠞⠲']
+
+  # . , : plain between digits; other marks take dot 8; TO joins numbers
+  - ['3.1415 and 9"5', '⢉⠲⢁⢙⢁⢑⠀⠯⠀⢊⢶⢑']
+  - ['working 9 to 5', '⠐⠺⠬⠀⢊⠖⢑']
+
+  # AND keeps its sign at a line's end
+  - ['this and', '⠹⠀⠯']
+  - ['it and', '⠭⠯']
+
+  # AM I joins the word before and keeps its sign, at the end too; a capital I
+  - ['where am I', '⠐⠱⠂⡊']
+  - ['Where am I?', '⡐⠱⠂⡊⠦']
+  - ['Am I right?', '⡂⡊⠀⠐⠗⠦']
+  - ['so am i', '⠎⠂⠊']
+  - ['what am I to do?', '⠫⠂⡊⠖⠙⠦']
+
+  # AN doesn't join the pronoun I: an I is written out (an Irish joins)
+  - ['an I', '⠁⠝⠀⡊']
+  - ['an Irish', '⠂⡊⠗⠊⠩']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']
-  - ['and', '⠁⠝⠙']
+  - ['and', '⠯']
   - ['to', '⠞⠕']
   - ['a', '⠁']
   - ['in', '⠔']
@@ -1036,7 +1103,7 @@ tests:
   - ['He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position.', '⡈⠦⠺⠁⠎⠂⠀⡊⠀⠈⠞⠀⠭⠂⠀⠮⠘⠍⠏⠻⠋⠉⠞⠀⠗⠝⠬⠀⠯⠕⠃⠎⠻⠧⠬⠀⠍⠁⠡⠔⠑⠀⠞⠮⠸⠺⠦⠎⠑⠢⠂⠀⠃⠀⠵⠁⠀⠸⠇⠻⠀⠈⠦⠺⠙⠀⠓⠀⠏⠇⠉⠫⠀⠓⠍⠋⠀⠔⠁⠀⠋⠁⠇⠎⠑⠀⠏⠕⠎⠰⠼⠲']
   - ['He never spoke of the softer passions, save with a gibe and a sneer.', '⡈⠦⠝⠐⠑⠀⠣⠅⠀⠷⠮⠎⠷⠞⠻⠀⠏⠁⠮⠼⠎⠂⠀⠎⠁⠧⠑⠀⠾⠁⠀⠛⠊⠃⠑⠀⠯⠁⠀⠎⠝⠑⠻⠲']
   - ['They were admirable things for the observer--excellent for drawing the veil from men''s motives and actions.', '⡈⠣⠶⠁⠙⠍⠊⠗⠁⠘⠀⠹⠬⠎⠀⠿⠮⠕⠃⠎⠻⠧⠻⠤⠤⠭⠉⠑⠿⠢⠞⠀⠿⠙⠗⠁⠺⠬⠀⠮⠧⠑⠊⠇⠀⠋⠀⠍⠢⠄⠎⠀⠍⠕⠞⠧⠎⠀⠯⠈⠁⠼⠎⠲']
-  - ['Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.', '⡛⠗⠊⠞⠀⠔⠁⠀⠎⠢⠎⠰⠧⠀⠔⠌⠗⠥⠰⠞⠂⠀⠪⠀⠁⠀⠉⠗⠁⠉⠅⠀⠔⠐⠕⠷⠐⠦⠕⠺⠝⠀⠓⠣⠤⠏⠕⠺⠻⠀⠇⠢⠎⠱⠂⠀⠺⠙⠝⠆⠍⠀⠲⠞⠿⠃⠬⠀⠈⠹⠁⠀⠸⠌⠀⠑⠍⠕⠞⠼⠀⠔⠁⠀⠝⠠⠗⠀⠎⠡⠵⠀⠐⠦⠲']
+  - ['Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his.', '⡛⠗⠊⠞⠀⠔⠁⠀⠎⠢⠎⠰⠧⠀⠔⠌⠗⠥⠰⠞⠂⠀⠪⠁⠀⠉⠗⠁⠉⠅⠀⠔⠐⠕⠷⠐⠦⠕⠺⠝⠀⠓⠣⠤⠏⠕⠺⠻⠀⠇⠢⠎⠱⠂⠀⠺⠙⠝⠆⠍⠀⠲⠞⠿⠃⠬⠀⠈⠹⠁⠀⠸⠌⠀⠑⠍⠕⠞⠼⠀⠔⠁⠀⠝⠠⠗⠀⠎⠡⠵⠐⠦⠲']
   - ['And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.', '⡯⠈⠽⠐⠮⠴⠃⠀⠐⠕⠀⠺⠍⠝⠖⠘⠦⠂⠀⠯⠞⠀⠺⠍⠝⠴⠮⠇⠾⠀⡊⠗⠢⠑⠀⡁⠙⠇⠻⠂⠀⠷⠙⠥⠃⠊⠳⠀⠯⠐⠟⠘⠀⠍⠍⠗⠲']
   - ['I had seen little of Holmes lately.', '⡊⠀⠸⠓⠎⠑⠢⠀⠇⠇⠀⠷⡓⠕⠇⠍⠱⠀⠇⠾⠸⠲']
   - ['My marriage had drifted us away from each other.', '⡸⠜⠍⠜⠗⠊⠁⠛⠑⠀⠸⠓⠙⠗⠊⠋⠞⠫⠀⠥⠀⠸⠻⠀⠋⠀⠡⠀⠘⠕⠲']

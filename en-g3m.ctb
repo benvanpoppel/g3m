@@ -166,6 +166,17 @@ include en-g3m-chars.uti
 attribute ess sS
 attribute eye iI
 attribute enn nN
+# AM I with a capital I: no rule can take a capital inside it, so the I
+# becomes i and a marker (\xF010, virtual 9d), and the AM I rules apply;
+# a pass4 rule puts dot 7 back (where am I 5-156-2-247)
+noback correct `["am\sI"]!$l "am\si\xF010"
+noback correct `["am\sI"]~ "am\si\xF010"
+noback correct `["Am\sI"]!$l "Am\si\xF010"
+noback correct `["Am\sI"]~ "Am\si\xF010"
+noback correct _!$l["am\sI"]!$l "am\si\xF010"
+noback correct _!$l["am\sI"]~ "am\si\xF010"
+noback correct _!$l["Am\sI"]!$l "Am\si\xF010"
+noback correct _!$l["Am\sI"]~ "Am\si\xF010"
 noback correct ["‘"] *#1+
 noback correct ["’"]$l "'"
 noback correct ["’"]$d "'"
@@ -206,7 +217,7 @@ noback context _$d[$l1-30] *
 noback context _2$l"'"[%cons%lcons1-30]!$l_ *
 noback context _2$l"'"[%cons%lcons1-30]~ *
 # Titles that read as no sign take no letter sign (§6.1e): Mr, Mrs,
-# Ms, Mx, St, Rt, and Dr (DURE alone is written out), and the same in
+# Ms, Mx, Rt, and Dr (DURE alone is written out), and the same in
 # lower case. Fr, Sr, Lt and the like keep it (FRIEND, SURE, LET).
 # These come first, so they win. In capitals (MR) the cluster rules
 # below already give none.
@@ -230,10 +241,15 @@ noback context `[%tm"x"]!$l_ *
 noback context `[%tm"x"]~ *
 noback context _!$ld[%tm"x"]!$l_ *
 noback context _!$ld[%tm"x"]~ *
-noback context `[%ts"t"]!$l_ *
-noback context `[%ts"t"]~ *
-noback context _!$ld[%ts"t"]!$l_ *
-noback context _!$ld[%ts"t"]~ *
+# St takes the escape instead (6-234-2345): 234-2345 is SO THAT
+noback context `["st"]!$l_ @6-234-2345
+noback context `["st"]~ @6-234-2345
+noback context _!$ld["st"]!$l_ @6-234-2345
+noback context _!$ld["st"]~ @6-234-2345
+noback context `["St"]!$l_ @6-2347-2345
+noback context `["St"]~ @6-2347-2345
+noback context _!$ld["St"]!$l_ @6-2347-2345
+noback context _!$ld["St"]~ @6-2347-2345
 noback context `[%tr"t"]!$l_ *
 noback context `[%tr"t"]~ *
 noback context _!$ld[%tr"t"]!$l_ *
@@ -524,8 +540,9 @@ sign \xF00B 6c end caps word
 sign \xF00C f Delete delete this sequence from output
 sign \xF00D e Removing following e from output
 sign \xF00E 369 Com prefix
+sign \xF010 9d capital I of AM I
 
-attribute marker \xf001\xf002\xf003\xf006\xf007\xf008\xf009\xf00A\xf00B\xF00c\xF00D
+attribute marker \xf001\xf002\xf003\xf006\xf007\xf008\xf009\xf00A\xf00B\xF00c\xF00D\xF010
 
 # Capitals with dot 7:
 swapdd capsa 1,12,14,145,15,124,1245,125,24,245 17,127,147,1457,157,1247,12457,1257,247,2457
@@ -577,8 +594,9 @@ noletsignbefore 0123456789
 # (word! word)! "yes"! word?! word.!), with no letter or digit next.
 # Elsewhere they take dot 8 (! alone, (!), 3!4, a!b, !word, word )!).
 # ] can't go in a set, so a second rule allows it among the marks.
-match %[a#][)}"'”’?!,;:….]* ! !%[a#]|$ 235
-match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ! !%[a#]|$ 235
+match %[a#] ! [?!]*%[a#] 2358
+match %[a#][)}"'”’?!,;:….\xF010]* ! !%[a#]|$ 235
+match %[a#][)}"'”’?!,;:….\xF010]*\x005d[)}"'”’?!,;:….\xF010]* ! !%[a#]|$ 235
 match - ! - 2358
 # Dot 8 where a mark could be misread (§2): a straight double quote
 # that neither opens nor closes a quote (" " would read as WERE, \"x as
@@ -587,6 +605,8 @@ match - ! - 2358
 # character, so it is written \x002e; ! and ? can't follow " there.
 # A straight double quote pair around one mark or symbol ("[" ",") is
 # plain on both sides; the mark inside takes its own form
+# a straight quote between digits takes dot 8 (9"5)
+match %# " %# 23568
 match ^|!%[a#] " !%[a#_]\x0022(!%[a#]|$) 2356
 match (^|!%[a#])\x0022!%[a#_] " !%[a#]|$ 2356
 match ^|%_ " %_|$ 23568
@@ -607,11 +627,23 @@ match ^|%_ " ’ 23568
 match ^|%_ " \x002c 23568
 match ^|%_ " \x003b 23568
 match ^|%_ " \x003a 23568
-match %# , %# 28
-match %# : %# 258
-match %# \x002e %# 2568
+# . , : between digits are plain (3.14, 2,000, 5:15); other marks take dot 8
+match %# , %# 2
+match %# : %# 25
+match %# \x002e %# 256
+# TO between numbers joins both (9 to 5)
+match %# \sto\s %# 235
 match ^|%_|[(\x005b{"'“‘/] \x002e %[a#.$] 2568
 endword 's 3-234
+# ? and ! standing for letters inside a word (h??se) take dot 8, by the
+# rules for ? and ! above; between two marks too:
+match [?!] ? [?!]*%a 2368
+match [?!] ! [?!]*%a 2358
+# janet-braille also drops the letter sign of a letter question marks
+# join to more
+# letters (h??se 125-2368-2368-234-15); here letsign comes with a letter
+# translated on its own, and its rules can't see past the marks, so it
+# stays (56-125-...).
 # A single letter joined to a word by an apostrophe is part of that
 # word, so it takes no letter sign (noletsignafter has no effect):
 match %a 'b !%a|$ 3-12
@@ -680,8 +712,9 @@ punctuation < 358
 match ^|!%[a#] > - 6-267
 math > 267
 # ? as ! (above)
-match %[a#][)}"'”’?!,;:….]* ? !%[a#]|$ 236
-match %[a#][)}"'”’?!,;:….]*\x005d[)}"'”’?!,;:….]* ? !%[a#]|$ 236
+match %[a#] ? [?!]*%[a#] 2368
+match %[a#][)}"'”’?!,;:….\xF010]* ? !%[a#]|$ 236
+match %[a#][)}"'”’?!,;:….\xF010]*\x005d[)}"'”’?!,;:….\xF010]* ? !%[a#]|$ 236
 match - ? - 2368
 
 # Latin letters
@@ -798,9 +831,12 @@ word across 1-14-1235
 word acr 56-1-14-1235
 match (^|!%a)([eE][nN]|[iI][nN]([tT][eE][rR])?|([oO][vV]|[uU][nN][dD])[eE][rR]|[pP]?[rR][eE])? act - 4-1
 match - activ [aAeEiI] 4-1-1236-e
+# ACT after de- in deactivat/e, before EA can take the e and a
+match ^|!%a deactiv [aAeEiI] 145-15-4-1-1236-e
 match [dD][eE] act [iI][vV][aA][tT][aAeEiI] 4-1
 sufword after 1-124
 match [hH][eE][rR][eE] after - 1-124
+match [hH][eE][rR][eE][iI][nN] after - 1-124
 sufword afternoon 1-124-1345
 sufword afterward 1-124-2456
 word af 56-1-124
@@ -844,6 +880,8 @@ joinword among 5-1-129
 word among 5-1
 match ^|!%a among\s [sS][tT][iI][lL][lL](!%a|$) 5-1-0
 word amongst 5-1-34
+# AN doesn't join the pronoun I, where 2-247 is AM I: an I is written out
+match ^|!%a an %_[iI](!%a|$) 1-1345
 joinword an 9-2
 joinword and 39-12346-139
 word and 39-12346
@@ -875,7 +913,7 @@ word appch 56-1-1234-1234-14-125
 match - approv [aAeEiI] 1-12346-1236-e
 word appv 56-1-1234-1234-1236
 word appvs 56-1-1234-1234-1236-234
-match - approximate [aAeEiI] 1-12346-1346
+match - approximat [aAeEiI] 1-12346-1346-e
 word appx 56-1-1234-1234-1346
 partword ar 345
 match ^|%_ are %_|$ 9-256-19
@@ -1073,9 +1111,10 @@ endword cy 46
 #D
 always day 5-145
 match - decept [iI] 145-14-1234-2345
-always deceipt 145-14-1234-2345
+word deceit 145-14-2345
 match - deceiv [aAeEiI] 145-14-1236-e
 match - decid [aAeEiI] 145-14-145-e
+match - declar [aAeEiI] 145-14-123-e
 always decision 145-14-46-3456
 always decisive 145-14-46-1236
 match - defin [eEiI] 145-124-e
@@ -1400,6 +1439,7 @@ always idea 45-24
 word identical 24-145-2345-14-123
 word idtcl 56-24-145-2345-14-123
 match - ident [iI][fF][iIyY] 24-145
+match - quant [iI][fF][iIyY] 4-12345
 word idf 56-24-145-124
 word idfs 56-24-145-124-234
 word identities 24-145-2345-234
@@ -1973,6 +2013,8 @@ match (^|!%a)([cC][aA][pP]|[rR][eE]|[oO][vV][eE][rR]|[sS][uU][pP][eE][rR]|[uU][n
 always sleep 234-123-1234
 always slept 234-123-1234-2345
 word so 9-234-19
+# SO joins THAT, which goes on joining THE or IT (so that the)
+word so\sthat 9-234-2345-139
 contraction s
 always social 234-14
 joinword some 5-234-129
@@ -2258,7 +2300,13 @@ word yrvs 56-13456-1235-1236-234
 # I AM only where it joins the word after it; at a line's end, or
 # before punctuation, it is spelled out: 24-2 would read as "I,"
 joinword i\sam 24-2
+# AM I joins the word before (where am i), and keeps its sign where it
+# can't, at a line's end too. A capital I, which a rule can't take
+# inside it, is done on the braille below (pass4, with as I).
 match %a \sam\si !%a|$ 2-24
+match ^|!%a am\si !%a|$ 2-24
+noback pass4 [@2-24-9d] @2-247
+noback pass4 [@27-24-9d] @27-247
 
 # Fixed sequenced expressions:
 word as\sfar\sas 39-1356-124-345-1356-139
@@ -2310,6 +2358,9 @@ match ^|!%a so\slong\sas\s [aA][nN]%_[hH]([oO][uU][rR]|[oO][nN][eE][sS][tT]|[oO]
 match ^|!%a so\slong\sas\s [aA][nN]%_[bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] 234-123-1245-1356-0
 match ^|!%a so\slong\sas\s [aA][nN]?(!%a|$) 234-123-1245-1356
 match ^|!%a in\s [aA][nN]?(!%a|$) 39-35
+# IT and OR too, with A and AN
+match ^|!%a it\s [aA][nN]?(!%a|$) 39-1346
+match ^|!%a or\s [aA][nN]?(!%a|$) 39-246
 
 # Quantity words and 'out' sequence with following 'of':
 # ... and joins the word after, as OF does elsewhere
@@ -2326,7 +2377,8 @@ noback pass4 [@139-0-9]@1567 ?
 # sequence with a following personal or demonstrative pronoun: AS is the
 # only word whose sign ends 1356 with the 139 marker. One-cell pronouns
 # are marked 9 and 19 on either side; nothing else starts with the
-# two-cell ones' cells.
+# two-cell ones' cells. The possessives with signs of their own join too
+# (his 5-236, their, your, my, our, whose).
 noback pass4 @1356[@139-0-9]@12456@19 ?
 noback pass4 @1356[@139-0-9]@136@19 ?
 noback pass4 @1356[@139-0-9]@13456@19 ?
@@ -2340,6 +2392,12 @@ noback pass4 @1356[@139-0]@456-236 ?
 noback pass4 @1356[@139-0]@4-126 ?
 noback pass4 @1356[@139-0]@45-2346 ?
 noback pass4 @1356[@139-0]@45-1456 ?
+noback pass4 @1356[@139-0]@5-236 ?
+noback pass4 @1356[@139-0]@456-2346 ?
+noback pass4 @1356[@139-0]@456-13456 ?
+noback pass4 @1356[@139-0]@456-345 ?
+noback pass4 @1356[@139-0]@456-1256 ?
+noback pass4 @1356[@139-0]@45-156 ?
 # I (24, capital 247) has no markers: it must end there, before a
 # space, an apostrophe (I'm), punctuation, the line's end, or a sign
 # it joins (I was, I were; is, are, has and to are punctuation's cells)
@@ -2368,6 +2426,12 @@ noback pass4 @13567[@139-0]@456-236 ?
 noback pass4 @13567[@139-0]@4-126 ?
 noback pass4 @13567[@139-0]@45-2346 ?
 noback pass4 @13567[@139-0]@45-1456 ?
+noback pass4 @13567[@139-0]@5-236 ?
+noback pass4 @13567[@139-0]@456-2346 ?
+noback pass4 @13567[@139-0]@456-13456 ?
+noback pass4 @13567[@139-0]@456-345 ?
+noback pass4 @13567[@139-0]@456-1256 ?
+noback pass4 @13567[@139-0]@45-156 ?
 noback pass4 @13567[@139-0]@247@0 ?
 noback pass4 @13567[@139-0]@247@3 ?
 noback pass4 @13567[@139-0]@247@2 ?
@@ -2381,7 +2445,7 @@ noback pass4 @13567[@139-0]@247@356 ?
 noback pass4 @13567[@139-0]@247@2356 ?
 
 # Certain words after 'in':
-match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|[gG][eE][nN][eE][rR][aA][lL]|[hH][eE][rR][sS]?|[hH][eE][rR][eE]|[hH][iI][mMsS]|[mM][aA][nN][yY]|[mM][eE]|[mM][oO][rR][eE]|[mM][oO][sS][tT]|[mM][yY]|[oO][nN][eE]|[oO][rR][dD][eE][rR]|[yY]?[oO][uU][rR][sS]?|[pP][aA][rR][tT]|[sS][hH][oO][rR][tT]|[tT][iI][mM][eE]|[tT][hH][aA][tT]\s[tT][hH][eE]|[tT][hH][eE][iI][rR][sS]?|[tT][hH][eE][eEoO][sS][eE]|[tT][hH][eE][rR][eE]|[wW][hH][aA][tT]|[wW][hH][oO][mM]|[wW][hH][oO][sS][eE])(!%a|$) 35
+match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|[gG][eE][nN][eE][rR][aA][lL]|[hH][eE][rR][sS]?|[hH][eE][rR][eE]|[hH][iI][mMsS]|[mM][aA][nN][yY]|[mM][eE]|[mM][oO][rR][eE]|[mM][oO][sS][tT]|[mM][yY]|[oO][nN][eE]|[oO][rR][dD][eE][rR]|[yY][oO][uU]|[yY]?[oO][uU][rR][sS]?|[pP][aA][rR][tT]|[sS][hH][oO][rR][tT]|[tT][iI][mM][eE]|[tT][hH][aA][tT]\s[iI][tT]|[tT][hH][aA][tT]\s[tT][hH][eE]|[tT][hH][eE][iI][rR][sS]?|[tT][hH][eE][eEoO][sS][eE]|[tT][hH][eE][rR][eE]|[wW][hH][aA][tT]|[wW][hH][iI][cC][hH]|[wW][hH][oO][mM]|[wW][hH][oO][sS][eE])(!%a|$) 35
 
 # Verbs before 'not':
 match (^|!%a)(([cCwW]|[sS][hH])[oO][uU][lL][dD]|[dD]([iI][dD]|[oO]([nN][eE]|[eE][sS])?)|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[sS][hH][aA][lL][lL]|[wW][iI][lL][lL]) \snot !%a|$ 1345-19
@@ -2394,6 +2458,11 @@ match ^|!%a it\s ([cC][aA][nN]([nN][oO][tT]|'[tT])?|([cCwW]|[sS][hH])[oO][uU][lL
 
 # Verbs before 'it':
 match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[dD][iI][dD]([nN]'[tT])?|[dD][oO]([nN][eE]|[eE][sS])?([nN]'[tT])?|[hH][aA][vV][eE]([nN]'[tT])?|[mM][uU][sS][tT]([nN]'[tT])?|[nN][eE][eE][dD][sS]?([nN]'[tT])?|[sS][hH]([aA][lL][lL]|[oO][uU][lL][dD]([nN]'[tT])?)|[wW]([iI][lL][lL]|[oO][nN]'[tT]|[oO][uU][lL][dD]([nN]'[tT])?)) \sit !%a|$ 1346-139
+# IT joined on the left by a modal, or by THAT, still joins a modal or
+# auxiliary after it: will it do 2456-1346-145, that it will
+match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[dD][iI][dD]([nN]'[tT])?|[dD][oO]([nN][eE]|[eE][sS])?([nN]'[tT])?|[hH][aA][vV][eE]([nN]'[tT])?|[mM][uU][sS][tT]([nN]'[tT])?|[nN][eE][eE][dD][sS]?([nN]'[tT])?|[sS][hH]([aA][lL][lL]|[oO][uU][lL][dD]([nN]'[tT])?)|[wW]([iI][lL][lL]|[oO][nN]'[tT]|[oO][uU][lL][dD]([nN]'[tT])?)) \sit\s ([sS][hH][oO][uU][lL][dD][nN]'[tT]|[cC][oO][uU][lL][dD][nN]'[tT]|[mM][iI][gG][hH][tT][nN]'[tT]|[nN][eE][eE][dD][sS][nN]'[tT]|[wW][oO][uU][lL][dD][nN]'[tT]|[dD][oO][eE][sS][nN]'[tT]|[hH][aA][vV][eE][nN]'[tT]|[mM][uU][sS][tT][nN]'[tT]|[nN][eE][eE][dD][nN]'[tT]|[cC][aA][nN][nN][oO][tT]|[dD][iI][dD][nN]'[tT]|[sS][hH][aA][nN]'[tT]|[sS][hH][oO][uU][lL][dD]|[cC][aA][nN]'[tT]|[cC][oO][uU][lL][dD]|[dD][oO][nN]'[tT]|[mM][iI][gG][hH][tT]|[nN][eE][eE][dD][sS]|[sS][hH][aA][lL][lL]|[wW][oO][nN]'[tT]|[wW][oO][uU][lL][dD]|[dD][oO][eE][sS]|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[wW][iI][lL][lL]|[cC][aA][nN]|[dD][iI][dD]|[mM][aA][yY]|[dD][oO])(!%a|$) 1346
+match ^|!%a that\sit\s ([sS][hH][oO][uU][lL][dD][nN]'[tT]|[cC][oO][uU][lL][dD][nN]'[tT]|[mM][iI][gG][hH][tT][nN]'[tT]|[nN][eE][eE][dD][sS][nN]'[tT]|[wW][oO][uU][lL][dD][nN]'[tT]|[dD][oO][eE][sS][nN]'[tT]|[hH][aA][vV][eE][nN]'[tT]|[mM][uU][sS][tT][nN]'[tT]|[nN][eE][eE][dD][nN]'[tT]|[cC][aA][nN][nN][oO][tT]|[dD][iI][dD][nN]'[tT]|[sS][hH][aA][nN]'[tT]|[sS][hH][oO][uU][lL][dD]|[cC][aA][nN]'[tT]|[cC][oO][uU][lL][dD]|[dD][oO][nN]'[tT]|[mM][iI][gG][hH][tT]|[nN][eE][eE][dD][sS]|[sS][hH][aA][lL][lL]|[wW][oO][nN]'[tT]|[wW][oO][uU][lL][dD]|[dD][oO][eE][sS]|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[wW][iI][lL][lL]|[cC][aA][nN]|[dD][iI][dD]|[mM][aA][yY]|[dD][oO])(!%a|$) 9-2345-1346
+
 
 # Strings of letters that spell a contraction (ag, abt) take the letter
 # sign standing alone. (Clusters of consonants are the context rules near
@@ -2406,6 +2475,7 @@ match (^|!%a)([cC]([aA][nN]([nN][oO][tT]|'[tT])?|[oO][uU][lL][dD]([nN]'[tT])?)|[
 
 #Are
 match %a%_ are\s %a 49-256-149
+match \xF010%_ are\s %a 49-256-149
 # 'Are' unconditionally joins word in the list:
 # After a dash: the same (see ARE after a dash, below)
 match –%_|— are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[tT][hH][iI][sS]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 9-256
@@ -2415,11 +2485,14 @@ match ^|!%a are\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[
 match ^|!%a are\s [tT][hH][eE][rR][eE](!%a|$) 256
 #Be
 match %a%_ be\s %a 49-23-149
+match \xF010%_ be\s %a 49-23-149
 match ^|!%a be\s [tT][hH][eE][rR][eE](!%a|$) 23
 #Has
 match %a%_ has\s %a 49-236-149
+match \xF010%_ has\s %a 49-236-149
 #Is
 match %a%_ is\s %a 49-25-149
+match \xF010%_ is\s %a 49-25-149
 # IS before TO contracts and joins it, even where IS doesn't join the word before
 match ^|!%a is\s [tT][oO](!%a|$) 25
 match ^|!%a is\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 25
@@ -2445,12 +2518,15 @@ noback match \x0022 \s [iI][sS](!%a|$) 0-9
 noback match \x0027 \s [iI][sS](!%a|$) 0-9
 #To
 match %a%_ to\s %a 49-235-149
+match \xF010%_ to\s %a 49-235-149
 #Was
 match %a%_ was\s %a 49-356-149
+match \xF010%_ was\s %a 49-356-149
 match ^|!%a was\s ([aA][nN]?|[hH][eE]([rR][sS]?)?|[hH][iI][mMsS]|[iI][tT][sS]?|[mM][yY]|[oO][uU][rR][sS]?|[tT][hH][aA][tT]|[tT][hH][eE]([iI][rR][sS]?)?|[tT][hH][iI][sS]|[tT][hH][eE][mMyY]|[tT][hH][eEoO][sS][eE]|[uU][sS]|[wW][eE]|[yY][oO][uU]([rR][sS]?)?)(!%a|$) 356
 match ^|!%a was\s [tT][hH][eE][rR][eE](!%a|$) 356
 #Were
 match %a%_ were\s %a 49-2356-149
+match \xF010%_ were\s %a 49-2356-149
 
 # Shuffle virtual dots around if necessary and make capitals:
 swapdd openvirtual 9,39,49 9,39,49
@@ -2514,12 +2590,10 @@ match ^|!%a acrossa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-14-1235
 match ^|!%a acrossi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-14-1235
 match (^|!%a)([eE][nN]|[iI][nN]|[iI][nN][tT][eE][rR]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN][dD][eE][rR])? acta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
 match (^|!%a)([eE][nN]|[iI][nN]|[iI][nN][tT][eE][rR]|[oO][vV][eE][rR]|[pP][rR][eE]|[rR][eE]|[uU][nN][dD][eE][rR])? acti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
-match [dD][eE] acta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
-match [dD][eE] acti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-1
 match ^|!%a aftera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
 match ^|!%a afteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
-match [hH][eE][rR][eE] aftera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
-match [hH][eE][rR][eE] afteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
+match [hH][eE][rR][eE]|[hH][eE][rR][eE][iI][nN] aftera [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
+match [hH][eE][rR][eE]|[hH][eE][rR][eE][iI][nN] afteri [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-124
 match ^|!%a againa [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-1245
 match ^|!%a againi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 1-1245
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? agreea [bB]([lL][eEyY]|[iI][lL][iI][tT]) 4-2356
@@ -2654,6 +2728,8 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? controli [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-25
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? controlla [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-25
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? controlli [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-25
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? copia [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-1234
+match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? copii [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-1234
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? copya [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-1234
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? copyi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-1234
 match ^|!%a coulda [bB]([lL][eEyY]|[iI][lL][iI][tT]) 14-145
@@ -2664,8 +2740,6 @@ match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN]
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? coursi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 456-14
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? daya [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-145
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? dayi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 5-145
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? deceipta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-14-1234-2345
-match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? deceipti [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-14-1234-2345
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? deceiva [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-14-1236
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? deceivi [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-14-1236
 match (^|!%a)([dD][iI][sS]|[iI][lL]|[iI][mM]|[iI][nN]|[iI][rR]|[mM][iI][sS]|[nN][oO][nN]|[oO][vV][eE][rR]|[pP][rR][eE]|[pP][rR][oO]|[rR][eE]|[rR][eE][pP][rR][oO]|[uU][nN]|[uU][nN][dD][eE][rR]|[uU][nN][pP][rR][oO])? decepta [bB]([lL][eEyY]|[iI][lL][iI][tT]) 145-14-1234-2345
@@ -3339,13 +3413,5 @@ noback pass4 [@129-9-356-19]~ @2456-1-234
 noback pass4 [@129-2356]~ @2456-12456-15
 noback pass4 [@129-236]~ @125-1-234
 noback pass4 [@129-9-23-19]~ @12-15
-# AND there is written out, as AT and TO are (this and 9-1456-19-0-1-1345-145)
-noback pass4 [@39-12346]~ @1-1345-145
-noback pass4 [@39-12346]@256~ @1-1345-145
-noback pass4 [@39-12346]@2~ @1-1345-145
-noback pass4 [@39-12346]@23~ @1-1345-145
-noback pass4 [@39-12346]@25~ @1-1345-145
-noback pass4 [@39-12346]@235~ @1-1345-145
-noback pass4 [@39-12346]@236~ @1-1345-145
 noback pass4 @129 ?
 

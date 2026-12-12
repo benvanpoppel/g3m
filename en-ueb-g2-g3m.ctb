@@ -97,6 +97,8 @@ match - ! - 2358
 match ^|!%[a#] " !%[a#_]\x0022(!%[a#]|$) 2356
 match (^|!%[a#])\x0022!%[a#_] " !%[a#]|$ 2356
 match ^|%_ " %_|$ 23568
+# a straight quote between digits takes dot 8 (9"5)
+match %# " %# 23568
 match %[a#] " %[.] 2356
 match \x002d " %[a#] 2356
 match %[a#]%[.] " %_|$ 2356
@@ -114,9 +116,10 @@ match ^|%_ " ’ 23568
 match ^|%_ " \x002c 23568
 match ^|%_ " \x003b 23568
 match ^|%_ " \x003a 23568
-match %# , %# 28
-match %# : %# 258
-match %# \x002e %# 2568
+# . , : between digits are plain (3.14, 2,000, 5:15); other marks take dot 8
+match %# , %# 2
+match %# : %# 25
+match %# \x002e %# 256
 match ^|%_|[(\x005b{"'“‘/] \x002e %[a#.$] 2568
 # A single letter joined to a word by an apostrophe is part of that
 # word, so it takes no letter sign (noletsignafter has no effect):
