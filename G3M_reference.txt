@@ -3942,6 +3942,16 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - BUILD is ⠃⠇⠙ and BUILT ⠃⠇⠞, anywhere in a word: building ⠃⠇⠙⠬,
     builder ⠃⠇⠙⠻, rebuilt ⠪⠃⠇⠞, bodybuilding ⠃⠕⠙⠽⠃⠇⠙⠬. Like the
     other short forms, BUILD drops -able's a: buildable ⠃⠇⠙⠘.
+  - A compoundable sign may be used where its letters don't begin a
+    syllable only if its word begins with a vowel and a consonant comes
+    before it: never ⠝⠐⠑, seven ⠎⠸⠢, thunder ⠹⠐⠥, neither ⠝⠑⠊, and now
+    brother ⠃⠗⠘⠕, bother ⠃⠘⠕ (OTHER was a whole word only). A sign
+    starting with a consonant only where it begins a syllable: bright
+    ⠃⠗⠣⠞ (was ⠃⠐⠗), fright, wright, bless ⠃⠇⠑⠮ (was ⠃⠐⠇), tweak ⠞⠺⠂⠅,
+    grange, orange ⠕⠗⠁⠝⠛⠑ (was ⠕⠈⠗), cleavage ⠉⠇⠂⠧⠚, smother ⠎⠍⠘⠕,
+    chemotherapy ⠡⠑⠍⠕⠹⠻⠁⠏⠽, sentiment ⠎⠢⠞⠊⠰⠞; WORD after a consonant
+    only after a second s (sword ⠎⠺⠪⠙, but password ⠏⠁⠮⠘⠺). Kept where the
+    sign begins a syllable: upright ⠥⠏⠐⠗, outright, copyright, depart.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

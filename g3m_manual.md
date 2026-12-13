@@ -1,6 +1,6 @@
 # English Braille, Grade 3 Modern (G3M)
 
-Complete Reference
+Reference Manual
 
 Ben van Poppel <benvanpoppel@gmail.com>
 
@@ -8,20 +8,20 @@ This manual is licensed under the Creative Commons Attribution-ShareAlike 4.0 In
 
 ## Introduction
 
-G3M is eight-dot, highly contracted English Braille. It derives substantive content, rules and principles both from traditional Braille Grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrége and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille. 
+G3M is 8-dot, highly contracted English Braille. It derives substantive content, rules and principles both from traditional Braille grade 3 (G3) as used and taught throughout the 20th century, and Braille User-Oriented Code (BUOC). G3M also borrows some contraction methods from French Braille Abrégé and German Kurzschrift. Many of G3M's 8-dot features have been borrowed with some modifications from Danish Braille.
 
 ### Format and Conventions
 
 This reference exists in two forms:
 
-- A native Braille version, UTF-8 using Braille Unicode throughout; and
+- A Braille version, UTF-8 using Braille Unicode throughout; and
 - A print version with Braille examples in Unicode.
 
 Both formats strive to be definitive. To the extent of any inconsistency, the translation table should be held to be the more up-to-date. If G3M is ever merged with the wider Liblouis project, then the table bundled with that repository should aim to comply with this reference, while the table hosted on the G3M repository should be considered experimental.
 
 There are no print or Braille typographic conventions that have a meaning peculiar to this document, except that in the Braille version, the following conventions are adopted:
 
-- The full eight-dot cell ⣿ is used as a guide to the dots in the following cell, where this would be ambiguous if the cell were flanked with spaces.
+- The full 8-dot cell ⣿ is used as a guide to the dots in the following cell, where this would be ambiguous if the cell were flanked with spaces.
 - A new heading is introduced with two dot 25 signs ⣿⠒⠒ followed by a space, followed then by the section number terminated with a full stop.
 
 Whereas the master list of signs in the appendix [Alphabetical Index with Derived Forms](#alphabetical-index-with-derived-forms) is in alphabetical order, lists in each section of this reference are in decade-oriented Braille order, as follows:
@@ -34,55 +34,55 @@ Whereas the master list of signs in the appendix [Alphabetical Index with Derive
 | 4th (1st + dot 6)                           | ⠡   | ⠣   | ⠩   | ⠹   | ⠱   | ⠫   | ⠻   | ⠳   | ⠪   | ⠺   |
 | 5th (1st dropped)                           | ⠂   | ⠆   | ⠒   | ⠲   | ⠢   | ⠖   | ⠶   | ⠦   | ⠔   | ⠴   |
 | 6th (right-hand dots only)                  | ⠈   | ⠘   | ⠸   | ⠨   | ⠐   | ⠰   | ⠠   |     |     |     |
-| 7th (righthands with dot 3 if not absorbed) | ⠌   | ⠜   | ⠼   | ⠬   |     |     | ⠤   | ⠄   |     |     |
+| 7th (right-hand signs with dot 3 if not absorbed) | ⠌   | ⠜   | ⠼   | ⠬   |     |     | ⠤   | ⠄   |     |     |
 
 While G3M is conceived using grade 2 English Braille as a substrate, it does not treat grade 2 as inviolable, and a number of departures from it occur without apology. Be that as it may, if this reference is silent on a thing, that thing may be held to be unchanged from grade 2.
 
 ### Terminology
 
-When categorising and describing Braille symbols, a tall sign is one that is three dots in height, where as one that is only two dots in height is short. A short sign can be described as upper/raised when it appears at the top of the six-dot cell, and lower/dropped when it appears at the bottom.
+When categorising and describing Braille symbols, a tall sign is one that is three dots in height, whereas one that is only two dots in height is short. A short sign can be described as upper/raised when it appears at the top of the 6-dot cell, and lower/dropped when it appears at the bottom.
 
 This terminology became popular before 8-dot Braille was commonplace. Hence we add the term 'full-height' to refer to a sign that is four dots in height. It follows that a tall sign in an 8-dot cell may also be described as upper/raised or lower/dropped. We also add the term 'fully lowered' to refer to a short sign written at the bottom of an 8-dot cell.
 
-Symbols that are only one dot high or one dot across can be described as 1-dimensional. A right-hand sign is a 1-dimensional sign with a combination of only dots 4, 5, 6 and 8. Left-hand sign is construed analogously.
+Symbols that are only one dot high or one dot across can be described as 1-dimensional. A right-hand sign is a 1-dimensional sign with a combination of only dots 4, 5, 6 and 8. A left-hand sign is construed analogously.
 
 In tables of signs throughout this reference, the following abbreviations are used:
 
 - ~C: contract before a consonant;
 - C~: contract after a consonant;
 - C~C: contract between consonants;
-- ~v: contract before a vowel;
+- ~V: contract before a vowel;
 - V~: contract after a vowel;
 - V~V: contract between vowels;
 - I.: initial: contract at the beginning of a word;
 - M.: medial: contract in the middle of a word;
 - F.: final: contract at the end of a word;
-- NI.: Non-initial: contract medially or finally;
-- NF.: Non-final: contract initially or medially.
+- NI.: non-initial: contract medially or finally;
+- NF.: non-final: contract initially or medially;
 - W.: whole word only (which may carry punctuation unless specified);
-- P.: part of a word only, never a whole word.
+- P.: part of a word only.
 
-A blank context means the sign may be used anywhere a word allows. Where a sign may be used in more than one way, the ways are separated by "or". Other conditions (before or after particular letters) are spelled out, and the notes column may contain an exhaustive list of words or contexts where the sign may additionally appear.
+A blank context means the sign may be used anywhere a word allows. Where a sign may be used in more than one way, the ways are separated by "or". Other conditions (before or after particular letters) are spelled out, and the notes column may contain an inclusive list of words or contexts where the sign may additionally appear.
 
 ### Contributing
 
-I have worked with G3M extensively, more or less in its current form, for some years now on a private basis. Its signs and practices exist because they 'read well' in my subjective opinion. Render a system that 'I think reads well' into rules for others to learn is a thorny business. Of course, taking the easy exit and telling interested people to just 'let it wash over them until they get it' is not an option either. In short, I am sure this reference is not cast in the most accessible way it could at present.
+I have worked with G3M extensively, more or less in its current form, for some years now on a private basis. Its signs and practices exist because they 'read well' in my subjective opinion. Rendering a system that 'I think reads well' into rules for others to learn is a thorny business. Of course, taking the easy exit and telling interested people to just 'let it wash over them until they get it' is not an option either. In short, I am sure this reference is not cast in the most accessible way it could be at present.
 
 Your constructive feedback, good and bad, and your contributions generally, are therefore both welcome and sought. The former can be provided directly to me at \<benvanpoppel@gmail.com\>. The latter can be made via pull requests.
 
 ### Acknowledgements
 
-Particular thanks are due to Mike Sivill for (I believe) single-handedly making sure that examples and teaching materials for traditional Grade 3 Braille survived into the digital age. Without his work, grade 3 as a line of inquiry would have been much morew difficult, if not impossible. Certainly it wouldn't have been lying around on the internet for interested people like me to discover. Thanks are owed as well to Bue Vester-Andersen, both for his own implementation of Grade 3 as a Liblouis table and his implementation of Danish 8-dot grade 2 Braille. Both of these provided invaluable templates for my own G3M table and alerted me to many of the translation snafus that inevitably arose. Finally, rowing up in and near Melbourne Australia, my first experience with extended contractions was BUOC rather than Grade 3. This work is dedicated to the memory of Rebecca Maxwell, a great friend and confidant whose brainchild BUOC was. I suspect she would not like G3M very much, but she provided the central notion I jealously guard, that of Braille as the reader's willing servant, not the other way round. I owe her more than I could ever have expressed to her.
+Particular thanks are due to Mike Sivill for (I believe) single-handedly making sure that examples and teaching materials for traditional grade 3 Braille survived into the digital age. Without his work, grade 3 as a line of inquiry would have been much more difficult, if not impossible. Certainly it wouldn't have been lying around on the internet for interested people like me to discover. Thanks are owed as well to Bue Vester-Andersen, both for his own implementation of grade 3 as a Liblouis table and his implementation of Danish 8-dot grade 2 Braille. Both of these provided invaluable templates for my own G3M table and alerted me to many of the translation snafus that inevitably arose. Finally, growing up in and near Melbourne, Australia, my first experience with extended contractions was BUOC rather than grade 3. This work is dedicated to the memory of Rebecca Maxwell, a great friend and confidant whose brainchild BUOC was. I suspect she would not like G3M very much, but she provided the central notion I jealously guard, that of Braille as the reader's willing servant, not the other way round. I owe her more than I could ever have expressed to her.
 
 ## Preliminary
 
-Despite the name, G3M can be thought of as essentially 'gradeless'. Unavoidably G3M does have at its heart a layer of verbatim characters. Its extent in limited in that G3M does not claim to be capable of brailling arbitrary Unicode printing characters. It does claim to provide verbatim representations for every character found on the standard English keyboard, and a few higher-order (non-ascii) symbols that appear frequently enough in a literary context that the reader should have ready access to them as symbols. It is entirely feasible, therefore, for a user to elect to use only that verbatim layer, or one with some judiciously selected contractions, to represent content like source code or other specialised contexts, but the exact composition is a choice that rests with the individual user.
+Despite the name, G3M can be thought of as essentially 'gradeless'. Unavoidably G3M does have at its heart a layer of verbatim characters. Its extent is limited in that G3M does not claim to be capable of brailling arbitrary Unicode printing characters. It does claim to provide verbatim representations for every character found on the standard English keyboard, and a few higher-order (non-ASCII) symbols that appear frequently enough in a literary context that the reader should have ready access to them as symbols. It is entirely feasible, therefore, for a user to elect to use only that verbatim layer, or one with some judiciously selected contractions, to represent content like source code or other specialised contexts, but the exact composition is a choice that rests with the individual user.
 
 User choice is at the heart of G3M's philosophy. While it is conceived and will hopefully be useful and appreciated as a whole system, how and to what extent it is used is declared to be in the wild. It should be viewed as a starting point from which a user should freely decide how they wish to consume the written word. 'Should' and 'must' are therefore used in an advisory fashion only.
 
 Braille symbols not defined in this reference are just that. Their creative and productive personal use is encouraged, as is the sharing of them.
 
-Automated translation tables are provided with choices that should be seen as (hopefully sensible and defensible) defaults. A goal of the project is to provide a web-based or desktop configurate so varies features and categories of signs can be enabled or disabled without the user having to delve into the table source.
+Automated translation tables are provided with choices that should be seen as (hopefully sensible and defensible) defaults. A goal of the project is to provide a web-based or desktop configurator so various features and categories of signs can be enabled or disabled without the user having to delve into the table source.
 
 ### Latin Alphabet
 
@@ -96,39 +96,39 @@ Dot 7 added to a single letter renders that letter uppercase.\
 Example: ⡕⠇⠙⠀⡍⠁⠉⡙⠕⠝⠁⠇⠙
 
 Dot 7 added to a single-cell contraction, or to the first cell of a multi-cell contraction, capitalises the first print letter so contracted:\
-Example: ⡞⠙⠀⠊⠎⠀⡡⠗⠊⠌⠍⠁⠎⠀⡐⠙⠲
+Example: ⡞⠙⠀⠊⠎⠀⡡⠗⠊⠌⠍⠁⠎⠀⡐⠙⠲ (Today is Christmas Day; contractions come later in this reference, so the example uses none).
 
-A dot seven added to a later component of a multi-cell contraction is undefined.
+Dot 7 added to a later component of a multi-cell contraction is undefined, except in AM I, whose capital I is shown on the I: ⠂⡊ (see [Phrases](#phrases)).
 
-As dot 7 is only capable of capitalising the first or only letter of the textual unit it relates to, the consequence is that uppercase blocks of letters may not contain contractions. Examples: ⡹ = This; ⡞⡓⠊⠎ = THis; ⡹⡊⡎ = ThIS.
+As dot 7 is only capable of capitalising the first or only letter of the textual unit it relates to, a run of capitals written with dot 7 on each letter may not contain contractions. Examples: ⡹ = This; ⡞⡓⠊⠎ = THis; ⡹⡊⡎ = ThIS.
 
-Two words or more entirely in uppercase, optionally containig punctuation, may be indicated by prefixing the phrase with two dot 6's ⣿⠠⠠ and suffixing it with dot 6 and dot 3 ⣿⠠⠄.
+Two words or more entirely in uppercase, optionally containing punctuation, may be indicated by prefixing the phrase with two dot 6s ⣿⠠⠠ and suffixing it with dot 6 and dot 3 ⣿⠠⠄. Inside such a phrase the words are contracted as usual, so that long passages in capitals stay contracted: ⠠⠠⠮⠃⠊⠛⠀⠉⠁⠞⠠⠄ (THE BIG CAT).
 
 ### Other Script Characters
 
-How to represent accented Latin letters, or characters from other literary scripts, is unhandled. To transition to running text using another Braille system, the transition can be indicated by any appropriate means (including none). For isolated characters, in non-English words or proper names for example, can likewise be written with whatever specificity is warranted. The method favoured by this author is to write the word or proper name uncontracted in the Braille system of the target language.
+How to represent accented Latin letters, or characters from other literary scripts, is unhandled. To transition to running text using another Braille system, the transition can be indicated by any appropriate means (including none). Isolated characters, in non-English words or proper names for example, can likewise be written with whatever specificity is warranted. The method favoured by this author is to write the word or proper name uncontracted in the Braille system of the target language.
 
 ### Literary Punctuation
 
-The fullstop, question mark, exclamation mark, comma, colon, semicolon apostrophe and hyphen all appear as in grade 2. The suffixes 'll and 've, joined by an apostrophe, are ⠄⠿ and ⠄⠧ (we'll ⠻⠄⠿, you've ⠽⠄⠧).
+The full stop, question mark, exclamation mark, comma, colon, semicolon, apostrophe and hyphen all appear as in grade 2. The suffixes 'll and 've, joined by an apostrophe, are ⠄⠿ and ⠄⠧ (we'll ⠻⠄⠿, you've ⠽⠄⠧).
 
-The invariant ascii quotation mark always appears as ⠶, wirrespective of its position. The customary English Braille quotation marks refer, to the open and closing Unicode curly double quotation marks. Where matching single quotation marks appear in print, the Braille signs are fully dropped (⣄⣠).
+The invariant ASCII quotation mark always appears as ⠶, irrespective of its position. The open and closing Unicode curly double quotation marks are ⣆ and ⣰, cells no other sign uses: “hi” ⣆⠓⠊⣰. Where matching single quotation marks appear in print, they are the same signs less a dot (⣄⣠).
 
 A pair of straight double quotation marks around a single mark or symbol is plain on both sides, ⠶, and the mark inside takes whatever form it would anyway: ⠶⣦⠶ ("\["), ⠶⠂⠶ (","), ⠶⢖⠶ ("!"), ⠶⢶⠶ (""").
 
-A left double quotation mark standing free, with spaces on both sides, is ⠠⠦, since ⠦ alone would read as a word: ⠈⠦⠎⠙⠀⠠⠦⠀⠯⠸⠧ (he said “ and left).
+A double quotation mark standing free, with spaces on both sides, needs nothing more, since neither ⣆ nor ⣰ can be read as a word: ⠈⠦⠎⠙⠀⣆⠀⠯⠸⠧ (he said “ and left).
 
 The question mark and the exclamation mark are plain only at the end of a word: straight after a letter or digit, or after closing brackets, braces, parentheses or quotation marks, or other end-of-word punctuation, that follow one, and with no letter or digit next. Marks stacked at the end of a word (? ! . , ; : …) are all plain. Anywhere else the question mark and exclamation mark carry dot 8. Examples: ⠘⠺⠖ (word!), ⠶⠽⠱⠶⠖ ("yes"!), ⠘⠺⠦⠖ (word?!), but ⢆⢖⡰ ((!)), ⢉⢖⢙ (3!4), ⠁⠀⢦⠀⠰⠃ (a ? b).
 
 An ellipsis, written as three full stops or as the ellipsis character, is ⠄⠄⠄. So are exactly three full stops spaced apart (wait . . . then ⠺⠞⠀⠄⠄⠄⠀⠈⠮); a longer spaced run is left as it is.
 
-Many of above signs have a contracted meaning when not in their customary position. Where their meaning as punctuation is intended in other positions, they may optionally carry dot 8 to distinguish them. Example ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍, ⠓⢦⢦⠎⠑.
+Many of the above signs have a contracted meaning when not in their customary position. Where their meaning as punctuation is intended in other positions, they may optionally carry dot 8 to distinguish them. Examples: ⠛⠕⠕⠛⠇⠑⢲⠉⠕⠍ (google.com), ⠓⢦⢦⠎⠑ (h??se). In the second, the question marks stand for letters inside a word, so the letters beside them take no letter sign.
 
 ### Other Printing Characters
 
 | Character | Name                              | G3M  | Notes |
 |-----------|-----------------------------------|------|-------|
-| \#        | Numbersign/Hash                   | ⣼    |       |
+| \#        | Number sign/Hash                   | ⣼    |       |
 | %         | Percent                           | ⣨    |       |
 | &         | Ampersand                         | ⣯    |       |
 | (, )      | Parentheses                       | ⢆, ⡰ | [^1]  |
@@ -167,17 +167,25 @@ A small number of multi-cell iconic signs are provided, as follows:
 | →         | Right arrow        | ⠤⠠⡢    |                              |
 | ⇐         | Left double arrow  | ⢔⣤     |                              |
 | ⇒         | Right double arrow | ⣤⠠⡢    |                              |
-| •         | Bullet point       | ⢎⡱, ⢾⡷ | Nominally hollow and shaded. |
-
-#### Notes
+| •, ◦      | Bullet point       | ⢾⡷, ⢎⡱ | Filled (shaded) and hollow.  |
 
 ### Numerals
 
-The customary Braille number sign ⠼ is not used to indicate Arabic numerals. Instead, each digit bears dot 8 (⢁⢃⢉⢙⢑⢋⢛⢓⢊⢚). Punctuation except for the exclamation mark may appear between and flanking numerals without being marked as verbatim. Full-height signs that sequence with a following word may do so with a following number. The contraction for 'to' may freely sequence with numbers. Examples: ⢃⢚⢃⢋, ⢉⠲⢁⢙⢁⢑, ⢁⢃⢉⠤⢙⢑⢋⢛, ⠐⠺⠬⠀⢊⠶⢑
+The customary Braille number sign ⠼ is not used to indicate Arabic numerals. Instead, each digit bears dot 8 (⢁⢃⢉⢙⢑⢋⢛⢓⢊⢚): ⢃⢚⢃⢋ (2026). The full stop, comma, colon and semicolon appear plain between numerals, so that decimals, thousands, times and ratios don't become a forest to read: ⢉⠲⢁⢙⢁⢑ (3.1415), ⢃⠂⢚⢚⢚ (2,000), ⢑⠒⢁⢑ (5:15), ⢑⠆⢛ (5;7). So does the hyphen: ⢁⢃⢉⠤⢙⢑⢋⢛ (123-4567). Other punctuation between numerals carries dot 8: ⢊⢶⢑ (9"5). Full-height signs that sequence with a following word may do so with a following number. The contraction for 'to' sequences with numbers on both sides: ⠐⠺⠬⠀⢊⠖⢑ (working 9 to 5).
 
 ### Verbatim Indicator Signs
 
 Aside from the use of dot 6 as a verbatim indicator, the customary English letter sign ⣿⠰ may be used at the beginning of a group of letters to indicate they are an acronym, or otherwise not to assume a contracted meaning. Where the letter sign appears before a sequence, no further verbatim indication in that sequence is required.
+
+### Emphasis
+
+One indicator, ⢸, serves for italic, underline and bold alike.
+
+- An emphasised word has ⢸ before it: ⠮⠀⢸⠉⠁⠞⠀⠊⠎⠀⠐⠓ (the *cat* is here), ⢸⠧⠀⠛⠙⠀⢸⠔⠙ (*very* good *indeed*).
+- A run of four or more emphasised words has ⢸⢸ before the first and ⢸ after the last emphasised character: after punctuation that is emphasised too, before punctuation that isn't. ⢸⢸⠐⠕⠀⠞⠺⠕⠀⠹⠗⠑⠑⠀⠋⠳⠗⢸⠂⠀⠋⠧ (*one two three four*, five).
+- Emphasis that stops inside a word has ⢸ where it stops: ⢸⠳⢸⠌⠯⠬ (*out*standing).
+- No sign spans a change of emphasis, and words don't sequence across one: ⠯⠀⢸⠮⠀⠙⠕⠛ (and *the* dog; plain, ⠯⠮⠙⠕⠛). A sign that stands only where it joins is written out instead: ⠮⠀⢸⠉⠁⠞⠀⠊⠎⠀⠐⠓ (the *cat* is here), where IS would otherwise join CAT.
+- Emphasis and capitals are independent: a word in capitals that is also emphasised takes both, ⢸⡧⡑⡗⡽ (*VERY*).
 
 ## Contraction Principles
 
@@ -196,7 +204,7 @@ Groupsigns may be restricted to appear in one or more of the following contexts:
 - Word-medially;
 - Word-finally.
 
-Additionally, a number of contractions are constrained to one or more of the following authographic contexts:
+Additionally, a number of contractions are constrained to one or more of the following orthographic contexts:
 
 - Before or after a vowel; and/or
 - Before or after a consonant.
@@ -205,13 +213,13 @@ Before -ete and -etic, STH not starting a word is written S then TH, not ST then
 
 ### Sequencing
 
-Certain whole-word contractions may sequence with others, which is to say that they may written unspaced from an adjacent word if no punctuation intervenes. The relevant sections set out which contractions may sequence and under what other circumstances. A complete list of sequencing rules is found in the appendix, [Summary of Sequencing Rules](#summary-of-sequencing-rules). These rules are not lifted wholesale from G3 but are substantially based on them.
+Certain whole-word contractions may sequence with others, which is to say that they may be written unspaced from an adjacent word if no punctuation intervenes. The relevant sections set out which contractions may sequence and under what other circumstances. A complete list of sequencing rules is found in the appendix, [Summary of Sequencing Rules](#summary-of-sequencing-rules). These rules are not lifted wholesale from G3 but are substantially based on them.
 
 ### Correlative Signs
 
 A large number of infix and suffix signs are provided that form families based on their first cell. Many of these first cells derive from their related, more restricted use in grade 2, whether Unified English Braille (UEB) or pre-UEB grade 2. It is hoped that this will be a mnemonic aid to recognising them as whole symbols, despite the matrix they inhabit being dense.
 
-### The silent-E Rule
+### The Silent-E Rule
 
 Many contractions stand for a whole word or suffix which may be followed by either another suffix or the letter E. Example: achiev/e, receiv/e, clos/e, organis/e. If such a contraction is followed by an E that is written verbatim and does not get consumed by a following -ed or -er, that E is dropped.\
 Example: ⠗⠉⠧, ⠗⠉⠧⠫, ⠗⠉⠧⠎, ⠗⠉⠧⠬.
@@ -226,13 +234,13 @@ Lists of signs throughout this reference notate contractions that follow this ru
 
 ### The I/Y Rule
 
-Some words whose dictionary form ends in the letter y, may contract and take suffixes and derivations, even if the final y would change into an i. Example: ⠐⠉⠋ = 'certify', ⠐⠉⠋⠎ = certifies, ⠐⠉⠋⠫ = 'certified', ⠐⠉⠋⠉⠠⠼' = 'certification'.
+Some words whose dictionary form ends in the letter y may contract and take suffixes and derivations, even if the final y would change into an i. Example: ⠐⠉⠋ = 'certify', ⠐⠉⠋⠎ = certifies, ⠐⠉⠋⠫ = 'certified', ⠐⠉⠋⠉⠠⠼ = 'certification'.
 
 Signs that follow this rule are notated as 'certif/y', 'var/y' etc in this reference.
 
 ## Groupsigns
 
-Precedence of Groupsigns is generally allowed more latitude than in grade 2. So, for instance, whether to contract the ER in 'erupt', or how to contract the EAR in 'dear', become a matter of personal preference and style. The default representations for these and others in the user's environment likely embody my own tastes, and users should feel free to change them.
+Precedence of groupsigns is generally allowed more latitude than in grade 2. So, for instance, whether to contract the ER in 'erupt', or how to contract the EAR in 'dear', becomes a matter of personal preference and style. The default representations for these and others in the user's environment likely embody my own tastes, and users should feel free to change them.
 
 ### General Signs
 
@@ -250,28 +258,28 @@ The following signs have different or additional meanings to grade 2:
 
 The double-letter signs bb, cc, dd, ff and gg from grade 2 do not survive in G3M.
 
-The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ (and, ⠷ of, ⠡ ch, ⠣ gh, ⠩ sh, ⠹ th, ⠱ wh, ⠫ ed, ⠻ er, ⠳ ou, ⠂ ea, ⠢ en, ⠔ in, ⠌ st, ⠜ ar, ⠬ ing) except where that signs now serves a new function in that particular context. Example ⠉⠓⠹⠕⠝⠠⠝ = 'chthonian', not ⠡⠹⠕⠝⠠⠝.
+The remaining grade 2 groupsigns keep their grade 2 meanings: ⠯ and, ⠷ of, ⠡ ch, ⠣ gh, ⠩ sh, ⠹ th, ⠱ wh, ⠫ ed, ⠻ er, ⠳ ou, ⠂ ea, ⠢ en, ⠔ in, ⠌ st, ⠜ ar, ⠬ ing) except where that sign now serves a new function in that particular context. Example ⠉⠓⠹⠕⠝⠠⠝ = 'chthonian', not ⠡⠹⠕⠝⠠⠝.
 
 ### Prefixes
 
 | Sign | Letters | Context                                                                                                                                                    |
 |------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ⠉⠍   | COM     | before b, m or p; I. or after de-, dis-, in-, mis-, non-, re-, un-                                                                                         |
+| ⠉⠍   | COM     | before b, m or p; I.; or after de, dis, in, mis, non, re, un                                                                                               |
 | ⠍⠉⠗  | MICRO   |                                                                                                                                                            |
 | ⠍⠇⠞  | MULTI   |                                                                                                                                                            |
 | ⠍⠎   | MIS     | I.                                                                                                                                                         |
 | ⠕⠄   | O'      | I. (O'Brien)                                                                                                                                               |
-| ⠟    | PRO     | before a consonant and a letter; I. or after com-, dis-, im-, re-, un-                                                                                     |
+| ⠟    | PRO     | before a consonant and a letter; I.; or after com, dis, im, re, un                                                                                         |
 | ⠎⠃   | SUB     | NF., but before a hyphen and a word (sub-heading ⠎⠃⠤⠓⠙⠬)                                                                                                  |
-| ⠭    | EX      | before two or more letters; I. or after in-, sub-, un-                                                                                                     |
+| ⠭    | EX      | before two or more letters; I.; or after in, sub, un                                                                                                       |
 | ⠳    | OUT     | I.                                                                                                                                                         |
-| ⠪    | RE      | before three or more letters; I. or after dis-, in-, ir-, mis-, un- (irrespective ⠊⠗⠪⠣⠉⠞⠧); not in restroom (⠗⠑⠌⠗⠍) or reign (⠗⠑⠊⠛⠝; but reignite ⠪⠊⠛⠝⠊⠞⠑) |
-| ⠆    | BE      | I. before the stems in its list (becalm, bedevil, befriend, behead, bemoan, bespoke …), and in belie(d, s); also after un-                                 |
-| ⠒    | CON     | before c, d, f, g, j, n, r, s, t or v and two more letters; I. or after de-, dis-, in-, mis-, re-, un-                                                     |
+| ⠪    | RE      | before three or more letters; I.; or after dis, in, ir, mis, un (irrespective ⠊⠗⠪⠣⠉⠞⠧); not in restroom (⠗⠑⠌⠗⠍) or reign (⠗⠑⠊⠛⠝; but reignite ⠪⠊⠛⠝⠊⠞⠑)     |
+| ⠆    | BE      | I. before the stems in its list (becalm, bedevil, befriend, behead, bemoan, bespoke …), and in belie(d, s); also after un                                  |
+| ⠒    | CON     | before c, d, f, g, j, n, r, s, t or v and two more letters; I.; or after de, dis, in, mis, re, un                                                          |
 | ⠲    | DIS     | I.                                                                                                                                                         |
 | ⠈⠴   | TRANS   | NF.                                                                                                                                                        |
-| ⠐⠔   | INTER   | before three or more letters; I. or after dis-, mis-, non-, un-; also a word                                                                               |
-| ⠼    | PRE     | before three or more letters; I. or after com-, de-, im-, mis-, re-, un-                                                                                   |
+| ⠐⠔   | INTER   | before three or more letters; I.; or after dis, mis, non, un; also a word                                                                                  |
+| ⠼    | PRE     | before three or more letters; I.; or after com, de, im, mis, re, un                                                                                        |
 
 #### Notes
 
@@ -284,7 +292,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | Sign  | Letters   | Context                                                                                                                                                           |
 |-------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ⠃⠇⠩   | BLISH     | NI.                                                                                                                                                               |
-| ⠉     | IC        | after two or more letters and b, d, f, g, l, m, p, t or x; before al, ate, ati, iti, ity, ly, s; or F.; after two or more letters and b, d, f, g, l, m, p, t or x |
+| ⠉     | IC        | after two or more letters and b, d, f, g, l, m, p, t or x; before al, ate, ati, iti, ity, ly, s; or F. |
 | ⠉⠇⠙   | CLUD/E    | after two or more letters                                                                                                                                         |
 | ⠉⠇⠎   | CLUS      | after two or more letters; before i                                                                                                                               |
 | ⠉⠍    | COME      | F.                                                                                                                                                                |
@@ -299,18 +307,19 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠋⠇⠸   | FULLY     | F.                                                                                                                                                                |
 | ⠋⠇⠰⠎  | FULNESS   | NI.                                                                                                                                                               |
 | ⠋⠮    | FESS      | after three or more letters                                                                                                                                       |
-| ⠓⠙    | HEAD      | Anywhere: head ⠓⠙, ahead ⠁⠓⠙, forehead ⠘⠿⠓⠙. TH, SH, WH, GH and IGH give way to it: hothead ⠓⠕⠞⠓⠙, hogshead ⠓⠕⠛⠎⠓⠙, towhead ⠞⠕⠺⠓⠙, bighead ⠃⠊⠛⠓⠙. -hood, which this sign once stood for, is written out: childhood ⠸⠡⠓⠕⠕⠙. |
+| ⠓⠙    | HEAD      | Anywhere: head ⠓⠙, ahead ⠁⠓⠙, forehead ⠘⠿⠓⠙. TH, SH, WH, GH and IGH give way to it: hothead ⠓⠕⠞⠓⠙, hogshead ⠓⠕⠛⠎⠓⠙, towhead ⠞⠕⠺⠓⠙, bighead ⠃⠊⠛⠓⠙. hood, which this sign once stood for, is written out: childhood ⠸⠡⠓⠕⠕⠙.  |
 | ⠊⠞⠙   | ITUD/E    | NI.                                                                                                                                                               |
-| ⠊⠳    | IOUS      | NI.; C~; at the end of a word or before -ly, -ness                                                                                                                |
+| ⠊⠳    | IOUS      | NI.; C~; F. or before ly, ness                                                                                                                                    |
 | ⠊⠨    | IALIT     | NI.; before ies, y                                                                                                                                                |
 | ⠊⠰⠎   | INESS     | NI.                                                                                                                                                               |
-| ⠚     | AG/E      | NI.; C~; before -e, -ed, -ely, -ement, -ements, -er, -es, -ing                                                                                                    |
-| ⠇     | AL        | after b, c, d, g, m, n, p, t, v, x; at the end of a word or before -isa, -ise, -isi, -ism, -iza, -ize, -izi, -ly, -s                                              |
+| ⠚     | AG/E      | NI.; C~; before e, ed, ely, ement, ements, er, es, ing                                                                                                            |
+| ⠇     | AL        | after b, c, d, g, m, n, p, t, v, x; F. or before isa, ise, isi, ism, iza, ize, izi, ly, s                                                                         |
+| ⠍⠞⠉   | MATIC     | NI. (automatically ⠡⠞⠕⠍⠞⠉⠇⠸)                                                                                                                                      |
 | ⠝⠉    | ANC       | C~; before ial, ies, y                                                                                                                                            |
-| ⠝⠞    | ANT       | C~; before ial, ly; or C~; at the end of a word or before -s; and throughout SUBSTANT- (substantive ⠎⠃⠌⠝⠞⠧) |
+| ⠝⠞    | ANT       | C~; before ial, ly; or C~; F. or before s; and throughout SUBSTANT- (substantive ⠎⠃⠌⠝⠞⠧)                    |
 | ⠏⠉⠞   | PACT      | after com, im                                                                                                                                                     |
-| ⠗     | URE       | after d, s, t; at the end of a word or before -s                                                                                                                  |
-| ⠗⠇    | URAL      | after d, s, t; at the end of a word or before -s; or after d, s, t; before isa, ise, isi, ism, ist, iza, ize, izi, ly                                             |
+| ⠗     | URE       | after d, s, t; F. or before s                                                                                                                                     |
+| ⠗⠇    | URAL      | after d, s, t; F. or before s; or after d, s, t; before isa, ise, isi, ism, ist, iza, ize, izi, ly                                                                |
 | ⠗⠎    | URES      | F.; after d, s, t                                                                                                                                                 |
 | ⠎⠉⠗⠃  | SCRIB/E   | after two or more letters                                                                                                                                         |
 | ⠎⠉⠗⠏⠞ | SCRIPT    |                                                                                                                                                                   |
@@ -321,7 +330,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠞⠗⠉⠞  | TRACT     |                                                                                                                                                                   |
 | ⠥⠝⠸   | UNLY      | F.                                                                                                                                                                |
 | ⠥⠨    | UALIT     | NI.; before ies, y                                                                                                                                                |
-| ⠧     | IV/E      | after s, t; not in oliv- (olive ⠕⠇⠊⠧⠑)                                                                                                                            |
+| ⠧     | IV/E      | after s, t; not in oliv (olive ⠕⠇⠊⠧⠑)                                                                                                                             |
 | ⠧⠞⠼   | VOLUTION  | after de, e, re                                                                                                                                                   |
 | ⠧⠧    | VOLV/E    | after de, e, in, re                                                                                                                                               |
 | ⠵     | IS/E      | NI.; C~                                                                                                                                                           |
@@ -340,7 +349,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠡⠣    | AUGH      | NI.; C~                                                                                                                                                           |
 | ⠣     | IGH       | NI.; C~                                                                                                                                                           |
 | ⠣⠉⠞   | SPECT     | P.                                                                                                                                                                |
-| ⠩⠏    | SHIP      | NI.; at the end of a word or before -s                                                                                                                            |
+| ⠩⠏    | SHIP      | NI.; F. or before s                                                                                                                                               |
 | ⠱     | ES        | F.; or NI.; before b, d, f, g, j, m, n, p, r, v, w                                                                                                                |
 | ⠺     | WARD      | NI.; C~                                                                                                                                                           |
 | ⠺⠵    | WISE      | F.                                                                                                                                                                |
@@ -353,7 +362,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠸⠫    | LIED      | F.                                                                                                                                                                |
 | ⠸⠰⠎   | LINESS    | NI.                                                                                                                                                               |
 | ⠸⠬    | LYING     | NI.                                                                                                                                                               |
-| ⠨     | ALIT      | NI.; before -ies; or NI.; before y                                                                                                                                |
+| ⠨     | ALIT      | NI.; before ies; or NI.; before y                                                                                                                                 |
 | ⠨     | ANC       | NI.; before e, ing                                                                                                                                                |
 | ⠨     | CY        | F.                                                                                                                                                                |
 | ⠨     | OUN       | NI.; before d, t                                                                                                                                                  |
@@ -368,7 +377,7 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠨⠧    | ISIVE     | NI.                                                                                                                                                               |
 | ⠨⠼    | ISION     | NI.                                                                                                                                                               |
 | ⠰     | ENC       | NI.; before e, ing                                                                                                                                                |
-| ⠰     | IT        | NI.; before -ies; or NI.; before ar, ate, ati, ion, ive, ivi, or, ura, ure, uri, y                                                                                |
+| ⠰     | IT        | NI.; before ies; or NI.; before ar, ate, ati, ion, ive, ivi, or, ura, ure, uri, y                                                                                 |
 | ⠰     | TY        | F.                                                                                                                                                                |
 | ⠰⠛    | ONG       | NI.                                                                                                                                                               |
 | ⠰⠇    | UAL       | NI.                                                                                                                                                               |
@@ -376,21 +385,20 @@ Many of these signs form mnemonic patterns intended to ease their recognition, d
 | ⠰⠞    | MENT      | NI.                                                                                                                                                               |
 | ⠰⠾    | UATE      | F.                                                                                                                                                                |
 | ⠠     | IA        | F.                                                                                                                                                                |
-| ⠠⠛    | IAG       | NI.; C~; before ed, er, ing; not -es (marriages ⠍⠜⠗⠊⠁⠛⠱)                                                                                                          |
+| ⠠⠛    | IAG       | NI.; C~; before ed, er, ing; not es (marriages ⠍⠜⠗⠊⠁⠛⠱)                                                                                                           |
 | ⠠⠇    | IAL       | NI.; C~                                                                                                                                                           |
 | ⠠⠍    | IUM       | NI.                                                                                                                                                               |
-| ⠠⠝    | IAN       | NI.; C~; not in -iance, which is I then ANC/E (alliance ⠁⠿⠊⠨⠑)                                                                                                    |
+| ⠠⠝    | IAN       | NI.; C~; not in iance, which is I, then ANC, then E (alliance ⠁⠿⠊⠨⠑)                                                                                                     |
 | ⠠⠗    | ATUR/E    | NI.; followed by the AL sign as URAL is (natural ⠝⠠⠗⠇)                                                                                                            |
 | ⠠⠧    | ATIV/E    | NI.                                                                                                                                                               |
-| ⠠⠾    | IATE      | F.; or before -ly (immediately ⠊⠷⠫⠠⠾⠸)                                                                                                                            |
+| ⠠⠾    | IATE      | F.; or before ly (immediately ⠊⠷⠫⠠⠾⠸)                                                                                                                             |
 | ⠠⠱    | ATES      | F.                                                                                                                                                                |
-| ⠍⠞⠉   | MATIC     | NI. (automatically ⠡⠞⠕⠍⠞⠉⠇⠸)                                                                                                                                      |
 | ⠠⠫    | ATED      | NI.                                                                                                                                                               |
 | ⠠⠻    | ATER      | NI.                                                                                                                                                               |
 | ⠠⠪    | ATOR      | NI.                                                                                                                                                               |
 | ⠠⠼    | ATION     | NI.                                                                                                                                                               |
 | ⠠⠼⠇   | ATIONAL   | NI.                                                                                                                                                               |
-| ⠠⠼⠨   | ATIONALIT | NI.; before y; or NI.; before -ies                                                                                                                                |
+| ⠠⠼⠨   | ATIONALIT | NI.; before y; or NI.; before ies                                                                                                                                 |
 | ⠠⠬    | ATING     | NI.                                                                                                                                                               |
 | ⠌     | IST       | after three letters and v                                                                                                                                         |
 | ⠌⠉    | ISTIC     | NI.; C~                                                                                                                                                           |
@@ -407,7 +415,7 @@ These stand for whole words. They are divided into special signs, which may free
 
 ### Ordinary Single-Cell Word Signs
 
-These must appear alone, but may sequence with a following definite article. Modal and auxiliiary verb forms may generally sequence with a following 'not', or with a following or preceding 'it', and are marked in the table below.
+These must appear alone, but may sequence with a following definite article. Modal and auxiliary verb forms may generally sequence with a following 'not', or with a following or preceding 'it', and are marked in the table below.
 
 | Sign | Word   | Sequences with                                                                                                                                                                                                    | Notes                                                                       |
 |------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
@@ -418,22 +426,22 @@ These must appear alone, but may sequence with a following definite article. Mod
 | ⠋    | from   | the                                                                                                                                                                                                               |                                                                             |
 | ⠛    | go     | the                                                                                                                                                                                                               |                                                                             |
 | ⠓    | have   | the                                                                                                                                                                                                               | have not ⠓⠝, have it ⠓⠭, can it have ⠉⠭⠓                                    |
-| ⠚    | just   | the                                                                                                                                                                                                               | also in injustice, unjust                                                   |
+| ⠚    | just   | the                                                                                                                                                                                                               | Also in injustice, unjust                                                   |
 | ⠅    | know   | the                                                                                                                                                                                                               | Also in knows ⠅⠎, known ⠅⠝                                                  |
-| ⠇    | like   | the                                                                                                                                                                                                               | also ='likes' ⠇⠎, 'dislike', 'unlike', 'likely', 'likelihood', 'likeliness' |
+| ⠇    | like   | the                                                                                                                                                                                                               | Also 'likes' ⠇⠎, 'dislike', 'unlike', 'likely', 'likelihood', 'likeliness' |
 | ⠍    | more   | the                                                                                                                                                                                                               |                                                                             |
 | ⠝    | not    | the                                                                                                                                                                                                               |                                                                             |
 | ⠕    | on     | the                                                                                                                                                                                                               | O standing alone is escaped with dot 6                                      |
-| ⠏    | put    | the                                                                                                                                                                                                               | also 'input', 'output', 'throughput', 'puts' ⠏⠎                             |
+| ⠏    | put    | the                                                                                                                                                                                                               | Also 'input', 'output', 'throughput', 'puts' ⠏⠎                             |
 | ⠟    | quite  | the                                                                                                                                                                                                               |                                                                             |
 | ⠗    | rather | the                                                                                                                                                                                                               |                                                                             |
-| ⠎    | so     | that, the                                                                                                                                                                                                         | 'So that' standing alone written as ⠠⠎⠞                                     |
+| ⠎    | so     | that, the                                                                                                                                                                                                         | 'So that' is ⠎⠞, and goes on to sequence with a following THE or IT: so that the ⠎⠞⠮. The letters st standing alone are therefore ⠠⠎⠞ (St ⠠⡎⠞) |
 | ⠞    | that   | it, the                                                                                                                                                                                                           |                                                                             |
 | ⠥    | us     | the                                                                                                                                                                                                               |                                                                             |
-| ⠧    | very   | none                                                                                                                                                                                                              | also the stem of verif/y: verify ⠧⠋, verification ⠧⠋⠉⠠⠼                     |
-| ⠭    | it     | and, for, of, the, with; and before or after a modal verb: it can ⠭⠉, can it ⠉⠭                                                                                                                                   |                                                                             |
+| ⠧    | very   | none                                                                                                                                                                                                              | Also the stem of verif/y: verify ⠧⠋, verification ⠧⠋⠉⠠⠼                     |
+| ⠭    | it     | and, for, of, the, with, a, an; and before or after a modal verb: it can ⠭⠉, can it ⠉⠭. Joined on the left, it still sequences with a modal verb after it: will it do ⠺⠭⠙, that it will ⠞⠭⠺                       |                                                                             |
 | ⠽    | you    | the                                                                                                                                                                                                               |                                                                             |
-| ⠵    | as     | and, for, of, the, with, a, an                                                                                                                                                                                    |                                                                             |
+| ⠵    | as     | and, for, of, the, with, a, an; a personal or demonstrative pronoun, or a possessive with a sign of its own: as he ⠵⠈⠦, as his ⠵⠐⠦, as whose ⠵⠘⠱                                                                  |                                                                             |
 | ⠡    | each   | the                                                                                                                                                                                                               |                                                                             |
 | ⠣    | them   | the                                                                                                                                                                                                               |                                                                             |
 | ⠩    | shall  | the                                                                                                                                                                                                               | shall not ⠩⠝, shall it ⠩⠭, it shall ⠭⠩                                      |
@@ -442,10 +450,10 @@ These must appear alone, but may sequence with a following definite article. Mod
 | ⠫    | what   | the                                                                                                                                                                                                               |                                                                             |
 | ⠻    | we     | the                                                                                                                                                                                                               |                                                                             |
 | ⠳    | out    | the                                                                                                                                                                                                               | Also as prefix (outer, output, outlook)                                     |
-| ⠪    | or     | and, for, of, the, with                                                                                                                                                                                           |                                                                             |
+| ⠪    | or     | and, for, of, the, with, a, an, as, it                                                                                                                                                                            |                                                                             |
 | ⠺    | will   | the                                                                                                                                                                                                               | will not ⠺⠝, will it ⠺⠭, it will ⠭⠺                                         |
 | ⠢    | enough | the                                                                                                                                                                                                               |                                                                             |
-| ⠔    | in     | and, for, of, the, with, a, an; and all, among(st), fact, general, her(s), here, him, his, many, me, more, most, my, one, order, our(s), part, short, that the, their(s), there, time, what, whom, whose, your(s) |                                                                             |
+| ⠔    | in     | and, for, of, the, with, a, an; and all, among(st), fact, general, her(s), here, him, his, many, me, more, most, my, one, order, our(s), part, short, that it, that the, their(s), there, time, what, which, whom, whose, you, your(s) |                                                                             |
 | ⠌    | still  | the                                                                                                                                                                                                               |                                                                             |
 | ⠜    | me     | the                                                                                                                                                                                                               |                                                                             |
 | ⠼    | by     | the                                                                                                                                                                                                               |                                                                             |
@@ -453,9 +461,9 @@ These must appear alone, but may sequence with a following definite article. Mod
 
 #### Notes
 
-Where 'it' and 'not' sequence with other single cell words, sequencing can cascade as elsewhere. Example: ⡞⠭⠺⠝ ⠙⠭⠲ = That it will not do it.
+Where 'it' and 'not' sequence with other single-cell words, sequencing can cascade as elsewhere. Example: ⡞⠭⠺⠝ ⠙⠭⠲ = That it will not do it.
 
-### Special Single Cell Word Signs
+### Special Single-Cell Word Signs
 
 These may freely join the following word, with exceptions marked in the table below.
 
@@ -463,41 +471,43 @@ These may freely join the following word, with exceptions marked in the table be
 |------|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ⠯    | and  | and so ⠯⠎                                                                                                                                                                                                         |
 | ⠿    | for  | for me ⠿⠜                                                                                                                                                                                                         |
-| ⠷    | of   | of all ⠷⠸⠁; also sequences with the these preceding word: couple, each, enough, few, less, more, much, one and out: one of ⠐⠕⠷; and then sequences with the following word as it does elsewhere: one of them ⠐⠕⠷⠣ |
-| ⠮    | the  | the dog ⠮⠙⠕⠛; may sequence with a lower prefix (the became ⠮⠆⠸⠤), but not with are, be or is (the are ⠮⠀⠜⠑)                                                                                                       |
+| ⠷    | of   | of all ⠷⠸⠁; also sequences with these preceding words: couple, each, enough, few, less, more, much, one and out: one of ⠐⠕⠷; and then sequences with the following word as it does elsewhere: one of them ⠐⠕⠷⠣ |
+| ⠮    | the  | the dog ⠮⠙⠕⠛; may sequence with a low prefix (the became ⠮⠆⠸⠤), but not with are, be or is (the are ⠮⠀⠜⠑)                                                                                                       |
 | ⠾    | with | with him ⠾⠘⠦                                                                                                                                                                                                      |
 | ⠂    | an   | an apple ⠂⠁⠯⠇⠑; written out (⠁⠝) where no word follows                                                                                                                                                            |
 | ⠄    | at   | at home ⠄⠓⠍; written out (⠁⠞) where no word follows                                                                                                                                                               |
 
 #### Notes
 
-The definite article 'the' may not sequencing with a following 'are', 'be', 'is'; but mY sequence with a word beginning with one of the low prefixes 'be', 'con', 'dis'. For all other signs in this group the situation is the reverse. They may not sequence with one of the above words but may sequence with a word beginning with one of the above low prefixes.
+The definite article 'the' may not sequence with a following 'are', 'be' or 'is', but may sequence with a word beginning with one of the low prefixes 'be', 'con', 'dis'. For all other signs in this group the situation is the reverse. They may sequence with one of the above words but may not sequence with a word beginning with one of the above low prefixes.
 
-### Double-sequencing Word Signs
+### Double-Sequencing Word Signs
 
-These may usually sequence with the following and the preceding word. Most may sequence only the following word, e.g. when at the start of a passage or sentence, under circumstances where their meaning is unambiguous. These are noted in the following table.
+These may usually sequence with the following and the preceding word. Most may sequence with only the following word, e.g. when at the start of a passage or sentence, under circumstances where their meaning is unambiguous. These are noted in the following table.
 
 | Sign | Word | Between two words     | With the following word only                                                                             |
 |------|------|-----------------------|----------------------------------------------------------------------------------------------------------|
-| ⠆    | be   | it may be good ⠭⠈⠍⠆⠛⠙ | the: be the one ⠆⠮⠐⠕                                                                                     |
-| ⠒    | is   | he is good ⠈⠦⠒⠛⠙      | a pronoun, a, an or the: is it so ⠒⠭⠀⠎; or to, even where it does not join the word before: is to be ⠒⠖⠆ |
-| ⠲    | are  | we are here ⠻⠲⠐⠓      | a pronoun, a, an or the: are you ⠲⠽                                                                      |
+| ⠆    | be   | it may be good ⠭⠈⠍⠆⠛⠙ | the or there: be the one ⠆⠮⠐⠕, be there ⠆⠐⠮                                                              |
+| ⠒    | is   | he is good ⠈⠦⠒⠛⠙      | a pronoun, a, an, the or there: is it so ⠒⠭⠀⠎, is there ⠒⠐⠮; or to, even where it does not join the word before: is to be ⠒⠖⠃⠑ |
+| ⠲    | are  | we are here ⠻⠲⠐⠓      | a pronoun, a, an, the or there: are you ⠲⠽, are there ⠲⠐⠮                                                |
 | ⠖    | to   | go to bed ⠛⠖⠃⠫        | any word: to go ⠖⠛                                                                                       |
 | ⠶    | were | we were here ⠻⠶⠐⠓     | no: were you ⠶⠀⠽                                                                                         |
 | ⠦    | has  | he has gone ⠈⠦⠦⠸⠛     | no: has he ⠦⠀⠈⠦                                                                                          |
-| ⠴    | was  | it was good ⠭⠴⠛⠙      | a pronoun, a, an or the: was it ⠴⠭                                                                       |
+| ⠴    | was  | it was good ⠭⠴⠛⠙      | a pronoun, a, an, the or there: was it ⠴⠭, was there ⠴⠐⠮                                                 |
 
 #### Notes
 
-With no following word to sequence with, IS and TO are written out: ⠊⠎, ⠞⠕. 'To' may sequence with whatever word follows, irrespective of whether it all sequences on the left.
+With no following word to sequence with, IS and TO are written out: ⠊⠎, ⠞⠕. 'To' may sequence with whatever word follows, irrespective of whether it sequences at all on the left.
+
+At the end of a line (a display line's end included), a sign that another word has joined on the left is written out: they are ⠈⠣⠜⠑, is to be ⠒⠖⠃⠑. Standing apart there, it keeps its sign (dog are ⠙⠕⠛⠀⠲), all but IS. AT, AN and TO are written out at the end of a line, joined or not (in an ⠔⠁⠝); AND always keeps its sign (it and ⠭⠯). AM I is the one other exception: it keeps its sign at the end of a line too (see [Phrases](#phrases)).
 
 ## Two-Cell Word Signs
 
-These begin with a righthand prefix followed by another character.
+These begin with a right-hand prefix followed by another character.
 
 ### Non-compoundable Words
 
-These may freely sequence with a following word. A small number of these that do not compound productively (i.e., have only a small number of derived forms), but must not sequence with a following word where the sequence would read like such a derived form. Example: ⠐⠁⠌ = amongst, ⠐⠁⠀⠌ = 'among still'.
+These may freely sequence with a following word. A small number of these compound unproductively (i.e., have only a small number of derived forms), and must not sequence with a following word where the sequence would read like such a derived form. Example: ⠐⠁⠌ = amongst, ⠐⠁⠀⠌ = 'among still'.
 
 Sequencing must not occur except where these signs form a whole word.
 
@@ -509,12 +519,12 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠈⠓   | having     | W.                               |                                                                                                        |
 | ⠈⠊   | if         | W.                               |                                                                                                        |
 | ⠈⠅   | knowing    | NI.; or W.                       | Also '\[un\]knowingly' ⠈⠅⠸, ⠬⠈⠅⠸                                                                       |
-| ⠈⠇   | liking     | W.; F. after dis-                |                                                                                                        |
+| ⠈⠇   | liking     | W.; or F. after dis              |                                                                                                        |
 | ⠈⠍   | may        | W.                               | it may ⠭⠈⠍                                                                                             |
 | ⠈⠝   | no         | W.                               |                                                                                                        |
 | ⠈⠕   | once       | W.                               |                                                                                                        |
 | ⠈⠏   | putting    | W.                               | Also 'inputting' ⠔⠈⠏, 'outputting' ⠳⠈⠏                                                                 |
-| ⠈⠟   | quantity   | W.                               | Also 'quantif/y' ⠈⠟⠋, 'quantitative' ⠈⠟⠠⠧                                                              |
+| ⠈⠟   | quantity   | W.                               | Also 'quantif/y' ⠈⠟⠋, 'quantitative' ⠈⠟⠠⠧; 'quantity from' stays spaced, ⠈⠟⠀⠋                          |
 | ⠈⠎   | same       | W.                               | Also 'sameness' ⠈⠎⠰⠎                                                                                   |
 | ⠈⠥   | up         | W.                               |                                                                                                        |
 | ⠈⠽   | yet        | W.                               |                                                                                                        |
@@ -537,9 +547,9 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠘⠑   | everybody  | W.                               |                                                                                                        |
 | ⠘⠛   | began      | W.                               |                                                                                                        |
 | ⠘⠇   | least      | W.                               |                                                                                                        |
-| ⠘⠍   | most       | F.; or W.                        | Also 'mostly' ⠘⠍⠸                                                                                      |
+| ⠘⠍   | most       | W.; or F.                        | Also 'mostly' ⠘⠍⠸                                                                                      |
 | ⠘⠝   | none       | W.                               |                                                                                                        |
-| ⠘⠕   | other      | W.                               | Also 'others' ⠘⠕⠎, 'otherwise' ⠘⠕⠺⠵                                                                    |
+| ⠘⠕   | other      | W.; or after a consonant inside a word | Also 'others' ⠘⠕⠎, 'otherwise' ⠘⠕⠺⠵, 'brother' ⠃⠗⠘⠕, 'bother' ⠃⠘⠕; not in 'chemotherapy' ⠡⠑⠍⠕⠹⠻⠁⠏⠽     |
 | ⠘⠎   | since      | W.                               |                                                                                                        |
 | ⠘⠥   | upon       | W.                               |                                                                                                        |
 | ⠘⠯   | anybody    | W.                               |                                                                                                        |
@@ -558,7 +568,7 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠸⠃   | brought    | W.                               |                                                                                                        |
 | ⠸⠙   | done       | W.; or F.                        |                                                                                                        |
 | ⠸⠑   | everything | W.                               |                                                                                                        |
-| ⠸⠛   | gone       | F.; or W.                        |                                                                                                        |
+| ⠸⠛   | gone       | W.; or F.                        |                                                                                                        |
 | ⠸⠓   | had        | W.                               |                                                                                                        |
 | ⠸⠅   | knew       | W.                               |                                                                                                        |
 | ⠸⠍   | many       | W.                               |                                                                                                        |
@@ -566,14 +576,14 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠸⠕   | only       | W.                               |                                                                                                        |
 | ⠸⠎   | something  | W.                               |                                                                                                        |
 | ⠸⠞   | too        | W.                               |                                                                                                        |
-| ⠸⠽   | your       | I.                               |                                                                                                        |
+| ⠸⠽   | your       | I.                               | Not in 'yourself' ⠽⠗⠋                                                                                  |
 | ⠸⠵   | several    | W.                               | Also 'severally' ⠸⠵⠸                                                                                   |
 | ⠸⠯   | anything   | W.                               |                                                                                                        |
 | ⠸⠮   | their      | I.                               |                                                                                                        |
 | ⠸⠾   | wrote      | W.                               |                                                                                                        |
 | ⠸⠹   | though     | W.                               |                                                                                                        |
 | ⠸⠱   | whole      | W.                               | Also 'wholly' ⠸⠱⠸                                                                                      |
-| ⠸⠳   | our        | W.                               | only where a word follows; otherwise ⠳⠗; also 'ours' ⠸⠳⠎                                               |
+| ⠸⠳   | our        | W.                               | Only where a word follows; otherwise ⠳⠗; also 'ours' ⠸⠳⠎                                               |
 | ⠸⠂   | along      | W.                               |                                                                                                        |
 | ⠸⠆   | been       | W.                               |                                                                                                        |
 | ⠸⠢   | even       | NI.; or W.                       |                                                                                                        |
@@ -602,20 +612,20 @@ Sequencing must not occur except where these signs form a whole word.
 
 #### Notes
 
-A number of signs in the above table are words that either have two letters, or would otherwise contract to a two-cell sequence. They are of course only included for their ability to sequence. It is a matter of personal style or preference whether these should be contracted when tey do not sequence.
+A number of signs in the above table are words that either have two letters, or would otherwise contract to a two-cell sequence. They are of course only included for their ability to sequence. It is a matter of personal style or preference whether these should be contracted when they do not sequence.
 
 ### Compoundable Words
 
-These cannot safely sequence with the following word, and current automate4d translation never does so.
+These cannot safely sequence with the following word, and current automated translation never does so.
 
 | Sign  | Word         | Context                                                                                                             | Notes                                                                                             |
 |-------|--------------|---------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| ⠈⠁    | act          | at the start of a word or after en-, in-, inter-, over-, pre-, re-, under-; or after de; before ivata, ivate, ivati | Also 'activ/e' ⠈⠁⠧                                                                                |
+| ⠈⠁    | act          | I.; or after en, in, inter, over, pre, re, under; or after de in 'deactivat/e'                                      | Also 'activ/e' ⠈⠁⠧, 'deactivate' ⠙⠑⠈⠁⠧⠾, 'inactive' ⠔⠈⠁⠧, 'enact' ⠢⠈⠁, 'interact' ⠐⠔⠈⠁, 'react' ⠪⠈⠁ |
 | ⠈⠃    | better       |                                                                                                                     |                                                                                                   |
 | ⠈⠉    | caus/e       |                                                                                                                     |                                                                                                   |
 | ⠈⠋    | fac/e        |                                                                                                                     |                                                                                                   |
 | ⠈⠚    | join         |                                                                                                                     |                                                                                                   |
-| ⠈⠗    | rang/e       |                                                                                                                     |                                                                                                   |
+| ⠈⠗    | rang/e       |                                                                                                                     | Not in 'grange' ⠛⠗⠁⠝⠛⠑, 'orange' ⠕⠗⠁⠝⠛⠑                                                           |
 | ⠈⠞    | tak/e        |                                                                                                                     |                                                                                                   |
 | ⠈⠧    | vary         | I.                                                                                                                  | Also 'variance' ⠈⠧⠨⠑, 'variant' ⠈⠧⠝⠞, 'variety' ⠈⠧⠰, 'varies' ⠈⠧⠎, 'varied' ⠈⠧⠫, 'variation' ⠈⠧⠠⠼ |
 | ⠈⠭    | exact        |                                                                                                                     |                                                                                                   |
@@ -626,20 +636,18 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠈⠪    | origin       |                                                                                                                     |                                                                                                   |
 | ⠈⠺    | want         |                                                                                                                     |                                                                                                   |
 | ⠈⠒    | concern      |                                                                                                                     |                                                                                                   |
-| ⠈⠲    | differ       |                                                                                                                     |                                                                                                   |
-| ⠈⠲⠉   | differenc/e  |                                                                                                                     |                                                                                                   |
-| ⠈⠲⠞   | different    |                                                                                                                     |                                                                                                   |
+| ⠈⠲    | differ       |                                                                                                                     | Takes regular derivations: 'difference' ⠈⠲⠰⠑, 'different' ⠈⠲⠢⠞                                    |
 | ⠈⠢    | happen       |                                                                                                                     |                                                                                                   |
-| ⠈⠖    | fact         | M.; or I.                                                                                                           | not in facto (de facto ⠙⠑⠀⠋⠁⠉⠞⠕), which is written out                                            |
+| ⠈⠖    | fact         | NF.                                                                                                                 | Not in facto (de facto ⠙⠑⠀⠋⠁⠉⠞⠕), which is written out                                            |
 | ⠈⠶    | agree        |                                                                                                                     | Also 'agreed' ⠈⠶⠫                                                                                 |
 | ⠈⠌    | strang/e     |                                                                                                                     |                                                                                                   |
 | ⠈⠼    | practis/e    |                                                                                                                     |                                                                                                   |
-| ⠈⠼⠉   | practica-    | before l or -bl-/-bil-                                                                                              | e.g. practical ⠈⠼⠉⠇; also 'practicality' ⠈⠼⠉⠨⠽                                                    |
+| ⠈⠼⠉   | practica-    | before l or bl-/bil                                                                                                 | e.g. 'practical' ⠈⠼⠉⠇; also 'practicality' ⠈⠼⠉⠨⠽                                                    |
 | ⠈⠼⠉   | practice     |                                                                                                                     |                                                                                                   |
 | ⠈⠼⠰⠼⠻ | practitioner |                                                                                                                     | 4-3456-56-3456-12456; practitioners ⠈⠼⠰⠼⠻⠎                                                        |
 | ⠘⠁    | appear       |                                                                                                                     |                                                                                                   |
 | ⠘⠃    | bear         |                                                                                                                     |                                                                                                   |
-| ⠘⠉    | clar-        | before ifi, ify, iti, ity                                                                                           | e.g. clarify ⠘⠉⠋                                                                                  |
+| ⠘⠉    | clar-        | before ifi, ify, iti, ity                                                                                           | e.g. 'clarify' ⠘⠉⠋                                                                                  |
 | ⠘⠉    | clear        |                                                                                                                     |                                                                                                   |
 | ⠘⠙    | difficult    |                                                                                                                     |                                                                                                   |
 | ⠘⠋    | feel         |                                                                                                                     |                                                                                                   |
@@ -652,25 +660,24 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠘⠟    | query        |                                                                                                                     | Also 'queries' ⠘⠟⠎                                                                                |
 | ⠘⠗    | respond      |                                                                                                                     | Also 'responsible' ⠘⠗⠎⠘, 'responsiv/e' ⠘⠗⠎⠧, 'response' ⠘⠗⠵                                       |
 | ⠘⠞    | ability      |                                                                                                                     | Also 'abilities' ⠘⠞⠎                                                                              |
-| ⠘⠧    | leav/e       |                                                                                                                     |                                                                                                   |
+| ⠘⠧    | leav/e       |                                                                                                                     | Not in 'cleavage' ⠉⠇⠂⠧⠚                                                                           |
 | ⠘⠭    | except       |                                                                                                                     |                                                                                                   |
 | ⠘⠽    | year         |                                                                                                                     |                                                                                                   |
 | ⠘⠵    | singl/e      |                                                                                                                     |                                                                                                   |
-| ⠘⠵⠜⠰  | singularit-  | before ies, y                                                                                                       | e.g. singularity ⠘⠵⠜⠰⠽                                                                            |
-| ⠘⠿    | fore         | W. or I.                                                                                                            | not in forest, foreign, forensic or forever (forestall, forestay: FORE)                           |
-| ⠸⠿    | further      |                                                                                                                     |                                                                                                   |
+| ⠘⠵⠜⠰  | singularit-  | before ies, y                                                                                                       | e.g. 'singularity' ⠘⠵⠜⠰⠽                                                                            |
+| ⠘⠿    | fore         | W.; or I.                                                                                                           | Not in forest, foreign, forensic or forever (forestall, forestay: FORE)                           |
 | ⠘⠷    | offic/e      |                                                                                                                     |                                                                                                   |
 | ⠘⠡    | search       |                                                                                                                     |                                                                                                   |
 | ⠘⠣    | speak        |                                                                                                                     |                                                                                                   |
 | ⠘⠩    | shar/e       |                                                                                                                     |                                                                                                   |
-| ⠘⠻    | weak         |                                                                                                                     |                                                                                                   |
-| ⠘⠪    | ordinari-    | before es, ly, ness                                                                                                 | e.g. ordinaries ⠘⠪⠱                                                                               |
+| ⠘⠻    | weak         |                                                                                                                     | Not in 'tweak' ⠞⠺⠂⠅                                                                               |
+| ⠘⠪    | ordinari-    | before es, ly, ness                                                                                                 | e.g. 'ordinaries' ⠘⠪⠱                                                                               |
 | ⠘⠪    | ordinary     | F.                                                                                                                  |                                                                                                   |
-| ⠘⠺    | word         |                                                                                                                     |                                                                                                   |
+| ⠘⠺    | word         |                                                                                                                     | After a consonant only after a second s: 'password' ⠏⠁⠮⠘⠺, but 'sword' ⠎⠺⠪⠙                       |
 | ⠘⠒    | consider     |                                                                                                                     |                                                                                                   |
 | ⠘⠲    | direct       |                                                                                                                     |                                                                                                   |
-| ⠘⠢    | enter        | at the start of a word or after re-, un-                                                                            |                                                                                                   |
-| ⠘⠖    | fear         | M.; or I.                                                                                                           |                                                                                                   |
+| ⠘⠢    | enter        | I.; or after re, un                                                                                                 |                                                                                                   |
+| ⠘⠖    | fear         | NF.                                                                                                                 |                                                                                                   |
 | ⠘⠴    | wear         |                                                                                                                     |                                                                                                   |
 | ⠘⠌    | strength     |                                                                                                                     |                                                                                                   |
 | ⠘⠜    | mean         |                                                                                                                     |                                                                                                   |
@@ -681,11 +688,12 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠸⠚    | larg/e       |                                                                                                                     |                                                                                                   |
 | ⠸⠇    | lov/e        |                                                                                                                     |                                                                                                   |
 | ⠸⠏    | purpos/e     |                                                                                                                     |                                                                                                   |
-| ⠸⠟    | quality      |                                                                                                                     | Also 'qualify' ⠸⠟⠋, 'qualities' ⠸⠟⠎, 'qualitative' ⠸⠟⠠⠧                                           |
+| ⠸⠟    | quality      |                                                                                                                     | Also 'qualif/y' ⠸⠟⠋, 'qualities' ⠸⠟⠎, 'qualitative' ⠸⠟⠠⠧                                           |
 | ⠸⠗    | rul/e        |                                                                                                                     |                                                                                                   |
 | ⠸⠥    | usual        |                                                                                                                     |                                                                                                   |
 | ⠸⠧    | left         |                                                                                                                     |                                                                                                   |
 | ⠸⠭    | example      | I.                                                                                                                  |                                                                                                   |
+| ⠸⠿    | further      |                                                                                                                     |                                                                                                   |
 | ⠸⠷    | occur(r)     | NF.                                                                                                                 |                                                                                                   |
 | ⠸⠡    | child        |                                                                                                                     |                                                                                                   |
 | ⠸⠣    | special      |                                                                                                                     | Also 'specialist' ⠸⠣⠌                                                                             |
@@ -693,7 +701,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠸⠫    | proceed      | I.                                                                                                                  |                                                                                                   |
 | ⠸⠫⠗   | procedur/e   |                                                                                                                     | Also 'procedural' ⠸⠫⠗⠇                                                                            |
 | ⠸⠻    | away         |                                                                                                                     |                                                                                                   |
-| ⠸⠪    | organ        | at the start of a word or after dis-, un-                                                                           | Also 'organic' ⠸⠪⠉                                                                                |
+| ⠸⠪    | organ        | I.; or after dis, un                                                                                                | Also 'organic' ⠸⠪⠉                                                                                |
 | ⠸⠺    | world        |                                                                                                                     |                                                                                                   |
 | ⠸⠒    | continu/e    |                                                                                                                     |                                                                                                   |
 | ⠸⠲    | down         | I.                                                                                                                  |                                                                                                   |
@@ -702,29 +710,29 @@ These cannot safely sequence with the following word, and current automate4d tra
 | ⠸⠴    | written      |                                                                                                                     |                                                                                                   |
 | ⠸⠌    | strong       |                                                                                                                     |                                                                                                   |
 | ⠸⠼    | particular   |                                                                                                                     |                                                                                                   |
-| ⠸⠬    | allow        | M.; or I.                                                                                                           |                                                                                                   |
+| ⠸⠬    | allow        | NF.                                                                                                                 |                                                                                                   |
 | ⠐⠃    | bring        | I.                                                                                                                  |                                                                                                   |
-| ⠐⠉    | certain      |                                                                                                                     | Also 'certify' ⠐⠉⠋, 'certificate' ⠐⠉⠋⠉⠾                                                           |
+| ⠐⠉    | certain      |                                                                                                                     | Also 'certif/y' ⠐⠉⠋, 'certificate' ⠐⠉⠋⠉⠾                                                           |
 | ⠐⠙    | day          |                                                                                                                     |                                                                                                   |
 | ⠐⠑    | ever         |                                                                                                                     |                                                                                                   |
 | ⠐⠋    | father       |                                                                                                                     |                                                                                                   |
 | ⠐⠛    | general      |                                                                                                                     |                                                                                                   |
 | ⠐⠊    | important    |                                                                                                                     |                                                                                                   |
-| ⠐⠊⠨   | importanc-   | before e                                                                                                            | e.g. importance ⠐⠊⠨⠑                                                                              |
-| ⠐⠅    | knowledg/e   | anywhere                                                                                                            | e.g. acknowledgment ⠁⠉⠐⠅⠰⠞, as acknowledgement                                                    |
-| ⠐⠇    | less         |                                                                                                                     |                                                                                                   |
-| ⠐⠍    | mother       |                                                                                                                     |                                                                                                   |
-| ⠐⠝    | nam/e        | not before -ent, where the letters aren't NAME: orna-ment ⠕⠗⠝⠁⠰⠞, tourna-ment |                                                                                                   |
+| ⠐⠊⠨   | importanc-   | before e                                                                                                            | e.g. 'importance' ⠐⠊⠨⠑                                                                              |
+| ⠐⠅    | knowledg/e   |                                                                                                                     | e.g. 'acknowledgment' ⠁⠉⠐⠅⠰⠞, as acknowledgement                                                    |
+| ⠐⠇    | less         |                                                                                                                     | Not in 'bless' ⠃⠇⠑⠮                                                                               |
+| ⠐⠍    | mother       |                                                                                                                     | Not in 'smother' ⠎⠍⠘⠕, 'chemotherapy' ⠡⠑⠍⠕⠹⠻⠁⠏⠽                                                   |
+| ⠐⠝    | nam/e        | not before ent, where the letters aren't NAME: orna-ment ⠕⠗⠝⠁⠰⠞, tourna-ment  |                                                                                                   |
 | ⠐⠕    | one          | Not inside a word before R or D, as in grade 2: toner ⠞⠕⠝⠻, toned ⠞⠕⠝⠫, prisoner ⠏⠗⠊⠎⠕⠝⠻ (honest keeps it, ⠓⠐⠕⠌); nor in commoner, commonest |                                                                                                   |
 | ⠐⠏    | part         |                                                                                                                     |                                                                                                   |
 | ⠐⠟    | question     |                                                                                                                     |                                                                                                   |
-| ⠐⠗    | right        |                                                                                                                     |                                                                                                   |
-| ⠐⠞    | tim/e        |                                                                                                                     |                                                                                                   |
+| ⠐⠗    | right        |                                                                                                                     | Not in 'bright' ⠃⠗⠣⠞, 'fright', 'wright'; but 'upright' ⠥⠏⠐⠗, 'outright', 'downright', 'alright', 'forthright', 'birthright', 'copyright' |
+| ⠐⠞    | tim/e        |                                                                                                                     | Not the tim of 'sentiment' ⠎⠢⠞⠊⠰⠞, 'centimetre'                                                   |
 | ⠐⠥    | under        |                                                                                                                     |                                                                                                   |
-| ⠐⠧    | over         | not in overt, covert, introvert, extrovert, controvert, controversy                                                 | e.g. overt ⠕⠧⠻⠞, controversy ⠒⠞⠗⠕⠧⠻⠎⠽                                                             |
+| ⠐⠧    | over         | not in overt, covert, introvert, extrovert, controvert, controversy                                                 | e.g. 'overt' ⠕⠧⠻⠞, controversy ⠒⠞⠗⠕⠧⠻⠎⠽                                                             |
 | ⠐⠭    | exist        |                                                                                                                     |                                                                                                   |
 | ⠐⠽    | young        |                                                                                                                     |                                                                                                   |
-| ⠐⠵    | ask          | at the start of a word or after over-, un-, under-                                                                  |                                                                                                   |
+| ⠐⠵    | ask          | I.; or after over, un, under                                                                                        |                                                                                                   |
 | ⠐⠿    | fortun/e     |                                                                                                                     |                                                                                                   |
 | ⠐⠾    | wrong        |                                                                                                                     |                                                                                                   |
 | ⠐⠡    | character    |                                                                                                                     |                                                                                                   |
@@ -744,7 +752,7 @@ These cannot safely sequence with the following word, and current automate4d tra
 
 #### Notes
 
-Discuss where these may be used non-syllable-initially (even, ever, under, other, etc).
+Where its letters don't begin a syllable, one of these signs may be used only if its word begins with a vowel and a consonant comes before it. Grade 2 was more permissive, but without a principle (bright ⠃⠐⠗, bless ⠃⠨⠎, but not sphere); G3M keeps to the rule even where it rules out a word grade 2 allowed. So: ⠝⠐⠑ (never), ⠉⠇⠐⠑ (clever), ⠎⠸⠢ (seven), ⠹⠐⠥ (thunder), ⠍⠐⠕⠽ (money), ⠓⠐⠕⠌ (honest), ⠝⠑⠊ (neither), ⠃⠗⠘⠕ (brother); but ⠃⠗⠣⠞ (bright), ⠃⠇⠑⠮ (bless), ⠎⠺⠪⠙ (sword), ⠕⠗⠁⠝⠛⠑ (orange), where the sign starts with a consonant. Where the sign does begin a syllable, it is used as usual: ⠥⠏⠐⠗ (upright), ⠏⠁⠮⠘⠺ (password), ⠙⠑⠐⠏ (depart).
 
 ## Multi-Cell Abbreviations
 
@@ -756,7 +764,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠁⠃⠧   | above         | W.; F.                                                                                                 |                                                                                                                    |
 | ⠁⠉⠙   | accord        |                                                                                                        |                                                                                                                    |
 | ⠁⠉⠗   | across        | W.                                                                                                     |                                                                                                                    |
-| ⠁⠋    | after         | I.                                                                                                     | Also 'afternoon' ⠁⠋⠝, 'afterward' ⠁⠋⠺, 'hereafter' ⠐⠓⠁⠋, 'hereinafter' ⠐⠓⠔⠁⠋, 'thereafter' ⠐⠮⠁⠋, 'whereafter' ⠐⠓⠁⠋ |
+| ⠁⠋    | after         | I.                                                                                                     | Also 'afternoon' ⠁⠋⠝, 'afterward' ⠁⠋⠺, 'hereafter' ⠐⠓⠁⠋, 'hereinafter' ⠐⠓⠔⠁⠋, 'thereafter' ⠐⠮⠁⠋, 'whereafter' ⠐⠱⠁⠋ |
 | ⠁⠛    | again         | W.                                                                                                     | Also 'against' ⠁⠛⠌                                                                                                 |
 | ⠁⠇⠍   | almost        | W.                                                                                                     |                                                                                                                    |
 | ⠁⠇⠗   | already       | W.                                                                                                     |                                                                                                                    |
@@ -766,8 +774,8 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠁⠟    | acquir/e      |                                                                                                        |                                                                                                                    |
 | ⠁⠟⠼   | acquisition   |                                                                                                        |                                                                                                                    |
 | ⠁⠞⠛   | altogether    | W.                                                                                                     |                                                                                                                    |
-| ⠁⠧⠘   | Available     |                                                                                                        | Also 'availability' ⠁⠧⠘⠞, 'availabilities' ⠁⠧⠘⠞⠎                                                                   |
 | ⠁⠧⠙   | avoid         |                                                                                                        |                                                                                                                    |
+| ⠁⠧⠘   | available     |                                                                                                        | Also 'availability' ⠁⠧⠘⠞, 'availabilities' ⠁⠧⠘⠞⠎                                                                   |
 | ⠁⠯⠞   | appoint       |                                                                                                        |                                                                                                                    |
 | ⠁⠯⠧   | approv/e      |                                                                                                        |                                                                                                                    |
 | ⠁⠯⠭   | approximat/e  |                                                                                                        |                                                                                                                    |
@@ -778,35 +786,37 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠃⠋    | brief         |                                                                                                        |                                                                                                                    |
 | ⠃⠛    | begin(n)      | I.                                                                                                     |                                                                                                                    |
 | ⠃⠅    | book          |                                                                                                        |                                                                                                                    |
-| ⠃⠇    | blind         | F.                                                                                                     | Also 'blinds' ⠃⠇⠎, 'blindness'; but not 'blinding', 'blinded' ⠃⠇⠰⠎                                                 |
+| ⠃⠇    | blind         | F.                                                                                                     | Also 'blinds' ⠃⠇⠎, 'blindness' ⠃⠇⠰⠎; but not 'blinding', 'blinded'                                                 |
+| ⠃⠇⠙   | build         |                                                                                                        | Also 'building' ⠃⠇⠙⠬, 'buildable' ⠃⠇⠙⠘                                                                             |
+| ⠃⠇⠞   | built         |                                                                                                        |                                                                                                                    |
 | ⠃⠗⠅   | break         |                                                                                                        |                                                                                                                    |
 | ⠃⠗⠅⠢  | broken        |                                                                                                        |                                                                                                                    |
 | ⠃⠗⠇   | braill/e      |                                                                                                        |                                                                                                                    |
 | ⠃⠹    | both          | W.                                                                                                     |                                                                                                                    |
-| ⠃⠌    | best          | at the start of a word or after un-; at the end of a word or before -ed, -er, -ers, -ies, -ing, -s, -y |                                                                                                                    |
+| ⠃⠌    | best          | I.; or after un; F. or before ed, er, ers, ies, ing, s, y                                              |                                                                                                                    |
 | ⠉⠉⠌   | circumstanc/e |                                                                                                        |                                                                                                                    |
-| ⠒⠎⠌   | consist       |                                                                                                        | Also 'consistent' ⠒⠎⠌⠢⠞, 'inconsistent' ⠔⠒⠎⠌⠢⠞                                                                     |
 | ⠉⠙    | could         | W.                                                                                                     | could not ⠉⠙⠝, could it ⠉⠙⠭, it could ⠭⠉⠙; also 'couldn't' ⠉⠙⠄                                                     |
 | ⠉⠍⠱   | comes         | F.                                                                                                     |                                                                                                                    |
 | ⠉⠍⠬   | coming        | F.                                                                                                     |                                                                                                                    |
 | ⠉⠝    | cannot        | W.                                                                                                     | cannot it ⠉⠝⠭, it cannot ⠭⠉⠝                                                                                       |
-| ⠉⠏    | copy          |                                                                                                        | Also 'copied' ⠉⠏⠫, 'copies' ⠉⠏⠎, 'copiable' ⠉⠏⠘                                                                    |
+| ⠉⠏    | copy          |                                                                                                        | Also 'copied' ⠉⠏⠫, 'copies' ⠉⠏⠎, 'copyable' or 'copiable' ⠉⠏⠘                                                      |
 | ⠉⠏⠇   | coupl/e       |                                                                                                        |                                                                                                                    |
 | ⠉⠄    | can't         | W.                                                                                                     | can't it ⠉⠄⠭, it can't ⠭⠉⠄                                                                                         |
-| ⠙⠉⠙   | decid/e       |                                                                                                        |                                                                                                                    |
-| ⠙⠉⠏⠞  | deceipt       |                                                                                                        |                                                                                                                    |
-| ⠙⠉⠏⠞  | decept-       | before i                                                                                               | e.g. deception ⠙⠉⠏⠞⠼                                                                                               |
-| ⠙⠉⠧   | deceiv/e      |                                                                                                        | Also 'decision' ⠙⠉⠨⠧, 'decisive' ⠙⠉⠨⠧                                                                              |
+| ⠙⠉⠙   | decid/e       |                                                                                                        | Also 'decision' ⠙⠉⠨⠼, 'decisive' ⠙⠉⠨⠧                                                                              |
+| ⠙⠉⠇   | declar/e      |                                                                                                        | Also 'declared' ⠙⠉⠇⠫, 'declaration' ⠙⠉⠇⠠⠼                                                                          |
+| ⠙⠉⠏⠞  | decept-       | before i                                                                                               | e.g. 'deception' ⠙⠉⠏⠞⠼                                                                                               |
+| ⠙⠉⠞   | deceit        | W.                                                                                                     |                                                                                                                    |
+| ⠙⠉⠧   | deceiv/e      |                                                                                                        |                                                                                                                    |
 | ⠙⠙    | did           | W.                                                                                                     | did not ⠙⠙⠝, did it ⠙⠙⠭, it did ⠭⠙⠙; also 'didn't' ⠙⠙⠄                                                             |
 | ⠙⠋    | defin/e       |                                                                                                        | Also 'definite' ⠙⠋⠞                                                                                                |
 | ⠙⠏    | depend        |                                                                                                        | Also 'dependent' ⠙⠏⠞                                                                                               |
-| ⠙⠎    | does          | W.                                                                                                     | does not ⠙⠎⠝, does it ⠙⠎⠭, it does ⠭⠙⠎; also 'doesn't' ⠙⠎⠄                                                         |
+| ⠙⠎    | does          | W.                                                                                                     | Does not ⠙⠎⠝, does it ⠙⠎⠭, it does ⠭⠙⠎; also 'doesn't' ⠙⠎⠄                                                         |
 | ⠙⠎⠛   | design        |                                                                                                        |                                                                                                                    |
 | ⠙⠞⠇   | detail        |                                                                                                        |                                                                                                                    |
 | ⠙⠞⠍   | determin/e    |                                                                                                        |                                                                                                                    |
 | ⠙⠧⠏   | develop       |                                                                                                        |                                                                                                                    |
 | ⠙⠄    | don't         | W.                                                                                                     | don't it ⠙⠄⠭                                                                                                       |
-| ⠑⠊    | either        | F.; at the start of a word or after n-                                                                 |                                                                                                                    |
+| ⠑⠊    | either        | F.; I.; or after n                                                                                     |                                                                                                                    |
 | ⠑⠟⠇   | equal         | before i, ly, s; or F.                                                                                 |                                                                                                                    |
 | ⠑⠐⠕   | everyone      |                                                                                                        |                                                                                                                    |
 | ⠑⠐⠱   | everywhere    |                                                                                                        |                                                                                                                    |
@@ -830,11 +840,11 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠛⠗⠍   | gram(m)       | before a, e, i                                                                                         | Also 'grammatical' ⠛⠗⠍⠞⠉⠇                                                                                          |
 | ⠛⠗⠞   | great         |                                                                                                        |                                                                                                                    |
 | ⠛⠎    | goes          | W.; or F.; after fore, under                                                                           |                                                                                                                    |
-| ⠛⠞    | get(t)        | I.; or after be-, for- (beget, forget)                                                                 |                                                                                                                    |
+| ⠛⠞    | get(t)        | I.; or after be, for (beget, forget)                                                                   |                                                                                                                    |
 | ⠛⠞⠢   | gotten        |                                                                                                        |                                                                                                                    |
 | ⠛⠧    | giv/e         |                                                                                                        | Also 'forgiveness' ⠋⠪⠛⠧⠰⠎, 'gift' ⠛⠋⠞                                                                              |
 | ⠓⠇⠙   | hold          |                                                                                                        |                                                                                                                    |
-| ⠓⠇⠋   | half          |                                                                                                        | Also "halv/e" ⠓⠇⠧                                                                                                  |
+| ⠓⠇⠋   | half          |                                                                                                        | Also 'halv/e' ⠓⠇⠧                                                                                                  |
 | ⠓⠇⠏   | help          |                                                                                                        |                                                                                                                    |
 | ⠓⠍    | hom/e         |                                                                                                        |                                                                                                                    |
 | ⠓⠍⠋   | himself       | W.                                                                                                     | Also 'himselves' ⠓⠍⠧⠎                                                                                              |
@@ -842,14 +852,14 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠓⠏    | hop/e         |                                                                                                        |                                                                                                                    |
 | ⠓⠗    | hour          |                                                                                                        |                                                                                                                    |
 | ⠓⠻⠋   | herself       | W.                                                                                                     | Also 'herselves' ⠓⠻⠧⠎                                                                                              |
-| ⠊⠙    | identif/y     |                                                                                                        | e.g. identify ⠊⠙⠋                                                                                                  |
+| ⠊⠙    | identif/y     |                                                                                                        | e.g. 'identify' ⠊⠙⠋                                                                                                  |
 | ⠊⠙⠞   | identity      |                                                                                                        | Also 'identical' ⠊⠙⠞⠉⠇, 'identities' ⠊⠙⠞⠎                                                                          |
 | ⠊⠄⠍   | i'm           | W.                                                                                                     |                                                                                                                    |
 | ⠚⠉    | justic/e      |                                                                                                        |                                                                                                                    |
 | ⠚⠛    | judg/e        |                                                                                                        |                                                                                                                    |
 | ⠅⠙    | kind          |                                                                                                        |                                                                                                                    |
 | ⠅⠝    | known         | F.                                                                                                     |                                                                                                                    |
-| ⠅⠏    | keep          |                                                                                                        | Also "kept" ⠅⠏⠞                                                                                                    |
+| ⠅⠏    | keep          |                                                                                                        | Also 'kept' ⠅⠏⠞                                                                                                    |
 | ⠇⠛    | long          | I.                                                                                                     |                                                                                                                    |
 | ⠇⠛⠹   | length        |                                                                                                        |                                                                                                                    |
 | ⠇⠅    | look          |                                                                                                        |                                                                                                                    |
@@ -857,7 +867,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠇⠝    | learn         |                                                                                                        |                                                                                                                    |
 | ⠇⠝⠚   | language      |                                                                                                        |                                                                                                                    |
 | ⠇⠗    | letter        |                                                                                                        |                                                                                                                    |
-| ⠇⠞    | let           | at the start of a word or after in-, out-, re-, un-; at the end of a word or before -s                 | Also 'letting' ⠇⠞⠬                                                                                                 |
+| ⠇⠞    | let           | I.; or after in, out, re, un; F. or before s                                                           | Also 'letting' ⠇⠞⠬                                                                                                 |
 | ⠇⠧    | liv/e         |                                                                                                        | Also 'life' ⠇⠋, but not before r inside a word (proliferate ⠟⠇⠊⠋⠻⠾)                                                |
 | ⠇⠧⠇   | level         |                                                                                                        |                                                                                                                    |
 | ⠇⠺⠵   | likewise      | W.                                                                                                     |                                                                                                                    |
@@ -884,7 +894,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠝⠉    | nic/e         | I.                                                                                                     |                                                                                                                    |
 | ⠝⠙    | need          |                                                                                                        | need not ⠝⠙⠝, need it ⠝⠙⠭, it need ⠭⠝⠙; also 'needn't' ⠝⠙⠄                                                         |
 | ⠝⠑⠉   | necessary     |                                                                                                        | Also 'necessaries' ⠝⠑⠉⠞, 'necessarily' ⠝⠑⠉⠸                                                                        |
-| ⠝⠑⠉⠰  | necessit-     | I.; before at, ies, y                                                                                  | e.g. necessity ⠝⠑⠉⠰⠽                                                                                               |
+| ⠝⠑⠉⠰  | necessit-     | I.; before at, ies, y                                                                                  | e.g. 'necessity' ⠝⠑⠉⠰⠽                                                                                               |
 | ⠝⠍    | norm          | before al, at, s; or F.                                                                                |                                                                                                                    |
 | ⠝⠝    | non           | W.                                                                                                     |                                                                                                                    |
 | ⠝⠗    | near          | I.                                                                                                     |                                                                                                                    |
@@ -906,17 +916,17 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠏⠻⠉⠧  | perceiv/e     |                                                                                                        |                                                                                                                    |
 | ⠏⠻⠓   | perhaps       | W.                                                                                                     |                                                                                                                    |
 | ⠏⠌    | past          |                                                                                                        |                                                                                                                    |
-| ⠟⠘    | probable      |                                                                                                        | Also 'probably' ⠟⠃⠸, 'probability' ⠟⠘⠞                                                                             |
 | ⠟⠅    | quick         |                                                                                                        |                                                                                                                    |
+| ⠟⠘    | probable      |                                                                                                        | Also 'probably' ⠟⠃⠸, 'probability' ⠟⠘⠞                                                                             |
 | ⠟⠌    | quest         |                                                                                                        |                                                                                                                    |
 | ⠗⠉    | recent        |                                                                                                        |                                                                                                                    |
 | ⠗⠉⠙   | record        |                                                                                                        |                                                                                                                    |
 | ⠗⠉⠏⠞  | receipt       |                                                                                                        |                                                                                                                    |
-| ⠗⠉⠏⠞  | recept        | before i                                                                                               |                                                                                                                    |
+| ⠗⠉⠏⠞  | recept-       | before i                                                                                               |                                                                                                                    |
 | ⠗⠉⠧   | receiv/e      |                                                                                                        |                                                                                                                    |
 | ⠗⠙    | read          |                                                                                                        |                                                                                                                    |
 | ⠗⠙⠽   | ready         |                                                                                                        | Also 'readiness' ⠗⠙⠊⠰⠎                                                                                             |
-| ⠗⠋    | refer(r)      | NF.                                                                                                    | Also 'referal' ⠗⠋⠇                                                                                                 |
+| ⠗⠋    | refer(r)      | NF.                                                                                                    | Also 'referral' ⠗⠋⠇                                                                                                 |
 | ⠗⠛    | regard        |                                                                                                        |                                                                                                                    |
 | ⠗⠇    | real          |                                                                                                        |                                                                                                                    |
 | ⠗⠍    | room          |                                                                                                        |                                                                                                                    |
@@ -944,7 +954,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠎⠞⠎⠋  | satisfy       |                                                                                                        | Also 'satisfied' ⠎⠞⠎⠋⠫, 'satisfaction' ⠎⠞⠎⠈⠖⠼                                                                      |
 | ⠎⠧⠉   | servic/e      |                                                                                                        |                                                                                                                    |
 | ⠎⠭    | sex           |                                                                                                        |                                                                                                                    |
-| ⠎⠵    | siz/e         | at the start of a word or after cap-, over-, re-, super-, under-                                       |                                                                                                                    |
+| ⠎⠵    | siz/e         | I.; or after cap, over, re, super, under                                                               |                                                                                                                    |
 | ⠎⠡    | such          | W.                                                                                                     |                                                                                                                    |
 | ⠎⠫    | somewhat      | W.                                                                                                     |                                                                                                                    |
 | ⠎⠈⠬   | somehow       | W.                                                                                                     |                                                                                                                    |
@@ -972,7 +982,7 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠭⠏⠉⠞  | expect        |                                                                                                        |                                                                                                                    |
 | ⠭⠎    | its           | W.                                                                                                     |                                                                                                                    |
 | ⠽⠙    | yesterday     | I.                                                                                                     |                                                                                                                    |
-| ⠽⠗⠋   | yourself      | W.                                                                                                     | Also 'yourselves' ⠽⠗⠧⠱                                                                                             |
+| ⠽⠗⠋   | yourself      | W.                                                                                                     | Also 'yourselves' ⠽⠗⠧⠎                                                                                             |
 | ⠡⠉    | choice        |                                                                                                        |                                                                                                                    |
 | ⠡⠋    | chief         |                                                                                                        |                                                                                                                    |
 | ⠡⠅    | check         |                                                                                                        |                                                                                                                    |
@@ -1022,19 +1032,20 @@ These, often also referred to as 'short forms', are words, stems and roots writt
 | ⠆⠽    | beyond        | W.                                                                                                     |                                                                                                                    |
 | ⠆⠸⠤   | became        | W.                                                                                                     |                                                                                                                    |
 | ⠒⠉⠧   | conceiv/e     |                                                                                                        |                                                                                                                    |
+| ⠒⠎⠌   | consist       |                                                                                                        | Also 'consistent' ⠒⠎⠌⠢⠞, 'inconsistent' ⠔⠒⠎⠌⠢⠞                                                                     |
 | ⠒⠄    | isn't         | W.                                                                                                     |                                                                                                                    |
 | ⠲⠄    | aren't        | W.                                                                                                     |                                                                                                                    |
 | ⠢⠟    | enquir/e      |                                                                                                        |                                                                                                                    |
 | ⠢⠧⠞   | environment   |                                                                                                        | Also 'environmental' ⠢⠧⠞⠇                                                                                          |
 | ⠶⠄    | weren't       | W.                                                                                                     |                                                                                                                    |
+| ⠦⠄    | hasn't        | W.                                                                                                     | Does not sequence: he hasn't ⠈⠦⠀⠦⠄                                                                                 |
 | ⠔⠙    | indeed        | W.                                                                                                     |                                                                                                                    |
 | ⠔⠙⠧   | individual    |                                                                                                        |                                                                                                                    |
 | ⠔⠟    | inquir/e      |                                                                                                        |                                                                                                                    |
 | ⠔⠟⠧   | inquisitiv/e  |                                                                                                        |                                                                                                                    |
 | ⠔⠟⠰⠼  | inquisition   |                                                                                                        |                                                                                                                    |
-| ⠔⠖    | into          | W.                                                                                                     | only where a word follows; otherwise ⠔⠞⠕                                                                           |
-| ⠦⠄    | hasn't        | W.                                                                                                     | does not sequence: he hasn't ⠈⠦⠀⠦⠄                                                                                 |
-| ⠴⠄    | wasn't        | W.                                                                                                     | does not sequence: he hasn't ⠈⠦⠀⠦⠄                                                                                 |
+| ⠔⠖    | into          | W.                                                                                                     | Only where a word follows; otherwise ⠔⠞⠕                                                                           |
+| ⠴⠄    | wasn't        | W.                                                                                                     | Does not sequence: he wasn't ⠈⠦⠀⠴⠄                                                                                 |
 | ⠌⠙    | stood         |                                                                                                        |                                                                                                                    |
 | ⠌⠋    | stuff         |                                                                                                        |                                                                                                                    |
 | ⠌⠏    | stop(p)       | before a, e, i                                                                                         |                                                                                                                    |
@@ -1045,8 +1056,7 @@ The following multi-word phrases may be contracted as follows.
 
 | Sign | Phrase     | Notes                             |
 |------|------------|-----------------------------------|
-| ⠂⠊   | Am I       | Sequences with preceding word     |
-| ⠊⠂   | I am       | sequences with the following word |
+| ⠊⠂   | I am       | Sequences with the following word |
 | ⠎⠇⠛⠵ | so long as |                                   |
 | ⠎⠡⠵  | such as    |                                   |
 | ⠵⠋⠜⠵ | as far as  |                                   |
@@ -1056,171 +1066,138 @@ The following multi-word phrases may be contracted as follows.
 | ⠵⠎⠡  | as such    |                                   |
 | ⠵⠺⠇  | as well    |                                   |
 | ⠵⠺⠇⠵ | as well as |                                   |
+| ⠂⠊   | am I       | Sequences with the preceding word, and keeps its sign where it can't, at the end of a line too; a capital I is ⠂⡊: where am I ⠐⠱⠂⡊, Am I right? ⡂⡊⠀⠐⠗⠦ |
 
 Phrases ending in AS sequence with the word that follows as AS itself does, A and AN included: ⠎⠇⠛⠵⠭ (so long as it), ⠵⠇⠛⠵⠮ (as long as the), ⠎⠡⠵⠭ (such as it), ⠵⠺⠇⠵⠁ (as well as a), ⠎⠡⠵⠁⠝ (such as an).
 
 #### Notes
 
-Above phrases beginning or ending with 'as' will sequence with the preceding or following word, as the case may be, according to the rules for sequencing the word 'as'.
+The above phrases beginning or ending with 'as' will sequence with the preceding or following word, as the case may be, according to the rules for sequencing the word 'as'.
 
 ## Appendices
 
 ### Summary of Sequencing Rules
 
-Sequencing means writing a word with no space before the word that follows it. When you meet a run of cells with no space, you split it back into words, and the rules below tell you where the joins can be. Only the signs listed here ever sequence; every other word is spaced as it is in print.
+Sequencing is the practice of removing the space between a pair of words, where they are separated by nothing but white space. The rules for sequencing in G3M are slightly more restrictive than those of traditional grade 3, to prevent the clashes in meaning from cascading.
 
-Two things hold throughout:
+Much of the intricacy behind these rules exists as a sensible default and safety limit so that forward- and back-translation by machine does not inadvertently result in hash. In any event to *not* sequence, whether as a matter of effect, emphasis, legibility or any other reason, is entirely valid, noting that a small number of signs only contract when sequenced.
 
-- Punctuation always stops sequencing. A sign followed by a comma, a full stop or any other mark never sequences with the word after it: ⠯⠂⠀⠎ (and, so).
-- A sequence should not read as a new word. Where this occurs, the words should be written spaced.
+1. Single-cell word signs other than EVERY and VERY sequence with a following definite article: ⠃⠮⠡⠁⠊⠗ ('but the chair'). SO also sequences with THAT, which goes on to sequence with THE or IT: ⠎⠞⠮ (so that the).
+2. ⣿⠂ (AN), ⣿⠄ (AT), ⣿⠔⠖ (INTO) and ⣿⠖ (TO) sequence with the following word. They remain uncontracted if sequencing does not apply, and at the end of a line. AN doesn't sequence with the pronoun I, since ⠂⡊ is AM I: ⠁⠝⠀⡊ (an I).
+3. Words 'and', 'for', 'of', 'the' and 'with' sequence with the word that follows them: ⠮⠙⠕⠛ (the dog), ⠯⠎ (and so), ⠿⠜ (for me), ⠷⠸⠁ (of all), ⠾⠘⠦ (with him). With the exception of 'the', sequencing after this group is prevented where the word begins with the low prefixes BE-, CON- or DIS- (⣿⠆, ⣿⠒, ⣿⠲). Therefore ⠯⠆⠎ reads as 'and be so', not 'and beside'.
+4. AS, IN and IT sequence with:
+   - each other;
+   - a following special sign (AND, FOR, OF, THE, WITH);
+   - the indefinite articles A and AN: ⠵⠁ (as a), ⠔⠁ (in a), ⠭⠁ (it a).
 
-#### The special signs: and, for, of, the, with
+   AS also sequences with a following personal or demonstrative pronoun, and with a possessive that has a sign of its own: ⠵⠈⠦ (as he), ⠵⠐⠦ (as his), ⠵⠘⠱ (as whose). The pronoun goes on joining what it joins: ⠵⠈⠦⠎⠙ (as he said).
+5. OR sequences with following A, AN, AND, AS, FOR, IT, OF, THE and WITH: ⠪⠾ (or with).
+6. Auxiliary and modal verbs sequence with a following NOT: ⠉⠙⠝ ('could not'). Exceptions are CAN and KNOW to prevent conflicts with CANNOT and KNOWN.
+7. Auxiliary and modal verbs sequence with following or preceding IT: ⠭⠩⠙⠝ ('it should not'), ⠭⠉⠝ ('it cannot'), ⠭⠉⠀⠝ ('it can not'). IT joined on the left, by a modal verb or anything else, still sequences with a modal verb after it: ⠺⠭⠙ ('will it do'), ⡞⠭⠺⠝⠀⠙⠭ ('That it will not do it').
+8. Lower signs for ARE, BE, HAS, IS, TO, WAS and WERE sequence to both left and right, i.e., with the following and the preceding word. This creates a potential for some ambiguity when the final word so sequenced begins with one of the low prefixes BE-, CON- or DIS-. For a strong reader, actual ambiguity arises so seldom in practice that the cost-benefit analysis weighed against a more restrictive rule. The precise mechanics may be revisited if the need ever arises.
+9. At the beginning of a clause, sentence or the entire text, ARE, BE, IS and WAS can generally sequence to the right where the context is clear. Current tables sequence these with following pronouns, articles, THERE and other functional words: ⠲⠐⠮ ('are there'). WERE and HAS don't.
+10. The following words may sequence with following OF: COUPLE, EACH, ENOUGH, FEW, LESS, MORE, MUCH, ONE or OUT: ⠐⠕⠷ (one of), ⠡⠷ (each of), ⠳⠷ (out of), ⠍⠷⠣ (more of them), ⠐⠇⠷⠭ (less of it).
+11. IN also sequences in the following fixed expressions: ALL, AMONG(ST), FACT, GENERAL, HER(S), HERE, HIM, HIS, MANY, ME, MORE, MOST, MY, ONE, ORDER, OUR(S), PART, SHORT, THEIR(S), THERE, TIME, WHAT, WHICH, WHOM, WHOSE, YOU and YOUR(S). It may also sequence with following THAT in the phrases 'in that the' and 'in that it'.
+12. The two-cell word signs listed as [non-compoundable](#non-compoundable-words) join the following word: ⠈⠦⠐⠻ (he went), ⠈⠣⠎⠙ (they said), ⠈⠊⠎ (if so), ⠸⠶⠈⠥ (gave up). Sequencing is defeated if the following word has one of the low prefixes BE-, CON- or DIS-: ⠈⠣⠀⠆⠸⠤ (they became). A small number of these are used to form a handful of derivatives each. Where a word sequence would read as one of these, sequencing is defeated: ⠐⠁⠌ (AMONGST) vs ⠐⠁⠀⠌ ('among still').
 
-AND, FOR, OF, THE and WITH join the word that follows them, whatever it is: ⠮⠙⠕⠛ (the dog), ⠯⠎ (and so), ⠿⠜ (for me), ⠷⠸⠁ (of all), ⠾⠘⠦ (with him).
+### Summary of Changes to grade 2 Contractions
 
-AND, FOR, OF and WITH keep the space before a word that begins with the lower prefixes BE-, CON- or DIS- (⠆, ⠒, ⠲): ⠿⠀⠒⠋⠥⠎⠼ (for confusion), ⠾⠀⠲⠞⠗⠮ (with distress). So when one of these four is joined to ⠆, ⠒ or ⠲, that cell is the word BE, IS or ARE, not a prefix: ⠯⠆⠛⠙ (and be good), ⠯⠒⠛⠙ (and is good).
-
-THE works the other way round. It does join a word with a lower prefix, ⠮⠆⠸⠤ (the became), but it is never joined to the words ARE, BE or IS, which are written out after it with a space on each side: ⠮⠀⠜⠑ (the are).
-
-OF also joins the word before it when that word is COUPLE, EACH, ENOUGH, FEW, LESS, MORE, MUCH, ONE or OUT: ⠐⠕⠷ (one of), ⠡⠷ (each of), ⠳⠷ (out of), ⠍⠷⠣ (more of them), ⠐⠇⠷⠭ (less of it).
-
-#### An and at
-
-AN (⠂) and AT (⠄) always join the following word: ⠂⠁⠯⠇⠑ (an apple), ⠄⠓⠍ (at home). Where no word follows them they are written out in letters.
-
-#### As, in, it and or
-
-AS, IN, IT and OR join a following special sign (AND, FOR, OF, THE, WITH), or A or AN: ⠵⠮ (as the), ⠔⠁ (in a), ⠪⠾ (or with), ⠭⠯ (it and).
-
-AS keeps its space before AN when the word after AN begins with a consonant: ⠵⠀⠂⠓⠕⠞⠑⠇ (as an hotel). Joined, ⠵⠂ would read as the start of a word in ZEA- (⠵⠂⠇⠕⠞ zealot); spaced after it, as "as,". A silent h doesn't count, so the join stays before HOUR, HONEST, HONOUR (HONOR), HEIR and HERB: ⠵⠂⠓⠗ (as an hour). The rare word beginning ZEAH- is written out in letters.
-
-IN also joins a few common words that often follow it: ALL, AMONG(ST), FACT, GENERAL, HER(S), HERE, HIM, HIS, MANY, ME, MORE, MOST, MY, ONE, ORDER, OUR(S), PART, SHORT, THEIR(S), THERE, TIME, WHAT, WHOM, WHOSE and YOUR(S), and THAT when THE follows it: ⠔⠈⠖ (in fact), ⠔⠐⠞ (in time), ⠔⠸⠜ (in my).
-
-#### Other single-cell word signs
-
-The remaining single-cell word signs (BUT, CAN, DO, FROM, GO, HAVE, JUST, KNOW, LIKE, MORE, NOT, NOW, ON, OUT, PUT, QUITE, RATHER, SO, STILL, THAT, THIS, US, WE, WHAT, WHICH, WILL, YOU and the rest) join only a following THE: ⠃⠮ (but the), ⠎⠮ (so the). Before any other word they are spaced: ⠃⠀⠽ (but you). EVERY and VERY never sequence.
-
-#### Not and it with auxiliary verbs
-
-COULD, DID, DO, DOES, HAVE, MUST, NEED, SHALL, SHOULD, WILL and WOULD join a following NOT: ⠙⠝ (do not), ⠉⠙⠝ (could not), ⠺⠝ (will not).
-
-CAN and KNOW never do, because the result would be another word: ⠉⠝ is CANNOT and ⠅⠝ is KNOWN, so "can not" and "know not" keep their space (⠉⠀⠝, ⠅⠀⠝).
-
-IT joins these verbs, and CAN, on either side, and MAY and MIGHT when they follow it, negatives included: ⠓⠭ (have it), ⠉⠙⠭ (could it), ⠭⠉⠙ (it could), ⠭⠉ (it can), ⠭⠈⠍ (it may).
-
-#### The double-sequencing signs: are, be, has, is, to, was, were
-
-These seven join both the word before them and the word after them, and they may follow one another in a chain of any length: ⠈⠩⠒⠁⠀⠙⠕⠛ (she is a dog), ⠚⠕⠓⠝⠒⠓⠁⠯⠽ (john is happy), ⠈⠦⠒⠖⠆⠲⠞⠿⠃⠫ (he is to be disturbed).
-
-Reading such a run, a lower cell between two words is one of these words. An ordinary word keeps its space before a word with a lower prefix, which is how you tell ⠭⠒⠞⠢⠞ (it is tent) from ⠭⠀⠒⠞⠢⠞ (it content).
-
-After TO, and after HAS, WAS or WERE in the middle of a chain, the cell ⠆ may be either the word BE or the prefix BE-: ⠖⠆⠇⠛ is both "to be long" and "to belong". Context decides.
-
-With no word before them, at the start of a passage or after punctuation:
-
-- TO joins any following word: ⠖⠛ (to go).
-- ARE, IS and WAS join a following A, AN, THE or pronoun: ⠲⠽ (are you), ⠒⠁ (is a), ⠴⠭ (was it).
-- BE joins only a following THE: ⠆⠮⠐⠕ (be the one).
-- HAS and WERE stay spaced: ⠦⠀⠈⠦ (has he), ⠶⠀⠽ (were you).
-
-IS is never written as ⠒ on its own. Where it joins nothing it is written out: ⠊⠎⠀⠓⠁⠯⠽ (is happy), ⠞⠀⠊⠎ (that is). Likewise, after THE or INTO the words ARE, BE and IS are written out and spaced.
-
-After punctuation (, ; : . ! ? … ) \] } or a closing quotation mark), IS, contracted or not, keeps its space, IS NOT included: ⠭⠂⠀⠊⠎ (it, is), ⠭⠂⠀⠒⠝ (it, is not), ⠦⠽⠱⠴⠀⠊⠎ (“yes” is).
-
-#### Two-cell word signs
-
-The two-cell word signs listed as [non-compoundable](#non-compoundable-words) join the following word: ⠈⠦⠐⠻ (he went), ⠈⠣⠎⠙ (they said), ⠈⠊⠎ (if so), ⠸⠶⠈⠥ (gave up). INTO (⠔⠖) joins the same way, except before ARE, BE and IS: ⠔⠖⠮ (into the).
-
-Like AND, FOR, OF and WITH, they keep the space before a word with a lower prefix: ⠈⠣⠀⠆⠸⠤ (they became).
-
-They also keep it wherever the joined form would read as a longer word made from the sign. If you see one of these signs joined to what looks like an ending, it is the longer word:
-
-- AMONG before STILL: ⠐⠁⠀⠌, because ⠐⠁⠌ is AMONGST;
-- ANY before WHERE or HOW, and ELSE before WHERE: ⠈⠯⠀⠐⠱, because ⠈⠯⠐⠱ is ANYWHERE;
-- HOW before EVER: ⠈⠬⠀⠐⠑, because ⠈⠬⠐⠑ is HOWEVER;
-- THROUGH before OUT: ⠐⠹⠀⠳, which joined would look like THROUGHOUT (⠐⠹⠳⠞);
-- HERE, THERE and WHERE before AFTER, IN, UNDER or UPON, and WHERE before ABOUT: ⠐⠓⠀⠁⠋ (here after), because ⠐⠓⠁⠋ is HEREAFTER;
-- BEING, DOING, GOING, NOTHING, OTHER, OUR, THEIR and YOUR before SO: ⠘⠕⠀⠎ (other so), because ⠘⠕⠎ is OTHERS;
-- INSIDE and OUTSIDE before WE or SO: ⠈⠔⠀⠻ (inside we), because ⠈⠔⠻ is INSIDER;
-- MIGHT before YOU: ⠈⠜⠀⠽ (might you), because ⠈⠜⠽ is MIGHTY.
-
-The two-cell signs listed as [compoundable](#compoundable-words) never sequence.
-
-#### I am
-
-I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and keeps its sign when nothing follows, ⡊⠂⠲ (I am.).
-
-### Summary of Changes to Grade Two Contractions
-
-#### The groupsign ⠪ no longer stands for 'ow', but now stands for 're' initially and 'or' in other groupsign positions or as a whole word.
-
-#### The word sign ⣿⠦ 'his' is now changed to mean 'has'. 'His' now has the representation ⣿⠐⠦ to create a pattern with other contracted pronoun forms.
-
-#### The signs ⠅for 'knowledge' and ⠐⠅ for 'know' are swapped, so that 'knowledg/e' can compound more readily.
-
-#### The signs ⠐⠇ for 'lord' and ⠸⠎ for 'spirit' now read as 'less' and 'something' respectively. Similarly, traditional grade 3 signs specific to Christian tradition and scripture ⠐⠉ for 'Christ', ⠐⠛ for "god" and ⠐⠚ for 'Jesus' now read 'certain', 'general' and 'despite' respectively. The archaism ⠸⠥ ('unto') also now reads as 'usual'.
-
-#### The sign ⠟ for 'people' now stands for 'put'. 'Peopl/e' is now written ⠏⠏⠇, in line with the common print abbreviation.
-
-#### Infix groupsigns ⠨⠑ ('ance') and ⠰⠑ ('ence') now follow the silent-e rule.
-
-#### The signs ⠨⠝ ('sion') and ⠰⠝ ('tion') are dropped, since the G3M sign ⠼ ('ion') provides the same savings and is more widely applicable.
+1. The groupsign ⠪ no longer stands for 'ow', but now stands for 're' initially and 'or' in other groupsign positions or as a whole word.
+2. The word sign ⣿⠦ 'his' is now changed to mean 'has'. 'His' now has the representation ⣿⠐⠦ to create a pattern with other contracted pronoun forms.
+3. The signs ⠅ for 'knowledge' and ⠐⠅ for 'know' are swapped, so that 'knowledg/e' can compound more readily.
+4. The signs ⠐⠇ for 'lord' and ⠸⠎ for 'spirit' now read as 'less' and 'something' respectively. Similarly, traditional grade 3 signs specific to Christian tradition and scripture ⠐⠉ for 'Christ', ⠐⠛ for 'God' and ⠐⠚ for 'Jesus' now read 'certain', 'general' and 'despite' respectively. The archaism ⠸⠥ ('unto') also now reads as 'usual'.
+5. The sign ⠏ for 'people' now stands for 'put'. 'Peopl/e' is now written ⠏⠏⠇, in line with the common print abbreviation.
+6. Infix groupsigns ⠨⠑ ('ance') and ⠰⠑ ('ence') now follow the silent-E rule.
+7. The signs ⠨⠝ ('sion') and ⠰⠝ ('tion') are dropped, since the G3M sign ⠼ ('ion') provides the same savings and is more widely applicable.
 
 ### Six-Dot Adaptation
+TBC
+
 
 ### Alphabetical Index with Derived Forms
 
-- [Abilit/y](#compoundable-words)
+Every sign in the tables above, in alphabetical order, with the derived forms the tables give. Words are capitalised; groupsigns are in lower case, prefixes with a hyphen after (com-), infixes and suffixes with one before (-ation).
+
+- [Ability (abilities)](#compoundable-words)
 - [About](#non-compoundable-words)
 - [Above](#multi-cell-abbreviations)
 - [Absolut/e](#multi-cell-abbreviations)
 - [Accord](#multi-cell-abbreviations)
 - [Achiev/e](#multi-cell-abbreviations)
 - [Acquir/e (acquisition)](#multi-cell-abbreviations)
+- [Acquisition](#multi-cell-abbreviations)
 - [Across](#multi-cell-abbreviations)
-- [Act](#compoundable-words)
-- [After(noon, ward(s))](#multi-cell-abbreviations)
-- [Again(st)](#multi-cell-abbreviations)
+- [Act (activ/e, deactivate, inactive, enact, interact, react)](#compoundable-words)
+- [After (afternoon, afterward, hereafter, hereinafter, thereafter, whereafter)](#multi-cell-abbreviations)
+- [Again (against)](#multi-cell-abbreviations)
 - [-ag/e](#infixes-and-suffixes)
 - [Agree (agreed)](#compoundable-words)
-- [-al(s, ly)](#infixes-and-suffixes)
-- [-alit/y](#infixes-and-suffixes)
+- [-al (-als, -ally)](#infixes-and-suffixes)
+- [-alit](#infixes-and-suffixes)
 - [All](#non-compoundable-words)
+- [Allow](#compoundable-words)
 - [Almost](#multi-cell-abbreviations)
-- [Alone](#multi-cell-abbreviations)
+- [Alone (aloneness)](#multi-cell-abbreviations)
 - [Along](#non-compoundable-words)
 - [Already](#multi-cell-abbreviations)
 - [Also](#non-compoundable-words)
+- [Although](#multi-cell-abbreviations)
 - [Altogether](#multi-cell-abbreviations)
 - [Always](#multi-cell-abbreviations)
-- [Am](#phrases)
-- [Among(st)](#non-compoundable-words)
+- [Am I](#phrases)
+- [Among (amongst)](#non-compoundable-words)
 - [An](#special-single-cell-word-signs)
+- [-anc](#infixes-and-suffixes)
 - [-anc/e](#infixes-and-suffixes)
-- [And: -and-, -and](#special-single-cell-word-signs)
+- [And](#special-single-cell-word-signs)
+- [and](#general-signs)
 - [Another](#non-compoundable-words)
 - [Answer](#compoundable-words)
-- [-Ant-, -ant](#infixes-and-suffixes)
-- [Any(how, where)](#special-single-cell-word-signs)
+- [-ant](#infixes-and-suffixes)
+- [Any (anywhere, anyhow)](#non-compoundable-words)
 - [Anybody](#non-compoundable-words)
 - [Anyone](#non-compoundable-words)
 - [Anything](#non-compoundable-words)
+- [Appear](#compoundable-words)
+- [Appoint](#multi-cell-abbreviations)
 - [Approach](#multi-cell-abbreviations)
-- Appropriate
+- [Approv/e](#multi-cell-abbreviations)
 - [Approximat/e](#multi-cell-abbreviations)
-- [ar-, -ar-, -ar](#general-signs)
-- [Are(n't)](#double-sequencing-word-signs)
+- [ar](#general-signs)
+- [Are (aren't)](#double-sequencing-word-signs)
+- [Aren't](#multi-cell-abbreviations)
 - [Around](#non-compoundable-words)
 - [As](#ordinary-single-cell-word-signs)
-- [At](#special-single-cell-word-signs)
-- [-at(ed, er, es, ing, ion, iv/e, or, ur-, ure)](#infixes-and-suffixes)
-- [-ate-, -ate](#infixes-and-suffixes)
-- [Au-, -au-](#general-signs)
-- [Availabl/e](#multi-cell-abbreviations)
+- [As far as](#phrases)
+- [Ask](#compoundable-words)
+- [As long as](#phrases)
+- [As much as](#phrases)
+- [As soon as](#phrases)
+- [As such](#phrases)
+- [As well](#phrases)
+- [As well as](#phrases)
+- [At (-ated, -ater, -ates, -ating, -ation, -ativ/e, -ator, -atur-, -ature)](#special-single-cell-word-signs)
+- [-ate](#infixes-and-suffixes)
+- [-ated](#infixes-and-suffixes)
+- [-ater](#infixes-and-suffixes)
+- [-ates](#infixes-and-suffixes)
+- [-ating](#infixes-and-suffixes)
+- [-ation](#infixes-and-suffixes)
+- [-ational](#infixes-and-suffixes)
+- [-ationalit](#infixes-and-suffixes)
+- [-ativ/e](#infixes-and-suffixes)
+- [-ator](#infixes-and-suffixes)
+- [Attribut/e](#multi-cell-abbreviations)
+- [-atur/e](#infixes-and-suffixes)
+- [au](#general-signs)
+- [-augh](#infixes-and-suffixes)
+- [-aund](#infixes-and-suffixes)
+- [Available (availability, availabilities)](#multi-cell-abbreviations)
+- [Avoid](#multi-cell-abbreviations)
 - [Away](#compoundable-words)
 - [Back](#compoundable-words)
 - [Be](#double-sequencing-word-signs)
-- [Be-](#prefixes)
+- [be-](#prefixes)
 - [Bear](#compoundable-words)
 - [Became](#multi-cell-abbreviations)
 - [Because](#multi-cell-abbreviations)
@@ -1228,415 +1205,564 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 - [Been](#non-compoundable-words)
 - [Before](#multi-cell-abbreviations)
 - [Began](#non-compoundable-words)
+- [Begin (beginn)](#multi-cell-abbreviations)
 - [Begin(n)](#multi-cell-abbreviations)
 - [Begun](#non-compoundable-words)
-- [Behav/e (behavio(u)r(al, alist))](#multi-cell-abbreviations)
+- [Behav/e (behavio(u)r, behavio(u)ral)](#multi-cell-abbreviations)
 - [Behind](#multi-cell-abbreviations)
-- [Being](#non-compoundable-words)
-- [Believe (belief)](#multi-cell-abbreviations)
+- [Being (beings)](#non-compoundable-words)
+- [Belief](#multi-cell-abbreviations)
+- [Believ/e (belief)](#multi-cell-abbreviations)
+- [Belong](#multi-cell-abbreviations)
 - [Below](#multi-cell-abbreviations)
-- [Beneathg](#multi-cell-abbreviations)
-- [Beside(s)](#multi-cell-abbreviations)
+- [Beneath](#multi-cell-abbreviations)
+- [Beside (besides)](#multi-cell-abbreviations)
 - [Best](#multi-cell-abbreviations)
 - [Better](#compoundable-words)
 - [Between](#multi-cell-abbreviations)
 - [Beyond](#multi-cell-abbreviations)
+- [-bilit](#infixes-and-suffixes)
+- [-bilities](#infixes-and-suffixes)
+- [-bility](#infixes-and-suffixes)
 - [-bl/e](#infixes-and-suffixes)
-- [Blind](#multi-cell-abbreviations)
-- [Bod/y (-ment, -ly)](#multi-cell-abbreviations)
+- [Blind (blinds, blindness)](#multi-cell-abbreviations)
+- [-blish](#infixes-and-suffixes)
+- [Body (bodies, bodily, embodiment, -ment, -ly)](#multi-cell-abbreviations)
 - [Book](#multi-cell-abbreviations)
 - [Both](#multi-cell-abbreviations)
 - [Braill/e](#multi-cell-abbreviations)
 - [Break](#multi-cell-abbreviations)
 - [Brief](#multi-cell-abbreviations)
 - [Bring](#compoundable-words)
+- [Broken](#multi-cell-abbreviations)
 - [Brought](#non-compoundable-words)
+- [Build (building, buildable, built)](#multi-cell-abbreviations)
+- [Built](#multi-cell-abbreviations)
 - [But](#ordinary-single-cell-word-signs)
 - [By](#ordinary-single-cell-word-signs)
 - [Came](#non-compoundable-words)
-- [Can('t)](#ordinary-single-cell-word-signs)
+- [Can (can't)](#ordinary-single-cell-word-signs)
 - [Cannot](#multi-cell-abbreviations)
+- [Can't](#multi-cell-abbreviations)
 - [Caus/e](#compoundable-words)
-- [-cept-, -cept](#infixes-and-suffixes)
-- [Certain (Certif/y, certificat/e)](#compoundable-words)
-- [-Cess-, -cess](#infixes-and-suffixes)
+- [-cept](#infixes-and-suffixes)
+- [Certain (certif/y, certificate, Certif/y, certificat/e)](#compoundable-words)
+- [-cess](#infixes-and-suffixes)
+- [ch](#general-signs)
 - [Chang/e](#compoundable-words)
 - [Character](#compoundable-words)
 - [Check](#multi-cell-abbreviations)
-- [Child(ren)](#compoundable-words)
+- [Chief](#multi-cell-abbreviations)
+- [Child (children)](#compoundable-words)
+- [Choice](#multi-cell-abbreviations)
 - [Choos/e](#multi-cell-abbreviations)
-- [Chos/en](#multi-cell-abbreviations)
+- [Chose](#multi-cell-abbreviations)
+- [Chosen](#multi-cell-abbreviations)
 - [Circumstanc/e (-ial)](#multi-cell-abbreviations)
+- [Clar- (clarify)](#compoundable-words)
 - [Clear (clarif/y)](#compoundable-words)
 - [Clos/e](#compoundable-words)
-- [Com-](#prefixes)
+- [-clud/e](#infixes-and-suffixes)
+- [-clus](#infixes-and-suffixes)
+- [com-](#prefixes)
 - [Come](#non-compoundable-words)
-- [Con-](#prefixes)
-- [Concern](#compoundable-words)
+- [-come](#infixes-and-suffixes)
+- [Comes](#multi-cell-abbreviations)
+- [Coming](#multi-cell-abbreviations)
+- [con-](#prefixes)
 - [Conceiv/e](#multi-cell-abbreviations)
+- [Concern](#compoundable-words)
 - [Consider](#compoundable-words)
-- Consist
+- [Consist (consistent, inconsistent)](#multi-cell-abbreviations)
 - [Continu/e](#compoundable-words)
+- [Control (controll)](#compoundable-words)
 - [Control(l)](#compoundable-words)
-- [Could(n't)](#multi-cell-abbreviations)
+- [Copy (copied, copies, copyable, copiable)](#multi-cell-abbreviations)
+- [Could (couldn, couldn't)](#multi-cell-abbreviations)
+- [Coupl/e](#multi-cell-abbreviations)
 - [Cours/e](#compoundable-words)
-- [-Cy](#infixes-and-suffixes)
+- [-cy](#infixes-and-suffixes)
 - [Day](#compoundable-words)
-- [Decid/e](#multi-cell-abbreviations)
-- Declar/e
-- [Defin/e](#multi-cell-abbreviations)
-- [Depend](#multi-cell-abbreviations)
+- [Deceit](#multi-cell-abbreviations)
+- [Deceiv/e](#multi-cell-abbreviations)
+- [Decept- (deception)](#multi-cell-abbreviations)
+- [Decid/e (decision, decisive)](#multi-cell-abbreviations)
+- [Declar/e (declared, declaration)](#multi-cell-abbreviations)
+- [Defin/e (definite)](#multi-cell-abbreviations)
+- [Depend (dependent)](#multi-cell-abbreviations)
 - [Design](#multi-cell-abbreviations)
 - [Despite](#non-compoundable-words)
+- [Detail](#multi-cell-abbreviations)
 - [Determin/e](#multi-cell-abbreviations)
 - [Develop](#multi-cell-abbreviations)
-- [Did(n't)](#multi-cell-abbreviations)
-- [Differ (differenc/e, different)](#compoundable-words)
+- [Did (didn, didn't)](#multi-cell-abbreviations)
+- [Differ (difference, different, differenc/e)](#compoundable-words)
 - [Difficult](#compoundable-words)
 - [Direct](#compoundable-words)
-- [Dis-](#prefixes)
-- [Do(n't)](#ordinary-single-cell-word-signs)
-- [Does(n't)](#multi-cell-abbreviations)
-- [Doing](#non-compoundable-words)
+- [dis-](#prefixes)
+- [Do (don't)](#ordinary-single-cell-word-signs)
+- [Does (doesn, doesn't)](#multi-cell-abbreviations)
+- [Doing (doings)](#non-compoundable-words)
 - [Done](#non-compoundable-words)
+- [Don't](#multi-cell-abbreviations)
 - [Down](#compoundable-words)
-- [-Duct, -duct](#infixes-and-suffixes)
+- [-duc/e](#infixes-and-suffixes)
 - [During](#non-compoundable-words)
-- [-Ea-](#general-signs)
+- [ea](#general-signs)
 - [Each](#ordinary-single-cell-word-signs)
-- [Ed-, -ed-, -ed](#general-signs)
+- [-ect](#infixes-and-suffixes)
+- [ed](#general-signs)
 - [Either](#multi-cell-abbreviations)
-- [Else](#non-compoundable-words)
-- [En-, -en-, -en](#general-signs)
+- [Else (elsewhere)](#non-compoundable-words)
+- [en](#general-signs)
+- [-enc](#infixes-and-suffixes)
 - [Enough](#ordinary-single-cell-word-signs)
 - [Enquir/e](#multi-cell-abbreviations)
 - [Enter](#compoundable-words)
 - [Entire](#non-compoundable-words)
-- [Er-, -er-, -er](#general-signs)
+- [Environment (environmental)](#multi-cell-abbreviations)
+- [Equal](#multi-cell-abbreviations)
+- [er](#general-signs)
+- [-es](#infixes-and-suffixes)
+- [-ess](#infixes-and-suffixes)
 - [Even](#non-compoundable-words)
 - [Ever](#compoundable-words)
-- [Every(body, one, where)](#ordinary-single-cell-word-signs)
+- [Every (everybody, everyone, everywhere)](#ordinary-single-cell-word-signs)
+- [Everybody](#non-compoundable-words)
+- [Everyone](#multi-cell-abbreviations)
 - [Everything](#non-compoundable-words)
-- [Ex-](#prefixes)
+- [Everywhere](#multi-cell-abbreviations)
+- [ex-](#prefixes)
 - [Exact](#compoundable-words)
 - [Example](#compoundable-words)
 - [Except](#compoundable-words)
 - [Exist](#compoundable-words)
+- [Expect](#multi-cell-abbreviations)
 - [Fac/e](#compoundable-words)
 - [Fact](#compoundable-words)
-- [Famil/y (familiar)](#multi-cell-abbreviations)
+- [Failure](#multi-cell-abbreviations)
+- [Family (familiar, families)](#multi-cell-abbreviations)
 - [Father](#compoundable-words)
+- [Favo](#multi-cell-abbreviations)
 - [Favo(u)r (favo(u)rit/e)](#multi-cell-abbreviations)
 - [Fear](#compoundable-words)
-- -Fect
+- [-fect](#infixes-and-suffixes)
 - [Feel (felt)](#compoundable-words)
+- [Felt](#compoundable-words)
+- [-fess](#infixes-and-suffixes)
 - [Few](#multi-cell-abbreviations)
-- [Firm](#multi-cell-abbreviations)
+- [Figur/e](#multi-cell-abbreviations)
 - [Find](#compoundable-words)
+- [Firm](#multi-cell-abbreviations)
 - [First](#multi-cell-abbreviations)
+- [Five](#multi-cell-abbreviations)
 - [Follow](#compoundable-words)
 - [For](#special-single-cell-word-signs)
 - [Forc/e](#compoundable-words)
-- [Fore](#special-single-cell-word-signs)
+- [Fore](#compoundable-words)
 - [Fortun/e](#compoundable-words)
+- [Forward](#multi-cell-abbreviations)
 - [Found](#compoundable-words)
-- [Frequent (frequenc/y)](#multi-cell-abbreviations)
+- [Frequent (frequency, frequencies, frequenc/y)](#multi-cell-abbreviations)
 - [Friend](#multi-cell-abbreviations)
 - [From](#ordinary-single-cell-word-signs)
 - [Fuck](#multi-cell-abbreviations)
-- [-ful-, -ful](#infixes-and-suffixes)
+- [-ful](#infixes-and-suffixes)
+- [-fully](#infixes-and-suffixes)
+- [-fulness](#infixes-and-suffixes)
+- [-fuls](#infixes-and-suffixes)
 - [Function](#multi-cell-abbreviations)
 - [Further (furthest)](#compoundable-words)
 - [Gam/e](#multi-cell-abbreviations)
 - [Gave](#non-compoundable-words)
 - [General](#compoundable-words)
+- [Get (gett)](#multi-cell-abbreviations)
 - [Get(t)](#multi-cell-abbreviations)
-- [Giv/e (gift)](#multi-cell-abbreviations)
+- [gh](#general-signs)
+- [Giv/e (forgiveness, gift)](#multi-cell-abbreviations)
 - [Go](#ordinary-single-cell-word-signs)
 - [Goes](#multi-cell-abbreviations)
-- [Going](#non-compoundable-words)
+- [Going (goings)](#non-compoundable-words)
 - [Gone](#non-compoundable-words)
 - [Good](#multi-cell-abbreviations)
 - [Gotten](#multi-cell-abbreviations)
-- [Gram(m)](#multi-cell-abbreviations)
-- [-graph-, -graph](#infixes-and-suffixes)
+- [Govern](#compoundable-words)
+- [Gram (gramm, grammatical)](#multi-cell-abbreviations)
+- [Gram(m) (grammatical)](#multi-cell-abbreviations)
+- [-graph](#infixes-and-suffixes)
 - [Great](#multi-cell-abbreviations)
 - [Group](#multi-cell-abbreviations)
 - [Had](#non-compoundable-words)
+- [Half (halv/e)](#multi-cell-abbreviations)
 - [Happen](#compoundable-words)
 - [Has](#double-sequencing-word-signs)
+- [Hasn't](#multi-cell-abbreviations)
 - [Have](#ordinary-single-cell-word-signs)
 - [Having](#non-compoundable-words)
 - [He](#non-compoundable-words)
-- [Head](#infixes-and-suffixes)
+- [-head](#infixes-and-suffixes)
 - [Hear](#compoundable-words)
 - [Help](#multi-cell-abbreviations)
 - [Her](#non-compoundable-words)
 - [Here](#non-compoundable-words)
-- [Herself](#multi-cell-abbreviations)
+- [Herself (herselves)](#multi-cell-abbreviations)
 - [Him](#non-compoundable-words)
-- [Himself](#multi-cell-abbreviations)
+- [Himself (himselves)](#multi-cell-abbreviations)
+- [His](#non-compoundable-words)
 - [Hold](#multi-cell-abbreviations)
 - [Hom/e](#multi-cell-abbreviations)
 - [Hop/e](#multi-cell-abbreviations)
 - [Hour](#multi-cell-abbreviations)
+- [How (however)](#non-compoundable-words)
 - [Human](#multi-cell-abbreviations)
-- [-Ia](#infixes-and-suffixes)
-- [-Ial-, -ial-](#infixes-and-suffixes)
-- [-Ian-, -ian](#infixes-and-suffixes)
-- [-ic-, -ic](#infixes-and-suffixes)
+- [-ia](#infixes-and-suffixes)
+- [-iag](#infixes-and-suffixes)
+- [-ial](#infixes-and-suffixes)
+- [-ialit](#infixes-and-suffixes)
+- [I am](#phrases)
+- [-ian](#infixes-and-suffixes)
+- [-iate](#infixes-and-suffixes)
+- [-ic](#infixes-and-suffixes)
 - [Idea](#compoundable-words)
 - [Identif/y](#multi-cell-abbreviations)
-- [Identit/y (identical)](#multi-cell-abbreviations)
+- [Identity (identical, identities)](#multi-cell-abbreviations)
 - [-ies](#infixes-and-suffixes)
 - [If](#non-compoundable-words)
-- [-if/y](#infixes-and-suffixes)
-- [In, in-, -in-, -in](#general-signs)
+- [-ifi/e](#infixes-and-suffixes)
+- [-ify](#infixes-and-suffixes)
+- [-igh](#infixes-and-suffixes)
+- [I'm](#multi-cell-abbreviations)
+- [Importanc- (importance)](#compoundable-words)
+- [Important](#compoundable-words)
+- [In](#ordinary-single-cell-word-signs)
+- [in](#general-signs)
 - [Indeed](#multi-cell-abbreviations)
-- [-Ing(s, ly)](#general-signs)
+- [Individual](#multi-cell-abbreviations)
+- [-iness](#infixes-and-suffixes)
+- [ing (-ings, -ingly)](#general-signs)
 - [Inquir/e](#multi-cell-abbreviations)
-- [Insid/e](#non-compoundable-words)
-- [Inter-](#prefixes)
+- [Inquisition](#multi-cell-abbreviations)
+- [Inquisitiv/e](#multi-cell-abbreviations)
+- [Inside (insider)](#non-compoundable-words)
+- [Instead](#non-compoundable-words)
+- [inter-](#prefixes)
 - [Interest](#compoundable-words)
-- [Involv/e](#infixes-and-suffixes)
-- [-ion-, -ion](#general-signs)
-- [Is](#double-sequencing-word-signs)
-- [-is- (ision, isiv/e, isor)](#infixes-and-suffixes)
-- [-Ism-, -ism](#infixes-and-suffixes)
-- [-is/e, -iz/e](#infixes-and-suffixes)
+- [Into](#multi-cell-abbreviations)
+- [ion](#general-signs)
+- [-ious](#infixes-and-suffixes)
+- [Is (ision, isiv/e, isor)](#double-sequencing-word-signs)
+- [-is/e](#infixes-and-suffixes)
+- [-ision](#infixes-and-suffixes)
+- [-isive](#infixes-and-suffixes)
+- [-ism](#infixes-and-suffixes)
+- [Isn't](#multi-cell-abbreviations)
 - [Issu/e](#compoundable-words)
-- [It(s)](#ordinary-single-cell-word-signs)
-- [-it- (itar-, itial, ities, ition, itiv/e, itor, itur-, iture, ity)](#infixes-and-suffixes)
+- [-ist](#infixes-and-suffixes)
+- [-istic](#infixes-and-suffixes)
+- [It (its, itar-, itial, ities, ition, itiv/e, itor, itur-, iture, ity)](#ordinary-single-cell-word-signs)
+- [-it (its, itar-, itial, ities, ition, itiv/e, itor, itur-, iture, ity)](#infixes-and-suffixes)
+- [Its](#multi-cell-abbreviations)
+- [Itself](#multi-cell-abbreviations)
 - [-itud/e](#infixes-and-suffixes)
+- [-ium](#infixes-and-suffixes)
+- [-iv/e](#infixes-and-suffixes)
+- [-iz/e](#infixes-and-suffixes)
 - [Join](#compoundable-words)
 - [Judg/e](#multi-cell-abbreviations)
 - [Just (justice, justif/y)](#ordinary-single-cell-word-signs)
+- [Justic/e](#multi-cell-abbreviations)
 - [Keep (kept)](#multi-cell-abbreviations)
 - [Kind](#multi-cell-abbreviations)
 - [Knew](#non-compoundable-words)
-- [Know(s, n)](#ordinary-single-cell-word-signs)
+- [Know (knows, known)](#ordinary-single-cell-word-signs)
 - [Knowing](#non-compoundable-words)
-- [Languag/e](#multi-cell-abbreviations)
+- [Knowledg/e (acknowledgment)](#compoundable-words)
+- [Known](#multi-cell-abbreviations)
+- [Language](#multi-cell-abbreviations)
 - [Larg/e](#compoundable-words)
-- [Last](#multi-cell-abbreviations)
+- [Last (lasting)](#multi-cell-abbreviations)
 - [Learn](#multi-cell-abbreviations)
 - [Least](#non-compoundable-words)
 - [Leav/e](#compoundable-words)
-- -Lect
+- [-lect](#infixes-and-suffixes)
 - [Left](#compoundable-words)
+- [Length](#multi-cell-abbreviations)
 - [Less](#compoundable-words)
-- [Let(t)](#multi-cell-abbreviations)
+- [Let (letting, lett)](#multi-cell-abbreviations)
 - [Letter](#multi-cell-abbreviations)
-- [Like (dislike, likely, unlike)](#ordinary-single-cell-word-signs)
+- [Level](#multi-cell-abbreviations)
+- [-lied](#infixes-and-suffixes)
+- [-lihood](#infixes-and-suffixes)
+- [Like (likes, dislike, unlike, likely, likelihood, likeliness)](#ordinary-single-cell-word-signs)
+- [Likewise](#multi-cell-abbreviations)
+- [Liking](#non-compoundable-words)
+- [-liness](#infixes-and-suffixes)
 - [Littl/e](#multi-cell-abbreviations)
 - [Liv/e](#multi-cell-abbreviations)
-- [-Ll-, -ll](#infixes-and-suffixes)
+- [-ll](#infixes-and-suffixes)
 - [Long](#multi-cell-abbreviations)
 - [Look](#multi-cell-abbreviations)
 - [Lov/e](#compoundable-words)
+- [-ly](#infixes-and-suffixes)
+- [-lying](#infixes-and-suffixes)
 - [Made](#multi-cell-abbreviations)
-- Major
 - [Mak/e](#multi-cell-abbreviations)
 - [Manag/e](#multi-cell-abbreviations)
 - [Many](#non-compoundable-words)
 - [Material](#multi-cell-abbreviations)
+- [-matic](#infixes-and-suffixes)
 - [May](#non-compoundable-words)
+- [Maybe](#multi-cell-abbreviations)
 - [Me](#ordinary-single-cell-word-signs)
 - [Mean](#compoundable-words)
 - [Meet](#multi-cell-abbreviations)
 - [Member](#multi-cell-abbreviations)
-- [Memor/y](#multi-cell-abbreviations)
-- [-Ment](#infixes-and-suffixes)
+- [Memory (memorial, memories)](#multi-cell-abbreviations)
+- [-ment](#infixes-and-suffixes)
 - [Messag/e](#multi-cell-abbreviations)
 - [Method](#multi-cell-abbreviations)
+- [micro-](#prefixes)
 - [Middl/e](#multi-cell-abbreviations)
-- [Might](#non-compoundable-words)
+- [Might (mighty, almighty, mightier, mightiest, mightily)](#non-compoundable-words)
 - [Mind](#compoundable-words)
-- [-Mm-, -mm](#infixes-and-suffixes)
+- [mis-](#prefixes)
+- [-mm](#infixes-and-suffixes)
+- [Month](#multi-cell-abbreviations)
 - [More](#ordinary-single-cell-word-signs)
 - [Moreover](#multi-cell-abbreviations)
-- [Most](#non-compoundable-words)
+- [Most (mostly)](#non-compoundable-words)
 - [Mother](#compoundable-words)
 - [Mov/e](#multi-cell-abbreviations)
-- [Much](#multi-cell-abbreviations)
-- [Multi](#prefixes)
+- [Much (muchly)](#multi-cell-abbreviations)
+- [multi-](#prefixes)
 - [Multitud/e](#multi-cell-abbreviations)
-- [Must](#multi-cell-abbreviations)
+- [Must (mustn)](#multi-cell-abbreviations)
 - [My](#non-compoundable-words)
-- [Myself](#multi-cell-abbreviations)
+- [Myself (myselves)](#multi-cell-abbreviations)
 - [Nam/e](#compoundable-words)
 - [Near](#multi-cell-abbreviations)
-- [Necessar/y (necessitate, necessit/y)](#multi-cell-abbreviations)
-- [Need](#multi-cell-abbreviations)
-- Neither
+- [Necessary (necessaries, necessarily, necessitate, necessit/y)](#multi-cell-abbreviations)
+- [Necessit- (necessity)](#multi-cell-abbreviations)
+- [Need (needn)](#multi-cell-abbreviations)
 - [-ness](#infixes-and-suffixes)
-- [Next](#multi-cell-abbreviations)
 - [New](#multi-cell-abbreviations)
-- [Nice](#multi-cell-abbreviations)
+- [Next](#multi-cell-abbreviations)
+- [Nic/e](#multi-cell-abbreviations)
 - [No](#non-compoundable-words)
 - [Nobody](#multi-cell-abbreviations)
 - [Non](#multi-cell-abbreviations)
 - [None](#non-compoundable-words)
-- [Norm(al)](#multi-cell-abbreviations)
+- [Norm (normal)](#multi-cell-abbreviations)
 - [Not](#ordinary-single-cell-word-signs)
-- [Not/e (notif/y, notic/e)](#ordinary-single-cell-word-signs)
-- [Nothing](#non-compoundable-words)
+- [Not/e (notic/e, notif/y)](#multi-cell-abbreviations)
+- [Nothing (nothings, nothingness)](#non-compoundable-words)
 - [Now](#ordinary-single-cell-word-signs)
+- [Nowhere](#multi-cell-abbreviations)
+- [o'-](#prefixes)
 - [Object](#compoundable-words)
+- [Occur (occurr)](#compoundable-words)
+- [Occur(r)](#compoundable-words)
+- [O'clock](#multi-cell-abbreviations)
 - [Of](#special-single-cell-word-signs)
+- [of](#general-signs)
 - [Off](#multi-cell-abbreviations)
 - [Offer](#compoundable-words)
 - [Offic/e](#compoundable-words)
 - [Often](#non-compoundable-words)
-- [-olog/y (-ological, -ologise/ologize, -ologist)](#infixes-and-suffixes)
+- [-ological](#infixes-and-suffixes)
+- [-ologies](#infixes-and-suffixes)
+- [-ologism](#infixes-and-suffixes)
+- [-ologist](#infixes-and-suffixes)
+- [-ology (-ological, -ologise/ologize, -ologist)](#infixes-and-suffixes)
 - [On](#ordinary-single-cell-word-signs)
 - [Once](#non-compoundable-words)
-- [One](#ordinary-single-cell-word-signs)
+- [One](#compoundable-words)
 - [-ong](#infixes-and-suffixes)
 - [Only](#non-compoundable-words)
-- [Or, -or-, -or](#general-signs)
+- [or](#general-signs)
+- [Or](#ordinary-single-cell-word-signs)
 - [Order](#compoundable-words)
-- [Ordinar/y](#compoundable-words)
-- [Organ](#compoundable-words)
+- [Ordinari- (ordinaries)](#compoundable-words)
+- [Ordinary](#compoundable-words)
+- [Organ (organic)](#compoundable-words)
 - [Origin](#compoundable-words)
-- [Other (otherwise)](#non-compoundable-words)
-- [-ou-](#general-signs)
-- [-Ounc/e](#infixes-and-suffixes)
+- [Other (others, otherwise, brother, bother)](#non-compoundable-words)
+- [ou](#general-signs)
+- [Ought](#compoundable-words)
+- [-oun](#infixes-and-suffixes)
+- [-ounc/e](#infixes-and-suffixes)
 - [-Ound](#infixes-and-suffixes)
 - [-Ount](#infixes-and-suffixes)
-- [Our](#non-compoundable-words)
-- [Ourselves](#multi-cell-abbreviations)
-- -Ous
-- [Out, out-](#prefixes)
-- [Over](#compoundable-words)
+- [Our (ours)](#non-compoundable-words)
+- [Ourselves (ourself)](#multi-cell-abbreviations)
+- [Out](#ordinary-single-cell-word-signs)
+- [out-](#prefixes)
+- [Outside (outsider)](#non-compoundable-words)
+- [Over (overt)](#compoundable-words)
+- [-pact](#infixes-and-suffixes)
 - [Paid](#multi-cell-abbreviations)
 - [Part](#compoundable-words)
 - [Particular](#compoundable-words)
 - [Past](#multi-cell-abbreviations)
+- [Peopl/e](#multi-cell-abbreviations)
 - [Perceiv/e](#multi-cell-abbreviations)
+- [Perhaps](#multi-cell-abbreviations)
 - [Person](#compoundable-words)
 - [Piec/e](#multi-cell-abbreviations)
 - [Plac/e](#multi-cell-abbreviations)
 - [Point (appoint)](#multi-cell-abbreviations)
-- [Possibl/e](#multi-cell-abbreviations)
-- [-pp-, -pp](#infixes-and-suffixes)
+- [Possible (possibility)](#multi-cell-abbreviations)
+- [-pp](#infixes-and-suffixes)
+- [Practica- (practical, practicality)](#compoundable-words)
+- [Practice](#compoundable-words)
 - [Practis/e (practic/e, practicabl/e, practical)](#compoundable-words)
-- [Pre-](#prefixes)
+- [Practitioner](#compoundable-words)
+- [pre-](#prefixes)
 - [Present](#compoundable-words)
+- [Press](#multi-cell-abbreviations)
 - [Prevent](#compoundable-words)
-- [Pro-](#prefixes)
-- [Probabl/e](#multi-cell-abbreviations)
+- [Prior](#multi-cell-abbreviations)
+- [pro-](#prefixes)
+- [Probable (probably, probability)](#multi-cell-abbreviations)
+- [Procedur/e (procedural)](#compoundable-words)
+- [Proceed](#compoundable-words)
 - [Proof](#multi-cell-abbreviations)
-- [Prov/e](#multi-cell-abbreviations)
+- [Prov/e (proof)](#multi-cell-abbreviations)
+- [Provid/e](#multi-cell-abbreviations)
 - [Purpos/e](#compoundable-words)
-- [Put(s)](#ordinary-single-cell-word-signs)
-- [Putting, -putting](#non-compoundable-words)
-- [Qualit/y (qualif/y)](#compoundable-words)
-- [Quantit/y (quantif/y)](#non-compoundable-words)
-- [Quer/y](#compoundable-words)
+- [Put (input, output, throughput, puts)](#ordinary-single-cell-word-signs)
+- [Putting (inputting, outputting)](#non-compoundable-words)
+- [qu](#general-signs)
+- [Quality (qualif/y, qualities, qualitative)](#compoundable-words)
+- [Quantity (quantif/y, quantitative)](#non-compoundable-words)
+- [Query (queries)](#compoundable-words)
 - [Quest](#multi-cell-abbreviations)
 - [Question](#compoundable-words)
 - [Quick](#multi-cell-abbreviations)
 - [Quite](#ordinary-single-cell-word-signs)
+- [Rang/e](#compoundable-words)
 - [Rather](#ordinary-single-cell-word-signs)
-- [Re-](#prefixes)
+- [re-](#prefixes)
 - [Reach](#multi-cell-abbreviations)
 - [Read](#multi-cell-abbreviations)
+- [Ready (readiness)](#multi-cell-abbreviations)
 - [Real](#multi-cell-abbreviations)
-- [Reason](#multi-cell-abbreviations)
+- [Reason (reasonable, reasonably)](#multi-cell-abbreviations)
+- [Receipt](#multi-cell-abbreviations)
 - [Receiv/e](#multi-cell-abbreviations)
 - [Recent](#multi-cell-abbreviations)
+- [Recept-](#multi-cell-abbreviations)
 - [Record](#multi-cell-abbreviations)
-- [Refer(r)](#multi-cell-abbreviations)
+- [Refer (referr, referral)](#multi-cell-abbreviations)
+- [Refer(r) (referral)](#multi-cell-abbreviations)
 - [Regard](#multi-cell-abbreviations)
 - [Report](#multi-cell-abbreviations)
 - [Requir/e](#multi-cell-abbreviations)
-- [Respond (respons/e)](#compoundable-words)
+- [Requisite](#multi-cell-abbreviations)
+- [Requisition](#multi-cell-abbreviations)
+- [Respond (responsible, responsiv/e, response, respons/e)](#compoundable-words)
+- [Revision](#multi-cell-abbreviations)
 - [Right](#compoundable-words)
 - [Room](#multi-cell-abbreviations)
 - [Rul/e](#compoundable-words)
 - [Said](#multi-cell-abbreviations)
-- [Same](#non-compoundable-words)
-- [Satisf/y](#multi-cell-abbreviations)
+- [Same (sameness)](#non-compoundable-words)
+- [Satisfy (satisfied, satisfaction)](#multi-cell-abbreviations)
+- [-scrib/e](#infixes-and-suffixes)
+- [-script](#infixes-and-suffixes)
+- [-se](#infixes-and-suffixes)
 - [Search](#compoundable-words)
-- [-Sect](#infixes-and-suffixes)
+- [Second](#multi-cell-abbreviations)
+- [-sect](#infixes-and-suffixes)
 - [Seem](#multi-cell-abbreviations)
-- [Several](#non-compoundable-words)
+- [Sequel](#multi-cell-abbreviations)
+- [Sequenc/e](#multi-cell-abbreviations)
+- [-sequent](#infixes-and-suffixes)
+- [Servic/e](#multi-cell-abbreviations)
+- [Several (severally)](#non-compoundable-words)
 - [Sex](#multi-cell-abbreviations)
-- [Shall(t)](#ordinary-single-cell-word-signs)
+- [sh](#general-signs)
+- [Shall (shalt)](#ordinary-single-cell-word-signs)
+- [Shalt](#multi-cell-abbreviations)
 - [Shar/e](#compoundable-words)
 - [She](#non-compoundable-words)
-- [Ship](#infixes-and-suffixes)
+- [-ship](#infixes-and-suffixes)
 - [Short](#compoundable-words)
-- [Should(n't)](#multi-cell-abbreviations)
+- [Should (shouldn, shouldn't)](#multi-cell-abbreviations)
 - [Sight](#compoundable-words)
-- [Sign (signific/ant)](#multi-cell-abbreviations)
-- [Similar](#non-compoundable-words)
+- [Sign (significant, signific/ant)](#multi-cell-abbreviations)
+- [Similar (dissimilar, dissimilarity, similarity)](#non-compoundable-words)
 - [Since](#non-compoundable-words)
-- [Single (singular)](#compoundable-words)
-- [-siv/e](#infixes-and-suffixes)
+- [Singl/e (singular)](#compoundable-words)
+- [Singularit- (singularity)](#compoundable-words)
+- [Siz/e](#multi-cell-abbreviations)
+- [Sleep](#multi-cell-abbreviations)
+- [Slept](#multi-cell-abbreviations)
 - [So](#ordinary-single-cell-word-signs)
 - [Social](#multi-cell-abbreviations)
-- Solut/e
-- Solv/e
+- [So long as](#phrases)
 - [Some](#non-compoundable-words)
 - [Somebody](#multi-cell-abbreviations)
 - [Somehow](#multi-cell-abbreviations)
+- [Someone](#multi-cell-abbreviations)
 - [Something](#non-compoundable-words)
 - [Sometimes](#multi-cell-abbreviations)
 - [Somewhat](#multi-cell-abbreviations)
 - [Somewhere](#multi-cell-abbreviations)
 - [Soon](#multi-cell-abbreviations)
-- spac/e
-- [speak](#compoundable-words)
-- [Specif/y](#multi-cell-abbreviations)
-- [Special](#compoundable-words)
+- [Sourc/e](#multi-cell-abbreviations)
+- [Speak](#compoundable-words)
+- [Spec](#multi-cell-abbreviations)
+- [Special (specialist)](#compoundable-words)
 - [-spect](#infixes-and-suffixes)
-- Spl-/Spr-
 - [Spoke (spoken)](#multi-cell-abbreviations)
-- [-ss-, -ss](#infixes-and-suffixes)
-- [st-, -st-, -st](#general-signs)
+- [-ss](#infixes-and-suffixes)
+- [st](#general-signs)
 - [Still](#ordinary-single-cell-word-signs)
 - [-stitut/e](#infixes-and-suffixes)
 - [Stood](#multi-cell-abbreviations)
+- [Stop (stopp)](#multi-cell-abbreviations)
 - [Stop(p)](#multi-cell-abbreviations)
 - [Straight](#compoundable-words)
 - [Strang/e](#compoundable-words)
 - [Strength](#compoundable-words)
 - [Strong](#compoundable-words)
-- [-Struct](#infixes-and-suffixes)
+- [-struct](#infixes-and-suffixes)
 - [Stuff](#multi-cell-abbreviations)
-- [Sub-](#prefixes)
+- [sub-](#prefixes)
 - [Subject](#multi-cell-abbreviations)
+- [Such](#multi-cell-abbreviations)
+- [Such as](#phrases)
 - [Sudden](#multi-cell-abbreviations)
 - [Suggest](#multi-cell-abbreviations)
-- [Sure, -Sure](#infixes-and-suffixes)
-- [System (system(at)ic)](#multi-cell-abbreviations)
+- [System (systematic)](#multi-cell-abbreviations)
 - [Tak/e](#compoundable-words)
 - [Taken](#multi-cell-abbreviations)
 - [Talk](#multi-cell-abbreviations)
-- Techn-
+- [-tect](#infixes-and-suffixes)
 - [Tell](#multi-cell-abbreviations)
-- [Th-, -th-, -th](#general-signs)
+- [Text](#multi-cell-abbreviations)
+- [th](#general-signs)
 - [Than](#non-compoundable-words)
 - [That](#ordinary-single-cell-word-signs)
 - [The](#special-single-cell-word-signs)
-- [Their(s)](#non-compoundable-words)
+- [Their (theirs)](#non-compoundable-words)
 - [Them](#ordinary-single-cell-word-signs)
-- [Themselves](#multi-cell-abbreviations)
+- [Themselves (themself)](#multi-cell-abbreviations)
 - [Then](#non-compoundable-words)
-- [There](#non-compoundable-words)
+- [There (thereupon)](#non-compoundable-words)
 - [Therefore](#multi-cell-abbreviations)
 - [These](#non-compoundable-words)
-- [They](#special-single-cell-word-signs)
+- [They](#non-compoundable-words)
 - [Think](#multi-cell-abbreviations)
 - [Third](#multi-cell-abbreviations)
 - [This](#ordinary-single-cell-word-signs)
 - [Those](#non-compoundable-words)
+- [Though](#non-compoundable-words)
+- [Through](#non-compoundable-words)
 - [Thus](#multi-cell-abbreviations)
 - [Thyself](#multi-cell-abbreviations)
 - [Tim/e](#compoundable-words)
-- -Tiv/e
 - [To](#double-sequencing-word-signs)
 - [Today](#multi-cell-abbreviations)
 - [Together](#multi-cell-abbreviations)
@@ -1645,139 +1771,209 @@ I AM (⠊⠂) joins the following word, ⡊⠂⠓⠁⠯⠽ (I am happy), and kee
 - [Tonight](#multi-cell-abbreviations)
 - [Too](#non-compoundable-words)
 - [Took](#multi-cell-abbreviations)
-- [Toward(s)](#multi-cell-abbreviations)
-- [-Tract](#infixes-and-suffixes)
-- [Trans](#prefixes)
-- [-Tribut/e](#infixes-and-suffixes)
-- [True (truly, trust, truth)](#multi-cell-abbreviations)
-- [-Tt-, -tt](#infixes-and-suffixes)
-- [-Ty](#infixes-and-suffixes)
+- [Toward (towards)](#multi-cell-abbreviations)
+- [-tract](#infixes-and-suffixes)
+- [trans-](#prefixes)
+- [-tribut/e](#infixes-and-suffixes)
+- [True (truth, truly, trust)](#multi-cell-abbreviations)
+- [-tt](#infixes-and-suffixes)
+- [-ty](#infixes-and-suffixes)
 - [Typ/e (typical)](#multi-cell-abbreviations)
 - [-ual (-ually, -uals)](#infixes-and-suffixes)
-- [Un-, -un-](#general-signs)
+- [-ualit](#infixes-and-suffixes)
+- [-uate](#infixes-and-suffixes)
+- [un](#general-signs)
 - [Under](#compoundable-words)
 - [Unless](#non-compoundable-words)
+- [-unly](#infixes-and-suffixes)
 - [Until](#non-compoundable-words)
+- [Up](#non-compoundable-words)
 - [Upon](#non-compoundable-words)
-- [-Ur-](#infixes-and-suffixes)
+- [-ur](#infixes-and-suffixes)
+- [-ural](#infixes-and-suffixes)
+- [-ure](#infixes-and-suffixes)
+- [-ures](#infixes-and-suffixes)
 - [Us](#ordinary-single-cell-word-signs)
 - [Usual](#compoundable-words)
 - [Valu/e](#multi-cell-abbreviations)
-- [Var/y (variant, variet/y)](#compoundable-words)
+- [Vary (variance, variant, variety, varies, varied, variation, variet/y)](#compoundable-words)
 - [Verif/y](#ordinary-single-cell-word-signs)
 - [Very](#ordinary-single-cell-word-signs)
-- -Volut/e
-- [-Volv/e](#infixes-and-suffixes)
+- [View](#multi-cell-abbreviations)
+- [Vocal](#multi-cell-abbreviations)
+- [Voic/e](#multi-cell-abbreviations)
+- [-volution](#infixes-and-suffixes)
+- [-volv/e](#infixes-and-suffixes)
 - [Wait](#multi-cell-abbreviations)
 - [Walk](#multi-cell-abbreviations)
 - [Want](#compoundable-words)
-- [-Ward(s)](#infixes-and-suffixes)
+- [-ward (-wards)](#infixes-and-suffixes)
 - [Was](#double-sequencing-word-signs)
+- [Wasn't](#multi-cell-abbreviations)
 - [Watch](#multi-cell-abbreviations)
 - [We](#ordinary-single-cell-word-signs)
+- [Weak](#compoundable-words)
 - [Wear](#compoundable-words)
+- [Week](#multi-cell-abbreviations)
 - [Well](#multi-cell-abbreviations)
 - [Went](#non-compoundable-words)
 - [Were](#double-sequencing-word-signs)
-- [Wh-, -wh-](#general-signs)
-- [What((so)ever)](#ordinary-single-cell-word-signs)
+- [Weren't](#multi-cell-abbreviations)
+- [wh](#general-signs)
+- [What (whatever, whatsoever)](#ordinary-single-cell-word-signs)
+- [Whatever](#multi-cell-abbreviations)
+- [Whatsoever](#multi-cell-abbreviations)
 - [When](#non-compoundable-words)
 - [Where](#non-compoundable-words)
+- [Whereas](#non-compoundable-words)
 - [Whether](#non-compoundable-words)
 - [Which](#ordinary-single-cell-word-signs)
-- [While (whilst)](#multi-cell-abbreviations)
+- [Whil/e (whilst)](#multi-cell-abbreviations)
 - [Who](#non-compoundable-words)
-- [Whole](#non-compoundable-words)
-- [Whom](#multi-cell-abbreviations)
+- [Whole (wholly)](#non-compoundable-words)
+- [Whom (whomsoever, whomever)](#multi-cell-abbreviations)
 - [Whose](#non-compoundable-words)
 - [Why](#non-compoundable-words)
 - [Will (won't)](#ordinary-single-cell-word-signs)
-- [-Wise](#infixes-and-suffixes)
+- [-wise](#infixes-and-suffixes)
 - [With](#special-single-cell-word-signs)
 - [Within](#non-compoundable-words)
 - [Without](#non-compoundable-words)
 - [Woman](#multi-cell-abbreviations)
 - [Women](#multi-cell-abbreviations)
+- [Won't](#multi-cell-abbreviations)
 - [Word](#compoundable-words)
 - [Work](#compoundable-words)
 - [World](#compoundable-words)
 - [Worse (worsen)](#multi-cell-abbreviations)
 - [Worst](#multi-cell-abbreviations)
 - [Worth](#multi-cell-abbreviations)
-- [Would(n't)](#multi-cell-abbreviations)
+- [Would (wouldn, wouldn't)](#multi-cell-abbreviations)
 - [Writ/e](#compoundable-words)
 - [Written](#compoundable-words)
 - [Wrong](#compoundable-words)
 - [Wrote](#non-compoundable-words)
 - [Year](#compoundable-words)
-- [Yet](#non-compoundable-words)
 - [Yesterday](#multi-cell-abbreviations)
+- [Yet](#non-compoundable-words)
 - [You](#ordinary-single-cell-word-signs)
 - [Young](#compoundable-words)
 - [Your](#non-compoundable-words)
-- [Yourself](#multi-cell-abbreviations)
+- [Yourself (yourselves)](#multi-cell-abbreviations)
 - [Yourselves](#multi-cell-abbreviations)
 
 ### Examples
 
 #### Alice's Adventures in Wonderland, Chapter I
 
-Lewis Carroll, 1865 (text from Project Gutenberg, eBook \#11), transcribed by the reference translator.
+Lewis Carroll, 1865 (text from Project Gutenberg, eBook \#11, whose italics are shown here as emphasis), transcribed by the reference translator. Each paragraph is given in print, then in braille.
+
+CHAPTER I.
 
 ⡉⡓⡁⡏⡞⡑⡗⠀⡊⠲
 
+Down the Rabbit-Hole
+
 ⡸⠲⠀⠮⡗⠁⠃⠃⠊⠞⠤⡓⠕⠇⠑
 
-⡁⠇⠊⠉⠑⠴⠃⠛⠬⠖⠛⠞⠀⠧⠀⠞⠊⠗⠫⠀⠷⠎⠊⠾⠬⠀⠼⠀⠸⠦⠎⠊⠌⠻⠀⠕⠮⠃⠁⠝⠅⠂⠀⠯⠷⠈⠓⠸⠝⠖⠙⠒⠀⠈⠕⠪⠀⠞⠺⠊⠉⠑⠀⠈⠩⠸⠓⠏⠑⠑⠏⠫⠀⠔⠖⠮⠃⠅⠀⠸⠦⠎⠊⠌⠻⠴⠗⠙⠬⠂⠀⠃⠀⠭⠀⠸⠓⠈⠝⠏⠊⠉⠞⠗⠎⠀⠪⠀⠒⠧⠻⠎⠠⠼⠎⠀⠔⠭⠂⠀⣄⠯⠫⠒⠮⠥⠵⠀⠷⠁⠀⠃⠅⠂⣠⠀⠹⠐⠳⠀⡁⠇⠊⠉⠑⠀⣄⠘⠾⠏⠊⠉⠞⠗⠎⠀⠪⠀⠒⠧⠻⠎⠠⠼⠎⠦⣠
+Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”
 
-⡎⠀⠈⠩⠴⠘⠒⠬⠀⠔⠸⠦⠕⠺⠝⠀⠐⠜⠀⢆⠵⠺⠇⠵⠀⠈⠩⠉⠙⠂⠀⠿⠮⠓⠕⠞⠀⠐⠙⠀⠍⠙⠀⠸⠦⠘⠋⠀⠧⠀⠎⠇⠏⠽⠀⠯⠌⠥⠏⠊⠙⡰⠂⠀⠘⠫⠮⠏⠇⠂⠎⠗⠀⠷⠍⠅⠬⠀⠁⠀⠙⠁⠊⠎⠽⠤⠡⠁⠔⠀⠺⠙⠆⠺⠹⠀⠮⠞⠗⠳⠘⠀⠷⠛⠞⠬⠀⠈⠥⠯⠏⠊⠉⠅⠬⠀⠮⠙⠁⠊⠎⠿⠂⠀⠈⠫⠎⠙⠢⠸⠀⠁⠀⡱⠊⠞⠑⠀⡗⠁⠃⠃⠊⠞⠀⠾⠏⠔⠅⠀⠑⠽⠱⠀⠗⠁⠝⠀⠸⠩⠀⠼⠀⠸⠦⠲
+⡁⠇⠊⠉⠑⠴⠃⠛⠬⠖⠛⠞⠀⠧⠀⠞⠊⠗⠫⠀⠷⠎⠊⠾⠬⠀⠼⠀⠸⠦⠎⠊⠌⠻⠀⠕⠮⠃⠁⠝⠅⠂⠀⠯⠷⠈⠓⠸⠝⠖⠙⠒⠀⠈⠕⠪⠀⠞⠺⠊⠉⠑⠀⠈⠩⠸⠓⠏⠑⠑⠏⠫⠀⠔⠖⠮⠃⠅⠀⠸⠦⠎⠊⠌⠻⠴⠗⠙⠬⠂⠀⠃⠀⠭⠀⠸⠓⠈⠝⠏⠊⠉⠞⠗⠎⠀⠪⠀⠒⠧⠻⠎⠠⠼⠎⠀⠔⠭⠂⠀⣆⠯⠫⠒⠮⠥⠵⠀⠷⠁⠀⠃⠅⠂⣰⠀⠹⠐⠳⠀⡁⠇⠊⠉⠑⠀⣆⠘⠾⠏⠊⠉⠞⠗⠎⠀⠪⠀⠒⠧⠻⠎⠠⠼⠎⠦⣰
 
-⡐⠮⠴⠸⠝⠀⠎⠀⡧⡑⡗⡽⠀⠪⠍⠜⠅⠁⠘⠀⠔⠀⠞⠆⠀⠝⠪⠀⠙⠙⠀⡁⠇⠊⠉⠑⠀⠹⠅⠀⠭⠀⠎⠀⡧⡑⡗⡽⠀⠍⠡⠀⠳⠷⠮⠺⠁⠽⠖⠘⠓⠀⠮⡗⠁⠃⠃⠊⠞⠀⠎⠁⠽⠖⠭⠋⠂⠀⣄⡕⠓⠀⠙⠂⠗⠖⠀⡕⠓⠀⠙⠂⠗⠖⠀⡊⠀⠩⠆⠇⠾⠖⣠⠀⢆⠈⠫⠈⠩⠹⠐⠳⠀⠭⠀⠐⠧⠀⠁⠋⠺⠎⠂⠀⠭⠀⠸⠷⠫⠖⠸⠦⠞⠀⠈⠩⠐⠳⠖⠓⠀⠺⠕⠝⠙⠻⠫⠀⠄⠹⠂⠀⠃⠀⠄⠮⠐⠞⠀⠭⠀⠸⠁⠎⠍⠫⠀⠟⠀⠝⠠⠗⠁⠇⡰⠆⠀⠃⠀⠈⠫⠮⡗⠁⠃⠃⠊⠞⠀⠈⠁⠰⠇⠸⠀⠠⠠⠞⠅⠀⠁⠀⠺⠡⠀⠳⠷⠭⠎⠀⠺⠁⠊⠌⠉⠕⠁⠞⠤⠏⠕⠉⠅⠑⠞⠠⠄⠂⠀⠯⠇⠅⠫⠀⠄⠭⠂⠀⠯⠈⠮⠓⠿⠗⠊⠫⠀⠕⠂⠀⡁⠇⠊⠉⠑⠀⠌⠜⠞⠫⠖⠸⠦⠋⠑⠑⠞⠂⠀⠿⠭⠀⠋⠇⠁⠩⠫⠀⠁⠉⠗⠀⠸⠦⠐⠜⠀⠞⠀⠈⠩⠸⠓⠝⠐⠑⠀⠆⠋⠀⠎⠑⠢⠀⠁⠀⠗⠁⠃⠃⠊⠞⠀⠾⠑⠊⠀⠁⠀⠺⠁⠊⠌⠉⠕⠁⠞⠤⠏⠕⠉⠅⠑⠞⠂⠀⠪⠀⠁⠀⠺⠡⠖⠈⠞⠀⠳⠷⠭⠂⠀⠯⠃⠿⠝⠬⠀⠾⠉⠿⠊⠕⠎⠰⠽⠂⠀⠈⠩⠗⠁⠝⠀⠁⠉⠗⠀⠮⠋⠊⠑⠇⠙⠀⠁⠋⠀⠭⠂⠀⠯⠐⠿⠾⠸⠴⠚⠀⠔⠐⠞⠖⠎⠑⠑⠀⠭⠀⠏⠕⠏⠀⠸⠲⠀⠁⠀⠸⠚⠀⠗⠁⠃⠃⠊⠞⠤⠓⠕⠇⠑⠀⠐⠥⠀⠮⠓⠫⠛⠑⠲
+So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.
+
+⡎⠀⠈⠩⠴⠘⠒⠬⠀⠔⠸⠦⠕⠺⠝⠀⠐⠜⠀⢆⠵⠺⠇⠵⠈⠩⠉⠙⠂⠀⠿⠮⠓⠕⠞⠀⠐⠙⠀⠍⠙⠀⠸⠦⠘⠋⠀⠧⠀⠎⠇⠏⠽⠀⠯⠌⠥⠏⠊⠙⡰⠂⠀⠘⠫⠮⠏⠇⠂⠎⠗⠀⠷⠍⠅⠬⠀⠁⠀⠙⠁⠊⠎⠽⠤⠡⠁⠔⠀⠺⠙⠆⠺⠹⠀⠮⠞⠗⠳⠘⠀⠷⠛⠞⠬⠀⠈⠥⠯⠏⠊⠉⠅⠬⠀⠮⠙⠁⠊⠎⠿⠂⠀⠈⠫⠎⠙⠢⠸⠀⠁⠀⡱⠊⠞⠑⠀⡗⠁⠃⠃⠊⠞⠀⠾⠏⠔⠅⠀⠑⠽⠱⠀⠗⠁⠝⠀⠸⠩⠀⠼⠀⠸⠦⠲
+
+There was nothing so *very* remarkable in that; nor did Alice think it so *very* much out of the way to hear the Rabbit say to itself, “Oh dear! Oh dear! I shall be late!” (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually *took a watch out of its waistcoat-pocket*, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.
+
+⡐⠮⠴⠸⠝⠀⠎⠀⢸⠧⠀⠪⠍⠜⠅⠁⠘⠀⠔⠀⠞⠆⠀⠝⠪⠀⠙⠙⠀⡁⠇⠊⠉⠑⠀⠹⠅⠀⠭⠀⠎⠀⢸⠧⠀⠍⠡⠀⠳⠷⠮⠺⠁⠽⠖⠘⠓⠀⠮⡗⠁⠃⠃⠊⠞⠀⠎⠁⠽⠖⠭⠋⠂⠀⣆⡕⠓⠀⠙⠂⠗⠖⠀⡕⠓⠀⠙⠂⠗⠖⠀⡊⠀⠩⠆⠇⠾⠖⣰⠀⢆⠈⠫⠈⠩⠹⠐⠳⠀⠭⠀⠐⠧⠀⠁⠋⠺⠎⠂⠀⠭⠀⠸⠷⠫⠖⠸⠦⠞⠀⠈⠩⠐⠳⠖⠓⠀⠺⠕⠝⠙⠻⠫⠀⠄⠹⠂⠀⠃⠀⠄⠮⠐⠞⠀⠭⠀⠸⠁⠎⠍⠫⠀⠟⠀⠝⠠⠗⠇⡰⠆⠀⠃⠀⠈⠫⠮⡗⠁⠃⠃⠊⠞⠀⠈⠁⠰⠇⠸⠀⠞⠅⠀⢸⢸⠁⠀⠺⠡⠀⠳⠷⠭⠎⠀⠺⠁⠊⠌⠉⠕⠁⠞⠤⠏⠕⠉⠅⠑⠞⠂⠀⠁⠝⢸⠙⠀⠇⠅⠫⠀⠄⠭⠂⠀⠯⠈⠮⠓⠿⠗⠊⠫⠀⠕⠂⠀⡁⠇⠊⠉⠑⠀⠌⠜⠞⠫⠖⠸⠦⠋⠑⠑⠞⠂⠀⠿⠭⠀⠋⠇⠁⠩⠫⠀⠁⠉⠗⠀⠸⠦⠐⠜⠀⠞⠀⠈⠩⠸⠓⠝⠐⠑⠀⠆⠋⠀⠎⠑⠢⠀⠁⠀⠗⠁⠃⠃⠊⠞⠀⠾⠑⠊⠀⠁⠀⠺⠁⠊⠌⠉⠕⠁⠞⠤⠏⠕⠉⠅⠑⠞⠂⠀⠪⠁⠀⠺⠡⠖⠈⠞⠀⠳⠷⠭⠂⠀⠯⠃⠿⠝⠬⠀⠾⠉⠿⠊⠕⠎⠰⠽⠂⠀⠈⠩⠗⠁⠝⠀⠁⠉⠗⠀⠮⠋⠊⠑⠇⠙⠀⠁⠋⠀⠭⠂⠀⠯⠐⠿⠾⠸⠴⠚⠀⠔⠐⠞⠖⠎⠑⠑⠀⠭⠀⠏⠕⠏⠀⠸⠲⠀⠁⠀⠸⠚⠀⠗⠁⠃⠃⠊⠞⠤⠓⠕⠇⠑⠀⠐⠥⠀⠮⠓⠫⠛⠑⠲
+
+In another moment down went Alice after it, never once considering how in the world she was to get out again.
 
 ⡔⠀⠘⠂⠍⠕⠰⠞⠀⠸⠲⠀⠐⠻⡁⠇⠊⠉⠑⠀⠁⠋⠀⠭⠂⠀⠝⠐⠑⠀⠈⠕⠘⠒⠬⠀⠈⠬⠔⠮⠸⠺⠀⠈⠩⠴⠖⠛⠞⠀⠳⠀⠁⠛⠲
 
+The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well.
+
 ⡮⠗⠁⠃⠃⠊⠞⠤⠓⠕⠇⠑⠀⠐⠻⠐⠌⠀⠕⠀⠇⠀⠁⠀⠞⠬⠝⠑⠇⠀⠿⠐⠎⠺⠁⠽⠂⠀⠯⠈⠮⠙⠊⠯⠫⠀⠎⠙⠢⠸⠀⠸⠲⠂⠀⠎⠀⠎⠙⠢⠸⠀⠞⠀⡁⠇⠊⠉⠑⠀⠸⠓⠝⠀⠁⠀⠍⠕⠰⠞⠖⠹⠅⠀⠘⠳⠌⠏⠬⠀⠓⠻⠋⠀⠆⠋⠀⠈⠩⠸⠖⠀⠓⠻⠋⠀⠋⠁⠿⠬⠀⠸⠲⠀⠁⠀⠧⠀⠙⠑⠑⠏⠀⠺⠇⠲
 
-⡑⠊⠀⠮⠺⠇⠴⠧⠀⠙⠑⠑⠏⠂⠀⠪⠀⠈⠩⠋⠑⠿⠀⠧⠀⠎⠇⠕⠺⠸⠂⠀⠿⠈⠩⠸⠓⠏⠇⠢⠰⠀⠷⠐⠞⠀⠵⠀⠈⠩⠐⠻⠸⠲⠖⠇⠅⠀⠘⠳⠸⠦⠯⠖⠺⠕⠝⠙⠻⠀⠫⠴⠈⠛⠖⠈⠢⠀⠝⠭⠲⠀⡋⠌⠂⠀⠈⠩⠞⠗⠊⠫⠖⠇⠅⠀⠸⠲⠀⠯⠍⠅⠀⠳⠀⠫⠀⠈⠩⠴⠉⠍⠬⠀⠞⠕⠂⠀⠃⠀⠭⠴⠸⠞⠙⠜⠅⠖⠎⠑⠑⠀⠸⠯⠆⠀⠈⠮⠈⠩⠇⠅⠫⠀⠄⠮⠎⠊⠙⠱⠀⠷⠮⠺⠇⠂⠀⠯⠝⠞⠉⠫⠀⠞⠀⠈⠣⠶⠋⠊⠿⠫⠀⠾⠉⠥⠏⠃⠕⠜⠙⠎⠀⠯⠃⠅⠤⠩⠑⠇⠧⠱⠆⠀⠐⠓⠯⠐⠮⠈⠩⠎⠁⠺⠀⠍⠁⠏⠎⠀⠯⠏⠊⠉⠞⠗⠎⠀⠓⠬⠛⠀⠘⠥⠏⠑⠛⠎⠲⠀⡈⠩⠞⠅⠀⠸⠲⠀⠁⠀⠚⠜⠀⠋⠀⠐⠕⠷⠮⠩⠑⠇⠧⠱⠀⠵⠀⠈⠩⠏⠁⠮⠫⠆⠀⠭⠴⠇⠁⠃⠑⠿⠫⠀⣄⠠⠠⠕⠈⠗⠀⠍⠜⠍⠁⠇⠁⠙⠑⠠⠄⣠⠂⠀⠃⠖⠸⠦⠛⠗⠞⠀⠲⠁⠯⠞⠰⠞⠀⠭⠴⠑⠍⠏⠰⠒⠀⠈⠩⠙⠙⠝⠀⠇⠖⠙⠗⠕⠏⠀⠮⠚⠜⠀⠿⠘⠖⠀⠷⠅⠊⠿⠬⠀⠎⠃⠙⠂⠀⠎⠀⠍⠛⠫⠖⠏⠀⠭⠀⠔⠖⠐⠕⠷⠮⠉⠥⠏⠃⠕⠜⠙⠎⠀⠵⠀⠈⠩⠋⠑⠿⠀⠏⠌⠀⠭⠲
+Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next. First, she tried to look down and make out what she was coming to, but it was too dark to see anything; then she looked at the sides of the well, and noticed that they were filled with cupboards and book-shelves; here and there she saw maps and pictures hung upon pegs. She took down a jar from one of the shelves as she passed; it was labelled “ORANGE MARMALADE”, but to her great disappointment it was empty: she did not like to drop the jar for fear of killing somebody underneath, so managed to put it into one of the cupboards as she fell past it.
 
-⣄⡺⠇⠖⣠⠀⠹⠐⠳⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⣄⠁⠋⠀⠎⠡⠀⠁⠀⠋⠁⠿⠀⠵⠹⠂⠀⡊⠀⠩⠀⠹⠅⠀⠸⠝⠷⠞⠥⠍⠘⠬⠀⠸⠲⠀⠌⠁⠊⠗⠎⠖⠀⡈⠬⠃⠗⠁⠧⠑⠀⠈⠣⠄⠇⠇⠀⠸⠁⠹⠅⠀⠜⠀⠄⠓⠍⠖⠀⡐⠫⠂⠀⡊⠀⠺⠙⠄⠀⠎⠁⠽⠀⠸⠯⠘⠳⠭⠂⠀⠸⠢⠈⠊⡊⠀⠋⠑⠿⠀⠋⠋⠀⠮⠞⠕⠏⠀⠷⠮⠓⠳⠵⠖⣠⠀⢆⡱⠴⠧⠀⠇⠸⠀⠞⠗⠲⡰
+⡑⠊⠀⠮⠺⠇⠴⠧⠀⠙⠑⠑⠏⠂⠀⠪⠀⠈⠩⠋⠑⠿⠀⠧⠀⠎⠇⠕⠺⠸⠂⠀⠿⠈⠩⠸⠓⠏⠇⠢⠰⠀⠷⠐⠞⠀⠵⠈⠩⠐⠻⠸⠲⠖⠇⠅⠀⠘⠳⠸⠦⠯⠖⠺⠕⠝⠙⠻⠀⠫⠴⠈⠛⠖⠈⠢⠀⠝⠭⠲⠀⡋⠌⠂⠀⠈⠩⠞⠗⠊⠫⠖⠇⠅⠀⠸⠲⠀⠯⠍⠅⠀⠳⠀⠫⠀⠈⠩⠴⠉⠍⠬⠀⠞⠕⠂⠀⠃⠀⠭⠴⠸⠞⠙⠜⠅⠖⠎⠑⠑⠀⠸⠯⠆⠀⠈⠮⠈⠩⠇⠅⠫⠀⠄⠮⠎⠊⠙⠱⠀⠷⠮⠺⠇⠂⠀⠯⠝⠞⠉⠫⠀⠞⠀⠈⠣⠶⠋⠊⠿⠫⠀⠾⠉⠥⠏⠃⠕⠜⠙⠎⠀⠯⠃⠅⠤⠩⠑⠇⠧⠱⠆⠀⠐⠓⠯⠐⠮⠈⠩⠎⠁⠺⠀⠍⠁⠏⠎⠀⠯⠏⠊⠉⠞⠗⠎⠀⠓⠬⠛⠀⠘⠥⠏⠑⠛⠎⠲⠀⡈⠩⠞⠅⠀⠸⠲⠀⠁⠀⠚⠜⠀⠋⠀⠐⠕⠷⠮⠩⠑⠇⠧⠱⠀⠵⠈⠩⠏⠁⠮⠫⠆⠀⠭⠴⠇⠁⠃⠑⠿⠫⠀⣆⠠⠠⠕⠈⠗⠀⠍⠜⠍⠁⠇⠁⠙⠑⠠⠄⣰⠂⠀⠃⠖⠸⠦⠛⠗⠞⠀⠲⠁⠯⠞⠰⠞⠀⠭⠴⠑⠍⠏⠰⠒⠀⠈⠩⠙⠙⠝⠀⠇⠖⠙⠗⠕⠏⠀⠮⠚⠜⠀⠿⠘⠖⠀⠷⠅⠊⠿⠬⠀⠎⠃⠙⠀⠐⠥⠝⠂⠹⠂⠀⠎⠀⠍⠛⠫⠖⠏⠀⠭⠀⠔⠖⠐⠕⠷⠮⠉⠥⠏⠃⠕⠜⠙⠎⠀⠵⠈⠩⠋⠑⠿⠀⠏⠌⠀⠭⠲
 
-⡸⠲⠂⠀⠸⠲⠂⠀⠸⠲⠲⠀⡺⠙⠀⠮⠋⠁⠿⠀⡝⡑⡧⡑⡗⠀⠐⠤⠖⠂⠢⠙⠖⠀⣄⡊⠀⠺⠕⠝⠙⠻⠀⠈⠬⠸⠍⠍⠊⠇⠱⠀⡊⠄⠧⠀⠋⠁⠿⠢⠀⠼⠀⠹⠀⠐⠞⠦⣠⠀⠈⠩⠎⠙⠀⠁⠇⠳⠙⠲⠀⣄⡊⠀⠍⠌⠆⠛⠞⠬⠀⠎⠐⠱⠀⠝⠗⠀⠮⠉⠢⠞⠗⠑⠀⠷⠮⠑⠜⠹⠲⠀⡇⠞⠀⠜⠀⠎⠑⠑⠒⠀⠞⠀⠺⠙⠆⠋⠳⠗⠀⠹⠳⠎⠯⠀⠍⠊⠇⠱⠀⠸⠲⠂⠀⡊⠀⠹⠅⠤⠤⣠⠀⢆⠿⠂⠀⠽⠀⠎⠑⠑⠂⠀⡁⠇⠊⠉⠑⠀⠸⠓⠇⠝⠞⠀⠸⠵⠹⠬⠎⠀⠷⠹⠀⠎⠪⠞⠀⠔⠸⠦⠐⠇⠕⠝⠎⠀⠔⠮⠎⠡⠕⠕⠇⠗⠍⠂⠀⠯⠸⠹⠹⠴⠝⠀⠁⠀⡧⡑⡗⡽⠀⠛⠙⠀⠕⠯⠪⠞⠬⠰⠽⠀⠿⠩⠕⠺⠬⠀⠋⠋⠀⠸⠦⠐⠅⠂⠀⠵⠀⠐⠮⠴⠈⠝⠐⠕⠖⠇⠊⠌⠢⠖⠸⠦⠂⠀⠌⠀⠭⠴⠛⠙⠀⠈⠼⠉⠖⠎⠁⠽⠀⠭⠀⠐⠧⡰⠀⣄⠤⠤⠽⠱⠂⠀⠞⠄⠎⠀⠘⠳⠮⠐⠗⠀⠲⠞⠨⠑⠤⠤⠃⠀⠈⠮⡊⠀⠺⠕⠝⠙⠻⠀⠫⠀⡇⠁⠞⠊⠞⠥⠙⠑⠀⠪⠀⡇⠛⠊⠞⠥⠙⠑⠀⡊⠄⠧⠀⠛⠕⠞⠀⠞⠕⠦⣠⠀⢆⡁⠇⠊⠉⠑⠀⠸⠓⠈⠝⠘⠊⠀⠫⠀⡇⠁⠞⠊⠞⠥⠙⠑⠀⠺⠁⠎⠂⠀⠪⠀⡇⠛⠊⠞⠥⠙⠑⠀⠑⠊⠂⠀⠃⠀⠹⠐⠳⠀⠈⠣⠶⠝⠉⠀⠛⠗⠯⠀⠘⠺⠎⠖⠎⠁⠽⠲⡰
+“Well!” thought Alice to herself, “after such a fall as this, I shall think nothing of tumbling down stairs! How brave they’ll all think me at home! Why, I wouldn’t say anything about it, even if I fell off the top of the house!” (Which was very likely true.)
 
-⡘⠼⠸⠀⠈⠩⠘⠛⠁⠛⠲⠀⣄⡊⠀⠺⠕⠝⠙⠻⠀⠈⠊⡊⠀⠩⠀⠋⠁⠿⠀⠐⠗⠀⡞⡓⡗⡕⡥⡛⡓⠀⠮⠑⠜⠹⠖⠀⡈⠬⠋⠬⠝⠽⠀⠭⠄⠇⠇⠀⠎⠍⠖⠐⠤⠳⠀⠐⠁⠮⠏⠏⠇⠀⠞⠀⠺⠇⠅⠀⠾⠸⠮⠓⠙⠎⠀⠸⠲⠺⠖⠀⡮⡁⠝⠞⠊⠏⠁⠹⠿⠂⠀⡊⠀⠹⠅⠤⠤⣠⠀⢆⠈⠩⠴⠗⠀⠛⠇⠁⠙⠀⠐⠮⡺⡁⡎⠀⠈⠝⠐⠕⠀⠇⠊⠌⠢⠬⠂⠀⠹⠀⠐⠞⠂⠀⠵⠭⠙⠙⠄⠀⠎⠨⠙⠀⠄⠸⠁⠮⠐⠗⠀⠘⠺⡰⠀⣄⠤⠤⠃⠀⡊⠀⠩⠀⠓⠖⠐⠵⠀⠣⠀⠫⠮⠐⠝⠀⠷⠮⠉⠨⠞⠗⠽⠀⠊⠎⠂⠀⠽⠀⠅⠲⠀⡏⠇⠂⠵⠂⠀⡍⠁⠄⠁⠍⠂⠀⠒⠹⠀⡝⠺⠀⡵⠂⠇⠯⠀⠪⠀⡁⠥⠌⠗⠁⠇⠠⠦⣠⠀⢆⠯⠈⠩⠞⠗⠊⠫⠖⠉⠿⠞⠎⠑⠽⠀⠵⠀⠈⠩⠣⠅⠤⠤⠋⠝⠉⠽⠀⡉⡥⡗⡞⡎⡑⡽⡊⡝⡛⠀⠵⠀⠽⠄⠗⠀⠋⠁⠿⠬⠀⠐⠹⠮⠁⠊⠗⠖⠀⡙⠀⠽⠀⠹⠅⠀⠽⠀⠉⠙⠀⠍⠛⠀⠭⠦⡰⠀⣄⡯⠫⠀⠂⠊⠛⠝⠪⠝⠞⠀⠇⠇⠀⠛⠊⠗⠇⠀⠈⠩⠄⠇⠇⠀⠹⠅⠀⠜⠀⠿⠐⠵⠬⠖⠀⡈⠝⠂⠀⠭⠄⠇⠇⠀⠝⠐⠑⠀⠙⠖⠐⠵⠒⠀⠏⠻⠓⠀⡊⠀⠩⠀⠎⠑⠑⠀⠭⠀⠸⠴⠀⠈⠥⠎⠐⠱⠲⣠
+⣆⡺⠇⠖⣰⠀⠹⠐⠳⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⣆⠁⠋⠀⠎⠡⠀⠁⠀⠋⠁⠿⠀⠵⠹⠂⠀⡊⠀⠩⠀⠹⠅⠀⠸⠝⠷⠞⠥⠍⠘⠬⠀⠸⠲⠀⠌⠁⠊⠗⠎⠖⠀⡈⠬⠃⠗⠁⠧⠑⠀⠈⠣⠄⠿⠀⠸⠁⠹⠅⠀⠜⠀⠄⠓⠍⠖⠀⡐⠫⠂⠀⡊⠀⠺⠙⠄⠀⠎⠁⠽⠀⠸⠯⠘⠳⠭⠂⠀⠸⠢⠈⠊⡊⠀⠋⠑⠿⠀⠋⠋⠀⠮⠞⠕⠏⠀⠷⠮⠓⠳⠵⠖⣰⠀⢆⡱⠴⠧⠀⠇⠸⠀⠞⠗⠲⡰
 
-⡸⠲⠂⠀⠸⠲⠂⠀⠸⠲⠲⠀⡐⠮⠴⠸⠝⠈⠑⠖⠙⠂⠀⠎⠀⡁⠇⠊⠉⠑⠀⠎⠝⠀⠘⠛⠞⠇⠅⠬⠀⠁⠛⠲⠀⣄⡙⠔⠁⠓⠄⠇⠇⠀⠍⠊⠮⠀⠜⠀⠧⠀⠍⠡⠀⠞⠕⠤⠝⠣⠞⠂⠀⡊⠀⠩⠙⠀⠹⠅⠖⣠⠀⢆⡙⠔⠁⠓⠴⠮⠉⠁⠞⠲⡰⠀⣄⡊⠀⠓⠏⠀⠈⠣⠄⠇⠇⠀⠪⠍⠍⠀⠸⠦⠎⠁⠥⠉⠻⠀⠷⠍⠊⠇⠅⠀⠄⠞⠑⠁⠤⠐⠞⠲⠀⡙⠔⠁⠓⠀⠸⠜⠙⠂⠗⠖⠀⡊⠀⠺⠊⠩⠀⠽⠶⠸⠲⠀⠐⠓⠾⠜⠖⠀⡐⠮⠲⠈⠝⠍⠊⠉⠑⠀⠔⠮⠁⠊⠗⠂⠀⡊⠄⠍⠀⠁⠋⠗⠁⠊⠙⠂⠀⠃⠀⠽⠀⠈⠜⠉⠁⠞⠡⠀⠁⠀⠃⠁⠞⠂⠀⠯⠞⠄⠎⠀⠧⠀⠇⠀⠁⠀⠍⠳⠵⠂⠀⠽⠀⠅⠲⠀⡃⠀⠙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠂⠀⡊⠀⠺⠕⠝⠙⠻⠦⣠⠀⡯⠐⠓⡁⠇⠊⠉⠑⠀⠘⠛⠖⠛⠞⠀⠗⠀⠎⠇⠏⠽⠂⠀⠯⠐⠻⠕⠀⠎⠁⠽⠬⠖⠓⠻⠋⠂⠀⠔⠁⠀⠙⠗⠂⠍⠽⠀⠎⠪⠞⠀⠷⠺⠁⠽⠂⠀⣄⡙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠦⠀⡙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠦⣠⠀⠯⠎⠞⠎⠂⠀⣄⡙⠀⠃⠁⠞⠎⠀⠑⠁⠞⠀⠉⠁⠞⠎⠦⣠⠀⠿⠂⠀⠽⠀⠎⠑⠑⠂⠀⠵⠀⠈⠩⠉⠙⠄⠀⠈⠻⠀⠑⠊⠀⠐⠟⠂⠀⠭⠙⠙⠄⠀⠍⠡⠀⠍⠁⠾⠻⠀⠱⠀⠺⠁⠽⠀⠈⠩⠏⠀⠭⠲⠀⡈⠩⠘⠋⠞⠀⠞⠀⠈⠩⠴⠙⠕⠵⠬⠀⠋⠋⠂⠀⠯⠸⠓⠚⠀⠘⠶⠖⠙⠗⠂⠍⠀⠞⠀⠈⠩⠴⠺⠇⠅⠬⠀⠓⠯⠀⠔⠀⠓⠯⠀⠾⡙⠔⠁⠓⠂⠀⠯⠎⠁⠽⠬⠖⠸⠦⠧⠀⠑⠜⠝⠑⠌⠸⠂⠀⣄⡬⠂⠀⡙⠔⠁⠓⠂⠀⠞⠇⠀⠜⠮⠞⠗⠹⠒⠀⠙⠙⠀⠽⠀⠐⠑⠀⠑⠁⠞⠀⠁⠀⠃⠁⠞⠦⣠⠀⠈⠫⠎⠙⠢⠸⠂⠀⠹⠥⠍⠏⠖⠀⠹⠥⠍⠏⠖⠀⠸⠲⠀⠈⠩⠸⠤⠘⠥⠁⠀⠓⠂⠏⠀⠷⠌⠊⠉⠅⠎⠀⠯⠙⠗⠽⠀⠘⠧⠎⠂⠀⠯⠮⠋⠁⠿⠴⠐⠧⠲
+Down, down, down. Would the fall *never* come to an end? “I wonder how many miles I’ve fallen by this time?” she said aloud. “I must be getting somewhere near the centre of the earth. Let me see: that would be four thousand miles down, I think—” (for, you see, Alice had learnt several things of this sort in her lessons in the schoolroom, and though this was not a *very* good opportunity for showing off her knowledge, as there was no one to listen to her, still it was good practice to say it over) “—yes, that’s about the right distance—but then I wonder what Latitude or Longitude I’ve got to?” (Alice had no idea what Latitude was, or Longitude either, but thought they were nice grand words to say.)
 
-⡁⠇⠊⠉⠑⠴⠝⠀⠁⠀⠃⠊⠞⠀⠓⠿⠞⠂⠀⠯⠈⠩⠚⠥⠍⠏⠫⠀⠈⠥⠕⠖⠸⠦⠋⠑⠑⠞⠀⠔⠁⠀⠍⠕⠰⠞⠒⠀⠈⠩⠇⠅⠫⠀⠈⠥⠂⠀⠃⠀⠭⠴⠸⠁⠙⠜⠅⠀⠐⠧⠓⠙⠆⠀⠆⠋⠀⠸⠦⠴⠘⠂⠇⠛⠀⠏⠁⠮⠚⠂⠀⠯⠮⡱⠊⠞⠑⠀⡗⠁⠃⠃⠊⠞⠴⠌⠀⠔⠀⠐⠣⠂⠀⠓⠿⠗⠽⠬⠀⠸⠲⠀⠭⠲⠀⡐⠮⠴⠝⠀⠁⠀⠍⠕⠰⠞⠖⠆⠇⠕⠌⠒⠀⠸⠻⠀⠐⠻⡁⠇⠊⠉⠑⠀⠇⠮⠺⠔⠙⠂⠀⠯⠴⠚⠀⠔⠐⠞⠖⠘⠓⠀⠭⠀⠎⠁⠽⠂⠀⠵⠭⠀⠞⠿⠝⠫⠀⠁⠀⠉⠪⠝⠻⠂⠀⣄⡕⠓⠀⠸⠜⠑⠜⠎⠀⠯⠱⠊⠎⠅⠻⠎⠂⠀⠈⠬⠇⠾⠀⠭⠄⠎⠀⠛⠞⠬⠖⣠⠀⡈⠩⠴⠸⠩⠀⠆⠓⠀⠭⠀⠈⠫⠈⠩⠞⠿⠝⠫⠀⠮⠉⠪⠝⠻⠂⠀⠃⠮⡗⠁⠃⠃⠊⠞⠴⠈⠝⠇⠛⠻⠖⠆⠎⠑⠢⠒⠀⠈⠩⠸⠖⠀⠓⠻⠋⠀⠔⠁⠀⠇⠛⠂⠀⠇⠕⠺⠀⠓⠁⠿⠂⠀⠱⠴⠇⠊⠞⠀⠈⠥⠼⠀⠁⠀⠗⠕⠺⠀⠷⠇⠁⠍⠏⠎⠀⠓⠁⠝⠛⠬⠀⠋⠮⠗⠕⠕⠋⠲
+⡸⠲⠂⠀⠸⠲⠂⠀⠸⠲⠲⠀⡺⠙⠀⠮⠋⠁⠿⠀⢸⠝⠐⠑⠀⠐⠤⠖⠂⠢⠙⠦⠀⣆⡊⠀⠺⠕⠝⠙⠻⠀⠈⠬⠸⠍⠍⠊⠇⠱⠀⡊⠄⠧⠀⠋⠁⠿⠢⠀⠼⠀⠹⠀⠐⠞⠦⣰⠀⠈⠩⠎⠙⠀⠁⠇⠳⠙⠲⠀⣆⡊⠀⠍⠌⠆⠛⠞⠬⠀⠎⠐⠱⠀⠝⠗⠀⠮⠉⠢⠞⠗⠑⠀⠷⠮⠑⠜⠹⠲⠀⡇⠞⠀⠜⠀⠎⠑⠑⠒⠀⠞⠀⠺⠙⠆⠋⠳⠗⠀⠹⠳⠎⠯⠀⠍⠊⠇⠱⠀⠸⠲⠂⠀⡊⠀⠹⠅⠤⠤⣰⠀⢆⠿⠂⠀⠽⠀⠎⠑⠑⠂⠀⡁⠇⠊⠉⠑⠀⠸⠓⠇⠝⠞⠀⠸⠵⠹⠬⠎⠀⠷⠹⠀⠎⠪⠞⠀⠔⠸⠦⠐⠇⠕⠝⠎⠀⠔⠮⠎⠡⠕⠕⠇⠗⠍⠂⠀⠯⠸⠹⠹⠴⠝⠀⠁⠀⠧⠀⠛⠙⠀⠕⠏⢸⠏⠪⠞⢸⠬⠰⠽⠀⠿⠩⠕⠺⠬⠀⠋⠋⠀⠸⠦⠐⠅⠂⠀⠵⠀⠐⠮⠴⠈⠝⠐⠕⠖⠇⠊⠌⠢⠖⠸⠦⠂⠀⠌⠀⠭⠴⠛⠙⠀⠈⠼⠉⠖⠎⠁⠽⠀⠭⠀⠐⠧⡰⠀⣆⠤⠤⠽⠱⠂⠀⠞⠄⠎⠀⠘⠳⠮⠐⠗⠀⠲⠞⠨⠑⠤⠤⠃⠀⠈⠮⡊⠀⠺⠕⠝⠙⠻⠀⠫⠀⡇⠁⠞⠊⠞⠙⠀⠪⠀⡇⠛⠊⠞⠙⠀⡊⠄⠧⠀⠛⠕⠞⠀⠞⠕⠦⣰⠀⢆⡁⠇⠊⠉⠑⠀⠸⠓⠈⠝⠘⠊⠀⠫⠀⡇⠁⠞⠊⠞⠙⠀⠺⠁⠎⠂⠀⠪⠀⡇⠛⠊⠞⠙⠀⠑⠊⠂⠀⠃⠀⠹⠐⠳⠀⠈⠣⠶⠝⠉⠀⠛⠗⠯⠀⠘⠺⠎⠖⠎⠁⠽⠲⡰
+
+Presently she began again. “I wonder if I shall fall right *through* the earth! How funny it’ll seem to come out among the people that walk with their heads downward! The Antipathies, I think—” (she was rather glad there *was* no one listening, this time, as it didn’t sound at all the right word) “—but I shall have to ask them what the name of the country is, you know. Please, Ma’am, is this New Zealand or Australia?” (and she tried to curtsey as she spoke—fancy *curtseying* as you’re falling through the air! Do you think you could manage it?) “And what an ignorant little girl she’ll think me for asking! No, it’ll never do to ask: perhaps I shall see it written up somewhere.”
+
+⡘⠼⠸⠀⠈⠩⠘⠛⠁⠛⠲⠀⣆⡊⠀⠺⠕⠝⠙⠻⠀⠈⠊⡊⠀⠩⠀⠋⠁⠿⠀⠐⠗⠀⠹⢸⠗⠳⠣⠀⢸⠞⢸⠓⠑⠀⠑⠜⠹⠖⠀⡈⠬⠋⠬⠝⠽⠀⠭⠄⠿⠀⠎⠍⠖⠐⠤⠳⠀⠐⠁⠮⠏⠏⠇⠀⠞⠀⠺⠇⠅⠀⠾⠸⠮⠓⠙⠎⠀⠸⠲⠺⠖⠀⡮⡁⠝⠞⠊⠏⠁⠹⠿⠂⠀⡊⠀⠹⠅⠤⠤⣰⠀⢆⠈⠩⠴⠗⠀⠛⠇⠁⠙⠀⠐⠮⠴⠈⠝⠕⢸⠝⠑⠀⠇⠊⠌⠢⠬⠂⠀⠹⠀⠐⠞⠂⠀⠵⠭⠙⠙⠄⠀⠎⠨⠙⠀⠄⠸⠁⠮⠐⠗⠀⠘⠺⡰⠀⣆⠤⠤⠃⠀⡊⠀⠩⠀⠓⠖⠐⠵⠀⠣⠀⠫⠮⠐⠝⠀⠷⠮⠉⠨⠞⠗⠽⠀⠊⠎⠂⠀⠽⠀⠅⠲⠀⡏⠇⠂⠵⠂⠀⡍⠁⠄⠁⠍⠂⠀⠒⠹⠀⡝⠺⠀⡵⠂⠇⠯⠀⠪⠀⡡⠌⠗⠁⠇⠠⠦⣰⠀⢆⠯⠈⠩⠞⠗⠊⠫⠖⠉⠿⠞⠎⠑⠽⠀⠵⠈⠩⠣⠅⠤⠤⠋⠝⠉⠽⠀⠉⠿⠞⠎⠑⠽⠬⠀⠵⠽⠄⠗⠀⢸⠋⠁⠿⠬⠀⢸⠞⢸⠓⠗⠳⠣⠀⠮⠁⠊⠗⠖⠀⡙⠀⠽⠀⠹⠅⠀⠽⠀⠉⠙⠀⠍⠛⠀⠭⠦⡰⠀⣆⡯⠫⠀⠂⠊⠛⠝⠪⠝⠞⠀⠇⠇⠀⠛⠊⠗⠇⠀⠈⠩⠄⠿⠀⠹⠅⠀⠜⠀⠿⠐⠵⠬⠖⠀⡈⠝⠂⠀⠭⠄⠿⠀⠝⠐⠑⠀⠙⠖⠐⠵⠒⠀⠏⠻⠓⠀⡊⠀⠩⠀⠎⠑⠑⠀⠭⠀⠸⠴⠀⠈⠥⠎⠐⠱⠲⣰
+
+Down, down, down. There was nothing else to do, so Alice soon began talking again. “Dinah’ll miss me very much to-night, I should think!” (Dinah was the cat.) “I hope they’ll remember her saucer of milk at tea-time. Dinah my dear! I wish you were down here with me! There are no mice in the air, I’m afraid, but you might catch a bat, and that’s very like a mouse, you know. But do cats eat bats, I wonder?” And here Alice began to get rather sleepy, and went on saying to herself, in a dreamy sort of way, “Do cats eat bats? Do cats eat bats?” and sometimes, “Do bats eat cats?” for, you see, as she couldn’t answer either question, it didn’t much matter which way she put it. She felt that she was dozing off, and had just begun to dream that she was walking hand in hand with Dinah, and saying to her very earnestly, “Now, Dinah, tell me the truth: did you ever eat a bat?” when suddenly, thump! thump! down she came upon a heap of sticks and dry leaves, and the fall was over.
+
+⡸⠲⠂⠀⠸⠲⠂⠀⠸⠲⠲⠀⡐⠮⠴⠸⠝⠈⠑⠖⠙⠂⠀⠎⠀⡁⠇⠊⠉⠑⠀⠎⠝⠀⠘⠛⠞⠇⠅⠬⠀⠁⠛⠲⠀⣆⡙⠔⠁⠓⠄⠿⠀⠍⠊⠮⠀⠜⠀⠧⠀⠍⠡⠀⠞⠕⠤⠝⠣⠞⠂⠀⡊⠀⠩⠙⠀⠹⠅⠖⣰⠀⢆⡙⠔⠁⠓⠴⠮⠉⠁⠞⠲⡰⠀⣆⡊⠀⠓⠏⠀⠈⠣⠄⠿⠀⠪⠍⠍⠀⠸⠦⠎⠡⠉⠻⠀⠷⠍⠊⠇⠅⠀⠄⠞⠑⠁⠤⠐⠞⠲⠀⡙⠔⠁⠓⠀⠸⠜⠙⠂⠗⠖⠀⡊⠀⠺⠊⠩⠀⠽⠶⠸⠲⠀⠐⠓⠾⠜⠖⠀⡐⠮⠲⠈⠝⠍⠊⠉⠑⠀⠔⠮⠁⠊⠗⠂⠀⡊⠄⠍⠀⠁⠋⠗⠁⠊⠙⠂⠀⠃⠀⠽⠀⠈⠜⠉⠁⠞⠡⠀⠁⠀⠃⠁⠞⠂⠀⠯⠞⠄⠎⠀⠧⠀⠇⠀⠁⠀⠍⠳⠵⠂⠀⠽⠀⠅⠲⠀⡃⠀⠙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠂⠀⡊⠀⠺⠕⠝⠙⠻⠦⣰⠀⡯⠐⠓⡁⠇⠊⠉⠑⠀⠘⠛⠖⠛⠞⠀⠗⠀⠎⠇⠏⠽⠂⠀⠯⠐⠻⠕⠀⠎⠁⠽⠬⠖⠓⠻⠋⠂⠀⠔⠁⠀⠙⠗⠂⠍⠽⠀⠎⠪⠞⠀⠷⠺⠁⠽⠂⠀⣆⡙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠦⠀⡙⠀⠉⠁⠞⠎⠀⠑⠁⠞⠀⠃⠁⠞⠎⠦⣰⠀⠯⠎⠞⠎⠂⠀⣆⡙⠀⠃⠁⠞⠎⠀⠑⠁⠞⠀⠉⠁⠞⠎⠦⣰⠀⠿⠂⠀⠽⠀⠎⠑⠑⠂⠀⠵⠈⠩⠉⠙⠄⠀⠈⠻⠀⠑⠊⠀⠐⠟⠂⠀⠭⠙⠙⠄⠀⠍⠡⠀⠍⠁⠾⠻⠀⠱⠀⠺⠁⠽⠀⠈⠩⠏⠀⠭⠲⠀⡈⠩⠘⠋⠞⠀⠞⠀⠈⠩⠴⠙⠕⠵⠬⠀⠋⠋⠂⠀⠯⠸⠓⠚⠀⠘⠶⠖⠙⠗⠂⠍⠀⠞⠀⠈⠩⠴⠺⠇⠅⠬⠀⠓⠯⠀⠔⠀⠓⠯⠀⠾⡙⠔⠁⠓⠂⠀⠯⠎⠁⠽⠬⠖⠸⠦⠧⠀⠑⠜⠝⠑⠌⠸⠂⠀⣆⡬⠂⠀⡙⠔⠁⠓⠂⠀⠞⠇⠀⠜⠮⠞⠗⠹⠒⠀⠙⠙⠀⠽⠀⠐⠑⠀⠑⠁⠞⠀⠁⠀⠃⠁⠞⠦⣰⠀⠈⠫⠎⠙⠢⠸⠂⠀⠹⠥⠍⠏⠖⠀⠹⠥⠍⠏⠖⠀⠸⠲⠀⠈⠩⠸⠤⠘⠥⠁⠀⠓⠂⠏⠀⠷⠌⠊⠉⠅⠎⠀⠯⠙⠗⠽⠀⠘⠧⠎⠂⠀⠯⠮⠋⠁⠿⠴⠐⠧⠲
+
+Alice was not a bit hurt, and she jumped up on to her feet in a moment: she looked up, but it was all dark overhead; before her was another long passage, and the White Rabbit was still in sight, hurrying down it. There was not a moment to be lost: away went Alice like the wind, and was just in time to hear it say, as it turned a corner, “Oh my ears and whiskers, how late it’s getting!” She was close behind it when she turned the corner, but the Rabbit was no longer to be seen: she found herself in a long, low hall, which was lit up by a row of lamps hanging from the roof.
+
+⡁⠇⠊⠉⠑⠴⠝⠀⠁⠀⠃⠊⠞⠀⠓⠿⠞⠂⠀⠯⠈⠩⠚⠥⠍⠏⠫⠀⠈⠥⠕⠖⠸⠦⠋⠑⠑⠞⠀⠔⠁⠀⠍⠕⠰⠞⠒⠀⠈⠩⠇⠅⠫⠀⠈⠥⠂⠀⠃⠀⠭⠴⠸⠁⠙⠜⠅⠀⠐⠧⠓⠙⠆⠀⠆⠋⠀⠸⠦⠴⠘⠂⠇⠛⠀⠏⠁⠮⠚⠂⠀⠯⠮⡱⠊⠞⠑⠀⡗⠁⠃⠃⠊⠞⠴⠌⠀⠔⠀⠐⠣⠂⠀⠓⠿⠗⠽⠬⠀⠸⠲⠀⠭⠲⠀⡐⠮⠴⠝⠀⠁⠀⠍⠕⠰⠞⠖⠆⠇⠕⠌⠒⠀⠸⠻⠀⠐⠻⡁⠇⠊⠉⠑⠀⠇⠮⠺⠔⠙⠂⠀⠯⠴⠚⠀⠔⠐⠞⠖⠘⠓⠀⠭⠀⠎⠁⠽⠂⠀⠵⠭⠀⠞⠿⠝⠫⠀⠁⠀⠉⠪⠝⠻⠂⠀⣆⡕⠓⠀⠸⠜⠑⠜⠎⠀⠯⠱⠊⠎⠅⠻⠎⠂⠀⠈⠬⠇⠾⠀⠭⠄⠎⠀⠛⠞⠬⠖⣰⠀⡈⠩⠴⠸⠩⠀⠆⠓⠀⠭⠀⠈⠫⠈⠩⠞⠿⠝⠫⠀⠮⠉⠪⠝⠻⠂⠀⠃⠮⡗⠁⠃⠃⠊⠞⠴⠈⠝⠇⠛⠻⠖⠆⠎⠑⠢⠒⠀⠈⠩⠸⠖⠀⠓⠻⠋⠀⠔⠁⠀⠇⠛⠂⠀⠇⠕⠺⠀⠓⠁⠿⠂⠀⠱⠴⠇⠊⠞⠀⠈⠥⠼⠀⠁⠀⠗⠕⠺⠀⠷⠇⠁⠍⠏⠎⠀⠓⠁⠝⠛⠬⠀⠋⠮⠗⠕⠕⠋⠲
+
+There were doors all round the hall, but they were all locked; and when Alice had been all the way down one side and up the other, trying every door, she walked sadly down the middle, wondering how she was ever to get out again.
 
 ⡐⠮⠶⠙⠕⠪⠎⠀⠸⠁⠗⠨⠙⠀⠮⠓⠁⠿⠂⠀⠃⠀⠈⠣⠶⠸⠁⠇⠕⠉⠅⠫⠆⠀⠯⠈⠫⡁⠇⠊⠉⠑⠀⠸⠓⠸⠆⠸⠁⠮⠺⠁⠽⠀⠸⠲⠀⠐⠕⠀⠎⠊⠙⠑⠀⠯⠈⠥⠮⠘⠕⠂⠀⠞⠗⠽⠬⠀⠑⠀⠙⠕⠪⠂⠀⠈⠩⠺⠇⠅⠫⠀⠎⠁⠙⠸⠀⠸⠲⠀⠮⠍⠙⠇⠂⠀⠺⠕⠝⠙⠻⠬⠀⠈⠬⠈⠩⠴⠐⠑⠖⠛⠞⠀⠳⠀⠁⠛⠲
 
-⡎⠙⠢⠸⠀⠈⠩⠸⠤⠘⠥⠁⠀⠇⠇⠀⠹⠗⠑⠑⠤⠇⠑⠛⠛⠫⠀⠞⠁⠘⠂⠀⠸⠁⠍⠙⠀⠷⠎⠕⠇⠊⠙⠀⠛⠇⠁⠮⠆⠀⠐⠮⠴⠸⠝⠕⠀⠭⠀⠘⠭⠀⠁⠀⠞⠔⠽⠀⠛⠕⠇⠙⠢⠀⠅⠑⠽⠂⠀⠯⡁⠇⠊⠉⠑⠄⠎⠀⠋⠌⠀⠹⠐⠳⠴⠞⠭⠀⠈⠜⠀⠆⠇⠛⠖⠐⠕⠷⠮⠙⠕⠪⠎⠀⠷⠮⠓⠁⠿⠆⠀⠃⠂⠀⠁⠇⠁⠎⠖⠀⠑⠊⠀⠮⠇⠕⠉⠅⠎⠶⠸⠞⠸⠚⠂⠀⠪⠮⠅⠑⠽⠴⠸⠞⠎⠍⠁⠿⠂⠀⠃⠀⠄⠈⠯⠗⠾⠀⠭⠺⠙⠝⠀⠕⠏⠢⠀⠈⠯⠷⠣⠲⠀⡈⠬⠐⠑⠂⠀⠕⠮⠎⠉⠙⠀⠐⠞⠀⠗⠨⠙⠂⠀⠈⠩⠸⠤⠘⠥⠁⠀⠇⠕⠺⠀⠉⠿⠞⠁⠔⠀⠈⠩⠸⠓⠝⠀⠝⠞⠉⠫⠀⠆⠋⠂⠀⠯⠀⠆⠓⠀⠭⠴⠁⠀⠇⠇⠀⠙⠕⠪⠀⠘⠳⠋⠊⠋⠞⠑⠢⠀⠔⠡⠱⠀⠓⠣⠒⠀⠈⠩⠞⠗⠊⠫⠀⠮⠇⠇⠀⠛⠕⠇⠙⠢⠀⠅⠑⠽⠀⠔⠮⠇⠕⠉⠅⠂⠀⠯⠖⠸⠦⠛⠗⠞⠀⠙⠑⠇⠣⠞⠀⠭⠀⠋⠊⠾⠫⠖
+Suddenly she came upon a little three-legged table, all made of solid glass; there was nothing on it except a tiny golden key, and Alice’s first thought was that it might belong to one of the doors of the hall; but, alas! either the locks were too large, or the key was too small, but at any rate it would not open any of them. However, on the second time round, she came upon a low curtain she had not noticed before, and behind it was a little door about fifteen inches high: she tried the little golden key in the lock, and to her great delight it fitted!
 
-⡁⠇⠊⠉⠑⠀⠕⠏⠢⠫⠀⠮⠙⠕⠪⠀⠯⠸⠖⠀⠞⠭⠀⠇⠫⠀⠔⠖⠁⠀⠎⠍⠁⠿⠀⠏⠁⠮⠚⠂⠀⠝⠀⠍⠡⠀⠸⠚⠻⠀⠈⠹⠁⠀⠗⠁⠞⠤⠓⠕⠇⠑⠒⠀⠈⠩⠅⠝⠑⠇⠞⠀⠸⠲⠀⠯⠇⠅⠫⠀⠸⠂⠮⠏⠁⠮⠚⠀⠔⠖⠮⠸⠇⠇⠊⠑⠌⠀⠛⠜⠙⠢⠀⠽⠀⠐⠑⠀⠎⠁⠺⠲⠀⡈⠬⠈⠩⠇⠛⠫⠖⠛⠞⠀⠳⠷⠀⠞⠀⠙⠜⠅⠀⠓⠁⠿⠂⠀⠯⠺⠯⠻⠀⠘⠳⠐⠁⠘⠹⠃⠫⠎⠀⠷⠃⠐⠗⠀⠋⠇⠕⠺⠻⠎⠀⠯⠘⠹⠉⠕⠕⠇⠀⠋⠨⠞⠁⠔⠎⠂⠀⠃⠀⠈⠩⠉⠙⠝⠀⠸⠢⠛⠞⠀⠸⠦⠓⠙⠀⠐⠹⠮⠙⠕⠪⠺⠁⠽⠆⠀⣄⠯⠸⠢⠈⠊⠸⠜⠓⠙⠀⠺⠙⠀⠛⠀⠐⠹⠂⣠⠀⠹⠐⠳⠀⠏⠕⠪⠀⡁⠇⠊⠉⠑⠂⠀⣄⠭⠺⠙⠆⠷⠧⠀⠇⠇⠀⠥⠵⠀⠘⠾⠸⠜⠩⠳⠇⠙⠻⠎⠲⠀⡕⠓⠂⠀⠈⠬⡊⠀⠺⠊⠩⠀⡊⠀⠉⠙⠀⠩⠥⠞⠀⠈⠥⠇⠀⠁⠀⠞⠑⠇⠑⠎⠉⠕⠏⠑⠖⠀⡊⠀⠹⠅⠀⡊⠀⠉⠙⠂⠀⠈⠊⡊⠀⠸⠕⠸⠅⠈⠬⠖⠃⠛⠲⣠⠀⡿⠂⠀⠽⠀⠎⠑⠑⠂⠀⠎⠀⠸⠍⠳⠤⠷⠤⠮⠤⠺⠁⠽⠀⠹⠬⠎⠀⠸⠓⠈⠢⠫⠀⠇⠾⠸⠂⠀⠞⠀⡁⠇⠊⠉⠑⠀⠸⠓⠘⠶⠖⠹⠅⠀⠞⠀⠧⠀⠋⠺⠀⠹⠬⠎⠀⠔⠙⠶⠗⠇⠸⠀⠊⠍⠏⠎⠘⠲
+⡎⠙⠢⠸⠀⠈⠩⠸⠤⠘⠥⠁⠀⠇⠇⠀⠹⠗⠑⠑⠤⠇⠑⠛⠛⠫⠀⠞⠁⠘⠂⠀⠸⠁⠍⠙⠀⠷⠎⠕⠇⠊⠙⠀⠛⠇⠁⠮⠆⠀⠐⠮⠴⠸⠝⠕⠀⠭⠀⠘⠭⠀⠁⠀⠞⠔⠽⠀⠛⠕⠇⠙⠢⠀⠅⠑⠽⠂⠀⠯⡁⠇⠊⠉⠑⠄⠎⠀⠋⠌⠀⠹⠐⠳⠴⠞⠭⠈⠜⠀⠆⠇⠛⠖⠐⠕⠷⠮⠙⠕⠪⠎⠀⠷⠮⠓⠁⠿⠆⠀⠃⠂⠀⠁⠇⠁⠎⠖⠀⠑⠊⠀⠮⠇⠕⠉⠅⠎⠶⠸⠞⠸⠚⠂⠀⠪⠮⠅⠑⠽⠴⠸⠞⠎⠍⠁⠿⠂⠀⠃⠀⠄⠈⠯⠗⠾⠀⠭⠺⠙⠝⠀⠕⠏⠢⠀⠈⠯⠷⠣⠲⠀⡈⠬⠐⠑⠂⠀⠕⠮⠎⠉⠙⠀⠐⠞⠀⠗⠨⠙⠂⠀⠈⠩⠸⠤⠘⠥⠁⠀⠇⠕⠺⠀⠉⠿⠞⠁⠔⠀⠈⠩⠸⠓⠝⠀⠝⠞⠉⠫⠀⠆⠋⠂⠀⠯⠀⠆⠓⠀⠭⠴⠁⠀⠇⠇⠀⠙⠕⠪⠀⠘⠳⠋⠊⠋⠞⠑⠢⠀⠔⠡⠱⠀⠓⠣⠒⠀⠈⠩⠞⠗⠊⠫⠀⠮⠇⠇⠀⠛⠕⠇⠙⠢⠀⠅⠑⠽⠀⠔⠮⠇⠕⠉⠅⠂⠀⠯⠖⠸⠦⠛⠗⠞⠀⠙⠑⠇⠣⠞⠀⠭⠀⠋⠊⠾⠫⠖
 
-⡐⠮⠎⠍⠫⠖⠆⠈⠝⠥⠵⠀⠔⠀⠺⠞⠬⠀⠼⠮⠇⠇⠀⠙⠕⠪⠂⠀⠎⠀⠈⠩⠐⠻⠘⠅⠖⠮⠞⠁⠘⠂⠀⠓⠇⠋⠀⠓⠏⠬⠀⠈⠩⠈⠜⠐⠖⠀⠘⠂⠅⠑⠽⠀⠕⠀⠭⠂⠀⠪⠀⠄⠈⠯⠗⠾⠀⠁⠀⠃⠅⠀⠷⠸⠗⠎⠀⠿⠩⠥⠾⠬⠀⠏⠏⠇⠀⠈⠥⠇⠀⠞⠑⠇⠑⠎⠉⠕⠏⠱⠒⠀⠹⠀⠐⠞⠀⠈⠩⠸⠖⠀⠁⠀⠇⠇⠀⠃⠕⠾⠇⠑⠀⠕⠀⠭⠂⠀⣦⣄⠱⠀⠐⠉⠸⠴⠝⠀⠐⠓⠀⠆⠋⠂⣠⠀⠎⠙⠀⡁⠇⠊⠉⠑⠂⡰⠀⠯⠗⠨⠙⠀⠮⠝⠑⠉⠅⠀⠷⠮⠃⠕⠾⠇⠑⠴⠁⠀⠏⠁⠏⠻⠀⠇⠁⠃⠑⠇⠂⠀⠾⠮⠘⠺⠎⠀⣄⠠⠠⠙⠗⠔⠅⠀⠜⠠⠄⣠⠀⠃⠂⠥⠞⠊⠋⠇⠸⠀⠏⠗⠔⠞⠫⠀⠕⠀⠭⠔⠀⠸⠚⠀⠇⠗⠎⠲
+Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway; “and even if my head would go through,” thought poor Alice, “it would be of very little use without my shoulders. Oh, how I wish I could shut up like a telescope! I think I could, if I only knew how to begin.” For, you see, so many out-of-the-way things had happened lately, that Alice had begun to think that very few things indeed were really impossible.
 
-⡭⠴⠸⠁⠧⠀⠺⠇⠖⠎⠁⠽⠀⣄⡙⠗⠔⠅⠀⠜⠂⣠⠀⠃⠮⠺⠊⠵⠀⠇⠇⠀⡁⠇⠊⠉⠑⠴⠝⠀⠈⠛⠖⠙⠀⡞⡓⡁⡞⠀⠔⠁⠀⠓⠿⠗⠽⠲⠀⣄⡈⠝⠂⠀⡊⠄⠇⠇⠀⠇⠅⠀⠋⠌⠂⣠⠀⠈⠩⠎⠙⠂⠀⣄⠯⠎⠑⠑⠀⠘⠫⠭⠄⠎⠀⠍⠜⠅⠫⠀⠦⠏⠕⠊⠎⠕⠝⠴⠀⠪⠀⠝⣠⠆⠀⠿⠈⠩⠸⠓⠗⠙⠀⠸⠵⠝⠉⠀⠇⠇⠀⠓⠊⠌⠪⠿⠀⠘⠳⠸⠡⠗⠢⠀⠈⠱⠸⠓⠛⠕⠞⠀⠃⠿⠝⠞⠂⠀⠯⠑⠁⠞⠢⠀⠈⠥⠼⠀⠺⠊⠇⠙⠀⠃⠂⠌⠎⠀⠯⠘⠕⠬⠏⠇⠂⠎⠝⠞⠀⠹⠬⠎⠂⠀⠸⠁⠀⠆⠉⠀⠈⠣⡺⡕⡥⡇⡙⠝⠀⠪⠍⠍⠀⠮⠎⠊⠍⠏⠇⠑⠀⠸⠗⠎⠀⠸⠮⠋⠗⠎⠀⠸⠓⠞⠡⠣⠞⠀⠣⠒⠀⠎⠡⠵⠂⠀⠞⠀⠁⠀⠗⠫⠤⠓⠕⠞⠀⠏⠕⠅⠻⠀⠺⠀⠃⠿⠝⠀⠽⠀⠈⠊⠽⠀⠓⠇⠙⠀⠭⠀⠸⠞⠇⠛⠆⠀⠯⠞⠀⠈⠊⠽⠀⠉⠥⠞⠀⠸⠽⠋⠔⠛⠻⠀⡧⡑⡗⡽⠀⠙⠑⠑⠏⠸⠀⠾⠁⠀⠅⠝⠊⠋⠑⠂⠀⠭⠀⠸⠥⠸⠀⠃⠇⠑⠫⠎⠆⠀⠯⠈⠩⠸⠓⠝⠐⠑⠀⠋⠪⠛⠞⠢⠀⠞⠂⠀⠈⠊⠽⠀⠙⠗⠔⠅⠀⠍⠡⠀⠋⠀⠁⠀⠃⠕⠾⠇⠑⠀⠍⠜⠅⠫⠀⣄⠏⠕⠊⠎⠕⠝⠂⣠⠀⠭⠒⠁⠇⠍⠀⠐⠉⠖⠲⠈⠶⠀⠾⠽⠂⠀⠎⠝⠻⠀⠪⠀⠇⠠⠻⠲
+⡁⠇⠊⠉⠑⠀⠕⠏⠢⠫⠀⠮⠙⠕⠪⠀⠯⠸⠖⠀⠞⠭⠀⠇⠫⠀⠔⠖⠁⠀⠎⠍⠁⠿⠀⠏⠁⠮⠚⠂⠀⠝⠀⠍⠡⠀⠸⠚⠻⠀⠈⠹⠁⠀⠗⠁⠞⠤⠓⠕⠇⠑⠒⠀⠈⠩⠅⠝⠑⠇⠞⠀⠸⠲⠀⠯⠇⠅⠫⠀⠸⠂⠮⠏⠁⠮⠚⠀⠔⠖⠮⠸⠇⠇⠊⠑⠌⠀⠛⠜⠙⠢⠀⠽⠀⠐⠑⠀⠎⠁⠺⠲⠀⡈⠬⠈⠩⠇⠛⠫⠖⠛⠞⠀⠳⠷⠞⠀⠙⠜⠅⠀⠓⠁⠿⠂⠀⠯⠺⠯⠻⠀⠘⠳⠐⠁⠘⠹⠃⠫⠎⠀⠷⠃⠐⠗⠀⠋⠇⠕⠺⠻⠎⠀⠯⠘⠹⠉⠕⠕⠇⠀⠋⠨⠞⠁⠔⠎⠂⠀⠃⠀⠈⠩⠉⠙⠝⠀⠸⠢⠛⠞⠀⠸⠦⠓⠙⠀⠐⠹⠮⠙⠕⠪⠺⠁⠽⠆⠀⣆⠯⠸⠢⠈⠊⠸⠜⠓⠙⠀⠺⠙⠀⠛⠀⠐⠹⠂⣰⠀⠹⠐⠳⠀⠏⠕⠪⠀⡁⠇⠊⠉⠑⠂⠀⣆⠭⠺⠙⠆⠷⠧⠀⠇⠇⠀⠥⠵⠀⠘⠾⠸⠜⠩⠳⠇⠙⠻⠎⠲⠀⡕⠓⠂⠀⠈⠬⡊⠀⠺⠊⠩⠀⡊⠀⠉⠙⠀⠩⠥⠞⠀⠈⠥⠇⠀⠁⠀⠞⠑⠇⠑⠎⠉⠕⠏⠑⠖⠀⡊⠀⠹⠅⠀⡊⠀⠉⠙⠂⠀⠈⠊⡊⠀⠸⠕⠸⠅⠈⠬⠖⠃⠛⠲⣰⠀⡿⠂⠀⠽⠀⠎⠑⠑⠂⠀⠎⠀⠸⠍⠳⠤⠷⠤⠮⠤⠺⠁⠽⠀⠹⠬⠎⠀⠸⠓⠈⠢⠫⠀⠇⠾⠸⠂⠀⠞⠀⡁⠇⠊⠉⠑⠀⠸⠓⠘⠶⠖⠹⠅⠀⠞⠀⠧⠀⠋⠺⠀⠹⠬⠎⠀⠔⠙⠶⠗⠇⠸⠀⠊⠍⠏⠎⠘⠲
 
-⡈⠬⠐⠑⠂⠀⠹⠀⠃⠕⠾⠇⠑⠴⡝⡕⡞⠀⠍⠜⠅⠫⠀⣄⠏⠕⠊⠎⠕⠝⠂⣠⠀⠎⠀⡁⠇⠊⠉⠑⠀⠧⠢⠞⠿⠫⠖⠞⠁⠌⠑⠀⠭⠂⠀⠯⠐⠖⠬⠀⠭⠀⠧⠀⠝⠉⠂⠀⢆⠭⠀⠸⠓⠂⠀⠔⠈⠖⠂⠀⠁⠀⠎⠪⠞⠀⠷⠍⠊⠭⠫⠀⠋⠇⠁⠧⠳⠗⠀⠷⠡⠻⠗⠽⠤⠞⠜⠞⠂⠀⠉⠥⠌⠜⠙⠂⠀⠏⠔⠑⠤⠁⠯⠇⠑⠂⠀⠗⠕⠁⠌⠀⠞⠿⠅⠑⠽⠂⠀⠞⠷⠋⠑⠑⠂⠀⠯⠓⠕⠞⠀⠃⠥⠾⠻⠫⠀⠞⠕⠁⠌⠂⡰⠀⠈⠩⠧⠀⠎⠝⠀⠋⠔⠊⠩⠫⠀⠭⠀⠋⠋⠲
+There seemed to be no use in waiting by the little door, so she went back to the table, half hoping she might find another key on it, or at any rate a book of rules for shutting people up like telescopes: this time she found a little bottle on it, (“which certainly was not here before,” said Alice,) and round the neck of the bottle was a paper label, with the words “DRINK ME,” beautifully printed on it in large letters.
 
-⣄⡫⠀⠁⠀⠉⠿⠊⠳⠀⠘⠋⠬⠖⣠⠀⠎⠙⠀⡁⠇⠊⠉⠑⠆⠀⣄⡊⠀⠍⠌⠆⠩⠥⠾⠬⠀⠈⠥⠇⠀⠁⠀⠞⠑⠇⠑⠎⠉⠕⠏⠑⠲⣠
+⡐⠮⠎⠍⠫⠖⠆⠈⠝⠥⠵⠀⠔⠀⠺⠞⠬⠀⠼⠮⠇⠇⠀⠙⠕⠪⠂⠀⠎⠀⠈⠩⠐⠻⠘⠅⠖⠮⠞⠁⠘⠂⠀⠓⠇⠋⠀⠓⠏⠬⠀⠈⠩⠈⠜⠐⠖⠀⠘⠂⠅⠑⠽⠀⠕⠀⠭⠂⠀⠪⠀⠄⠈⠯⠗⠾⠀⠁⠀⠃⠅⠀⠷⠸⠗⠎⠀⠿⠩⠥⠾⠬⠀⠏⠏⠇⠀⠈⠥⠇⠀⠞⠑⠇⠑⠎⠉⠕⠏⠱⠒⠀⠹⠀⠐⠞⠀⠈⠩⠸⠖⠀⠁⠀⠇⠇⠀⠃⠕⠾⠇⠑⠀⠕⠀⠭⠂⠀⢆⣆⠱⠀⠐⠉⠸⠴⠝⠀⠐⠓⠀⠆⠋⠂⣰⠀⠎⠙⠀⡁⠇⠊⠉⠑⠂⡰⠀⠯⠗⠨⠙⠀⠮⠝⠑⠉⠅⠀⠷⠮⠃⠕⠾⠇⠑⠴⠁⠀⠏⠁⠏⠻⠀⠇⠁⠃⠑⠇⠂⠀⠾⠮⠘⠺⠎⠀⣆⠠⠠⠙⠗⠔⠅⠀⠜⠠⠄⠂⣰⠀⠃⠂⠥⠞⠊⠋⠇⠸⠀⠏⠗⠔⠞⠫⠀⠕⠀⠭⠔⠀⠸⠚⠀⠇⠗⠎⠲
 
-⡯⠎⠀⠭⠴⠔⠙⠒⠀⠈⠩⠴⠬⠀⠸⠕⠞⠢⠀⠔⠡⠱⠀⠓⠣⠂⠀⠯⠸⠦⠈⠋⠀⠃⠐⠗⠢⠫⠀⠈⠥⠄⠮⠹⠐⠳⠀⠞⠀⠈⠩⠴⠬⠮⠐⠗⠀⠎⠵⠀⠿⠈⠛⠐⠹⠮⠇⠇⠀⠙⠕⠪⠀⠔⠖⠞⠀⠸⠇⠸⠀⠛⠜⠙⠢⠲⠀⡋⠌⠂⠀⠈⠬⠐⠑⠂⠀⠈⠩⠺⠞⠫⠀⠿⠁⠀⠋⠺⠀⠍⠔⠥⠞⠱⠖⠎⠑⠑⠀⠈⠊⠈⠩⠴⠈⠛⠖⠩⠗⠔⠅⠀⠈⠯⠘⠿⠒⠀⠈⠩⠘⠋⠞⠀⠁⠀⠇⠇⠀⠝⠻⠧⠳⠎⠀⠘⠳⠹⠆⠀⣄⠿⠭⠈⠜⠢⠙⠂⠀⠽⠀⠅⠂⣠⠀⠎⠙⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⣄⠔⠸⠜⠈⠛⠳⠀⠁⠞⠛⠂⠀⠇⠀⠁⠀⠉⠯⠇⠑⠲⠀⡊⠀⠺⠕⠝⠙⠻⠀⠫⠀⡊⠀⠩⠙⠆⠇⠀⠈⠮⠦⣠⠀⡯⠈⠩⠞⠗⠊⠫⠖⠋⠝⠉⠽⠀⠫⠮⠋⠇⠁⠍⠑⠀⠷⠁⠀⠉⠯⠇⠑⠒⠇⠀⠁⠋⠀⠮⠉⠯⠇⠑⠒⠃⠇⠕⠺⠝⠀⠳⠂⠀⠿⠈⠩⠉⠙⠝⠀⠪⠍⠍⠀⠐⠑⠀⠈⠓⠎⠑⠢⠀⠎⠡⠀⠁⠀⠹⠬⠲
+It was all very well to say “Drink me,” but the wise little Alice was not going to do *that* in a hurry. “No, I’ll look first,” she said, “and see whether it’s marked ‘*poison*’ or not”; for she had read several nice little histories about children who had got burnt, and eaten up by wild beasts and other unpleasant things, all because they *would* not remember the simple rules their friends had taught them: such as, that a red-hot poker will burn you if you hold it too long; and that if you cut your finger *very* deeply with a knife, it usually bleeds; and she had never forgotten that, if you drink much from a bottle marked “poison,” it is almost certain to disagree with you, sooner or later.
+
+⡭⠴⠸⠁⠧⠀⠺⠇⠖⠎⠁⠽⠀⣆⡙⠗⠔⠅⠀⠜⠂⣰⠀⠃⠮⠺⠊⠵⠀⠇⠇⠀⡁⠇⠊⠉⠑⠴⠝⠀⠈⠛⠖⠙⠀⠞⠀⢸⠔⠀⠁⠀⠓⠿⠗⠽⠲⠀⣆⡈⠝⠂⠀⡊⠄⠿⠀⠇⠅⠀⠋⠌⠂⣰⠀⠈⠩⠎⠙⠂⠀⣆⠯⠎⠑⠑⠀⠘⠫⠭⠄⠎⠀⠍⠜⠅⠫⠀⣄⠏⠕⠊⠎⠕⠝⣠⠀⠪⠀⠝⣰⠆⠀⢸⠿⠎⢸⠓⠑⠀⠸⠓⠗⠙⠀⠸⠵⠝⠉⠀⠇⠇⠀⠓⠊⠌⠪⠿⠀⠘⠳⠸⠡⠗⠢⠀⠈⠱⠸⠓⠛⠕⠞⠀⠃⠿⠝⠞⠂⠀⠯⠑⠁⠞⠢⠀⠈⠥⠼⠀⠺⠊⠇⠙⠀⠃⠂⠌⠎⠀⠯⠘⠕⠬⠏⠇⠂⠎⠝⠞⠀⠹⠬⠎⠂⠀⠸⠁⠀⠆⠉⠀⠈⠣⠺⠙⠝⠀⠪⠍⠍⠀⠞⢸⠓⠑⠀⢸⠎⠊⢸⠍⠏⠇⠑⠀⠸⠗⠎⠀⠸⠮⠋⠗⠎⠀⠸⠓⠞⠡⠣⠞⠀⠣⠒⠀⠎⠡⠵⠂⠀⠞⠀⠁⠀⠗⠫⠤⠓⠕⠞⠀⠏⠕⠅⠻⠀⠺⠀⠃⠿⠝⠀⠽⠀⠈⠊⠽⠀⠓⠇⠙⠀⠭⠀⠸⠞⠇⠛⠆⠀⠯⠞⠀⠈⠊⠽⠀⠉⠥⠞⠀⠸⠽⠋⠔⠛⠻⠀⠧⠀⠙⠑⠑⠏⠸⠀⠾⠁⠀⠅⢸⠝⠊⠋⠑⠂⠀⠭⠀⠸⠥⠸⠀⠃⠇⠑⠫⠎⠆⠀⠯⠈⠩⠸⠓⠝⠐⠑⠀⠋⠪⠛⠞⠢⠀⠞⠂⠀⠈⠊⠽⠀⠙⠗⠔⠅⠀⠍⠡⠀⠋⠀⠁⠀⠃⠕⠾⠇⠑⠀⠍⠜⠅⠫⠀⣆⠏⠕⠊⠎⠕⠝⠂⣰⠀⠭⠒⠁⠇⠍⠀⠐⠉⠖⠲⠈⠶⠀⠾⠽⠂⠀⠎⠝⠻⠀⠪⠀⠇⠠⠻⠲
+
+However, this bottle was *not* marked “poison,” so Alice ventured to taste it, and finding it very nice, (it had, in fact, a sort of mixed flavour of cherry-tart, custard, pine-apple, roast turkey, toffee, and hot buttered toast,) she very soon finished it off.
+
+⡈⠬⠐⠑⠂⠀⠹⠀⠃⠕⠾⠇⠑⠀⠴⠀⢸⠝⠀⠍⠜⠅⠫⠀⣆⠏⠕⠊⠎⠕⠝⠂⣰⠀⠎⠀⡁⠇⠊⠉⠑⠀⠧⠢⠞⠿⠫⠖⠞⠁⠌⠑⠀⠭⠂⠀⠯⠐⠖⠬⠀⠭⠀⠧⠀⠝⠉⠂⠀⢆⠭⠀⠸⠓⠂⠀⠔⠈⠖⠂⠀⠁⠀⠎⠪⠞⠀⠷⠍⠊⠭⠫⠀⠋⠇⠁⠧⠳⠗⠀⠷⠡⠻⠗⠽⠤⠞⠜⠞⠂⠀⠉⠥⠌⠜⠙⠂⠀⠏⠔⠑⠤⠁⠯⠇⠑⠂⠀⠗⠕⠁⠌⠀⠞⠿⠅⠑⠽⠂⠀⠞⠷⠋⠑⠑⠂⠀⠯⠓⠕⠞⠀⠃⠥⠾⠻⠫⠀⠞⠕⠁⠌⠂⡰⠀⠈⠩⠧⠀⠎⠝⠀⠋⠔⠊⠩⠫⠀⠭⠀⠋⠋⠲
+
+“What a curious feeling!” said Alice; “I must be shutting up like a telescope.”
+
+⣆⡫⠀⠁⠀⠉⠿⠊⠳⠀⠘⠋⠬⠖⣰⠀⠎⠙⠀⡁⠇⠊⠉⠑⠆⠀⣆⡊⠀⠍⠌⠆⠩⠥⠾⠬⠀⠈⠥⠇⠀⠁⠀⠞⠑⠇⠑⠎⠉⠕⠏⠑⠲⣰
+
+And so it was indeed: she was now only ten inches high, and her face brightened up at the thought that she was now the right size for going through the little door into that lovely garden. First, however, she waited for a few minutes to see if she was going to shrink any further: she felt a little nervous about this; “for it might end, you know,” said Alice to herself, “in my going out altogether, like a candle. I wonder what I should be like then?” And she tried to fancy what the flame of a candle is like after the candle is blown out, for she could not remember ever having seen such a thing.
+
+⡯⠎⠀⠭⠴⠔⠙⠒⠀⠈⠩⠴⠬⠀⠸⠕⠞⠢⠀⠔⠡⠱⠀⠓⠣⠂⠀⠯⠸⠦⠈⠋⠀⠃⠐⠗⠢⠫⠀⠈⠥⠄⠮⠹⠐⠳⠀⠞⠀⠈⠩⠴⠬⠮⠐⠗⠀⠎⠵⠀⠿⠈⠛⠐⠹⠮⠇⠇⠀⠙⠕⠪⠀⠔⠖⠞⠀⠸⠇⠸⠀⠛⠜⠙⠢⠲⠀⡋⠌⠂⠀⠈⠬⠐⠑⠂⠀⠈⠩⠺⠞⠫⠀⠿⠁⠀⠋⠺⠀⠍⠔⠥⠞⠱⠖⠎⠑⠑⠀⠈⠊⠈⠩⠴⠈⠛⠖⠩⠗⠔⠅⠀⠈⠯⠸⠿⠒⠀⠈⠩⠘⠋⠞⠀⠁⠀⠇⠇⠀⠝⠻⠧⠳⠎⠀⠘⠳⠹⠆⠀⣆⠿⠭⠈⠜⠢⠙⠂⠀⠽⠀⠅⠂⣰⠀⠎⠙⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⣆⠔⠸⠜⠈⠛⠳⠀⠁⠞⠛⠂⠀⠇⠀⠁⠀⠉⠯⠇⠑⠲⠀⡊⠀⠺⠕⠝⠙⠻⠀⠫⠀⡊⠀⠩⠙⠆⠇⠀⠈⠮⠦⣰⠀⡯⠈⠩⠞⠗⠊⠫⠖⠋⠝⠉⠽⠀⠫⠮⠋⠇⠁⠍⠑⠀⠷⠁⠀⠉⠯⠇⠑⠒⠇⠀⠁⠋⠀⠮⠉⠯⠇⠑⠒⠃⠇⠕⠺⠝⠀⠳⠂⠀⠿⠈⠩⠉⠙⠝⠀⠪⠍⠍⠀⠐⠑⠀⠈⠓⠎⠑⠢⠀⠎⠡⠀⠁⠀⠹⠬⠲
+
+After a while, finding that nothing more happened, she decided on going into the garden at once; but, alas for poor Alice! when she got to the door, she found she had forgotten the little golden key, and when she went back to the table for it, she found she could not possibly reach it: she could see it quite plainly through the glass, and she tried her best to climb up one of the legs of the table, but it was too slippery; and when she had tired herself out with trying, the poor little thing sat down and cried.
 
 ⡁⠋⠀⠁⠀⠱⠇⠂⠀⠐⠖⠬⠀⠞⠀⠸⠝⠍⠀⠈⠢⠫⠂⠀⠈⠩⠙⠉⠙⠫⠀⠕⠀⠈⠛⠔⠖⠮⠛⠜⠙⠢⠀⠄⠈⠕⠆⠀⠃⠂⠀⠁⠇⠁⠎⠀⠿⠏⠕⠪⠀⡁⠇⠊⠉⠑⠖⠀⠈⠫⠈⠩⠛⠕⠞⠖⠮⠙⠕⠪⠂⠀⠈⠩⠸⠖⠀⠈⠩⠸⠓⠋⠪⠛⠞⠢⠀⠮⠇⠇⠀⠛⠕⠇⠙⠢⠀⠅⠑⠽⠂⠀⠯⠈⠫⠈⠩⠐⠻⠘⠅⠖⠮⠞⠁⠘⠀⠿⠭⠂⠀⠈⠩⠸⠖⠀⠈⠩⠉⠙⠝⠀⠏⠎⠃⠸⠀⠗⠡⠀⠭⠒⠀⠈⠩⠉⠙⠀⠎⠑⠑⠀⠭⠀⠟⠀⠏⠇⠁⠔⠸⠀⠐⠹⠮⠛⠇⠁⠮⠂⠀⠯⠈⠩⠞⠗⠊⠫⠀⠸⠦⠃⠌⠖⠉⠇⠊⠍⠃⠀⠈⠥⠐⠕⠷⠮⠇⠑⠛⠎⠀⠷⠮⠞⠁⠘⠂⠀⠃⠀⠭⠴⠸⠞⠎⠇⠊⠯⠻⠽⠆⠀⠯⠈⠫⠈⠩⠸⠓⠞⠊⠗⠫⠀⠓⠻⠋⠀⠳⠀⠾⠞⠗⠽⠬⠂⠀⠮⠏⠕⠪⠀⠇⠇⠀⠹⠬⠀⠎⠁⠞⠀⠸⠲⠀⠯⠉⠗⠊⠫⠲
 
-⣄⡐⠤⠂⠀⠐⠮⠄⠎⠀⠈⠝⠥⠵⠀⠔⠀⠉⠗⠽⠬⠀⠇⠀⠞⠖⣠⠀⠎⠙⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⠗⠀⠩⠜⠏⠸⠆⠀⣄⡊⠀⠁⠙⠧⠊⠵⠀⠽⠖⠘⠧⠀⠋⠋⠀⠹⠀⠍⠔⠥⠞⠑⠖⣠⠀⡈⠩⠐⠛⠸⠀⠸⠶⠓⠻⠋⠀⠧⠀⠛⠙⠀⠁⠙⠧⠊⠉⠑⠂⠀⢆⠸⠹⠈⠩⠧⠀⠎⠑⠇⠙⠕⠍⠀⠸⠋⠫⠀⠭⡰⠂⠀⠯⠎⠞⠎⠀⠈⠩⠎⠉⠕⠇⠙⠫⠀⠓⠻⠋⠀⠎⠀⠎⠑⠧⠻⠑⠸⠀⠵⠖⠐⠃⠀⠞⠂⠗⠎⠀⠔⠖⠸⠦⠑⠽⠱⠆⠀⠯⠈⠕⠈⠩⠪⠍⠍⠫⠀⠞⠗⠽⠬⠖⠃⠕⠭⠀⠸⠦⠕⠺⠝⠀⠑⠜⠎⠀⠿⠈⠓⠡⠂⠞⠫⠀⠓⠻⠋⠀⠔⠁⠀⠛⠍⠀⠷⠉⠗⠕⠟⠑⠞⠀⠈⠩⠴⠏⠇⠁⠽⠬⠀⠁⠛⠌⠀⠓⠻⠋⠂⠀⠿⠹⠀⠉⠿⠊⠳⠀⠸⠡⠴⠧⠀⠋⠕⠝⠙⠀⠷⠼⠞⠢⠙⠬⠖⠆⠞⠺⠕⠀⠏⠏⠇⠲⠀⣄⡃⠀⠭⠄⠎⠀⠈⠝⠥⠵⠀⠬⠂⣠⠀⠹⠐⠳⠀⠏⠕⠪⠀⡁⠇⠊⠉⠑⠂⠀⣄⠖⠼⠞⠢⠙⠖⠆⠞⠺⠕⠀⠏⠏⠇⠖⠀⡐⠫⠂⠀⠐⠮⠄⠎⠀⠓⠜⠙⠸⠀⠢⠷⠀⠜⠀⠸⠧⠖⠍⠅⠀⡕⡝⡑⠀⠪⠣⠉⠞⠁⠘⠀⠘⠏⠖⣠
+“Come, there’s no use in crying like that!” said Alice to herself, rather sharply; “I advise you to leave off this minute!” She generally gave herself very good advice, (though she very seldom followed it), and sometimes she scolded herself so severely as to bring tears into her eyes; and once she remembered trying to box her own ears for having cheated herself in a game of croquet she was playing against herself, for this curious child was very fond of pretending to be two people. “But it’s no use now,” thought poor Alice, “to pretend to be two people! Why, there’s hardly enough of me left to make *one* respectable person!”
 
-⡎⠝⠀⠸⠦⠑⠽⠑⠀⠋⠑⠿⠀⠕⠀⠁⠀⠇⠇⠀⠛⠇⠁⠮⠀⠃⠕⠭⠀⠞⠴⠇⠽⠬⠀⠐⠥⠀⠮⠞⠁⠘⠒⠀⠈⠩⠕⠏⠢⠫⠀⠭⠂⠀⠯⠸⠖⠀⠔⠭⠀⠁⠀⠧⠀⠎⠍⠁⠿⠀⠉⠁⠅⠑⠂⠀⠕⠀⠱⠮⠘⠺⠎⠀⣄⠠⠠⠑⠁⠞⠀⠜⠠⠄⣠⠀⠶⠀⠃⠂⠥⠞⠊⠋⠇⠸⠀⠍⠜⠅⠫⠀⠔⠀⠉⠿⠗⠝⠞⠎⠲⠀⣄⡺⠇⠂⠀⡊⠄⠇⠇⠀⠑⠁⠞⠀⠭⠂⣠⠀⠎⠙⠀⡁⠇⠊⠉⠑⠂⠀⣄⠯⠈⠊⠭⠀⠍⠅⠎⠀⠜⠀⠛⠗⠕⠺⠀⠸⠚⠻⠂⠀⡊⠀⠉⠀⠗⠡⠀⠮⠅⠑⠽⠆⠀⠯⠈⠊⠭⠀⠍⠅⠎⠀⠜⠀⠛⠗⠕⠺⠀⠎⠍⠁⠿⠻⠂⠀⡊⠀⠉⠀⠉⠗⠑⠑⠏⠀⠐⠥⠀⠮⠙⠕⠪⠆⠀⠎⠀⠑⠊⠀⠺⠁⠽⠀⡊⠄⠇⠇⠀⠛⠞⠀⠔⠖⠮⠛⠜⠙⠢⠂⠀⠯⡊⠀⠙⠄⠀⠉⠜⠑⠀⠱⠀⠈⠢⠎⠖⣠
+⣆⡐⠤⠂⠀⠐⠮⠄⠎⠀⠈⠝⠥⠵⠀⠔⠀⠉⠗⠽⠬⠀⠇⠀⠞⠖⣰⠀⠎⠙⠀⡁⠇⠊⠉⠑⠖⠓⠻⠋⠂⠀⠗⠀⠩⠜⠏⠸⠆⠀⣆⡊⠀⠁⠙⠧⠊⠵⠀⠽⠖⠘⠧⠀⠋⠋⠀⠹⠀⠍⠔⠥⠞⠑⠖⣰⠀⡈⠩⠐⠛⠸⠀⠸⠶⠓⠻⠋⠀⠧⠀⠛⠙⠀⠁⠙⠧⠊⠉⠑⠂⠀⢆⠸⠹⠈⠩⠧⠀⠎⠑⠇⠙⠕⠍⠀⠸⠋⠫⠀⠭⡰⠂⠀⠯⠎⠞⠎⠀⠈⠩⠎⠉⠕⠇⠙⠫⠀⠓⠻⠋⠀⠎⠀⠎⠑⠧⠻⠑⠸⠀⠵⠖⠐⠃⠀⠞⠂⠗⠎⠀⠔⠖⠸⠦⠑⠽⠱⠆⠀⠯⠈⠕⠈⠩⠪⠍⠍⠫⠀⠞⠗⠽⠬⠖⠃⠕⠭⠀⠸⠦⠕⠺⠝⠀⠑⠜⠎⠀⠿⠈⠓⠡⠂⠞⠫⠀⠓⠻⠋⠀⠔⠁⠀⠛⠍⠀⠷⠉⠗⠕⠟⠑⠞⠀⠈⠩⠴⠏⠇⠁⠽⠬⠀⠁⠛⠌⠀⠓⠻⠋⠂⠀⠿⠹⠀⠉⠿⠊⠳⠀⠸⠡⠴⠧⠀⠋⠕⠝⠙⠀⠷⠼⠞⠢⠙⠬⠖⠆⠞⠺⠕⠀⠏⠏⠇⠲⠀⣆⡃⠀⠭⠄⠎⠀⠈⠝⠥⠵⠀⠬⠂⣰⠀⠹⠐⠳⠀⠏⠕⠪⠀⡁⠇⠊⠉⠑⠂⠀⣆⠖⠼⠞⠢⠙⠖⠆⠞⠺⠕⠀⠏⠏⠇⠖⠀⡐⠫⠂⠀⠐⠮⠄⠎⠀⠓⠜⠙⠸⠀⠢⠷⠜⠀⠸⠧⠖⠍⠅⠀⠐⠕⠀⠪⠣⠉⠞⠁⠘⠀⠏⠻⠎⢸⠕⠝⠖⢸⣰
 
-⡈⠩⠁⠞⠑⠀⠁⠀⠇⠇⠀⠃⠊⠞⠂⠀⠯⠎⠙⠀⠁⠝⠭⠊⠳⠸⠖⠓⠻⠋⠂⠀⣄⡱⠀⠺⠁⠽⠦⠀⡱⠀⠺⠁⠽⠦⣠⠂⠀⠓⠇⠙⠬⠀⠸⠦⠓⠯⠀⠕⠮⠞⠕⠏⠀⠷⠸⠦⠓⠙⠖⠘⠋⠀⠱⠀⠺⠁⠽⠀⠭⠴⠛⠗⠕⠺⠬⠂⠀⠯⠈⠩⠴⠟⠀⠎⠿⠏⠗⠊⠎⠫⠖⠐⠖⠀⠞⠀⠈⠩⠪⠍⠁⠔⠫⠀⠮⠈⠎⠎⠵⠒⠀⠖⠆⠎⠗⠂⠀⠹⠀⠐⠛⠸⠀⠈⠢⠎⠀⠈⠫⠐⠕⠀⠑⠁⠞⠎⠀⠉⠁⠅⠑⠂⠀⠃⠀⡁⠇⠊⠉⠑⠀⠸⠓⠛⠕⠞⠀⠎⠀⠍⠡⠀⠔⠖⠮⠺⠁⠽⠀⠷⠭⠏⠉⠞⠬⠀⠸⠝⠃⠀⠳⠤⠷⠤⠮⠤⠺⠁⠽⠀⠹⠬⠎⠖⠈⠢⠂⠀⠞⠭⠀⠎⠍⠫⠀⠟⠀⠙⠥⠿⠀⠯⠌⠥⠏⠊⠙⠀⠿⠇⠋⠖⠛⠀⠕⠀⠔⠮⠉⠍⠍⠕⠝⠀⠺⠁⠽⠲
+Soon her eye fell on a little glass box that was lying under the table: she opened it, and found in it a very small cake, on which the words “EAT ME” were beautifully marked in currants. “Well, I’ll eat it,” said Alice, “and if it makes me grow larger, I can reach the key; and if it makes me grow smaller, I can creep under the door; so either way I’ll get into the garden, and I don’t care which happens!”
+
+⡎⠝⠀⠸⠦⠑⠽⠑⠀⠋⠑⠿⠀⠕⠀⠁⠀⠇⠇⠀⠛⠇⠁⠮⠀⠃⠕⠭⠀⠞⠴⠇⠽⠬⠀⠐⠥⠀⠮⠞⠁⠘⠒⠀⠈⠩⠕⠏⠢⠫⠀⠭⠂⠀⠯⠸⠖⠀⠔⠭⠁⠀⠧⠀⠎⠍⠁⠿⠀⠉⠁⠅⠑⠂⠀⠕⠀⠱⠮⠘⠺⠎⠀⣆⠠⠠⠑⠁⠞⠀⠜⠠⠄⣰⠀⠶⠀⠃⠂⠥⠞⠊⠋⠇⠸⠀⠍⠜⠅⠫⠀⠔⠀⠉⠿⠗⠝⠞⠎⠲⠀⣆⡺⠇⠂⠀⡊⠄⠿⠀⠑⠁⠞⠀⠭⠂⣰⠀⠎⠙⠀⡁⠇⠊⠉⠑⠂⠀⣆⠯⠈⠊⠭⠀⠍⠅⠎⠀⠜⠀⠛⠗⠕⠺⠀⠸⠚⠻⠂⠀⡊⠀⠉⠀⠗⠡⠀⠮⠅⠑⠽⠆⠀⠯⠈⠊⠭⠀⠍⠅⠎⠀⠜⠀⠛⠗⠕⠺⠀⠎⠍⠁⠿⠻⠂⠀⡊⠀⠉⠀⠉⠗⠑⠑⠏⠀⠐⠥⠀⠮⠙⠕⠪⠆⠀⠎⠀⠑⠊⠀⠺⠁⠽⠀⡊⠄⠿⠀⠛⠞⠀⠔⠖⠮⠛⠜⠙⠢⠂⠀⠯⡊⠀⠙⠄⠀⠉⠜⠑⠀⠱⠀⠈⠢⠎⠖⣰
+
+She ate a little bit, and said anxiously to herself, “Which way? Which way?”, holding her hand on the top of her head to feel which way it was growing, and she was quite surprised to find that she remained the same size: to be sure, this generally happens when one eats cake, but Alice had got so much into the way of expecting nothing but out-of-the-way things to happen, that it seemed quite dull and stupid for life to go on in the common way.
+
+⡈⠩⠁⠞⠑⠀⠁⠀⠇⠇⠀⠃⠊⠞⠂⠀⠯⠎⠙⠀⠁⠝⠭⠊⠳⠸⠖⠓⠻⠋⠂⠀⣆⡱⠀⠺⠁⠽⠦⠀⡱⠀⠺⠁⠽⠦⣰⠂⠀⠓⠇⠙⠬⠀⠸⠦⠓⠯⠀⠕⠮⠞⠕⠏⠀⠷⠸⠦⠓⠙⠖⠘⠋⠀⠱⠀⠺⠁⠽⠀⠭⠴⠛⠗⠕⠺⠬⠂⠀⠯⠈⠩⠴⠟⠀⠎⠿⠏⠗⠊⠎⠫⠖⠐⠖⠀⠞⠀⠈⠩⠪⠍⠁⠔⠫⠀⠮⠈⠎⠎⠵⠒⠀⠖⠆⠎⠗⠂⠀⠹⠀⠐⠛⠸⠀⠈⠢⠎⠀⠈⠫⠐⠕⠀⠑⠁⠞⠎⠀⠉⠁⠅⠑⠂⠀⠃⠀⡁⠇⠊⠉⠑⠀⠸⠓⠛⠕⠞⠀⠎⠀⠍⠡⠀⠔⠖⠮⠺⠁⠽⠀⠷⠭⠏⠉⠞⠬⠀⠸⠝⠃⠀⠳⠤⠷⠤⠮⠤⠺⠁⠽⠀⠹⠬⠎⠖⠈⠢⠂⠀⠞⠭⠀⠎⠍⠫⠀⠟⠀⠙⠥⠿⠀⠯⠌⠥⠏⠊⠙⠀⠿⠇⠋⠖⠛⠀⠕⠀⠔⠮⠉⠍⠍⠕⠝⠀⠺⠁⠽⠲
+
+So she set to work, and very soon finished off the cake.
 
 ⡎⠀⠈⠩⠎⠑⠞⠖⠐⠺⠂⠀⠯⠧⠀⠎⠝⠀⠋⠔⠊⠩⠫⠀⠋⠋⠀⠮⠉⠁⠅⠑⠲
 
 [^1]: Because of the frequent use of parentheses, it was decided that conflict with a semicolon marked verbatim with dot 8 was acceptable. To mark the semicolon as verbatim, it can be preceded by the verbatim prefix (⠠).
 
-[^2]: Between two letters, e.g. 'Dear Sir/Madam' (⡎⠊⠗⠐⠂⡍⠁⠙⠁⠍), the slash is the literary slash ⠐⠂, which reads as less disruptive in a literary context than the full-height 8-dot sign used elsewhere.
+[^2]: Between two letters, e.g. 'Dear Sir/Madam' (⡙⠂⠗⠀⡎⠊⠗⠐⠂⡍⠁⠙⠁⠍), the slash is the literary slash ⠐⠂, which reads as less disruptive in a literary context than the full-height 8-dot sign used elsewhere.
 
 [^3]: To disambiguate this sign in contexts where it could be read as a capital E followed by a small N, or as ENOUGH, the greater-than sign is marked with the verbatim prefix (⠠) wherever it does not follow a letter or digit: ⠠⡢⠁⠃⠉ (\>abc), ⠰⠭⠀⠠⡢⠀⢑ (x \> 5), but ⢉⡢⢃ (3\>2). The arrows ending in it take the prefix too. Conversely, where the sequence 'En' (uppercase E, lowercase n) appears at the end of a word, it should be written ⡑⠝.

@@ -622,6 +622,21 @@ tests:
   - ['an I', '⠁⠝⠀⡊']
   - ['an Irish', '⠂⡊⠗⠊⠩']
 
+  # Compoundable signs where their letters don't begin a syllable: only a sign starting with a vowel, after a consonant
+  - ['brother', '⠃⠗⠘⠕']
+  - ['neither', '⠝⠑⠊']
+  - ['bright', '⠃⠗⠣⠞']
+  - ['upright', '⠥⠏⠐⠗']
+  - ['bless', '⠃⠇⠑⠮']
+  - ['tweak', '⠞⠺⠂⠅']
+  - ['orange', '⠕⠗⠁⠝⠛⠑']
+  - ['cleavage', '⠉⠇⠂⠧⠚']
+  - ['sword', '⠎⠺⠪⠙']
+  - ['password', '⠏⠁⠮⠘⠺']
+  - ['sentiment', '⠎⠢⠞⠊⠰⠞']
+  - ['smother', '⠎⠍⠘⠕']
+  - ['chemotherapy', '⠡⠑⠍⠕⠹⠻⠁⠏⠽']
+
   # The 400 most common English words
   - ['the', '⠮']
   - ['of', '⠷']

@@ -1541,10 +1541,12 @@ always blasting 12-123-1-34-346
 always learn 123-1345
 joinword least 45-123-129
 word least 45-123
+match [cC] leav - 123-2-1236
 match - leav [aAeEiI] 45-1236-e
 always left 456-1236
 word cleft =
 always less 5-123
+match [bB] less - 123-15-2346
 match (^|!%a)([rR][eE]|[iIuU][nN]|[oO][uU][tT])? let [sS]?(!%a|$) 123-2345
 prfword letting 123-2345-346
 always letter 123-1235
@@ -1636,6 +1638,8 @@ word most 45-134
 word mostly 45-134-456
 endword most 45-134
 always mother 5-134
+match [sS] mother - 134-45-135
+match [cC][hH][eE] mother - 134-135-1456-12456
 match - mov [aAeEiI] 134-1236-e
 word much 134-16
 word muchly 134-16-456
@@ -1775,6 +1779,8 @@ always organic 456-246-14
 always origin 4-246
 joinword other 45-135-129
 word other 45-135
+# OTHER inside a word after a consonant (brother)
+match [bcdfghjklmnpqrstvwxzBCDFGHJKLMNPQRSTVWXZ] other - 45-135
 word others 45-135-234
 word other\sso 45-135-0-234-19
 word otherwise 45-135-2456-1356
@@ -1885,6 +1891,7 @@ word quite 9-12345-19
 contraction q
 
 #R
+match [gGoO] rang - 1235-1-1345-1245
 match - rang [aA][bB]|[eE]|[iI][nN][gG] 4-1235-e
 word rather 9-1235-19
 contraction r
@@ -1952,6 +1959,9 @@ begword rever 246-1236-12456
 always revision 246-1236-46-3456
 match (^|!%a|%a) ri [sS][aAeEiI] 1235-24
 always right 5-1235
+# Compoundable signs whose letters don't begin a syllable: a sign starting
+# with a consonant only where it does (not in bright, bless, sword...)
+match [bBfFwW] right - 1235-126-2345
 always room 1235-134
 # groom and broom are written out
 always groom 1245-1235-135-135-134
@@ -2113,6 +2123,8 @@ word thus 1456-234
 word thyself 1456-13456-124
 word thyf 56-2345-125-13456-124
 match - tim [aA][bB][iI]?[lL]|[eE]|[iI][nN][gG] 5-2345-e
+# not the tim of sentiment
+match %a timent - 2345-24-56-2345
 always timeshare 5-2345-45-146
 match %a%a timet [rR][eE]|[eE][rR] =
 match (^|!%a|%a) ti [sS][aAeEiI] 2345-24
@@ -2207,6 +2219,7 @@ word wasn't 356-3
 always watch 2456-16
 word we 9-12456-19
 always weak 45-12456
+match [tT] weak - 2456-2-13
 always wear 45-356
 always swear 234-2456-2-1235
 always week 2456-13
@@ -2261,6 +2274,10 @@ always woman 2456-134-1345
 always women 2456-134-26
 word wmen 56-2456-134-15-1345
 always word 45-2456
+# WORD after a consonant only after a second s (password)
+match [bcdfghjklmnpqrtvwxzBCDFGHJKLMNPQRTVWXZ] word - 2456-246-145
+match [sS] word - 2456-246-145
+always ssword 2346-45-2456
 always work 5-2456
 always world 456-2456
 word worse 2456-234
