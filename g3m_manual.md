@@ -752,7 +752,7 @@ These cannot safely sequence with the following word, and current automated tran
 
 #### Notes
 
-Where its letters don't begin a syllable, one of these signs may be used only if its word begins with a vowel and a consonant comes before it. Grade 2 was more permissive, but without a principle (bright ⠃⠐⠗, bless ⠃⠨⠎, but not sphere); G3M keeps to the rule even where it rules out a word grade 2 allowed. So: ⠝⠐⠑ (never), ⠉⠇⠐⠑ (clever), ⠎⠸⠢ (seven), ⠹⠐⠥ (thunder), ⠍⠐⠕⠽ (money), ⠓⠐⠕⠌ (honest), ⠝⠑⠊ (neither), ⠃⠗⠘⠕ (brother); but ⠃⠗⠣⠞ (bright), ⠃⠇⠑⠮ (bless), ⠎⠺⠪⠙ (sword), ⠕⠗⠁⠝⠛⠑ (orange), where the sign starts with a consonant. Where the sign does begin a syllable, it is used as usual: ⠥⠏⠐⠗ (upright), ⠏⠁⠮⠘⠺ (password), ⠙⠑⠐⠏ (depart).
+Where its letters don't begin a syllable, one of these signs may be used only if its word begins with a vowel and a consonant immediately precedes it. Grade 2 was more permissive, but without a principle (bright ⠃⠐⠗, bless ⠃⠨⠎, but not sphere); G3M therefore excludes some forms grade 2 would have allowed. So: ⠝⠐⠑ (never), ⠉⠇⠐⠑ (clever), ⠎⠸⠢ (seven), ⠹⠐⠥ (thunder), ⠍⠐⠕⠽ (money), ⠓⠐⠕⠌ (honest), ⠝⠑⠊ (neither), ⠃⠗⠘⠕ (brother); but ⠃⠗⠣⠞ (bright), ⠃⠇⠑⠮ (bless), ⠎⠺⠪⠙ (sword), ⠕⠗⠁⠝⠛⠑ (orange), where the sign starts with a consonant. Where the sign does begin a syllable, it is used as usual: ⠥⠏⠐⠗ (upright), ⠏⠁⠮⠘⠺ (password), ⠙⠑⠐⠏ (depart).
 
 ## Multi-Cell Abbreviations
 
