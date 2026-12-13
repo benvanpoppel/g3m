@@ -3952,6 +3952,18 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     chemotherapy ⠡⠑⠍⠕⠹⠻⠁⠏⠽, sentiment ⠎⠢⠞⠊⠰⠞; WORD after a consonant
     only after a second s (sword ⠎⠺⠪⠙, but password ⠏⠁⠮⠘⠺). Kept where the
     sign begins a syllable: upright ⠥⠏⠐⠗, outright, copyright, depart.
+  - From the audit of both tables before release:
+    disc, disk and their forms are spelt out: disc ⠙⠊⠎⠉ (was ⠲⠉), discs,
+    disk, diskette, discus, Discworld, Diskworld; disco keeps DIS.
+    redraft ⠪⠙⠗⠁⠋⠞ and redraw ⠪⠙⠗⠁⠺: RE then the word, so the ⠪ is the
+    low prefix (the open item of v0.41). ALLOW ⠸⠬ follows any consonant
+    but f: shallow ⠩⠸⠬ (was ⠩⠁⠿⠕⠺), swallow ⠎⠺⠸⠬, disallow ⠲⠸⠬, but
+    fallow ⠋⠁⠿⠕⠺ (flying ⠋⠸⠬ is LYING). treason ⠞⠗⠂⠎⠕⠝; teenager
+    ⠞⠑⠢⠁⠛⠻ (was ⠞⠑⠢⠚⠻); merchandis/e takes the silent-e endings:
+    merchandising ⠍⠻⠡⠯⠊⠵⠬ (was ⠍⠻⠡⠯⠵⠬), merchandised ⠍⠻⠡⠯⠊⠵⠫. "as
+    many" ⠵⠸⠍, as the table always meant. In liblouis, "am I'm" ⠂⡊⠄⠍
+    as in janet-braille. The rest of the audit removed duplicate and
+    unreachable rules, with no change to the braille.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
