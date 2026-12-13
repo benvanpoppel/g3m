@@ -3964,6 +3964,9 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     many" ⠵⠸⠍, as the table always meant. In liblouis, "am I'm" ⠂⡊⠄⠍
     as in janet-braille. The rest of the audit removed duplicate and
     unreachable rules, with no change to the braille.
+  - IN sequences with SOME too: in some way ⠔⠐⠎⠺⠁⠽ (was ⠔⠀⠐⠎⠺⠁⠽),
+    SOME joining WAY as before. Only the word itself: in something
+    ⠔⠀⠸⠎, in sometimes ⠔⠀⠎⠞⠎.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

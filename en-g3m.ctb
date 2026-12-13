@@ -2315,7 +2315,7 @@ noback pass4 %ascell[@139-0]@247@356 ?
 noback pass4 %ascell[@139-0]@247@2356 ?
 
 # Certain words after 'in':
-match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|[gG][eE][nN][eE][rR][aA][lL]|[hH][eE][rR][sS]?|[hH][eE][rR][eE]|[hH][iI][mMsS]|[mM][aA][nN][yY]|[mM][eE]|[mM][oO][rR][eE]|[mM][oO][sS][tT]|[mM][yY]|[oO][nN][eE]|[oO][rR][dD][eE][rR]|[yY][oO][uU]|[yY]?[oO][uU][rR][sS]?|[pP][aA][rR][tT]|[sS][hH][oO][rR][tT]|[tT][iI][mM][eE]|[tT][hH][aA][tT]\s[iI][tT]|[tT][hH][aA][tT]\s[tT][hH][eE]|[tT][hH][eE][iI][rR][sS]?|[tT][hH][eE][eEoO][sS][eE]|[tT][hH][eE][rR][eE]|[wW][hH][aA][tT]|[wW][hH][iI][cC][hH]|[wW][hH][oO][mM]|[wW][hH][oO][sS][eE])(!%a|$) 35
+match ^|!%a in\s ([aA][lL][lL]|[aA][mM][oO][nN][gG]([sS][tT])?|[fF][aA][cC][tT]|[gG][eE][nN][eE][rR][aA][lL]|[hH][eE][rR][sS]?|[hH][eE][rR][eE]|[hH][iI][mMsS]|[mM][aA][nN][yY]|[mM][eE]|[mM][oO][rR][eE]|[mM][oO][sS][tT]|[mM][yY]|[oO][nN][eE]|[oO][rR][dD][eE][rR]|[yY][oO][uU]|[yY]?[oO][uU][rR][sS]?|[pP][aA][rR][tT]|[sS][hH][oO][rR][tT]|[sS][oO][mM][eE]|[tT][iI][mM][eE]|[tT][hH][aA][tT]\s[iI][tT]|[tT][hH][aA][tT]\s[tT][hH][eE]|[tT][hH][eE][iI][rR][sS]?|[tT][hH][eE][eEoO][sS][eE]|[tT][hH][eE][rR][eE]|[wW][hH][aA][tT]|[wW][hH][iI][cC][hH]|[wW][hH][oO][mM]|[wW][hH][oO][sS][eE])(!%a|$) 35
 
 # Verbs before 'not':
 match (^|!%a)(([cCwW]|[sS][hH])[oO][uU][lL][dD]|[dD]([iI][dD]|[oO]([nN][eE]|[eE][sS])?)|[hH][aA][vV][eE]|[mM][uU][sS][tT]|[nN][eE][eE][dD]|[sS][hH][aA][lL][lL]|[wW][iI][lL][lL]) \snot !%a|$ 1345-19
