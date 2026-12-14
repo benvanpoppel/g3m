@@ -529,7 +529,7 @@ Sequencing must not occur except where these signs form a whole word.
 | ⠈⠥   | up         | W.                               |                                                                                                        |
 | ⠈⠽   | yet        | W.                               |                                                                                                        |
 | ⠈⠵   | similar    | W.                               | Also 'dissimilar' ⠲⠈⠵, 'dissimilarity' ⠲⠈⠵⠰⠽, 'similarity' ⠈⠵⠰⠽                                        |
-| ⠈⠯   | any        | W.                               | Also 'anywhere' ⠈⠯⠐⠱, 'anyhow' ⠈⠯⠈⠬                                                                    |
+| ⠈⠯   | any        | W.                               | Also 'anywhere' ⠈⠯⠐⠱, 'anyhow' ⠈⠯⠈⠬, 'anyway' ⠈⠯⠺⠁⠽; spaced before how, way, where ('any way' ⠈⠯⠀⠺⠁⠽) |
 | ⠈⠮   | then       | W.                               |                                                                                                        |
 | ⠈⠾   | within     | W.                               |                                                                                                        |
 | ⠈⠣   | they       | W.                               |                                                                                                        |

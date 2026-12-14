@@ -657,6 +657,9 @@ tests:
   - ['am I''m', '⠂⡊⠄⠍']
   - ['in some way', '⠔⠐⠎⠺⠁⠽']
   - ['in something', '⠔⠀⠸⠎']
+  - ['anyway', '⠈⠯⠺⠁⠽']
+  - ['any way', '⠈⠯⠀⠺⠁⠽']
+  - ['in any way', '⠔⠀⠈⠯⠀⠺⠁⠽']
 
   # The 400 most common English words
   - ['the', '⠮']

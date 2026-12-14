@@ -822,6 +822,10 @@ joinword anyone 5-12346-129
 word anyone 5-12346
 joinword anything 456-12346-129
 word anything 456-12346
+word anyway 4-12346-2456-1-13456
+word anyways 4-12346-2456-1-13456-234
+word any\sway 4-12346-0-2456-1-13456
+word any\sways 4-12346-0-2456-1-13456-234
 word anywhere 4-12346-5-156
 word any\swhere 4-12346-0-5-156
 always appear 45-1

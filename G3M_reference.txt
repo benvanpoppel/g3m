@@ -1417,20 +1417,21 @@ WHERE's first letter.
   ⠎⠃⠙  =  SOMEBODY (S+B+D consonant skeleton)
   ⠝⠃⠙  =  NOBODY   (N+B+D, same pattern)
 
-6.1d ANY + WHERE/HOW: fused vs. genuinely separate
--------------------------------------------------------
+6.1d ANY + WHERE/HOW/WAY: fused vs. genuinely separate
+-----------------------------------------------------------
   ⠈⠯⠐⠱  =  ANYWHERE, as one word — ANY's full sign directly
            followed by WHERE's, no space.
   ⠈⠯⠈⠬  =  ANYHOW, as one word — same idea with HOW.
+  ⠈⠯⠺⠁⠽  =  ANYWAY, as one word — ANY's sign, then WAY in letters.
 
 ANY is a joinword (§6.2), so it would ordinarily fuse to
 *whatever* follows it with no space — which is correct when the
-input genuinely is the single word "anywhere"/"anyhow", but wrong
-if "any" and "where"/"how" happen to be two separate, space-
+input genuinely is the single word "anywhere"/"anyhow"/"anyway",
+but wrong if "any" and "where"/"how"/"way" happen to be two separate, space-
 separated words in the source text (rare, but possible — "pick
 any. However..." isn't this case, but a genuine "any" ending one
 thought immediately before an unrelated "where"/"how" starting the
-next could be). A pair of explicit rules defeats the automatic
+next could be). Explicit rules defeat the automatic
 join specifically for this word pair when a real space is present
 in the input, preserving it in the output — verified via
 lou_translate: "anywhere" outputs with no space, "any where"
@@ -3967,6 +3968,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
   - IN sequences with SOME too: in some way ⠔⠐⠎⠺⠁⠽ (was ⠔⠀⠐⠎⠺⠁⠽),
     SOME joining WAY as before. Only the word itself: in something
     ⠔⠀⠸⠎, in sometimes ⠔⠀⠎⠞⠎.
+  - ANYWAY is ANY then WAY, as one word like ANYWHERE and ANYHOW (§6.1d):
+    anyway ⠈⠯⠺⠁⠽ (was ⠁⠝⠽⠺⠁⠽), anyways ⠈⠯⠺⠁⠽⠎. Two words keep their
+    space, so ANY doesn't sequence with WAY: any way ⠈⠯⠀⠺⠁⠽ (was
+    ⠈⠯⠺⠁⠽), in any way ⠔⠀⠈⠯⠀⠺⠁⠽, any ways ⠈⠯⠀⠺⠁⠽⠎.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
