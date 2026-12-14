@@ -2,18 +2,18 @@
 
 Everything here is ready to go when G3M is. Nothing has been sent.
 
-The patch was made again on 5 December 2026, from the table and tests
+The patch was made again on 14 December 2026, from the table and tests
 as they then were. Make it again (below) if either has changed since.
 
 ## What's in this folder
 
 - `0001-Add-English-Grade-3-Modern-G3M-8-dot-table.patch`: the change to
-  liblouis itself, made against liblouis master (3.39.0, commit
-  c70ec3c2). It adds:
+  liblouis itself, made against liblouis master (3.40.0, commit
+  f1aacd88). It adds:
   - `tables/en-g3m.ctb`
   - `tables/en-g3m-chars.uti`, the characters it includes (made so as
     to share them with G3M's other tables)
-  - `tests/braille-specs/en-g3m.yaml` (772 tests)
+  - `tests/braille-specs/en-g3m.yaml` (942 tests)
   - the table, its include and the tests in the Makefiles, the table in
     the fuzzing workflow's list (`make check` puts it there), and an
     entry in `extra/generate-display-names/display-names`
@@ -30,15 +30,19 @@ as they then were. Make it again (below) if either has changed since.
 
 ## Checked
 
-With liblouis 3.39.0 built from source:
+With liblouis 3.40.0 (master, f1aacd88) built from source, default
+configuration, 14 December 2026:
 
 - `lou_checktable`: no errors.
-- `en-g3m.yaml`: 772 tests pass. The metadata query in it finds this
+- `en-g3m.yaml`: 942 tests pass. The metadata query in it finds this
   table (`__assert-match`), not the existing `en-g3.ctb`.
 - liblouis's whole test suite (`make check`) with the table added: all
-  214 tests pass (5 December 2026).
-- The table gives the same braille under 3.39.0 as under 3.29.0 on all
-  the test text (20,000 words, 3,700 lines of prose).
+  220 tests pass.
+- The table gives the same braille under 3.40.0 as under 3.39.0 on all
+  the test text (20,000 words, 3,700 lines of prose); on 5 December it
+  did the same under 3.39.0 and 3.29.0.
+- Upstream reformatted `display-names` since the first patch; the entry
+  is in the new column layout, after `en-g3.ctb`.
 
 Not checked here: the display-names CI job, which needs Go modules this
 machine can't download. The names in the entry are copied from the
@@ -74,7 +78,8 @@ it's worth a look.
    `../en-g3m-chars.uti` into `tables/` and the YAML into
    `tests/braille-specs/`, and apply the Makefile, display-names and
    fuzzing lines from the patch (or `git am` it and resolve). Branch
-   `g3m-submission` in ~/src/liblouis is this as of 5 December 2026.
+   `g3m-submission-2` in ~/src/liblouis is this as of 14 December 2026
+   (`g3m-submission` is the 5 December one, on 3.39.0).
 3. `make check` in liblouis.
 4. Open the pull request (draft text below). liblouis asks for the
    code's documentation to go to https://github.com/liblouis/braille-specs
@@ -96,11 +101,11 @@ it's worth a look.
 >   (`language:en grade:3 dots:8 system:g3m`)
 > - `tables/en-g3m-chars.uti`: G3M's small letters, digits, punctuation
 >   and symbols, which en-g3m.ctb includes
-> - `tests/braille-specs/en-g3m.yaml`: 772 tests: the reference's worked
+> - `tests/braille-specs/en-g3m.yaml`: 942 tests: the reference's worked
 >   examples, corrections, the letter sign, the 400 commonest English
 >   words and 100 sentences of prose
 >
-> The code is documented at https://github.com/benvanpoppel/g3m-project/.
+> The code is documented at https://github.com/benvanpoppel/g3m.
 > The table is also cross-checked against a second, independent
 > implementation (janet-braille), which agrees with it on 20,000 words
 > and on all prose without a capital phrase.
