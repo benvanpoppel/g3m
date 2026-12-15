@@ -660,6 +660,9 @@ tests:
   - ['anyway', '⠈⠯⠺⠁⠽']
   - ['any way', '⠈⠯⠀⠺⠁⠽']
   - ['in any way', '⠔⠀⠈⠯⠀⠺⠁⠽']
+  - ['jewellery', '⠚⠑⠺⠑⠿⠻⠽']
+  - ['contributor', '⠒⠞⠗⠃⠞⠪']
+  - ['part of the', '⠐⠏⠷⠮']
 
   # The 400 most common English words
   - ['the', '⠮']

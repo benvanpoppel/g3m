@@ -2028,7 +2028,7 @@ prfword took 2345-13
 always toward 2345-2456
 always tract 2345-1235-14-2345
 begmidword trans 4-356
-match - tribut [aAeEiI] 2345-1235-12-2345-e
+match - tribut [aAeEiIoO] 2345-1235-12-2345-e
 prfword true 2345-1235
 prfword truly 2345-1235-456
 always trust 2345-1235-34
@@ -2111,6 +2111,8 @@ always wear 45-356
 always swear 234-2456-2-1235
 always week 2456-13
 always well 2456-123
+# not in jewel's doubled l (jeweller, jewellery)
+always jewell 245-15-2456-15-123456
 sufword dwell 145-2456-15-123456
 match (^|!%a)([gG][rR][oO][uU][nN][dD]|[uU][pP])? swell - 234-2456-15-123456
 joinword went 5-12456-129
@@ -2268,8 +2270,8 @@ match ^|!%a or\s [aA][nN]?(!%a|$) 39-246
 
 # Quantity words and 'out' sequence with following 'of':
 # ... and joins the word after, as OF does elsewhere
-match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof\s %a 12356-139
-match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
+match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[pP][aA][rR][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof\s %a 12356-139
+match (^|!%a)([aA][lL][lL]|[cC][oO][uU][pP][lL][eE]|[eE][aA][cC][hH]|[eE][nN][oO][uU][gG][hH]|[fF][eE][wW]|[lL][eE][sS][sS]|[mM][oO][rR][eE]|[mM][uU][cC][hH]|[nN][oO][nN][eE]|[oO][nN][eE]|[oO][uU][tT]|[pP][aA][rR][tT]|[sS][eE][vV][eE][rR][aA][lL]|[sS][oO][mM][eE]) \sof !%a|$ 12356-139
 
 # Sticky words before 'this' and 'which:
 noback pass4 [@139-0-9]@1456 ?

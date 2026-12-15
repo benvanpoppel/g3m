@@ -3972,6 +3972,12 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     anyway ⠈⠯⠺⠁⠽ (was ⠁⠝⠽⠺⠁⠽), anyways ⠈⠯⠺⠁⠽⠎. Two words keep their
     space, so ANY doesn't sequence with WAY: any way ⠈⠯⠀⠺⠁⠽ (was
     ⠈⠯⠺⠁⠽), in any way ⠔⠀⠈⠯⠀⠺⠁⠽, any ways ⠈⠯⠀⠺⠁⠽⠎.
+  - WELL isn't used in jewel's doubled l: jewellery ⠚⠑⠺⠑⠿⠻⠽ (was
+    ⠚⠑⠺⠇⠻⠽), jeweller ⠚⠑⠺⠑⠿⠻, jewelled ⠚⠑⠺⠑⠿⠫.
+  - TRIBUT is used before -or too: contributor ⠒⠞⠗⠃⠞⠪ (was
+    ⠒⠞⠗⠊⠃⠥⠞⠪), distributor ⠲⠞⠗⠃⠞⠪.
+  - PART sequences with a following OF, like the quantity words: part
+    of ⠐⠏⠷ (was ⠐⠏⠀⠷), part of the ⠐⠏⠷⠮.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
