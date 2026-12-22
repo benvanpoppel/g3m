@@ -663,6 +663,9 @@ tests:
   - ['jewellery', '⠚⠑⠺⠑⠿⠻⠽']
   - ['contributor', '⠒⠞⠗⠃⠞⠪']
   - ['part of the', '⠐⠏⠷⠮']
+  - ['askance', '⠁⠎⠅⠨⠑']
+  - ['askew', '⠁⠎⠅⠑⠺']
+  - ['asked', '⠐⠵⠫']
 
   # The 400 most common English words
   - ['the', '⠮']

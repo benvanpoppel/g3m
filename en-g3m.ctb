@@ -846,6 +846,9 @@ word around 4-2
 word as 39-1356-139
 contraction z
 match (^|!%a)([oO][vV][eE][rR]|[uU][nN]([dD][eE][rR])?)? ask - 5-1356
+# not in askance or askew
+always askance 1-234-13-46-15
+always askew 1-234-13-15-2456
 match - assiz [eE] 1-2346-24-1356
 joinword at 3
 # ATE as a suffix, or ending a stem before a suffix or a second word

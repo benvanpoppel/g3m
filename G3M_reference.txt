@@ -3978,6 +3978,8 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠒⠞⠗⠊⠃⠥⠞⠪), distributor ⠲⠞⠗⠃⠞⠪.
   - PART sequences with a following OF, like the quantity words: part
     of ⠐⠏⠷ (was ⠐⠏⠀⠷), part of the ⠐⠏⠷⠮.
+  - ASK isn't used in askance ⠁⠎⠅⠨⠑ (was ⠐⠵⠨⠑) or askew ⠁⠎⠅⠑⠺
+    (was ⠐⠵⠑⠺).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)
