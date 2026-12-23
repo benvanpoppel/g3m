@@ -1246,6 +1246,8 @@ word goings 4-1245-234
 match [fF][oO][rR][eE]|[uU][nN][dD][eE][rR] going - 4-1245
 joinword gone 456-1245-129
 prfword gone 456-1245
+# not where the E is sounded
+always antigone 1-1345-2345-24-1245-135-1345-15
 always good 1245-145
 always gotten 1245-2345-26
 word gten 56-1245-2345-15-1345
@@ -1598,9 +1600,9 @@ word nonchalantly 1345-135-1345-16-1-123-1345-2345-456
 word nones 1345-5-135-234
 word nonesuch 1345-5-135-234-136-16
 word nonesuches 1345-5-135-234-136-16-156
-word nonet 1345-5-135-2345
+word nonet 1345-135-1345-15-2345
 word nonetheless 1345-5-135-1456-15-5-123
-word nonets 1345-5-135-2345-234
+word nonets 1345-135-1345-15-2345-234
 word nonillion 1345-135-1345-24-123456-3456
 word nonillions 1345-135-1345-24-123456-3456-234
 word nonillionth 1345-135-1345-24-123456-3456-1456
@@ -1656,6 +1658,27 @@ midendword oned 135-1345-1246
 # nor in COMMON + -er, -est
 always commoner 14-134-134-135-1345-12456
 always commonest 14-134-134-135-1345-15-34
+# Nor where its E is stressed (phonetic, salmonella, Cantonese,
+# Indonesia), sounded at the end of a word (anemone, Persephone), or by
+# custom (phoneme, toneme): written out, the E contracting with what
+# follows where it would (anemones, peritoneal)
+match [pP][hH] one ([mM][eE]|[mM][iI][cC]|[tT][iI][cC]|[sS][iI][sS]|[sS][eE][sS]) =
+match (^|!%a)[tT] one ([mM][eE]|[mM][iI][cC]) =
+match ([sS][aA][lL][mM]|[cC][iI][tT][rR]) one [lL][lL] =
+match ([cC][aA][nN][tT]|[aA][rR][aA][gG]|[cC][eE][yY][lL]|[gG][aA][bB]|[cC][hH][eE][rR][sS]) one [sS][eE] =
+match - one ([sS][iI][aA]|[gG][aA][tT][iI][vV]|[cC][tT][oO][mM]) =
+match ([pP][eE][rR][iI][tT]|[pP][eE][rR]) one ([uU][mM]|[uU][sS]) =
+match ([pP][eE][rR][iI][tT]|[pP][eE][rR]) oneal - 135-1345-2-123
+match (^|!%a)[dD] one [eE] =
+match (^|!%a)[iI] one [sS][cC][oO] =
+match (^|!%a)([mM]|[nN]|[cC][aA][nN][zZ]) one [tT][sS]?(!%a|$) =
+match (^|!%a)[dD] one [tT][sS][kK] =
+match ([tT][rR][eE][pP]|[pP][rR][oO][tT]|[cC][hH][rR][oO][mM]) one [mM][aA] =
+match [mM][eE][sS] one [pP][hH][rR] =
+match [gG][oO][rR][gG] one [iI][oO][nN] =
+match [cC][hH][aA][eE][rR] one [aA] =
+match (^|!%a)([aA][nN][eE][mM]|[pP][eE][rR][sS][eE][pP][hH]|[aA][bB][aA][lL]|[mM][iI][nN][eE][sS][tT][rR]|[pP][rR][oO][vV][oO][lL]|[cC][aA][lL][zZ]|[mM][aA][sS][cC][aA][rR][pP]|[pP][aA][nN][eE][tT][tT]|[tT][iI][sS][iI][pP][hH]|[lL][eE]) one !%a|$ =
+match (^|!%a)([aA][nN][eE][mM]|[pP][eE][rR][sS][eE][pP][hH]|[aA][bB][aA][lL]|[mM][iI][nN][eE][sS][tT][rR]|[pP][rR][oO][vV][oO][lL]|[cC][aA][lL][zZ]|[mM][aA][sS][cC][aA][rR][pP]|[pP][aA][nN][eE][tT][tT]|[tT][iI][sS][iI][pP][hH]|[lL][eE]) ones !%a|$ 135-1345-156
 match [aA][nN][eE][mM][oO]|[hH][eE][rR][mM][iI][oO]|[lL][iI][rR][oO]|[pP][eE][rR][sS][eE][pP][hH][oO]|[vV][iI][oO][lL][oO] n [eE] =
 match [lL][iI]|[cC][oO][lL] onel - =
 match %a onen [cCtT] 135-1345-26

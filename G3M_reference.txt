@@ -3980,6 +3980,13 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     of ⠐⠏⠷ (was ⠐⠏⠀⠷), part of the ⠐⠏⠷⠮.
   - ASK isn't used in askance ⠁⠎⠅⠨⠑ (was ⠐⠵⠨⠑) or askew ⠁⠎⠅⠑⠺
     (was ⠐⠵⠑⠺).
+  - ONE isn't used inside a word where its E is stressed: phonetic
+    ⠏⠓⠕⠝⠑⠞⠉ (was ⠏⠓⠐⠕⠞⠉), salmonella ⠎⠁⠇⠍⠕⠝⠑⠿⠁, Cantonese ⡉⠝⠞⠕⠝⠑⠵,
+    Indonesia, peritoneum, Monet, electronegative; where its E is
+    sounded at the end of a word: anemone ⠁⠝⠑⠍⠕⠝⠑ (anemones
+    ⠁⠝⠑⠍⠕⠝⠱), Persephone, abalone, minestrone, and GONE likewise in
+    Antigone ⡁⠝⠞⠊⠛⠕⠝⠑; and by custom in phoneme ⠏⠓⠕⠝⠑⠍⠑ and toneme.
+    Honest, money, baroness, coronet and monetary keep it.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

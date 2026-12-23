@@ -666,6 +666,16 @@ tests:
   - ['askance', '⠁⠎⠅⠨⠑']
   - ['askew', '⠁⠎⠅⠑⠺']
   - ['asked', '⠐⠵⠫']
+  - ['phonetic', '⠏⠓⠕⠝⠑⠞⠉']
+  - ['salmonella', '⠎⠁⠇⠍⠕⠝⠑⠿⠁']
+  - ['phonemes', '⠏⠓⠕⠝⠑⠍⠱']
+  - ['anemones', '⠁⠝⠑⠍⠕⠝⠱']
+  - ['Persephone', '⡏⠻⠎⠑⠏⠓⠕⠝⠑']
+  - ['peritoneal', '⠏⠻⠊⠞⠕⠝⠂⠇']
+  - ['nonet', '⠝⠕⠝⠑⠞']
+  - ['Antigone', '⡁⠝⠞⠊⠛⠕⠝⠑']
+  - ['honest', '⠓⠐⠕⠌']
+  - ['monetary', '⠍⠐⠕⠞⠜⠽']
 
   # The 400 most common English words
   - ['the', '⠮']
