@@ -3987,6 +3987,8 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     ⠁⠝⠑⠍⠕⠝⠱), Persephone, abalone, minestrone, and GONE likewise in
     Antigone ⡁⠝⠞⠊⠛⠕⠝⠑; and by custom in phoneme ⠏⠓⠕⠝⠑⠍⠑ and toneme.
     Honest, money, baroness, coronet and monetary keep it.
+  - ACT is used after TRANS, as after the other prefixes: transact
+    ⠈⠴⠈⠁ (was ⠈⠴⠁⠉⠞), transaction ⠈⠴⠈⠁⠼, transactional ⠈⠴⠈⠁⠼⠇.
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

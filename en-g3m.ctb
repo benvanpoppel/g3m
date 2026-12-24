@@ -746,7 +746,7 @@ word aqs 56-1-12345-234
 always acquisition 1-12345-3456
 word across 1-14-1235
 word acr 56-1-14-1235
-match (^|!%a)([eE][nN]|[iI][nN]([tT][eE][rR])?|([oO][vV]|[uU][nN][dD])[eE][rR]|[pP]?[rR][eE])? act - 4-1
+match (^|!%a)([eE][nN]|[iI][nN]([tT][eE][rR])?|([oO][vV]|[uU][nN][dD])[eE][rR]|[pP]?[rR][eE]|[tT][rR][aA][nN][sS])? act - 4-1
 match - activ [aAeEiI] 4-1-1236-e
 # ACT after de- in deactivat/e, before EA can take the e and a
 match ^|!%a deactiv [aAeEiI] 145-15-4-1-1236-e

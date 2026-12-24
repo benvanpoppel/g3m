@@ -676,6 +676,8 @@ tests:
   - ['Antigone', '⡁⠝⠞⠊⠛⠕⠝⠑']
   - ['honest', '⠓⠐⠕⠌']
   - ['monetary', '⠍⠐⠕⠞⠜⠽']
+  - ['transact', '⠈⠴⠈⠁']
+  - ['transaction', '⠈⠴⠈⠁⠼']
 
   # The 400 most common English words
   - ['the', '⠮']
