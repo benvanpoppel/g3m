@@ -1016,7 +1016,10 @@ word concv 56-14-135-1345-14-1236
 word concvs 56-14-135-1345-14-1236-234
 always concern 4-25
 always consider 45-25
-match - continu [aAeEiIoOuU] 456-25-e
+match - continu [aAeEiIoO] 456-25-e
+# -ous as OU, as in IOUS; continuum drops a U
+always continuous 456-25-1256
+always continuum 456-25-134
 always control 5-25
 match - controll [aAeEiI] 5-25-e
 match - copi [eE][dDrR] 14-1234

@@ -3989,9 +3989,10 @@ Done in v0.93, from reading the Inform 7 manual in G3M (§2):
     Honest, money, baroness, coronet and monetary keep it.
   - ACT is used after TRANS, as after the other prefixes: transact
     ⠈⠴⠈⠁ (was ⠈⠴⠁⠉⠞), transaction ⠈⠴⠈⠁⠼, transactional ⠈⠴⠈⠁⠼⠇.
-  - CONTINU/E is used before O and U too: continuous ⠸⠒⠳⠎ (was
-    ⠒⠞⠔⠥⠳⠎), continuously ⠸⠒⠳⠎⠸, discontinuous ⠲⠸⠒⠳⠎, continuum ⠸⠒⠥⠍
-    (was ⠒⠞⠔⠥⠥⠍).
+  - CONTINU/E is used before O too (continuo ⠸⠒⠕), and continuous
+    writes -ous as OU, as IOUS does: continuous ⠸⠒⠳ (was ⠒⠞⠔⠥⠳⠎),
+    continuously ⠸⠒⠳⠸, discontinuous ⠲⠸⠒⠳. Continuum drops a U:
+    ⠸⠒⠍ (was ⠒⠞⠔⠥⠥⠍).
 
 ================================================================
 APPENDIX A — STANDARD ALPHABET (for reference only; unchanged)

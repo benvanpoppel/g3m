@@ -678,9 +678,9 @@ tests:
   - ['monetary', '⠍⠐⠕⠞⠜⠽']
   - ['transact', '⠈⠴⠈⠁']
   - ['transaction', '⠈⠴⠈⠁⠼']
-  - ['continuous', '⠸⠒⠳⠎']
-  - ['continuously', '⠸⠒⠳⠎⠸']
-  - ['continuum', '⠸⠒⠥⠍']
+  - ['continuous', '⠸⠒⠳']
+  - ['continuously', '⠸⠒⠳⠸']
+  - ['continuum', '⠸⠒⠍']
 
   # The 400 most common English words
   - ['the', '⠮']
