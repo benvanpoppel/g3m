@@ -1016,7 +1016,7 @@ word concv 56-14-135-1345-14-1236
 word concvs 56-14-135-1345-14-1236-234
 always concern 4-25
 always consider 45-25
-match - continu [aAeEiI] 456-25-e
+match - continu [aAeEiIoOuU] 456-25-e
 always control 5-25
 match - controll [aAeEiI] 5-25-e
 match - copi [eE][dDrR] 14-1234
